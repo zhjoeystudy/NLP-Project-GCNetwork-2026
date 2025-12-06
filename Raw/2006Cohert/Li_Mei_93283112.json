@@ -1,0 +1,535 @@
+{
+  "name": "Li Mei",
+  "author_ids": [
+    "93283112"
+  ],
+  "author_data": {
+    "authorId": "93283112",
+    "name": "L. Mei",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "648d5608ad1553fb4f0e321c56e4952e69d93689",
+        "externalIds": {
+          "MAG": "2080948461",
+          "DOI": "10.1016/J.JMST.2014.03.023",
+          "CorpusId": 97330190
+        },
+        "title": "Enhanced Photocatalytic Degradation of Rhodamine B by Cu2O Coated Silicon Nanowire Arrays in Presence of H2O2",
+        "year": 2014,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JMST.2014.03.023?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JMST.2014.03.023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48473278",
+            "name": "Chengtao Yang"
+          },
+          {
+            "authorId": "2110219746",
+            "name": "Jinliang Wang"
+          },
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          },
+          {
+            "authorId": "2118775094",
+            "name": "Xiaoyu Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "52de7205b6cfae8540d69f0f2758436cba7d94fc",
+        "externalIds": {
+          "MAG": "2387427773",
+          "CorpusId": 138308222
+        },
+        "title": "Spectral Properties and Energy Transfer of Zinc Borosilicate Glass Doped with Eu~(3+),Ce~(3+)",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c60c61d3d5ab18678043071b817ea5aff5987deb",
+        "externalIds": {
+          "MAG": "1973225829",
+          "DOI": "10.1088/0256-307X/25/3/072",
+          "CorpusId": 120476600
+        },
+        "title": "Structural, Optical and Electrical Properties of Hydrogen-Doped Amorphous GaAs Thin Films",
+        "year": 2008,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0256-307X/25/3/072?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0256-307X/25/3/072, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2067180491",
+            "name": "Yao Yan-ping"
+          },
+          {
+            "authorId": "2050322213",
+            "name": "Liu Chun-ling"
+          },
+          {
+            "authorId": "30820613",
+            "name": "Qiao Zhongliang"
+          },
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          },
+          {
+            "authorId": "2064488625",
+            "name": "Gao Xin"
+          },
+          {
+            "authorId": "30912942",
+            "name": "Bo Bao-xue"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3294641d847165784a29545d16a36319fd2b334e",
+        "externalIds": {
+          "MAG": "2357987513",
+          "CorpusId": 100914711
+        },
+        "title": "Effect of Al_2O_3 doping on the sensing performance of ZnO thick film gas sensors",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "92704798",
+            "name": "Lun Ning"
+          },
+          {
+            "authorId": "49883555",
+            "name": "Xu Hong-yan"
+          },
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2598d914f6546193dcc3dcd2d3eb26663fb90232",
+        "externalIds": {
+          "MAG": "2348385306",
+          "CorpusId": 112944276
+        },
+        "title": "SPICE Model in Sub-threshold Region for a-Si:H TFT",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "103222700",
+            "name": "Shao Xibin"
+          },
+          {
+            "authorId": "2105801726",
+            "name": "Wang Li-juan"
+          },
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b564221e2d25bdfec141eefb8e72e26d6fcb9d07",
+        "externalIds": {
+          "MAG": "2382240156",
+          "CorpusId": 137863145
+        },
+        "title": "Extra-fine-structure Obtained by Electrical Spark Discharge Quenching on Steel Surface",
+        "year": 2004,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cc4770489a5d0b49864946f5e892ae7072aa6d2b",
+        "externalIds": {
+          "MAG": "2392929329",
+          "CorpusId": 138520314
+        },
+        "title": "Material Characteristics of InGaAs/AlGaAs/GaAs 45° Folded Cavity Surface-emitting Lasers",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2d062dce66e499007415a06eb57bf383f7f416e0",
+        "externalIds": {
+          "MAG": "2061813443",
+          "DOI": "10.1088/0256-307X/19/2/336",
+          "CorpusId": 121726252
+        },
+        "title": "Investigation of the Periodic Microstructure Induced by a 355 nm UV Polarized Laser on a Polyimide Surface",
+        "year": 2002,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0256-307X/19/2/336?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0256-307X/19/2/336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          },
+          {
+            "authorId": "47610199",
+            "name": "L. Qinghua"
+          },
+          {
+            "authorId": "50440356",
+            "name": "Yin Jie"
+          },
+          {
+            "authorId": "1475976071",
+            "name": "Luo Shou-yu"
+          },
+          {
+            "authorId": "102858578",
+            "name": "Wang Zong-guang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f8737f115060f3e6566ec6666ed94aba1cb20758",
+        "externalIds": {
+          "MAG": "2355551392",
+          "CorpusId": 100642354
+        },
+        "title": "Preparation of Periodic Sub-micrometer Structure by Visible Laser on Poly(urethane-imide) Surface",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "45d4ff20fb58c4a5c0e40c5924a84387e6a00324",
+        "externalIds": {
+          "MAG": "2087787972",
+          "DOI": "10.1063/1.1379787",
+          "CorpusId": 122967814
+        },
+        "title": "InGaAsNSb/GaAs quantum wells for 1.55 μm lasers grown by molecular-beam epitaxy",
+        "year": 2001,
+        "citationCount": 110,
+        "openAccessPdf": {
+          "url": "https://pubs.aip.org/aip/apl/article-pdf/78/26/4068/7461461/4068_1_online.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1379787?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1379787, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144434220",
+            "name": "Xiaodong Yang"
+          },
+          {
+            "authorId": "9096850",
+            "name": "J. Héroux"
+          },
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          },
+          {
+            "authorId": "46314572",
+            "name": "Wei Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c18db8584cf53b01521947c5c40e88c13a9eb9a3",
+        "externalIds": {
+          "MAG": "2373799783",
+          "CorpusId": 138193579
+        },
+        "title": "PULSED LASER DEPOSITION OF THIN FILMS",
+        "year": 2000,
+        "citationCount": 280,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c556e2549f015448003438880d3891913e05ba4e",
+        "externalIds": {
+          "MAG": "2388718435",
+          "CorpusId": 138161619
+        },
+        "title": "The Preparing Techniques of Materials for PtSi Infrared Detector",
+        "year": 2000,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "44536ff267e8b85820d4a81f067857ad8a41ffc8",
+        "externalIds": {
+          "MAG": "2384117127",
+          "CorpusId": 138513846
+        },
+        "title": "THE COMPOSITION AND MICROSTRUCTURE OF THE Ti(C,N) FILMS PRODUCED BY LASER CHEMICAL VAPOUR GROWTH",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "13314572",
+            "name": "Zhang Bingchun"
+          },
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          },
+          {
+            "authorId": "9116125",
+            "name": "Wang Yaqing"
+          },
+          {
+            "authorId": "112968342",
+            "name": "Shenyang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "19a86fbed6e12f3f6e44a43dd5c0455836aaf03f",
+        "externalIds": {
+          "MAG": "2079829731",
+          "DOI": "10.1016/0040-6090(76)90611-8",
+          "CorpusId": 96753094
+        },
+        "title": "High temperature metal-induced crystallization of r.f. sputtered amorphous Si thin films",
+        "year": 1976,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0040-6090(76)90611-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0040-6090(76)90611-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2151134347",
+            "name": "J. Greene"
+          },
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c5ce118ca00aec6e949a8627318c2674b6e3586c",
+        "externalIds": {
+          "MAG": "2088909274",
+          "DOI": "10.1016/0040-6090(76)90119-X",
+          "CorpusId": 97403669
+        },
+        "title": "Metal-induced crystallization of R.F. sputtered a-Si thin films☆",
+        "year": 1976,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0040-6090(76)90119-X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0040-6090(76)90119-X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2151134347",
+            "name": "J. Greene"
+          },
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "45690222cf106f716443b431ecd21222f4d5a768",
+        "externalIds": {
+          "MAG": "2011254080",
+          "DOI": "10.1116/1.568740",
+          "CorpusId": 94951078
+        },
+        "title": "The transient current behavior of metal/amorphous Si/p−Si diodes",
+        "year": 1975,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1116/1.568740?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1116/1.568740, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          },
+          {
+            "authorId": "2151134347",
+            "name": "J. Greene"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "170e21cba93b858b5f7b86f7575607e06e346682",
+        "externalIds": {
+          "MAG": "2025155510",
+          "DOI": "10.1116/1.1318549",
+          "CorpusId": 95910872
+        },
+        "title": "rf-sputtered amorphous Si/crystalline Si junctions",
+        "year": 1974,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://pubs.aip.org/avs/jvst/article-pdf/11/1/145/11188528/145_1_online.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1116/1.1318549?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1116/1.1318549, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          },
+          {
+            "authorId": "2151134347",
+            "name": "J. Greene"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dcc9d896392975adf23a4eaac3dcd06a0ac81085",
+        "externalIds": {
+          "MAG": "2313650137",
+          "DOI": "10.7567/JJAPS.2S1.813",
+          "CorpusId": 123878123
+        },
+        "title": "Switching and Negative Resistance Behavior of Ag/aSi/Ag Thin Film Structures",
+        "year": 1974,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.7567/jjaps.2s1.813",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7567/JJAPS.2S1.813?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7567/JJAPS.2S1.813, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93283112",
+            "name": "L. Mei"
+          },
+          {
+            "authorId": "2151134347",
+            "name": "J. Greene"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

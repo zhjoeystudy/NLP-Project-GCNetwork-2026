@@ -1,0 +1,3450 @@
+{
+  "name": "Vincent Chang",
+  "author_ids": [
+    "48372532"
+  ],
+  "author_data": {
+    "authorId": "48372532",
+    "name": "V. Chang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "2e8452f673281e7758a5383e52f308d20dcc04d1",
+        "externalIds": {
+          "DBLP": "conf/vlsit/LuLCLCWYCCCCCHL23",
+          "DOI": "10.23919/VLSITechnologyandCir57934.2023.10185282",
+          "CorpusId": 260151474
+        },
+        "title": "Characterizing and Reducing the Layout Dependent Effect and Gate Resistance to Enable Multiple-Vt Scaling for a 3nm CMOS Technology",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23919/VLSITechnologyandCir57934.2023.10185282?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23919/VLSITechnologyandCir57934.2023.10185282, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2225928093",
+            "name": "C. A. Lu"
+          },
+          {
+            "authorId": "2226244497",
+            "name": "H. P. Lee"
+          },
+          {
+            "authorId": "2156088419",
+            "name": "H. C. Chen"
+          },
+          {
+            "authorId": "51330835",
+            "name": "Y. Lin"
+          },
+          {
+            "authorId": "121484802",
+            "name": "Y. Chung"
+          },
+          {
+            "authorId": "2029512227",
+            "name": "S. Wang"
+          },
+          {
+            "authorId": "3173913",
+            "name": "J. Yeh"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "33501759",
+            "name": "M. Chiang"
+          },
+          {
+            "authorId": "2107714576",
+            "name": "W. Chang"
+          },
+          {
+            "authorId": "46759444",
+            "name": "H. Chung"
+          },
+          {
+            "authorId": "2181810637",
+            "name": "C. Cheng"
+          },
+          {
+            "authorId": "46247945",
+            "name": "H. Hsu"
+          },
+          {
+            "authorId": "145327032",
+            "name": "H. H. Liu"
+          },
+          {
+            "authorId": "2109082385",
+            "name": "W. P. Chen"
+          },
+          {
+            "authorId": "2107546961",
+            "name": "C. Y. Lin"
+          }
+        ],
+        "abstract": "In this work, a multiple-Vt solution with a Vt range of -200mV and a tight Vt distribution is demonstrated to enable the design flexibility for a 3nm CMOS technology. This is achieved by characterizing and reducing the gate-related layout dependent effects and the gate resistance at scaled cell height and gate length to meet the Vt requirements without compromising the device performance through careful metal gate stack optimization enabled by inserting a passivation layer on thin, low-resistivity work function metal."
+      },
+      {
+        "paperId": "140cd7512624d3dc8faa6345dbbfe1bedf707a48",
+        "externalIds": {
+          "DOI": "10.1109/IEDM45625.2022.10019565",
+          "CorpusId": 256215741
+        },
+        "title": "Critical Process Features Enabling Aggressive Contacted Gate Pitch Scaling for 3nm CMOS Technology and Beyond",
+        "year": 2022,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM45625.2022.10019565?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM45625.2022.10019565, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2158342208",
+            "name": "Chih-Hao Chang"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "123082774",
+            "name": "K. Pan"
+          },
+          {
+            "authorId": "33256022",
+            "name": "K. Lai"
+          },
+          {
+            "authorId": "2219029085",
+            "name": "J. H. Lu"
+          },
+          {
+            "authorId": "24356508",
+            "name": "J. Ng"
+          },
+          {
+            "authorId": "2109413865",
+            "name": "C.Y. Chen"
+          },
+          {
+            "authorId": "2107254566",
+            "name": "B.F. Wu"
+          },
+          {
+            "authorId": "50555269",
+            "name": "C. Lin"
+          },
+          {
+            "authorId": "47546331",
+            "name": "C. Liang"
+          },
+          {
+            "authorId": "98128331",
+            "name": "C. Tsao"
+          },
+          {
+            "authorId": "145037209",
+            "name": "Y. Mor"
+          },
+          {
+            "authorId": "49673386",
+            "name": "C.T. Li"
+          },
+          {
+            "authorId": "2109525203",
+            "name": "T. Lin"
+          },
+          {
+            "authorId": "119779738",
+            "name": "C. Hsieh"
+          },
+          {
+            "authorId": "120125859",
+            "name": "P.N. Chen"
+          },
+          {
+            "authorId": "47553624",
+            "name": "H. Hsu"
+          },
+          {
+            "authorId": "2108332206",
+            "name": "J.H. Chen"
+          },
+          {
+            "authorId": "2108324991",
+            "name": "H.F. Chen"
+          },
+          {
+            "authorId": "3173913",
+            "name": "J. Yeh"
+          },
+          {
+            "authorId": "33501759",
+            "name": "M. Chiang"
+          },
+          {
+            "authorId": "47533342",
+            "name": "C. Lin"
+          },
+          {
+            "authorId": "37917646",
+            "name": "J. Liaw"
+          },
+          {
+            "authorId": "2109504594",
+            "name": "C. Wang"
+          },
+          {
+            "authorId": "2108932637",
+            "name": "S.B. Lee"
+          },
+          {
+            "authorId": "2144630172",
+            "name": "C.C. Chen"
+          },
+          {
+            "authorId": "121504342",
+            "name": "H.J. Lin"
+          },
+          {
+            "authorId": "2219971572",
+            "name": "R. Chen"
+          },
+          {
+            "authorId": "2110519674",
+            "name": "K. Chen"
+          },
+          {
+            "authorId": "5289723",
+            "name": "C. O. Chui"
+          },
+          {
+            "authorId": "34583859",
+            "name": "Y. Yeo"
+          },
+          {
+            "authorId": "2031452861",
+            "name": "K.B. Huang"
+          },
+          {
+            "authorId": "2213181874",
+            "name": "T. Lee"
+          },
+          {
+            "authorId": "1935029",
+            "name": "M. Tsai"
+          },
+          {
+            "authorId": "121785360",
+            "name": "K.S. Chen"
+          },
+          {
+            "authorId": "121713178",
+            "name": "Y.C. Lu"
+          },
+          {
+            "authorId": "2113778027",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "153078422",
+            "name": "S. Wu"
+          }
+        ],
+        "abstract": "To continue contacted gate pitch scaling, transistor with improved electrostatics, gate stack innovation, and appropriate contact scheme along with improved process control to reduce variability are all indispensable factors. As gate pitch scales into the sub-50nm regime, electrostatics of FinFET architecture, spacer material, and traditional contact scheme all approach their engineering limits. Here we report a leading-edge CMOS technology developed at 45nm contacted gate pitch that successfully incorporates optimized fin profile, low-k spacer and self-aligned contact scheme. The process robustness is validated by a logic test chip with >3.5 billion transistor gate count and fully functioning 256Mb HC/HD SRAM macros. The demonstrated high-density SRAM cell size of $0.0199 \\mu \\mathrm{m}^{2}$ is the smallest reported to date."
+      },
+      {
+        "paperId": "4692df7c1272f29d48168f4c6c7466b7d9151926",
+        "externalIds": {
+          "MAG": "3107795836",
+          "DOI": "10.1109/VLSITechnology18217.2020.9265050",
+          "CorpusId": 227278588
+        },
+        "title": "Enabling Multiple-Vt Device Scaling for CMOS Technology beyond 7nm Node",
+        "year": 2020,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSITechnology18217.2020.9265050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSITechnology18217.2020.9265050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "118188942",
+            "name": "S.H. Wang"
+          },
+          {
+            "authorId": "112886489",
+            "name": "J. Lu"
+          },
+          {
+            "authorId": "2110024552",
+            "name": "W. Wu"
+          },
+          {
+            "authorId": "2107254566",
+            "name": "B.F. Wu"
+          },
+          {
+            "authorId": "92204289",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "119726176",
+            "name": "K. Kwong"
+          },
+          {
+            "authorId": "143693986",
+            "name": "J. Yeh"
+          },
+          {
+            "authorId": "2202536669",
+            "name": "C. Chang"
+          },
+          {
+            "authorId": "2109021680",
+            "name": "C.H. Chen"
+          },
+          {
+            "authorId": "5289723",
+            "name": "C. O. Chui"
+          },
+          {
+            "authorId": "144729910",
+            "name": "M. Yeh"
+          },
+          {
+            "authorId": "2031452861",
+            "name": "K.B. Huang"
+          },
+          {
+            "authorId": "2219971572",
+            "name": "R. Chen"
+          },
+          {
+            "authorId": "121785360",
+            "name": "K.S. Chen"
+          },
+          {
+            "authorId": "153078422",
+            "name": "S. Wu"
+          }
+        ],
+        "abstract": "For the first time, multiple-Vt (multi-Vt) device options with Vt range> 250 mV are achieved in standard cells at dimensions beyond 7nm technology node. To overcome the common scaling challenges of potential device options such as FinFET and gate all-around (GAA) nanosheet transistor - gate length and cell height scaling, key enablers are identified, including novel, thin, and conformal work function metal (WFM) with enhanced patterning efficiency, high-k (HK) engineering, and precise WFM patterning boundary control. This work enables design flexibility for advanced CMOS technology beyond 7nm node with critical differentiators."
+      },
+      {
+        "paperId": "49fe1de1d7a89e0e0d2812a4747e9c980f0ae741",
+        "externalIds": {
+          "MAG": "2889321855",
+          "DOI": "10.1109/LED.2018.2861363",
+          "CorpusId": 52118589
+        },
+        "title": "Experimental Analysis of Quasi-Ballistic Transport in Advanced Si  ${n}$ FinFETs Using New Extraction Method",
+        "year": 2018,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LED.2018.2861363?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LED.2018.2861363, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47840178",
+            "name": "Ming-Huei Lin"
+          },
+          {
+            "authorId": "144261434",
+            "name": "P. Su"
+          },
+          {
+            "authorId": "50688523",
+            "name": "Hou-Yu Chen"
+          },
+          {
+            "authorId": "112886440",
+            "name": "Jen-Hsiang Lu"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "50591708",
+            "name": "Shyh-Horng Yang"
+          }
+        ],
+        "abstract": "For the first time, the drain-bias dependence of mean free path, predicted by previous Monte Carlo simulations, is experimentally confirmed in Si <inline-formula> <tex-math notation=\"LaTeX\">${n}$ </tex-math></inline-formula>FinFETs by using an improved formulation, considering the additional scatterings attributed to source/drain as well as the carrier degeneracy. This letter indicates that, for optimized Si <inline-formula> <tex-math notation=\"LaTeX\">${n}$ </tex-math></inline-formula>FinFETs, the carrier velocity and drive current still increase monotonically with decreasing channel length. However, the degradation in mean free path leads to the saturation in ballistic ratio (~60%), resulting in quasi-ballistic transport for devices even with sub-20-nm channel length."
+      },
+      {
+        "paperId": "beabff9ad730269dbae9276ba49e182717a5b2b2",
+        "externalIds": {
+          "MAG": "2914337035",
+          "DOI": "10.1109/IEDM.2018.8614550",
+          "CorpusId": 58672531
+        },
+        "title": "Tackling Fundamental Challenges of Carrier Transport and Device Variability in Advanced SinFinFETs for 7nm Node and Beyond",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2018.8614550?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2018.8614550, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47840178",
+            "name": "Ming-Huei Lin"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "112886440",
+            "name": "Jen-Hsiang Lu"
+          },
+          {
+            "authorId": "2109514527",
+            "name": "Shu-Hui Wang"
+          },
+          {
+            "authorId": "50591708",
+            "name": "Shyh-Horng Yang"
+          }
+        ],
+        "abstract": "We demonstrated that the fundamental scaling challenges of carrier transport and device variability can be tackled by S/D epitaxy and HK/MG RPG optimizations on the leading-edge 7nm Si $n$ FinFETs, paving the way for continuous scaling. Mitigations of S/D long-range Coulomb interactions and gate-corner work-function roll-up enhance $I_{\\text{DSAT}}$ by 18% and 9% respectively at constant gate overdrive, translating to a 13% speed-power enhancement in the ring oscillator. These techniques show larger $I_{\\text{DSAT}}$ enhancements than that of $I_{\\text{DLIN}}$. By using an improved characterization method, their unique transport characteristics are clarified."
+      },
+      {
+        "paperId": "9e0fdaa2ca09bfa18c673e9a3dcdceb3707c071f",
+        "externalIds": {
+          "MAG": "2625025591",
+          "DOI": "10.1109/VLSI-TSA.2017.7942484",
+          "CorpusId": 178448
+        },
+        "title": "I/O device optimization techniques tailored for highly-scaled FinFET technology",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSI-TSA.2017.7942484?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSI-TSA.2017.7942484, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47840178",
+            "name": "Ming-Huei Lin"
+          },
+          {
+            "authorId": "120583570",
+            "name": "C. Hu"
+          },
+          {
+            "authorId": "2116251853",
+            "name": "Chia-Cheng Chen"
+          },
+          {
+            "authorId": "2134460123",
+            "name": "Tien-Shun Chang"
+          },
+          {
+            "authorId": "153234133",
+            "name": "Y. Sun"
+          },
+          {
+            "authorId": "50688523",
+            "name": "Hou-Yu Chen"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "50591708",
+            "name": "Shyh-Horng Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0a5b08d99ccca1ce3804d345860c069bf2a1caa9",
+        "externalIds": {
+          "MAG": "2526863509",
+          "DOI": "10.1109/VLSIT.2016.7573390",
+          "CorpusId": 2783639
+        },
+        "title": "Demonstration of a sub-0.03 um2 high density 6-T SRAM with scaled bulk FinFETs for mobile SOC applications beyond 10nm node",
+        "year": 2016,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSIT.2016.7573390?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSIT.2016.7573390, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2208598",
+            "name": "S. Wu"
+          },
+          {
+            "authorId": "1409457243",
+            "name": "Lin Chih-Yung"
+          },
+          {
+            "authorId": "33501759",
+            "name": "M. Chiang"
+          },
+          {
+            "authorId": "37917646",
+            "name": "J. Liaw"
+          },
+          {
+            "authorId": "2157745555",
+            "name": "J. Cheng"
+          },
+          {
+            "authorId": "2272906130",
+            "name": "Chang-Yun Chang"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "123082774",
+            "name": "K. Pan"
+          },
+          {
+            "authorId": "46948426",
+            "name": "C. Tsai"
+          },
+          {
+            "authorId": "123445164",
+            "name": "C. Yao"
+          },
+          {
+            "authorId": "70010887",
+            "name": "T. Miyashita"
+          },
+          {
+            "authorId": "30687202",
+            "name": "Y. Wu"
+          },
+          {
+            "authorId": "1500425935",
+            "name": "K. Ting"
+          },
+          {
+            "authorId": "119779738",
+            "name": "C. Hsieh"
+          },
+          {
+            "authorId": "49940993",
+            "name": "R. F. Tsui"
+          },
+          {
+            "authorId": "2219971572",
+            "name": "R. Chen"
+          },
+          {
+            "authorId": "2288246190",
+            "name": "Chang-Ta Yang"
+          },
+          {
+            "authorId": "2287363881",
+            "name": "Hui-Cheng Chang"
+          },
+          {
+            "authorId": "40645852",
+            "name": "C. Lee"
+          },
+          {
+            "authorId": "2231627688",
+            "name": "Kuei-Shun Chen"
+          },
+          {
+            "authorId": "48507747",
+            "name": "Y. Ku"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "985acfee298f91e10443efe918388e2adee0325f",
+        "externalIds": {
+          "MAG": "2751634420",
+          "DOI": "10.1109/IEDM.2016.7838333",
+          "CorpusId": 5747281
+        },
+        "title": "A 7nm CMOS platform technology featuring 4th generation FinFET transistors with a 0.027um2 high density 6-T SRAM cell for mobile SoC applications",
+        "year": 2016,
+        "citationCount": 128,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2016.7838333?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2016.7838333, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2208598",
+            "name": "S. Wu"
+          },
+          {
+            "authorId": "1409457243",
+            "name": "Lin Chih-Yung"
+          },
+          {
+            "authorId": "33501759",
+            "name": "M. Chiang"
+          },
+          {
+            "authorId": "37917646",
+            "name": "J. Liaw"
+          },
+          {
+            "authorId": "2157745555",
+            "name": "J. Cheng"
+          },
+          {
+            "authorId": "97062580",
+            "name": "S. Yang"
+          },
+          {
+            "authorId": "1999026789",
+            "name": "C. Tsai"
+          },
+          {
+            "authorId": "2218706402",
+            "name": "P. Chen"
+          },
+          {
+            "authorId": "70010887",
+            "name": "T. Miyashita"
+          },
+          {
+            "authorId": "34876048",
+            "name": "Chang-Yun Chang"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "123082774",
+            "name": "K. Pan"
+          },
+          {
+            "authorId": "153426242",
+            "name": "J. Chen"
+          },
+          {
+            "authorId": "145037209",
+            "name": "Y. Mor"
+          },
+          {
+            "authorId": "33256022",
+            "name": "K. Lai"
+          },
+          {
+            "authorId": "47546331",
+            "name": "C. Liang"
+          },
+          {
+            "authorId": "2231272427",
+            "name": "Chen Hsin-Chi"
+          },
+          {
+            "authorId": "2213590465",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "49043951",
+            "name": "Chia-Pin Lin"
+          },
+          {
+            "authorId": "119779738",
+            "name": "C. Hsieh"
+          },
+          {
+            "authorId": "49940993",
+            "name": "R. F. Tsui"
+          },
+          {
+            "authorId": "123445164",
+            "name": "C. Yao"
+          },
+          {
+            "authorId": "120897016",
+            "name": "C. C. Chen"
+          },
+          {
+            "authorId": "2219971572",
+            "name": "R. Chen"
+          },
+          {
+            "authorId": "153897474",
+            "name": "C. Lee"
+          },
+          {
+            "authorId": "9244268",
+            "name": "Hau-Yu Lin"
+          },
+          {
+            "authorId": "145055557",
+            "name": "Chih-Sheng Chang"
+          },
+          {
+            "authorId": "2218702780",
+            "name": "K. W. Chen"
+          },
+          {
+            "authorId": "2069877838",
+            "name": "M. Tsai"
+          },
+          {
+            "authorId": "2231627688",
+            "name": "Kuei-Shun Chen"
+          },
+          {
+            "authorId": "48507747",
+            "name": "Y. Ku"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "38a1f79e6df8a788cb1d488820f8c4e21677cc0c",
+        "externalIds": {
+          "MAG": "2017589892",
+          "DOI": "10.1109/IEDM.2014.7046970",
+          "CorpusId": 3198253
+        },
+        "title": "An enhanced 16nm CMOS technology featuring 2nd generation FinFET transistors and advanced Cu/low-k interconnect for low power and high performance applications",
+        "year": 2014,
+        "citationCount": 61,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2014.7046970?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2014.7046970, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2208598",
+            "name": "S. Wu"
+          },
+          {
+            "authorId": "2107545966",
+            "name": "C. Y. Lin"
+          },
+          {
+            "authorId": "33501759",
+            "name": "M. Chiang"
+          },
+          {
+            "authorId": "37917646",
+            "name": "J. Liaw"
+          },
+          {
+            "authorId": "2157745555",
+            "name": "J. Cheng"
+          },
+          {
+            "authorId": "97062580",
+            "name": "S. Yang"
+          },
+          {
+            "authorId": "2213590762",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          },
+          {
+            "authorId": "70010887",
+            "name": "T. Miyashita"
+          },
+          {
+            "authorId": "46948426",
+            "name": "C. Tsai"
+          },
+          {
+            "authorId": "2107451543",
+            "name": "C. H. Chang"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "30687202",
+            "name": "Y. Wu"
+          },
+          {
+            "authorId": "94461454",
+            "name": "J. H. Chen"
+          },
+          {
+            "authorId": "123655515",
+            "name": "H. Chen"
+          },
+          {
+            "authorId": "2213590465",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "123082774",
+            "name": "K. Pan"
+          },
+          {
+            "authorId": "49940993",
+            "name": "R. F. Tsui"
+          },
+          {
+            "authorId": "123445164",
+            "name": "C. Yao"
+          },
+          {
+            "authorId": "1500425935",
+            "name": "K. Ting"
+          },
+          {
+            "authorId": "47952912",
+            "name": "T. Yamamoto"
+          },
+          {
+            "authorId": "2107468430",
+            "name": "H. Huang"
+          },
+          {
+            "authorId": "144911698",
+            "name": "T. L. Lee"
+          },
+          {
+            "authorId": "153897474",
+            "name": "C. Lee"
+          },
+          {
+            "authorId": "2107714576",
+            "name": "W. Chang"
+          },
+          {
+            "authorId": "115238465",
+            "name": "H. M. Lee"
+          },
+          {
+            "authorId": "120897016",
+            "name": "C. C. Chen"
+          },
+          {
+            "authorId": "31029728",
+            "name": "T. Chang"
+          },
+          {
+            "authorId": "2219971572",
+            "name": "R. Chen"
+          },
+          {
+            "authorId": "145601031",
+            "name": "Y. Chiu"
+          },
+          {
+            "authorId": "144842902",
+            "name": "M. Tsai"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "2208125160",
+            "name": "K. Chen"
+          },
+          {
+            "authorId": "48507747",
+            "name": "Y. Ku"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3135a51e6c83178ffd6ce38cdc041601de568e30",
+        "externalIds": {
+          "MAG": "1974338211",
+          "DOI": "10.7567/SSDM.2014.J-3-1",
+          "CorpusId": 43883207
+        },
+        "title": "A 16nm FinFET CMOS technology for mobile SoC and computing applications",
+        "year": 2013,
+        "citationCount": 154,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7567/SSDM.2014.J-3-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7567/SSDM.2014.J-3-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2208598",
+            "name": "S. Wu"
+          },
+          {
+            "authorId": "1409457243",
+            "name": "Lin Chih-Yung"
+          },
+          {
+            "authorId": "33501759",
+            "name": "M. Chiang"
+          },
+          {
+            "authorId": "37917646",
+            "name": "J. Liaw"
+          },
+          {
+            "authorId": "2157745555",
+            "name": "J. Cheng"
+          },
+          {
+            "authorId": "97062580",
+            "name": "S. Yang"
+          },
+          {
+            "authorId": "2247364489",
+            "name": "M. Liang"
+          },
+          {
+            "authorId": "70010887",
+            "name": "T. Miyashita"
+          },
+          {
+            "authorId": "46948426",
+            "name": "C. Tsai"
+          },
+          {
+            "authorId": "92204289",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "2260310970",
+            "name": "H. Y. Chen"
+          },
+          {
+            "authorId": "47952912",
+            "name": "T. Yamamoto"
+          },
+          {
+            "authorId": "2213590465",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "34876048",
+            "name": "Chang-Yun Chang"
+          },
+          {
+            "authorId": "50763235",
+            "name": "J. H. Chen"
+          },
+          {
+            "authorId": "2231272427",
+            "name": "Chen Hsin-Chi"
+          },
+          {
+            "authorId": "1500425935",
+            "name": "K. Ting"
+          },
+          {
+            "authorId": "30687202",
+            "name": "Y. Wu"
+          },
+          {
+            "authorId": "123082774",
+            "name": "K. Pan"
+          },
+          {
+            "authorId": "49940993",
+            "name": "R. F. Tsui"
+          },
+          {
+            "authorId": "123445164",
+            "name": "C. Yao"
+          },
+          {
+            "authorId": "153555794",
+            "name": "P. Chang"
+          },
+          {
+            "authorId": "122971969",
+            "name": "H. Lien"
+          },
+          {
+            "authorId": "2259929894",
+            "name": "Tzyh-Cheang Lee"
+          },
+          {
+            "authorId": "115238465",
+            "name": "H. M. Lee"
+          },
+          {
+            "authorId": "2107714576",
+            "name": "W. Chang"
+          },
+          {
+            "authorId": "31029728",
+            "name": "T. Chang"
+          },
+          {
+            "authorId": "2219971572",
+            "name": "R. Chen"
+          },
+          {
+            "authorId": "144729910",
+            "name": "M. Yeh"
+          },
+          {
+            "authorId": "2260286613",
+            "name": "Chen-Shien Chen"
+          },
+          {
+            "authorId": "145601031",
+            "name": "Y. Chiu"
+          },
+          {
+            "authorId": "1519028120",
+            "name": "Y. H. Chen"
+          },
+          {
+            "authorId": "2202619922",
+            "name": "H. C. Huang"
+          },
+          {
+            "authorId": "2115788662",
+            "name": "Y. Lu"
+          },
+          {
+            "authorId": "2207886897",
+            "name": "Chih-Sheng Chang"
+          },
+          {
+            "authorId": "144842902",
+            "name": "M. Tsai"
+          },
+          {
+            "authorId": "49046424",
+            "name": "C. C. Liu"
+          },
+          {
+            "authorId": "2231627688",
+            "name": "Kuei-Shun Chen"
+          },
+          {
+            "authorId": "1500390028",
+            "name": "C. Kuo"
+          },
+          {
+            "authorId": "2202621631",
+            "name": "H. T. Lin"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "48507747",
+            "name": "Y. Ku"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "18889dd0729f4d7680565e2ed5654feaa6e7ab9e",
+        "externalIds": {
+          "MAG": "2025617046",
+          "DOI": "10.4028/www.scientific.net/SSP.187.71",
+          "CorpusId": 135767622
+        },
+        "title": "Investigation of Wet Clean Induced Dielectric Surface Static Charge and its Impact on Gate Oxide Integrity",
+        "year": 2012,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/www.scientific.net/SSP.187.71?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/www.scientific.net/SSP.187.71, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108362710",
+            "name": "Shun Wu Lin"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "113416772",
+            "name": "M. Yeh"
+          },
+          {
+            "authorId": "113796983",
+            "name": "Eric Houyang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "14f82a3613a539b0a4b2b23101fc1fd1eb608380",
+        "externalIds": {
+          "MAG": "2009150647",
+          "DOI": "10.1109/IEDM.2008.4796770",
+          "CorpusId": 6378124
+        },
+        "title": "32nm gate-first high-k/metal-gate technology for high performance low power applications",
+        "year": 2008,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2008.4796770?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2008.4796770, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149776148",
+            "name": "C. H. Diaz"
+          },
+          {
+            "authorId": "152752917",
+            "name": "K. Goto"
+          },
+          {
+            "authorId": "46675333",
+            "name": "H. Huang"
+          },
+          {
+            "authorId": "47488238",
+            "name": "Y. Yasuda"
+          },
+          {
+            "authorId": "98128331",
+            "name": "C. Tsao"
+          },
+          {
+            "authorId": "2105847768",
+            "name": "T. T. Chu"
+          },
+          {
+            "authorId": "122017501",
+            "name": "W.T. Lu"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2107353159",
+            "name": "Y.T. Hou"
+          },
+          {
+            "authorId": "123239652",
+            "name": "Y. S. Chao"
+          },
+          {
+            "authorId": "9156506",
+            "name": "P. Hsu"
+          },
+          {
+            "authorId": "2110196633",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "2148761140",
+            "name": "K.C. Lin"
+          },
+          {
+            "authorId": "24356508",
+            "name": "J. Ng"
+          },
+          {
+            "authorId": "49230698",
+            "name": "W. Yang"
+          },
+          {
+            "authorId": "49751447",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "50747375",
+            "name": "Y.H. Peng"
+          },
+          {
+            "authorId": "2109630175",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "49751335",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "123850542",
+            "name": "M. Yu"
+          },
+          {
+            "authorId": "92058039",
+            "name": "L. Yeh"
+          },
+          {
+            "authorId": "2091769363",
+            "name": "K. You"
+          },
+          {
+            "authorId": "121785360",
+            "name": "K.S. Chen"
+          },
+          {
+            "authorId": "32771000",
+            "name": "K. Thei"
+          },
+          {
+            "authorId": "2145759130",
+            "name": "C.H. Lee"
+          },
+          {
+            "authorId": "2108925506",
+            "name": "S. Yang"
+          },
+          {
+            "authorId": "144171132",
+            "name": "J.Y. Cheng"
+          },
+          {
+            "authorId": "46432144",
+            "name": "K.T. Huang"
+          },
+          {
+            "authorId": "37917646",
+            "name": "J. Liaw"
+          },
+          {
+            "authorId": "48507747",
+            "name": "Y. Ku"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "145247751",
+            "name": "H. Chuang"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "30ecc6e17ae76b6395a8d9fdf427a3b8b218ab08",
+        "externalIds": {
+          "MAG": "2123251235",
+          "DOI": "10.1109/LED.2008.923317",
+          "CorpusId": 3089570
+        },
+        "title": "The Impact of Stacked Cap Layers on Effective Work Function With HfSiON and SiON Gate Dielectrics",
+        "year": 2008,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LED.2008.923317?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LED.2008.923317, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "34651641",
+            "name": "Hag-ju Cho"
+          },
+          {
+            "authorId": "71397649",
+            "name": "H. Yu"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "145694194",
+            "name": "A. Akheyar"
+          },
+          {
+            "authorId": "2576091",
+            "name": "S. Jakschik"
+          },
+          {
+            "authorId": "1739574",
+            "name": "T. Conard"
+          },
+          {
+            "authorId": "49430259",
+            "name": "T. Hantschel"
+          },
+          {
+            "authorId": "46640184",
+            "name": "A. Delabie"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "79635789",
+            "name": "S. Van Elshocht"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5c3691fc4dbce184ef78fce641fe3062d59c682b",
+        "externalIds": {
+          "MAG": "2145549403",
+          "DOI": "10.1109/VLSIT.2008.4588557",
+          "CorpusId": 5895176
+        },
+        "title": "Novel process to pattern selectively dual dielectric capping layers using soft-mask only",
+        "year": 2008,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSIT.2008.4588557?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSIT.2008.4588557, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "2073010",
+            "name": "S. Kubicek"
+          },
+          {
+            "authorId": "2102151",
+            "name": "E. Rohr"
+          },
+          {
+            "authorId": "144154319",
+            "name": "S. Brus"
+          },
+          {
+            "authorId": "145415135",
+            "name": "C. Vrancken"
+          },
+          {
+            "authorId": "9241751",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "92133864",
+            "name": "R. Mitsuhashi"
+          },
+          {
+            "authorId": "103819623",
+            "name": "Y. Okuno"
+          },
+          {
+            "authorId": "145694194",
+            "name": "A. Akheyar"
+          },
+          {
+            "authorId": "2182587872",
+            "name": "H. Cho"
+          },
+          {
+            "authorId": "152774305",
+            "name": "J. Hooker"
+          },
+          {
+            "authorId": "145987676",
+            "name": "V. Paraschiv"
+          },
+          {
+            "authorId": "46688736",
+            "name": "R. Vos"
+          },
+          {
+            "authorId": "48328050",
+            "name": "F. Sebai"
+          },
+          {
+            "authorId": "6576435",
+            "name": "M. Ercken"
+          },
+          {
+            "authorId": "37591599",
+            "name": "P. Kelkar"
+          },
+          {
+            "authorId": "46640184",
+            "name": "A. Delabie"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "1858602",
+            "name": "T. Witters"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "1699135",
+            "name": "C. Kerner"
+          },
+          {
+            "authorId": "2781585",
+            "name": "T. Chiarella"
+          },
+          {
+            "authorId": "2663365",
+            "name": "M. Aoulaiche"
+          },
+          {
+            "authorId": "1978332",
+            "name": "M. Cho"
+          },
+          {
+            "authorId": "2869517",
+            "name": "T. Kauerauf"
+          },
+          {
+            "authorId": "117360746",
+            "name": "K. De Meyer"
+          },
+          {
+            "authorId": "144245610",
+            "name": "A. Lauwers"
+          },
+          {
+            "authorId": "50210037",
+            "name": "T. Hoffmann"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6954f909ee1ab7b2233c295f5db3ec7e192b25d1",
+        "externalIds": {
+          "MAG": "2162759183",
+          "DOI": "10.1557/PROC-1073-H01-08",
+          "CorpusId": 98454302
+        },
+        "title": "Thermally-Stable High Effective Work Function TaCN and Ta2N Films for pMOS Metal Gate Applications",
+        "year": 2008,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-1073-H01-08?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-1073-H01-08, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "145658280",
+            "name": "P. Lehnen"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "1739574",
+            "name": "T. Conard"
+          },
+          {
+            "authorId": "11699516",
+            "name": "A. Franquet"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2102151",
+            "name": "E. Rohr"
+          },
+          {
+            "authorId": "144083419",
+            "name": "J. Meersschaut"
+          },
+          {
+            "authorId": "2517867",
+            "name": "O. Boissière"
+          },
+          {
+            "authorId": "145928082",
+            "name": "C. Lohe"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "47024707",
+            "name": "S. Elshocht"
+          },
+          {
+            "authorId": "9171909",
+            "name": "S. Gendt"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b0882ff250661b27f04b8b10e81f5143ff10007d",
+        "externalIds": {
+          "MAG": "2119388183",
+          "DOI": "10.1063/1.2967454",
+          "CorpusId": 122363538
+        },
+        "title": "Anomalous positive-bias temperature instability of high-κ/metal gate devices with Dy2O3 capping",
+        "year": 2008,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2967454?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2967454, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1408212603",
+            "name": "R. O'Connor"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2561598",
+            "name": "L. Pantisano"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "2663365",
+            "name": "M. Aoulaiche"
+          },
+          {
+            "authorId": "1417300800",
+            "name": "B. O’Sullivan"
+          },
+          {
+            "authorId": "145540366",
+            "name": "G. Groeseneken"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bd382bb6aa3ada67a93076031771fc16f457ec79",
+        "externalIds": {
+          "MAG": "2139052599",
+          "DOI": "10.1109/VLSIT.2008.4588590",
+          "CorpusId": 17651
+        },
+        "title": "Strain enhanced low-VT CMOS featuring La/Al-doped HfSiO/TaC and 10ps invertor delay",
+        "year": 2008,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSIT.2008.4588590?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSIT.2008.4588590, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2073010",
+            "name": "S. Kubicek"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "2102151",
+            "name": "E. Rohr"
+          },
+          {
+            "authorId": "145987676",
+            "name": "V. Paraschiv"
+          },
+          {
+            "authorId": "46688736",
+            "name": "R. Vos"
+          },
+          {
+            "authorId": "2698218",
+            "name": "M. Demand"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "1858602",
+            "name": "T. Witters"
+          },
+          {
+            "authorId": "30941850",
+            "name": "L. Nyns"
+          },
+          {
+            "authorId": "46640184",
+            "name": "A. Delabie"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "2781585",
+            "name": "T. Chiarella"
+          },
+          {
+            "authorId": "1699135",
+            "name": "C. Kerner"
+          },
+          {
+            "authorId": "3258632",
+            "name": "A. Mercha"
+          },
+          {
+            "authorId": "1874934",
+            "name": "B. Parvais"
+          },
+          {
+            "authorId": "2663365",
+            "name": "M. Aoulaiche"
+          },
+          {
+            "authorId": "9328482",
+            "name": "C. Ortolland"
+          },
+          {
+            "authorId": "2107257339",
+            "name": "H. Yu"
+          },
+          {
+            "authorId": "144488620",
+            "name": "A. Veloso"
+          },
+          {
+            "authorId": "3094002",
+            "name": "L. Witters"
+          },
+          {
+            "authorId": "9170743",
+            "name": "R. Singanamalla"
+          },
+          {
+            "authorId": "2869517",
+            "name": "T. Kauerauf"
+          },
+          {
+            "authorId": "144154319",
+            "name": "S. Brus"
+          },
+          {
+            "authorId": "145415135",
+            "name": "C. Vrancken"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "9241751",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "92133864",
+            "name": "R. Mitsuhashi"
+          },
+          {
+            "authorId": "103819623",
+            "name": "Y. Okuno"
+          },
+          {
+            "authorId": "145694194",
+            "name": "A. Akheyar"
+          },
+          {
+            "authorId": "2182587872",
+            "name": "H. Cho"
+          },
+          {
+            "authorId": "152774305",
+            "name": "J. Hooker"
+          },
+          {
+            "authorId": "1417300800",
+            "name": "B. O’Sullivan"
+          },
+          {
+            "authorId": "79635789",
+            "name": "S. Van Elshocht"
+          },
+          {
+            "authorId": "117360746",
+            "name": "K. De Meyer"
+          },
+          {
+            "authorId": "4229315",
+            "name": "M. Jurczak"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          },
+          {
+            "authorId": "50210037",
+            "name": "T. Hoffmann"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f67d165b839d02b740a6eb83783dae48d0bdcfaa",
+        "externalIds": {
+          "MAG": "1492066485",
+          "DOI": "10.1109/RELPHY.2008.4558981",
+          "CorpusId": 23162161
+        },
+        "title": "Anomalous positive-bias temperature instability of high-κ/metal gate nMOSFET devices with Dy2O3 capping",
+        "year": 2008,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/RELPHY.2008.4558981?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/RELPHY.2008.4558981, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1408212603",
+            "name": "R. O'Connor"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2561598",
+            "name": "L. Pantisano"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "2663365",
+            "name": "M. Aoulaiche"
+          },
+          {
+            "authorId": "1417300800",
+            "name": "B. O’Sullivan"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "79635789",
+            "name": "S. Van Elshocht"
+          },
+          {
+            "authorId": "145658280",
+            "name": "P. Lehnen"
+          },
+          {
+            "authorId": "143822642",
+            "name": "Hongyu Yu"
+          },
+          {
+            "authorId": "145540366",
+            "name": "G. Groeseneken"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "112d11680a5175ed475eac54d362d5bbb3d853e2",
+        "externalIds": {
+          "MAG": "233779058",
+          "DOI": "10.1109/IEDM.2007.4418993",
+          "CorpusId": 23877408
+        },
+        "title": "A Dy2O3-capped HfO2 Dielectric and TaCx-based Metals Enabling Low-Vt Single-Metal-Single-Dielectric Gate Stack",
+        "year": 2007,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2007.4418993?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2007.4418993, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "48295068",
+            "name": "G. Pourtois"
+          },
+          {
+            "authorId": "1408212603",
+            "name": "R. O'Connor"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "79635789",
+            "name": "S. Van Elshocht"
+          },
+          {
+            "authorId": "46640184",
+            "name": "A. Delabie"
+          },
+          {
+            "authorId": "3363890",
+            "name": "J. Swerts"
+          },
+          {
+            "authorId": "13007746",
+            "name": "N. Van der Heyden"
+          },
+          {
+            "authorId": "1739574",
+            "name": "T. Conard"
+          },
+          {
+            "authorId": "2182587872",
+            "name": "H. Cho"
+          },
+          {
+            "authorId": "145694194",
+            "name": "A. Akheyar"
+          },
+          {
+            "authorId": "92133864",
+            "name": "R. Mitsuhashi"
+          },
+          {
+            "authorId": "1858602",
+            "name": "T. Witters"
+          },
+          {
+            "authorId": "1417300800",
+            "name": "B. O’Sullivan"
+          },
+          {
+            "authorId": "2561598",
+            "name": "L. Pantisano"
+          },
+          {
+            "authorId": "2102151",
+            "name": "E. Rohr"
+          },
+          {
+            "authorId": "145658280",
+            "name": "P. Lehnen"
+          },
+          {
+            "authorId": "2073010",
+            "name": "S. Kubicek"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "2961184",
+            "name": "S. De Gendt"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "12d983fbc736a9ce3e1b0a3ac4fdae4a4a3afa47",
+        "externalIds": {
+          "MAG": "2091198091",
+          "DOI": "10.1149/1.2727394",
+          "CorpusId": 137610618
+        },
+        "title": "DyScHfOx as High-κ Gate Dielectrics: Structural and Electrical Properties",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1149/1.2727394?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1149/1.2727394, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "47024707",
+            "name": "S. Elshocht"
+          },
+          {
+            "authorId": "145658280",
+            "name": "P. Lehnen"
+          },
+          {
+            "authorId": "1739574",
+            "name": "T. Conard"
+          },
+          {
+            "authorId": "114576125",
+            "name": "A. Franquet"
+          },
+          {
+            "authorId": "144518000",
+            "name": "Chao Zhao"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "34651641",
+            "name": "Hag-ju Cho"
+          },
+          {
+            "authorId": "50336217",
+            "name": "Yu Hong-yu"
+          },
+          {
+            "authorId": "9171909",
+            "name": "S. Gendt"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1e9bf06bdd79415d4e7bc581a8d71fe87d3352f2",
+        "externalIds": {
+          "MAG": "365289066",
+          "DOI": "10.7567/SSDM.2007.P-1-25L",
+          "CorpusId": 92882700
+        },
+        "title": "Oxygen-Vacancy-Induced Vt shift in La-containing Devices",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7567/SSDM.2007.P-1-25L?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7567/SSDM.2007.P-1-25L, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1417300800",
+            "name": "B. O’Sullivan"
+          },
+          {
+            "authorId": "92133864",
+            "name": "R. Mitsuhashi"
+          },
+          {
+            "authorId": "48295068",
+            "name": "G. Pourtois"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "92626985",
+            "name": "N. Heyden"
+          },
+          {
+            "authorId": "2182587872",
+            "name": "H. Cho"
+          },
+          {
+            "authorId": "153326545",
+            "name": "Y. Harada"
+          },
+          {
+            "authorId": "144488620",
+            "name": "A. Veloso"
+          },
+          {
+            "authorId": "1408212603",
+            "name": "R. O'Connor"
+          },
+          {
+            "authorId": "2561598",
+            "name": "L. Pantisano"
+          },
+          {
+            "authorId": "2231648683",
+            "name": "H. Y. Yu"
+          },
+          {
+            "authorId": "145540366",
+            "name": "G. Groeseneken"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          },
+          {
+            "authorId": "31385361",
+            "name": "A. Ikeda"
+          },
+          {
+            "authorId": "32065735",
+            "name": "M. Niwa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "516580af77e5d29162e93b0f9f6fd2cd07ef3451",
+        "externalIds": {
+          "MAG": "2117718063",
+          "DOI": "10.1109/LED.2007.900308",
+          "CorpusId": 38212560
+        },
+        "title": "Demonstration of Metal-Gated Low $V_{t}$ n-MOSFETs Using a Poly-$\\hbox{Si/TaN/Dy}_{2}\\hbox{O}_{3}/\\hbox{SiON}$  Gate Stack With a Scaled EOT Value",
+        "year": 2007,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LED.2007.900308?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LED.2007.900308, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2231648683",
+            "name": "H. Y. Yu"
+          },
+          {
+            "authorId": "9170743",
+            "name": "R. Singanamalla"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2182587872",
+            "name": "H. Cho"
+          },
+          {
+            "authorId": "92133864",
+            "name": "R. Mitsuhashi"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "79635789",
+            "name": "S. Van Elshocht"
+          },
+          {
+            "authorId": "145658280",
+            "name": "P. Lehnen"
+          },
+          {
+            "authorId": "2213590762",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "114469037",
+            "name": "K. Yin"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "2073010",
+            "name": "S. Kubicek"
+          },
+          {
+            "authorId": "2961184",
+            "name": "S. De Gendt"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          },
+          {
+            "authorId": "117360746",
+            "name": "K. De Meyer"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5182c7a9dbbafa01d94b383b3eba0a44fc6cae47",
+        "externalIds": {
+          "MAG": "2044015736",
+          "DOI": "10.1109/TED.2007.904478",
+          "CorpusId": 7397907
+        },
+        "title": "Effects of $\\hbox{Al}_{2}\\hbox{O}_{3}$ Dielectric Cap and Nitridation on Device Performance, Scalability, and Reliability for Advanced High- $\\kappa$/Metal Gate pMOSFET Applications",
+        "year": 2007,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TED.2007.904478?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TED.2007.904478, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "71397649",
+            "name": "H. Yu"
+          },
+          {
+            "authorId": "2663365",
+            "name": "M. Aoulaiche"
+          },
+          {
+            "authorId": "1739574",
+            "name": "T. Conard"
+          },
+          {
+            "authorId": "114469037",
+            "name": "K. Yin"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "153006648",
+            "name": "J. Maes"
+          },
+          {
+            "authorId": "2961184",
+            "name": "S. De Gendt"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6ae375a3a1f03063f48f783b902249cac903fb41",
+        "externalIds": {
+          "MAG": "2100974559",
+          "DOI": "10.1109/LED.2007.896900",
+          "CorpusId": 26191379
+        },
+        "title": "Achieving Conduction Band-Edge Effective Work Functions by  $\\hbox{La}_{2}\\hbox{O}_{3}$ Capping of Hafnium Silicates",
+        "year": 2007,
+        "citationCount": 36,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LED.2007.896900?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LED.2007.896900, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "71397649",
+            "name": "H. Yu"
+          },
+          {
+            "authorId": "34651641",
+            "name": "Hag-ju Cho"
+          },
+          {
+            "authorId": "1739574",
+            "name": "T. Conard"
+          },
+          {
+            "authorId": "114469037",
+            "name": "K. Yin"
+          },
+          {
+            "authorId": "46640184",
+            "name": "A. Delabie"
+          },
+          {
+            "authorId": "3363890",
+            "name": "J. Swerts"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "2961184",
+            "name": "S. De Gendt"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6d5b722257dcf67c96245388a28a769104d57793",
+        "externalIds": {
+          "MAG": "1985397007",
+          "DOI": "10.1109/IEDM.2007.4418860",
+          "CorpusId": 23041658
+        },
+        "title": "Low VT CMOS using doped Hf-based oxides, TaC-based Metals and Laser-only Anneal",
+        "year": 2007,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2007.4418860?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2007.4418860, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2073010",
+            "name": "S. Kubicek"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "145987676",
+            "name": "V. Paraschiv"
+          },
+          {
+            "authorId": "46688736",
+            "name": "R. Vos"
+          },
+          {
+            "authorId": "2698218",
+            "name": "M. Demand"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "1858602",
+            "name": "T. Witters"
+          },
+          {
+            "authorId": "30941850",
+            "name": "L. Nyns"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "2107257339",
+            "name": "H. Yu"
+          },
+          {
+            "authorId": "144488620",
+            "name": "A. Veloso"
+          },
+          {
+            "authorId": "9170743",
+            "name": "R. Singanamalla"
+          },
+          {
+            "authorId": "2869517",
+            "name": "T. Kauerauf"
+          },
+          {
+            "authorId": "2102151",
+            "name": "E. Rohr"
+          },
+          {
+            "authorId": "144154319",
+            "name": "S. Brus"
+          },
+          {
+            "authorId": "145415135",
+            "name": "C. Vrancken"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "92133864",
+            "name": "R. Mitsuhashi"
+          },
+          {
+            "authorId": "145694194",
+            "name": "A. Akheyar"
+          },
+          {
+            "authorId": "2182587872",
+            "name": "H. Cho"
+          },
+          {
+            "authorId": "152774305",
+            "name": "J. Hooker"
+          },
+          {
+            "authorId": "1417300800",
+            "name": "B. O’Sullivan"
+          },
+          {
+            "authorId": "2781585",
+            "name": "T. Chiarella"
+          },
+          {
+            "authorId": "1699135",
+            "name": "C. Kerner"
+          },
+          {
+            "authorId": "46640184",
+            "name": "A. Delabie"
+          },
+          {
+            "authorId": "79635789",
+            "name": "S. Van Elshocht"
+          },
+          {
+            "authorId": "117360746",
+            "name": "K. De Meyer"
+          },
+          {
+            "authorId": "2961184",
+            "name": "S. De Gendt"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          },
+          {
+            "authorId": "50210037",
+            "name": "T. Hoffmann"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8cc80cb4f900b0735657228e724b94a7f3626654",
+        "externalIds": {
+          "MAG": "2182551974",
+          "CorpusId": 96673302
+        },
+        "title": "A Dy203-capped HfO2Dielectric andTaCt-based MetalsEnabling Low-VtSingle-Metal-Sin gle-Dielectric GateStack",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "48295068",
+            "name": "G. Pourtois"
+          },
+          {
+            "authorId": "1408212603",
+            "name": "R. O'Connor"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "94182792",
+            "name": "S. VanElshocht"
+          },
+          {
+            "authorId": "46640184",
+            "name": "A. Delabie"
+          },
+          {
+            "authorId": "3363890",
+            "name": "J. Swerts"
+          },
+          {
+            "authorId": "4832223",
+            "name": "N. Vanderheyden"
+          },
+          {
+            "authorId": "1739574",
+            "name": "T. Conard"
+          },
+          {
+            "authorId": "2182587872",
+            "name": "H. Cho"
+          },
+          {
+            "authorId": "145694194",
+            "name": "A. Akheyar"
+          },
+          {
+            "authorId": "92133864",
+            "name": "R. Mitsuhashi"
+          },
+          {
+            "authorId": "1858602",
+            "name": "T. Witters"
+          },
+          {
+            "authorId": "1417300800",
+            "name": "B. O’Sullivan"
+          },
+          {
+            "authorId": "2561598",
+            "name": "L. Pantisano"
+          },
+          {
+            "authorId": "2102151",
+            "name": "E. Rohr"
+          },
+          {
+            "authorId": "145658280",
+            "name": "P. Lehnen"
+          },
+          {
+            "authorId": "2073010",
+            "name": "S. Kubicek"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "3100740",
+            "name": "S. Degendt"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8fc0670ae3671c70296dda8586f879399e3b17f8",
+        "externalIds": {
+          "MAG": "2008854753",
+          "DOI": "10.1109/ICICDT.2007.4299552",
+          "CorpusId": 15473699
+        },
+        "title": "Nitrogen Profile and Dielectric Cap Layer (Al2O3, Dy2O3, La2O3) Engineering on Hf-Silicate",
+        "year": 2007,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICDT.2007.4299552?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICDT.2007.4299552, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2182587872",
+            "name": "H. Cho"
+          },
+          {
+            "authorId": "145387181",
+            "name": "H. Yu"
+          },
+          {
+            "authorId": "2613194",
+            "name": "L. Ragnarsson"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2285273",
+            "name": "T. Schram"
+          },
+          {
+            "authorId": "1417300800",
+            "name": "B. O’Sullivan"
+          },
+          {
+            "authorId": "2073010",
+            "name": "S. Kubicek"
+          },
+          {
+            "authorId": "92133864",
+            "name": "R. Mitsuhashi"
+          },
+          {
+            "authorId": "145694194",
+            "name": "A. Akheyar"
+          },
+          {
+            "authorId": "79635789",
+            "name": "S. Van Elshocht"
+          },
+          {
+            "authorId": "1858602",
+            "name": "T. Witters"
+          },
+          {
+            "authorId": "46640184",
+            "name": "A. Delabie"
+          },
+          {
+            "authorId": "2007414",
+            "name": "C. Adelmann"
+          },
+          {
+            "authorId": "2102151",
+            "name": "E. Rohr"
+          },
+          {
+            "authorId": "9170743",
+            "name": "R. Singanamalla"
+          },
+          {
+            "authorId": "9241751",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "3363890",
+            "name": "J. Swerts"
+          },
+          {
+            "authorId": "145658280",
+            "name": "P. Lehnen"
+          },
+          {
+            "authorId": "2961184",
+            "name": "S. De Gendt"
+          },
+          {
+            "authorId": "1720228",
+            "name": "P. Absil"
+          },
+          {
+            "authorId": "1715439",
+            "name": "S. Biesemans"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4b0905dc201c307272a56d4a3b784e7eefb47b4",
+        "externalIds": {
+          "MAG": "1670727081",
+          "DOI": "10.1109/LED.2007.891271",
+          "CorpusId": 32352223
+        },
+        "title": "Effective Work Function Engineering of $\\hbox{Ta}_{x}\\hbox{C}_{y}$ Metal Gate on Hf-Based Dielectrics",
+        "year": 2007,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LED.2007.891271?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LED.2007.891271, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33778144",
+            "name": "F.Y. Yen"
+          },
+          {
+            "authorId": "46658407",
+            "name": "C. Hung"
+          },
+          {
+            "authorId": "2107353159",
+            "name": "Y.T. Hou"
+          },
+          {
+            "authorId": "9156506",
+            "name": "P. Hsu"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "9386277",
+            "name": "P. Lim"
+          },
+          {
+            "authorId": "30867929",
+            "name": "L. Yao"
+          },
+          {
+            "authorId": "47911434",
+            "name": "J. Jiang"
+          },
+          {
+            "authorId": "121504342",
+            "name": "H.J. Lin"
+          },
+          {
+            "authorId": "49751335",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "2107374693",
+            "name": "Y. Jin"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "122559341",
+            "name": "H. Tao"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d82e36422003ec804924b7e92f8f4346f3c5e6aa",
+        "externalIds": {
+          "MAG": "2022532823",
+          "DOI": "10.1109/IEDM.2007.4418918",
+          "CorpusId": 23231640
+        },
+        "title": "A 32nm CMOS Low Power SoC Platform Technology for Foundry Applications with Functional High Density SRAM",
+        "year": 2007,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2007.4418918?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2007.4418918, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2208598",
+            "name": "S. Wu"
+          },
+          {
+            "authorId": "46805551",
+            "name": "C. Chou"
+          },
+          {
+            "authorId": "47533342",
+            "name": "C. Lin"
+          },
+          {
+            "authorId": "33501759",
+            "name": "M. Chiang"
+          },
+          {
+            "authorId": "121587642",
+            "name": "C.K. Yang"
+          },
+          {
+            "authorId": "46331766",
+            "name": "M.Y. Liu"
+          },
+          {
+            "authorId": "123616373",
+            "name": "L. Hu"
+          },
+          {
+            "authorId": "2202536669",
+            "name": "C. Chang"
+          },
+          {
+            "authorId": "2108864088",
+            "name": "P. Wu"
+          },
+          {
+            "authorId": "2108324991",
+            "name": "H.F. Chen"
+          },
+          {
+            "authorId": "145849001",
+            "name": "S.Y. Chang"
+          },
+          {
+            "authorId": "118188942",
+            "name": "S.H. Wang"
+          },
+          {
+            "authorId": "47334348",
+            "name": "P. Tong"
+          },
+          {
+            "authorId": "48820475",
+            "name": "Y. Hsieh"
+          },
+          {
+            "authorId": "37917646",
+            "name": "J. Liaw"
+          },
+          {
+            "authorId": "123082774",
+            "name": "K. Pan"
+          },
+          {
+            "authorId": "119779738",
+            "name": "C. Hsieh"
+          },
+          {
+            "authorId": "49751447",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "144171132",
+            "name": "J.Y. Cheng"
+          },
+          {
+            "authorId": "123445164",
+            "name": "C. Yao"
+          },
+          {
+            "authorId": "49230820",
+            "name": "W. K. Wan"
+          },
+          {
+            "authorId": "2213181874",
+            "name": "T. Lee"
+          },
+          {
+            "authorId": "46432144",
+            "name": "K.T. Huang"
+          },
+          {
+            "authorId": "2148761140",
+            "name": "K.C. Lin"
+          },
+          {
+            "authorId": "92058039",
+            "name": "L. Yeh"
+          },
+          {
+            "authorId": "35189690",
+            "name": "K. Ku"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "121504342",
+            "name": "H.J. Lin"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "121713178",
+            "name": "Y.C. Lu"
+          },
+          {
+            "authorId": "122362113",
+            "name": "J. Shieh"
+          },
+          {
+            "authorId": "144842902",
+            "name": "M. Tsai"
+          },
+          {
+            "authorId": "47163843",
+            "name": "J.Y. Song"
+          },
+          {
+            "authorId": "121785360",
+            "name": "K.S. Chen"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "119879032",
+            "name": "S.M. Cheng"
+          },
+          {
+            "authorId": "2108925506",
+            "name": "S. Yang"
+          },
+          {
+            "authorId": "2149776148",
+            "name": "C. H. Diaz"
+          },
+          {
+            "authorId": "38717529",
+            "name": "Y. See"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "09b6d3e169e852a3bd609929d0a85cca3ed0ea2d",
+        "externalIds": {
+          "MAG": "2017926590",
+          "DOI": "10.1149/1.2209336",
+          "CorpusId": 95802332
+        },
+        "title": "Modeling and Engineering of Hafnium Silicate (HfSiO) Gate Dielectrics Deposited by Nano-Laminated Atomic-Layer Deposition (NL-ALD)",
+        "year": 2006,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1149/1.2209336?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1149/1.2209336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2148891650",
+            "name": "Y. Hou"
+          },
+          {
+            "authorId": "9156506",
+            "name": "P. Hsu"
+          },
+          {
+            "authorId": "9386277",
+            "name": "P. Lim"
+          },
+          {
+            "authorId": "30867929",
+            "name": "L. Yao"
+          },
+          {
+            "authorId": "33778144",
+            "name": "F.Y. Yen"
+          },
+          {
+            "authorId": "46658407",
+            "name": "C. Hung"
+          },
+          {
+            "authorId": "2218691893",
+            "name": "H. Lin"
+          },
+          {
+            "authorId": "2149533090",
+            "name": "Jianqun Jiang"
+          },
+          {
+            "authorId": "48932763",
+            "name": "Ying Jin"
+          },
+          {
+            "authorId": "120897016",
+            "name": "C. C. Chen"
+          },
+          {
+            "authorId": "122559341",
+            "name": "H. Tao"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "979385ccd607c6ca8a2c4ed16d9c818f36d57bfd",
+        "externalIds": {
+          "MAG": "2182750229",
+          "DOI": "10.1109/VLSIT.2006.1705192",
+          "CorpusId": 21338303
+        },
+        "title": "Advanced Dual Metal Gate MOSFETs with High-k Dielectric for CMOS Application",
+        "year": 2006,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSIT.2006.1705192?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSIT.2006.1705192, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2069557549",
+            "name": "R.F. Hsu"
+          },
+          {
+            "authorId": "2107353159",
+            "name": "Y.T. Hou"
+          },
+          {
+            "authorId": "33778144",
+            "name": "F.Y. Yen"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "37683638",
+            "name": "Ra. Lim"
+          },
+          {
+            "authorId": "46658407",
+            "name": "C. Hung"
+          },
+          {
+            "authorId": "30867929",
+            "name": "L. Yao"
+          },
+          {
+            "authorId": "47911434",
+            "name": "J. Jiang"
+          },
+          {
+            "authorId": "121504342",
+            "name": "H.J. Lin"
+          },
+          {
+            "authorId": "103348518",
+            "name": "J. Chiou"
+          },
+          {
+            "authorId": "114469037",
+            "name": "K. Yin"
+          },
+          {
+            "authorId": "114325333",
+            "name": "J.J. Lee"
+          },
+          {
+            "authorId": "8914569",
+            "name": "R. Hwang"
+          },
+          {
+            "authorId": "2107374693",
+            "name": "Y. Jin"
+          },
+          {
+            "authorId": "2208068799",
+            "name": "S. Chang"
+          },
+          {
+            "authorId": "122559341",
+            "name": "H. Tao"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          },
+          {
+            "authorId": "144772357",
+            "name": "T. Ma"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f5783a733e5938b4c74cf78776d5f8120917a19a",
+        "externalIds": {
+          "MAG": "1564312263",
+          "DOI": "10.1109/IEDM.2005.1609258",
+          "CorpusId": 28194979
+        },
+        "title": "High performance tantalum carbide metal gate stacks for nMOSFET application",
+        "year": 2005,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2005.1609258?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2005.1609258, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107353159",
+            "name": "Y.T. Hou"
+          },
+          {
+            "authorId": "33778144",
+            "name": "F.Y. Yen"
+          },
+          {
+            "authorId": "9156506",
+            "name": "P. Hsu"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "9386277",
+            "name": "P. Lim"
+          },
+          {
+            "authorId": "46658407",
+            "name": "C. Hung"
+          },
+          {
+            "authorId": "30867929",
+            "name": "L. Yao"
+          },
+          {
+            "authorId": "47911434",
+            "name": "J. Jiang"
+          },
+          {
+            "authorId": "121504342",
+            "name": "H.J. Lin"
+          },
+          {
+            "authorId": "2107374693",
+            "name": "Y. Jin"
+          },
+          {
+            "authorId": "31026199",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "122559341",
+            "name": "H. Tao"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "511242371c857d6df76bd72e7623630d12f472cc",
+        "externalIds": {
+          "MAG": "1541702971",
+          "DOI": "10.1109/ICICDT.2004.1309983",
+          "CorpusId": 140109
+        },
+        "title": "Optimization and scaling limit forecast of nitrided gate oxide using an equivalent nitride/oxide (N/O) stack model",
+        "year": 2004,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICDT.2004.1309983?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICDT.2004.1309983, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "49751335",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "2107374693",
+            "name": "Y. Jin"
+          },
+          {
+            "authorId": "49751447",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "2213181874",
+            "name": "T. Lee"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c941f8b74786d88e76be07a1998b081e0c60ceba",
+        "externalIds": {
+          "MAG": "2165603060",
+          "DOI": "10.1109/VLSIT.2004.1345464",
+          "CorpusId": 28403406
+        },
+        "title": "Extended scaling of ultrathin gate oxynitride toward sub-65nm CMOS by optimization of UV photo-oxidation, soft plasma/thermal nitridation & stress enhancement",
+        "year": 2004,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSIT.2004.1345464?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSIT.2004.1345464, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109612978",
+            "name": "Chi-Chun Chen"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "2107374693",
+            "name": "Y. Jin"
+          },
+          {
+            "authorId": "49751447",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "2213181874",
+            "name": "T. Lee"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7cb99cb024a24c1a95f522353f3c81db16f3dc90",
+        "externalIds": {
+          "MAG": "2109026317",
+          "DOI": "10.1109/PPID.2003.1200939",
+          "CorpusId": 110382606
+        },
+        "title": "Direct measurement of gate oxide damage from plasma nitridation process",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PPID.2003.1200939?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PPID.2003.1200939, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107374693",
+            "name": "Y. Jin"
+          },
+          {
+            "authorId": "49751335",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "97520294",
+            "name": "D. Leel"
+          },
+          {
+            "authorId": "2213181874",
+            "name": "T. Lee"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c8cf1a07ade27872b933f420562ecc815c29f0b3",
+        "externalIds": {
+          "MAG": "1642476684",
+          "DOI": "10.1109/VLSIT.2003.1221125",
+          "CorpusId": 31021997
+        },
+        "title": "Remote plasma-enhanced atomic layer deposition (RPEALD) nitride/oxide gate dielectric for sub-65 nm low standby power CMOS application",
+        "year": 2003,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSIT.2003.1221125?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSIT.2003.1221125, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109612978",
+            "name": "Chi-Chun Chen"
+          },
+          {
+            "authorId": "2213181874",
+            "name": "T. Lee"
+          },
+          {
+            "authorId": "150077766",
+            "name": "D. Lee"
+          },
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "49955442",
+            "name": "H. Lin"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "36832121",
+            "name": "T. Huang"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e7645e97459ae122b288754187ea7a828b4213ec",
+        "externalIds": {
+          "MAG": "1872518872",
+          "DOI": "10.1109/PPID.2003.1200940",
+          "CorpusId": 137545036
+        },
+        "title": "Effects of plasma-induced damage to ultrathin (/spl les/1.5 nm) gate dielectric on equivalent oxide thickness downscaling using plasma nitridation process",
+        "year": 2003,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PPID.2003.1200940?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PPID.2003.1200940, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48372532",
+            "name": "V. Chang"
+          },
+          {
+            "authorId": "49751335",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "2108897735",
+            "name": "C.-L. Wu"
+          },
+          {
+            "authorId": "150077766",
+            "name": "D. Lee"
+          },
+          {
+            "authorId": "2213181874",
+            "name": "T. Lee"
+          },
+          {
+            "authorId": "122665638",
+            "name": "S. Chen"
+          },
+          {
+            "authorId": "144174468",
+            "name": "M. Liang"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

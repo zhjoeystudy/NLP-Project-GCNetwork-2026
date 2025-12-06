@@ -1,0 +1,1331 @@
+{
+  "name": "Becky Hsu",
+  "author_ids": [
+    "21116369"
+  ],
+  "author_data": {
+    "authorId": "21116369",
+    "name": "B. Hsu",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "47128c0517bd6bdde450c2620e9221f1f5246ded",
+        "externalIds": {
+          "DOI": "10.1016/j.ssmmh.2023.100219",
+          "CorpusId": 258411632
+        },
+        "title": "Maintaining, relinquishing, and adapting bonds in bereavement: A qualitative study of grave sweeping in China",
+        "year": 2023,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.ssmmh.2023.100219",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ssmmh.2023.100219?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ssmmh.2023.100219, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "2343061193",
+            "name": "Roman Palitsky"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7ec1442512ea75ccff7afacc739c1258a869c60d",
+        "externalIds": {
+          "MAG": "2771774468",
+          "DOI": "10.1177/1359105317745967",
+          "CorpusId": 37072582,
+          "PubMed": "29243524"
+        },
+        "title": "Talking about cancer: Explaining differences in social support among Chinese American and European American breast cancer survivors",
+        "year": 2020,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9165535",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1359105317745967?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1359105317745967, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "47305654",
+            "name": "Yulia E. Chentsova Dutton"
+          },
+          {
+            "authorId": "40632657",
+            "name": "I. Adams"
+          },
+          {
+            "authorId": "2279228",
+            "name": "S. Gomez"
+          },
+          {
+            "authorId": "143691576",
+            "name": "L. Allen"
+          },
+          {
+            "authorId": "38081915",
+            "name": "Ellen Huang"
+          },
+          {
+            "authorId": "2109623627",
+            "name": "J. Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "22f5aca10ebc0c1488ea00fce85c9c88f8458efd",
+        "externalIds": {
+          "DOI": "10.2307/j.ctvpb3vd5.4",
+          "CorpusId": 242587113
+        },
+        "title": "Introduction",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2307/j.ctvpb3vd5.4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/j.ctvpb3vd5.4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "235de595c71c5d6e25cc1181143bb5245730058f",
+        "externalIds": {
+          "DOI": "10.2307/j.ctvpb3vd5",
+          "CorpusId": 241638468
+        },
+        "title": "The Chinese Pursuit of Happiness",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2307/j.ctvpb3vd5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/j.ctvpb3vd5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "116508753",
+            "name": "Richard P. Madsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ce9a78e461f7ddd54b55d74aae044341f734749",
+        "externalIds": {
+          "DOI": "10.2307/j.ctvpb3vd5.6",
+          "CorpusId": 240953759
+        },
+        "title": "Having It All:",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2307/j.ctvpb3vd5.6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/j.ctvpb3vd5.6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7eea5d0c30115c92b59a0bb6eaa14d8a6c144e65",
+        "externalIds": {
+          "MAG": "2972525270",
+          "DOI": "10.1525/9780520973671-004",
+          "CorpusId": 210678748
+        },
+        "title": "2. Having It All: Filial Piety, Moral Weighting, and Anxiety among Young Adults",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1525/9780520973671-004?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1525/9780520973671-004, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4c2ab03d09ed65903c8610e2eca6948de83be4f",
+        "externalIds": {
+          "DOI": "10.1525/9780520973671-002",
+          "CorpusId": 241134507
+        },
+        "title": "Introduction",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1525/9780520973671-002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1525/9780520973671-002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "04072b1427a96235cde57fede8f132c77738e517",
+        "externalIds": {
+          "MAG": "2770204717",
+          "DOI": "10.1017/9781108349468.004",
+          "CorpusId": 187919905
+        },
+        "title": "Repaying a Friend: What Makes Default Impossible",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/9781108349468.004?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/9781108349468.004, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "24ae4d4446705d04da2f8e04fe151193d1560531",
+        "externalIds": {
+          "MAG": "2768669833",
+          "DOI": "10.1017/9781108349468",
+          "CorpusId": 158899389
+        },
+        "title": "Borrowing Together: Microfinance and Cultivating Social Ties",
+        "year": 2017,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/9781108349468?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/9781108349468, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5f04a2eb62c944647d6de03a4947cb1d6f4aefc0",
+        "externalIds": {
+          "MAG": "2747092781",
+          "DOI": "10.1186/S40711-017-0062-5",
+          "CorpusId": 41540719
+        },
+        "title": "Surveying happiness in China: comparing measures of subjective well-being",
+        "year": 2017,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://journalofchinesesociology.springeropen.com/track/pdf/10.1186/s40711-017-0062-5",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1186/S40711-017-0062-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1186/S40711-017-0062-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "2108478668",
+            "name": "Weiwei Zhang"
+          },
+          {
+            "authorId": "48809815",
+            "name": "Christine Kim"
+          }
+        ],
+        "abstract": "The objectives of this study are to investigate (1) whether subjective well-being (SWB) measures in surveys on China are interchangeable and (2) whether these measures work together as a construct. To accomplish these tasks, we examine SWB measures 1990–2016 for basic statistics, correlations between pairs of happiness terms within the same surveys, and test the internal consistency of five variables in the Blessed Happiness survey. Findings indicate that while the terms are not interchangeable, they work together to create a reasonably reliable construct."
+      },
+      {
+        "paperId": "6a5205a87c65cfd8fd8b844681bb9bc029ff8b9f",
+        "externalIds": {
+          "DOI": "10.1186/s40711-017-0062-5",
+          "CorpusId": 256429567
+        },
+        "title": "Surveying happiness in China: comparing measures of subjective well-being",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://journalofchinesesociology.springeropen.com/track/pdf/10.1186/s40711-017-0062-5",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1186/s40711-017-0062-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1186/s40711-017-0062-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "2108478668",
+            "name": "Weiwei Zhang"
+          },
+          {
+            "authorId": "2203724663",
+            "name": "Christine Kim"
+          }
+        ],
+        "abstract": "The objectives of this study are to investigate (1) whether subjective well-being (SWB) measures in surveys on China are interchangeable and (2) whether these measures work together as a construct. To accomplish these tasks, we examine SWB measures 1990–2016 for basic statistics, correlations between pairs of happiness terms within the same surveys, and test the internal consistency of five variables in the Blessed Happiness survey. Findings indicate that while the terms are not interchangeable, they work together to create a reasonably reliable construct."
+      },
+      {
+        "paperId": "829ca8e23e94d157e36caee7c0ddd0223d5e1a21",
+        "externalIds": {
+          "MAG": "2768756909",
+          "DOI": "10.1017/9781108349468.003",
+          "CorpusId": 168906656
+        },
+        "title": "Credit and Favor: Social Structure, Repayment and Default",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/9781108349468.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/9781108349468.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "86293f556419e613bcb98198480214e08fd4b5ac",
+        "externalIds": {
+          "MAG": "2770593437",
+          "DOI": "10.1017/9781108349468.001",
+          "CorpusId": 168905153
+        },
+        "title": "Social Ties and Microfinance: Predictions for Group Lending",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/9781108349468.001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/9781108349468.001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e3fdad1f18b789d849784674a1377db750d47c68",
+        "externalIds": {
+          "MAG": "2770489489",
+          "DOI": "10.1017/9781108349468.005",
+          "CorpusId": 158378002
+        },
+        "title": "The Social Cost of Sanctions: Why Borrowers Avoided Making Others Lose Face",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/9781108349468.005?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/9781108349468.005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e8ae6f1b740c8ce5a3ec48e11fd7d717d880eaf7",
+        "externalIds": {
+          "MAG": "2770294413",
+          "DOI": "10.1017/9781108349468.006",
+          "CorpusId": 148795127
+        },
+        "title": "Pragmatism and the Sociology of Development",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/9781108349468.006?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/9781108349468.006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f12b717ad4f5db048339fb81440908fefa1f33ef",
+        "externalIds": {
+          "MAG": "2768923302",
+          "DOI": "10.1017/9781108349468.002",
+          "CorpusId": 158752361
+        },
+        "title": "Microfinance in China: History, Influences, and Program Efforts",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/9781108349468.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/9781108349468.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "016a95914d0e29867a0405f633d3deb6458c0051",
+        "externalIds": {
+          "MAG": "2179621495",
+          "DOI": "10.1080/00220388.2015.1093115",
+          "CorpusId": 154438403
+        },
+        "title": "The ‘Impossible’ Default: Qualitative Data on Borrower Responses to Two Types of Social-Collateral Microfinance Structures in Rural China",
+        "year": 2016,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00220388.2015.1093115?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00220388.2015.1093115, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4b7fba08447ffe32c615bc1a6c020b1c42d8a28b",
+        "externalIds": {
+          "MAG": "1695061259",
+          "DOI": "10.1108/IJDI-03-2014-0019",
+          "CorpusId": 142521703
+        },
+        "title": "How not to punish your neighbour",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1108/IJDI-03-2014-0019?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/IJDI-03-2014-0019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a9015b5fbb2de9b341b273f8e0c9a9f21e3c46c0",
+        "externalIds": {
+          "MAG": "2171009139",
+          "DOI": "10.1111/SSQU.12050",
+          "CorpusId": 146429854
+        },
+        "title": "The Importance of Race and Religion in Social Service Providers",
+        "year": 2014,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ssqu.12050",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/SSQU.12050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/SSQU.12050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "152220000",
+            "name": "C. Hackett"
+          },
+          {
+            "authorId": "83889243",
+            "name": "Leslie R. Hinkson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e4c9ad241a0b0aab9657bb6f1139df02dc92d565",
+        "externalIds": {
+          "MAG": "2150053625",
+          "DOI": "10.1111/1468-4446.12076",
+          "CorpusId": 46376655,
+          "PubMed": "24784017"
+        },
+        "title": "Alleviating poverty or reinforcing inequality? Interpreting micro-finance in practice, with illustrations from rural China.",
+        "year": 2014,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/1468-4446.12076?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/1468-4446.12076, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "afae2dfeed9073517dbf40d58a37a41d911cc9ca",
+        "externalIds": {
+          "MAG": "2248921953",
+          "CorpusId": 163100364
+        },
+        "title": "(Un)settling suburbia: Asian American suburban narratives in the nineties",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75ffb5deeeaa3daf805c496215c9f7285fefb121",
+        "externalIds": {
+          "MAG": "2065831872",
+          "DOI": "10.1111/J.1468-5906.2008.00435.X",
+          "CorpusId": 39250741
+        },
+        "title": "Estimating the Religious Composition of All Nations: An Empirical Assessment of the World Christian Database",
+        "year": 2008,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/J.1468-5906.2008.00435.X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/J.1468-5906.2008.00435.X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "144029413",
+            "name": "Amy L. Reynolds"
+          },
+          {
+            "authorId": "152220000",
+            "name": "C. Hackett"
+          },
+          {
+            "authorId": "29995617",
+            "name": "J. Gibbon"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f7e1bacd8e00139459a054e0f5830a47fae8b7eb",
+        "externalIds": {
+          "MAG": "2055325578",
+          "DOI": "10.1111/J.1468-5906.2004.00214.X",
+          "CorpusId": 17541505
+        },
+        "title": "The Effectiveness and Trustworthiness of Faith‐Based and Other Service Organizations: A Study of Recipients' Perceptions",
+        "year": 2004,
+        "citationCount": 81,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/J.1468-5906.2004.00214.X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/J.1468-5906.2004.00214.X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "52479288",
+            "name": "Robert J. Wuthnow"
+          },
+          {
+            "authorId": "152220000",
+            "name": "C. Hackett"
+          },
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "81462b560bb13a9213910eabf34696174c2b8fee",
+        "externalIds": {
+          "DOI": "10.1007/s10157-019-01806-6",
+          "CorpusId": 189900430,
+          "PubMed": "31680192"
+        },
+        "title": "List of Referees",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10157-019-01806-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10157-019-01806-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143836822",
+            "name": "A. Dar"
+          },
+          {
+            "authorId": "2071233742",
+            "name": "Aaron Schneider"
+          },
+          {
+            "authorId": "2190432449",
+            "name": "Abate Gashaw Tadesse"
+          },
+          {
+            "authorId": "4826161",
+            "name": "Abbi Kedir"
+          },
+          {
+            "authorId": "2190432447",
+            "name": "Abhijeet Sing"
+          },
+          {
+            "authorId": "4786976",
+            "name": "A. Barr"
+          },
+          {
+            "authorId": "13026404",
+            "name": "A. Graycar"
+          },
+          {
+            "authorId": "108549425",
+            "name": "Adam Ziegfeld"
+          },
+          {
+            "authorId": "2029161349",
+            "name": "A. Camacho"
+          },
+          {
+            "authorId": "5206107",
+            "name": "A. Quisumbing"
+          },
+          {
+            "authorId": "86951840",
+            "name": "A. Isinika"
+          },
+          {
+            "authorId": "2139622313",
+            "name": "Aisha K. Yousafzai"
+          },
+          {
+            "authorId": "143666263",
+            "name": "Ajit Mishra"
+          },
+          {
+            "authorId": "46181798",
+            "name": "Ajit Zacharias"
+          },
+          {
+            "authorId": "2376451793",
+            "name": "Akshay Mangla"
+          },
+          {
+            "authorId": "2078370890",
+            "name": "A. D. Brauw"
+          },
+          {
+            "authorId": "31797696",
+            "name": "A. Freeman"
+          },
+          {
+            "authorId": "35173295",
+            "name": "A. Grainger"
+          },
+          {
+            "authorId": "2190469695",
+            "name": "Alan Sanchez"
+          },
+          {
+            "authorId": "90267506",
+            "name": "A. Zazzaro"
+          },
+          {
+            "authorId": "145354538",
+            "name": "A. Fuente"
+          },
+          {
+            "authorId": "1403881570",
+            "name": "A. López-Feldman"
+          },
+          {
+            "authorId": "50087029",
+            "name": "A. Guariglia"
+          },
+          {
+            "authorId": "77994108",
+            "name": "A. Mezzadri"
+          },
+          {
+            "authorId": "50390993",
+            "name": "A. Sarris"
+          },
+          {
+            "authorId": "2190432080",
+            "name": "Alexandra Hartman"
+          },
+          {
+            "authorId": "66638971",
+            "name": "A. Frediani"
+          },
+          {
+            "authorId": "145530414",
+            "name": "A. Theodoridis"
+          },
+          {
+            "authorId": "1403115970",
+            "name": "Alfonso Flores-Lagunes"
+          },
+          {
+            "authorId": "11017851",
+            "name": "A. Burlando"
+          },
+          {
+            "authorId": "50812554",
+            "name": "Alisha C. Holland"
+          },
+          {
+            "authorId": "2109181050",
+            "name": "Alok Kumar"
+          },
+          {
+            "authorId": "2190432119",
+            "name": "Alredo Cuecuecha"
+          },
+          {
+            "authorId": "35426627",
+            "name": "Alvin Camba"
+          },
+          {
+            "authorId": "104164090",
+            "name": "A. Kamete"
+          },
+          {
+            "authorId": "1405472331",
+            "name": "Amparo Palacios-Lopez"
+          },
+          {
+            "authorId": "144726947",
+            "name": "Amr Adly"
+          },
+          {
+            "authorId": "67097735",
+            "name": "Amy R Poteete"
+          },
+          {
+            "authorId": "51391579",
+            "name": "A. Rigon"
+          },
+          {
+            "authorId": "40661267",
+            "name": "Andrea Szabó"
+          },
+          {
+            "authorId": "2190475020",
+            "name": "Andres Lopez"
+          },
+          {
+            "authorId": "1398416497",
+            "name": "A. Rodríguez‐Pose"
+          },
+          {
+            "authorId": "2113740902",
+            "name": "Andrew Clark"
+          },
+          {
+            "authorId": "2115729229",
+            "name": "Andrew Jones"
+          },
+          {
+            "authorId": "2791746",
+            "name": "A. McKay"
+          },
+          {
+            "authorId": "1860287",
+            "name": "A. Dasgupta"
+          },
+          {
+            "authorId": "48907363",
+            "name": "A. Krishna"
+          },
+          {
+            "authorId": "2064051742",
+            "name": "A. Pathak"
+          },
+          {
+            "authorId": "98811064",
+            "name": "Anke Hoeffler"
+          },
+          {
+            "authorId": "2056062399",
+            "name": "A. Larson"
+          },
+          {
+            "authorId": "2148366802",
+            "name": "A. Rosso"
+          },
+          {
+            "authorId": "103551233",
+            "name": "A. Fechter"
+          },
+          {
+            "authorId": "48247037",
+            "name": "A. Maertens"
+          },
+          {
+            "authorId": "121886235",
+            "name": "A. Hines"
+          },
+          {
+            "authorId": "2079027582",
+            "name": "Annika J. Lindskog"
+          },
+          {
+            "authorId": "101285991",
+            "name": "Anouk S. Rigterink"
+          },
+          {
+            "authorId": "2114075221",
+            "name": "Anthony Hall"
+          },
+          {
+            "authorId": "69460022",
+            "name": "A. Kemp"
+          },
+          {
+            "authorId": "1656705498",
+            "name": "A. Ciccione"
+          },
+          {
+            "authorId": "2190432117",
+            "name": "Antonio de Paolo"
+          },
+          {
+            "authorId": "2124685",
+            "name": "A. Saastamoinen"
+          },
+          {
+            "authorId": "2066733258",
+            "name": "A. Joshi"
+          },
+          {
+            "authorId": "2251605",
+            "name": "A. Kokko"
+          },
+          {
+            "authorId": "98082795",
+            "name": "A. Szafarz"
+          },
+          {
+            "authorId": "7312862",
+            "name": "A. Zanolini"
+          },
+          {
+            "authorId": "144202412",
+            "name": "A. Haan"
+          },
+          {
+            "authorId": "119467657",
+            "name": "A. Verschoor"
+          },
+          {
+            "authorId": "48984681",
+            "name": "A. Bedi"
+          },
+          {
+            "authorId": "1740404",
+            "name": "Arman Rezaee"
+          },
+          {
+            "authorId": "103735896",
+            "name": "A. Bigsten"
+          },
+          {
+            "authorId": "15821100",
+            "name": "Arne Henningsen"
+          },
+          {
+            "authorId": "2190432533",
+            "name": "Arslan Aslihan"
+          },
+          {
+            "authorId": "144149805",
+            "name": "Arun R. Swamy"
+          },
+          {
+            "authorId": "89093697",
+            "name": "A. Mitra"
+          },
+          {
+            "authorId": "34572430",
+            "name": "A. Giroud"
+          },
+          {
+            "authorId": "145575332",
+            "name": "Aysegul Aydin"
+          },
+          {
+            "authorId": "96078053",
+            "name": "A. Tansel"
+          },
+          {
+            "authorId": "118692521",
+            "name": "B. Khalily"
+          },
+          {
+            "authorId": "2821282",
+            "name": "B. Koppen"
+          },
+          {
+            "authorId": "6849518",
+            "name": "Bart Cockx"
+          },
+          {
+            "authorId": "2915628",
+            "name": "B. Minten"
+          },
+          {
+            "authorId": "1656614211",
+            "name": "B. Roberts"
+          },
+          {
+            "authorId": "21116369",
+            "name": "B. Hsu"
+          },
+          {
+            "authorId": "1403714400",
+            "name": "Ben D’exelle"
+          },
+          {
+            "authorId": "65866226",
+            "name": "B. Daley"
+          },
+          {
+            "authorId": "12674784",
+            "name": "Ben Oppenheim"
+          },
+          {
+            "authorId": "118053339",
+            "name": "Ben Scully"
+          },
+          {
+            "authorId": "117538863",
+            "name": "Benedicte Brahic"
+          },
+          {
+            "authorId": "98374400",
+            "name": "B. Feigenberg"
+          },
+          {
+            "authorId": "103418959",
+            "name": "B. Goldfrank"
+          },
+          {
+            "authorId": "87126511",
+            "name": "B. Daviron"
+          },
+          {
+            "authorId": "107632276",
+            "name": "B. Kebede"
+          },
+          {
+            "authorId": "6215893",
+            "name": "B. Hardeweg"
+          },
+          {
+            "authorId": "115924287",
+            "name": "Bernhard Leubolt"
+          },
+          {
+            "authorId": "2411488",
+            "name": "B. Barham"
+          },
+          {
+            "authorId": "103523116",
+            "name": "Brad Parks"
+          },
+          {
+            "authorId": "49092210",
+            "name": "Branko Milanovic"
+          },
+          {
+            "authorId": "8961182",
+            "name": "Bret Anderson"
+          },
+          {
+            "authorId": "104781229",
+            "name": "Brian Chiputwa"
+          },
+          {
+            "authorId": "2054003046",
+            "name": "B. Levy"
+          },
+          {
+            "authorId": "2190432128",
+            "name": "Bruce Inder"
+          },
+          {
+            "authorId": "11951961",
+            "name": "B. Traill"
+          },
+          {
+            "authorId": "119209996",
+            "name": "B. Ćorić"
+          },
+          {
+            "authorId": "35178743",
+            "name": "Cahit Guven"
+          },
+          {
+            "authorId": "91171381",
+            "name": "C. Turvey"
+          },
+          {
+            "authorId": "4935646",
+            "name": "Carinne Brody"
+          },
+          {
+            "authorId": "3598802",
+            "name": "C. Cafiero"
+          },
+          {
+            "authorId": "6446249",
+            "name": "C. Bozzoli"
+          },
+          {
+            "authorId": "46207715",
+            "name": "Carlos Oya"
+          },
+          {
+            "authorId": "104538448",
+            "name": "C. Ruffin"
+          },
+          {
+            "authorId": "2190432282",
+            "name": "Carlos Ruiz-Vega"
+          },
+          {
+            "authorId": "119298490",
+            "name": "Carlos E. Zarazaga"
+          },
+          {
+            "authorId": "40041214",
+            "name": "César Y Rodríguez"
+          },
+          {
+            "authorId": "3458785",
+            "name": "Cesar Zucco"
+          },
+          {
+            "authorId": "98600494",
+            "name": "C. Cantarelli"
+          },
+          {
+            "authorId": "144472204",
+            "name": "Chantal Thomas"
+          },
+          {
+            "authorId": "71980342",
+            "name": "C. Kalenkoski"
+          },
+          {
+            "authorId": "2808219",
+            "name": "C. Kenny"
+          },
+          {
+            "authorId": "80723361",
+            "name": "Charlotte Ringdal"
+          },
+          {
+            "authorId": "121595463",
+            "name": "Cheryl D. Doss"
+          },
+          {
+            "authorId": "107899063",
+            "name": "Christopher Heady"
+          },
+          {
+            "authorId": "143647896",
+            "name": "C. Milner"
+          },
+          {
+            "authorId": "14513672",
+            "name": "C. Ambrosius"
+          },
+          {
+            "authorId": "2190432683",
+            "name": "Christian Goebel"
+          },
+          {
+            "authorId": "39523091",
+            "name": "Christian Jasper"
+          },
+          {
+            "authorId": "83963900",
+            "name": "Christian Sorace"
+          },
+          {
+            "authorId": "66755313",
+            "name": "C. Thauer"
+          },
+          {
+            "authorId": "116940022",
+            "name": "Christian von Haldenwang"
+          },
+          {
+            "authorId": "2081152490",
+            "name": "Christian von Luebke"
+          },
+          {
+            "authorId": "97966472",
+            "name": "Christine Binzel"
+          },
+          {
+            "authorId": "2052264401",
+            "name": "C. Fair"
+          },
+          {
+            "authorId": "34433959",
+            "name": "Christine Horne"
+          },
+          {
+            "authorId": "145734555",
+            "name": "C. Béné"
+          },
+          {
+            "authorId": "104231510",
+            "name": "C. Nordman"
+          },
+          {
+            "authorId": "48807970",
+            "name": "Christopher Boone"
+          },
+          {
+            "authorId": "74009130",
+            "name": "C. Colclough"
+          },
+          {
+            "authorId": "2190433883",
+            "name": "Christopher Green"
+          },
+          {
+            "authorId": "2054933705",
+            "name": "Christopher Parsons"
+          },
+          {
+            "authorId": "1449361621",
+            "name": "Ciaran O’Neill"
+          },
+          {
+            "authorId": "121593730",
+            "name": "Claire Smith"
+          },
+          {
+            "authorId": "117517285",
+            "name": "C. Freitas"
+          },
+          {
+            "authorId": "2190433018",
+            "name": "Craig Lorschmann"
+          },
+          {
+            "authorId": "48402446",
+            "name": "Craig McIntosh"
+          },
+          {
+            "authorId": "1431761946",
+            "name": "C. Cattaneo"
+          },
+          {
+            "authorId": "2190433332",
+            "name": "Cuong Nguyen"
+          },
+          {
+            "authorId": "2053380845",
+            "name": "Cynthia Buckley"
+          },
+          {
+            "authorId": "46901161",
+            "name": "Cynthia McClintock"
+          },
+          {
+            "authorId": "1656705589",
+            "name": "C. McLintock"
+          },
+          {
+            "authorId": "9876282",
+            "name": "Cynthia Morinville"
+          },
+          {
+            "authorId": "117793461",
+            "name": "D. Subedi"
+          },
+          {
+            "authorId": "5525853",
+            "name": "Damien Échevin"
+          },
+          {
+            "authorId": "144762207",
+            "name": "D. Ali"
+          },
+          {
+            "authorId": "30589653",
+            "name": "Daniel Bigelow"
+          },
+          {
+            "authorId": "116548126",
+            "name": "D. Mont"
+          },
+          {
+            "authorId": "2077245215",
+            "name": "D. Osgood"
+          },
+          {
+            "authorId": "49529666",
+            "name": "Daniel Stockemer"
+          },
+          {
+            "authorId": "32354326",
+            "name": "D. Suryadarma"
+          },
+          {
+            "authorId": "11428114",
+            "name": "D. Simatele"
+          },
+          {
+            "authorId": "120094191",
+            "name": "D. Chandler"
+          },
+          {
+            "authorId": "2117734884",
+            "name": "David Clark"
+          },
+          {
+            "authorId": "2190434610",
+            "name": "David Evans"
+          },
+          {
+            "authorId": "2060652803",
+            "name": "D. Fielding"
+          },
+          {
+            "authorId": "5956764",
+            "name": "D. Guilkey"
+          },
+          {
+            "authorId": "31332628",
+            "name": "D. Mosse"
+          },
+          {
+            "authorId": "2070422629",
+            "name": "David Phillips"
+          },
+          {
+            "authorId": "1897673",
+            "name": "D. Satterthwaite"
+          },
+          {
+            "authorId": "88637357",
+            "name": "D. Sogge"
+          },
+          {
+            "authorId": "6798078",
+            "name": "Diana M. Weinhold"
+          },
+          {
+            "authorId": "2190433079",
+            "name": "Diane Coffey"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

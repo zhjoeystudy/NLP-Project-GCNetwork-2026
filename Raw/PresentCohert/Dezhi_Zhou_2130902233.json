@@ -1,0 +1,2711 @@
+{
+  "name": "Dezhi Zhou",
+  "author_ids": [
+    "2130902233"
+  ],
+  "author_data": {
+    "authorId": "2130902233",
+    "name": "Dezhi Zhou",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "357dc5b0ad6cc9ad670d6431c5212002e13d4ec0",
+        "externalIds": {
+          "DOI": "10.1016/j.combustflame.2023.112819",
+          "CorpusId": 258572580
+        },
+        "title": "Characterization of the chemical kinetics of dimethyl ether (DME) in a controlled trajectory - rapid compression and expansion machine (CT-RCEM)",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S0010218023002006",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.combustflame.2023.112819?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.combustflame.2023.112819, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1576680322",
+            "name": "Krishna C. Bavandla"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2106170",
+            "name": "Abhinav Tripathi"
+          },
+          {
+            "authorId": "2377424",
+            "name": "Zongxuan Sun"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3d590a5beb208ba484845772a9974d7faea290ce",
+        "externalIds": {
+          "DOI": "10.1016/j.energy.2022.125748",
+          "CorpusId": 252951446
+        },
+        "title": "Investigation on the potential of using carbon-free ammonia in large two-stroke marine engines by dual-fuel combustion strategy",
+        "year": 2023,
+        "citationCount": 107,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.energy.2022.125748?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.energy.2022.125748, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92384002",
+            "name": "Jizhen Zhu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "14975882",
+            "name": "Yebing Mao"
+          },
+          {
+            "authorId": "2155078455",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5408df6de78d12ba0d7a699a1454f15ce57caf8d",
+        "externalIds": {
+          "DOI": "10.1016/j.apenergy.2022.120428",
+          "CorpusId": 254207570
+        },
+        "title": "A distributed restoration framework for distribution systems incorporating electric buses",
+        "year": 2023,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.apenergy.2022.120428?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.apenergy.2022.120428, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1576024512",
+            "name": "Chuantao Wu"
+          },
+          {
+            "authorId": "2156633416",
+            "name": "Tao Wang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2154012142",
+            "name": "Shankang Cao"
+          },
+          {
+            "authorId": "101678185",
+            "name": "Quan Sui"
+          },
+          {
+            "authorId": "10982506",
+            "name": "Xiangning Lin"
+          },
+          {
+            "authorId": "3399997",
+            "name": "Zhengtian Li"
+          },
+          {
+            "authorId": "30627289",
+            "name": "Fanrong Wei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a05094dcb2795a670ca2d1e9660c5449a18c140f",
+        "externalIds": {
+          "DOI": "10.1016/j.jaecs.2023.100179",
+          "CorpusId": 259964410
+        },
+        "title": "High efficiency combustion of gasoline compression ignition (GCI) mode with medium-pressure injection of low-octane gasoline under wide engine load conditions",
+        "year": 2023,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.jaecs.2023.100179",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jaecs.2023.100179?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jaecs.2023.100179, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "2149253215",
+            "name": "Haoqing Wu"
+          },
+          {
+            "authorId": "2120573304",
+            "name": "Shijie Mi"
+          },
+          {
+            "authorId": "2000318593",
+            "name": "Wenbin Zhao"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2155078455",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b16e9ac4cfbdf63e3ca17cc68cc518c279d03718",
+        "externalIds": {
+          "DOI": "10.1177/09544070221146349",
+          "CorpusId": 257356730
+        },
+        "title": "Comparative study of ignition characteristics and engine performance of RP-3 kerosene and diesel under compression ignition condition",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/09544070221146349?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/09544070221146349, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110325435",
+            "name": "Jianping Wang"
+          },
+          {
+            "authorId": "2141817356",
+            "name": "Qiankun Zhang"
+          },
+          {
+            "authorId": "2144530735",
+            "name": "Yaoyuan Zhang"
+          },
+          {
+            "authorId": "92860792",
+            "name": "Liang Yu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2155078455",
+            "name": "Xingcai Lu"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          }
+        ],
+        "abstract": "This paper aims to explore the spontaneous combustion characteristics and engine performance of kerosene under traditional compression ignition mode, providing a reference for further optimizing the performance of kerosene compression ignition engines and the application of advanced combustion mode. The ignition visualization tests of kerosene under marine and vehicle engine conditions are carried out, and the characteristics under 0.3 mm nozzle diameter are compared with that of diesel. Then, the engine performance of the two fuels under medium load and ultra-high injection pressures is compared. The experimental results show that the ignition and combustion characteristics of kerosene and diesel are very similar, indicating that kerosene has a strong universality in diesel engine application. The long ignition delay time of kerosene leads to its lagging combustion and heat release. Compared with diesel, kerosene has lower CO, particulate emissions and indicated thermal efficiency, while higher HC and NOx emissions. The emission characteristics of kerosene RP-3 are different from previous studies, especially under ultra-high injection pressure. The combustion process and engine emissions of kerosene may be optimized with advanced combustion models and strategies."
+      },
+      {
+        "paperId": "d5d63f36b91afb7dddd5be01374654c5eddc19d6",
+        "externalIds": {
+          "DOI": "10.1177/14680874231171230",
+          "CorpusId": 258951675
+        },
+        "title": "Experimental study on the combustion and soot emission of twin-spray collision at various collision angles and injection pressures under marine engine’s conditions",
+        "year": 2023,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/14680874231171230?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/14680874231171230, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2069550895",
+            "name": "Jin Xia"
+          },
+          {
+            "authorId": "2141817356",
+            "name": "Qiankun Zhang"
+          },
+          {
+            "authorId": "2110325435",
+            "name": "Jianping Wang"
+          },
+          {
+            "authorId": "93557394",
+            "name": "Zhuoyao He"
+          },
+          {
+            "authorId": "2346064681",
+            "name": "Qiyan Zhou"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "2155078455",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": "In a large-bore marine engine, the larger cylinder diameter and space correspond to more fuel injection in a limited time of each working cycle. The fuel injection of multiple injectors can achieve fast atomization and homogeneous fuel-gas mixing performance, which is liable to cause the spray collision problem, but the twin-spray collision phenomenon is rarely observed and studied. Therefore, this work aims to explore the effect of various collision angles (60°, 90°, 120°, and 150°) and injection pressures (60, 100, 140, and 180 MPa) on the combustion and soot emission of twin-spray collision process. Based on a large-bore constant volume chamber and two optical diagnostic techniques, the ignition delay time, initial ignition location, flame collision structure, and soot emission luminosity are obtained in a reactive atmosphere. The results show that near the collision point, there exists a fan-shaped flame structure. Due to the mutual entrainment from twin sprays, the ignition delay time of twin-spray collision is shorter than that of single free spray. As a result, at the constant diesel injection mass, the soot emission intensity of twin-spray collision becomes higher. With the collision angle increasing, the ignition delay time becomes shorter, and the initial ignition location gradually moves upstream, while the soot emission intensity becomes higher. The time integrated natural luminosity difference between 60 and 180 MPa gradually decreases and then reverses. Moreover, the wider collision angle also makes the ignition delay time less sensitive to the injection pressure."
+      },
+      {
+        "paperId": "0745a3e0948af4395571ca784f65b59acbaa9aef",
+        "externalIds": {
+          "DOI": "10.3390/aerospace9020102",
+          "CorpusId": 246896944
+        },
+        "title": "A Robust Reacting Flow Solver with Computational Diagnostics Based on OpenFOAM and Cantera",
+        "year": 2022,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2226-4310/9/2/102/pdf?version=1644999826",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/aerospace9020102?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/aerospace9020102, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2118536114",
+            "name": "Hongyuan Zhang"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": "In this study, we developed a new reacting flow solver based on OpenFOAM (OF) and Cantera, with the capabilities of (i) dealing with detailed species transport and chemistry, (ii) integration using a well-balanced splitting scheme, and (iii) two advanced computational diagnostic methods. First of all, a flaw of the original OF chemistry model to deal with pressure-dependent reactions is fixed. This solver then couples Cantera with OF so that the robust chemistry reader, chemical reaction rate calculations, ordinary differential equations (ODEs) solver, and species transport properties handled by Cantera can be accessed by OF. In this way, two transport models (mixture-averaged and constant Lewis number models) are implemented in the coupled solver. Finally, both the Strang splitting scheme and a well-balanced splitting scheme are implemented in this solver. The newly added features are then assessed and validated via a series of auto-ignition tests, a perfectly stirred reactor, a 1D unstretched laminar premixed flame, a 2D counter-flow laminar diffusion flame, and a 3D turbulent partially premixed flame (Sandia Flame D). It is shown that the well-balanced property is crucial for splitting schemes to accurately capture the ignition and extinction events. To facilitate the understanding on combustion modes and complex chemistry in large scale simulations, two computational diagnostic methods (conservative chemical explosive mode analysis, CCEMA, and global pathway analysis, GPA) are subsequently implemented in the current framework and used to study Sandia Flame D for the first time. It is shown that these two diagnostic methods can extract the flame structure, combustion modes, and controlling global reaction pathways from the simulation data."
+      },
+      {
+        "paperId": "a08e1ad7c824a3fb82bc37194be797cf9697e13e",
+        "externalIds": {
+          "DOI": "10.1177/09544070221078407",
+          "CorpusId": 246809712
+        },
+        "title": "Experimental investigations of aviation kerosene spray in different ambient conditions with various nozzle diameters and injection pressures",
+        "year": 2022,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/09544070221078407?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/09544070221078407, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110325435",
+            "name": "Jianping Wang"
+          },
+          {
+            "authorId": "2141817356",
+            "name": "Qiankun Zhang"
+          },
+          {
+            "authorId": "2069550895",
+            "name": "Jin Xia"
+          },
+          {
+            "authorId": "92860792",
+            "name": "Liang Yu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "51195993",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": "The purpose of this study is to explore the spray characteristics of aviation kerosene (RP-3) under sub/trans/supercritical conditions and provide a reference for engine test research under advanced combustion mode. The experiment is carried out in a constant volume chamber. To understand the influence of nozzle diameter and injection pressure on spray characteristics of RP-3 under different critical conditions, 270 groups of spray images are collected under three nozzle diameters (100, 300, 450 μm), five injection pressures (60, 80, 100, 120, 140 MPa), and nine critical conditions. The macroscopic parameters are calculated and new empirical correlations are generated to investigate the axial and radial development of spray. The results show that kerosene spray has different spray characteristics under sub/trans/supercritical conditions. The effect of nozzle diameter on kerosene spray is stronger than that of diesel spray. The spray with a small nozzle diameter is easily affected by gas entrainment. The injection pressure has an insignificant effect on spray macroscopic characteristics, but high injection pressure is conducive to increasing the vapor phase ratio and promoting oil-gas mixing, especially under supercritical conditions. The new correlations have good agreement with kerosene experimental results."
+      },
+      {
+        "paperId": "a4327b1158402c7008ba557a475becbbe8978c0a",
+        "externalIds": {
+          "DOI": "10.1016/j.apenergy.2022.119280",
+          "CorpusId": 249112975
+        },
+        "title": "A novel all-electric-ship-integrated energy cooperation coalition for multi-island microgrids",
+        "year": 2022,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.apenergy.2022.119280?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.apenergy.2022.119280, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "1576024512",
+            "name": "Chuantao Wu"
+          },
+          {
+            "authorId": "101678185",
+            "name": "Quan Sui"
+          },
+          {
+            "authorId": "10982506",
+            "name": "Xiangning Lin"
+          },
+          {
+            "authorId": "3399997",
+            "name": "Zhengtian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c8873db17a33cc25610731584b73fc5ec5e3a450",
+        "externalIds": {
+          "DOI": "10.1021/acs.jpca.2c06513",
+          "CorpusId": 253266075,
+          "PubMed": "36322833"
+        },
+        "title": "Multiscale Physics-Informed Neural Networks for Stiff Chemical Kinetics.",
+        "year": 2022,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jpca.2c06513?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jpca.2c06513, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2189561510",
+            "name": "Yuting Weng"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          }
+        ],
+        "abstract": "In this paper, a multiscale physics-informed neural network (MPINN) approach is proposed based on the regular physics-informed neural network (PINN) for solving stiff chemical kinetic problems with governing equations of stiff ordinary differential equations (ODEs). In MPINNs, chemical species with different time scales are grouped and trained by multiple corresponding neural networks with the same structure. The adaptive weight based on a key performance indicator is assigned to each loss term when calculating the summation of loss residues. With this structure, MPINNs provide a framework to solve challenging stiff chemical kinetic problems without any stiffness-removal artifacts before training. In addition, by introducing a small number of ground truth data (GTD) points (less than 10% of the number required for residual loss calculation) and adding data loss terms into loss functions, MPINNs show superior ability to represent stiff ODE solutions at any desired time. The accuracy of MPINNs is tested with classical chemical kinetic problems, by comparing with the regular PINN and other state-of-the-art methods with special consideration for solving stiff chemical kinetic problems with PINNs. The validation results show that MPINNs can effectively avoid the influence of stiffness on neural network optimization. Compared with the traditional deep neural network only trained by GTD, MPINNs can use no data or a relatively small amount of data to achieve high-precision prediction of stiff chemical ODEs. The proposed approach is very promising for solving stiff chemical kinetics, opening up possibilities of MPINN application in different fields involving stiff chemical dynamics."
+      },
+      {
+        "paperId": "c943cf565226fa347bfa8ea986f8ff2c03c52ab5",
+        "externalIds": {
+          "DOI": "10.1016/j.fuproc.2022.107359",
+          "CorpusId": 249813884
+        },
+        "title": "Construction of surrogate fuels for lower freezing point diesels based on component and functional groups analysis",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.fuproc.2022.107359?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.fuproc.2022.107359, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143483161",
+            "name": "Jie Jiang"
+          },
+          {
+            "authorId": "2107899698",
+            "name": "Linqi Zhang"
+          },
+          {
+            "authorId": "50061653",
+            "name": "Zhiyong Wu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "2155078455",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d4684e5c468101de018bc53badaaf794f32c0151",
+        "externalIds": {
+          "DOI": "10.1063/5.0134674",
+          "CorpusId": 254819406
+        },
+        "title": "Pressure Effects on Soot Formation and Evolution in Turbulent Jet Flames",
+        "year": 2022,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0134674?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0134674, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "25082667",
+            "name": "Shufan Zou"
+          },
+          {
+            "authorId": "13751177",
+            "name": "W. Boyette"
+          },
+          {
+            "authorId": "31094902",
+            "name": "T. Guiberti"
+          },
+          {
+            "authorId": "145926833",
+            "name": "W. Roberts"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": "In this study, two series of pressurized turbulent jet sooting flames at 1 bar, 3 bar and 5 bar with either fixed jet velocity or fixed Reynolds number are simulated to study the pressure effects on soot formation and evolution. Via a Radiation Flamelet Progress Variable (RFPV) approach with a conditional soot sub-filter Probability Density Function (PDF) model to consider the turbulence-chemistry-soot interactions, quantitatively good agreements are achieved for Soot Volume Fraction (SVF) predictions compared with the experimental data, regardless different turbulent intensities and residence times. SVF source terms are then discussed to show the pressure effects on nucleation, condensation, surface growth, and oxidation at different axial positions in these flames. It is found that surface growth and oxidation increase by about three orders of magnitude from 1 bar to 5 bar, while nucleation and condensation only increase within one order of magnitude. The stronger SVF scaling on pressure than measured data is found to be attributed to the inaccurate surface growth and oxidation scaling on pressure. Further analysis indicates that (i) the uncertainty of C2H2 prediction at elevated pressures is likely a major reason for the too strong surface growth scaling; and (ii) taking account of pressure effects in the conditional subfilter PDF modeling for turbulence-soot-chemistry interactions is likely a key to improve oxidation prediction. The results in this study open up the possibilities for improving future turbulent sooting flame modeling by improving C2H2 chemistry and turbulence-chemistry-soot modeling at elevated pressures."
+      },
+      {
+        "paperId": "dcd91abc52cce5b111966637b10d6c735a40eb97",
+        "externalIds": {
+          "DOI": "10.1177/14680874211072291",
+          "CorpusId": 256983948
+        },
+        "title": "Experimental study of the effect of various collision angles and critical conditions on marine engine’s twin-spray collision process",
+        "year": 2022,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/14680874211072291?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/14680874211072291, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2069550895",
+            "name": "Jin Xia"
+          },
+          {
+            "authorId": "2141817356",
+            "name": "Qiankun Zhang"
+          },
+          {
+            "authorId": "2110325435",
+            "name": "Jianping Wang"
+          },
+          {
+            "authorId": "93557394",
+            "name": "Zhuoyao He"
+          },
+          {
+            "authorId": "2346064681",
+            "name": "Qiyan Zhou"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "13261404",
+            "name": "D. Ju"
+          },
+          {
+            "authorId": "2155078455",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": "To enhance the fuel-gas mixing and phase transition process, the fuel is injected by twin injectors in a large-bore low-speed two-stroke marine engine, while the cylinder condition has reached the transcritical and supercritical conditions. The twin-injector configuration has a great potential for further optimization, but the exploration on the outcome of collision and phase transition was still limited. Therefore, this work aims to study the effect of various collision angles (60°, 90°, 120°, 150°) and critical conditions (sub/trans/supercritical) on the twin-spray collision process using optical techniques. A wide range of experimental cases are conducted to provide an analysis and database for future modeling validation. The post-collisional spray structures, spatial distribution, and periphery features are analyzed to characterize the droplet’s collision. The results show that with the collision angle increasing, the higher collision velocity enhances the mass transfer while the minor vertical component results in a smaller axial dispersion. Because of the trade-off relationship between the vertical velocity component and pre-collision penetration, a higher reduction in droplet momentum results in a slighter collision behavior. At the collision angle of 150°, the subcritical condition tends to result in an off-axis collision. Under the transcritical (P) condition, the probability of head-on collision increases and presents a wider spatial distribution. But under the supercritical condition, because of the existence of the liquid collision, the thermal conversion among phases is accelerated, while the ambient resistance is reduced. Moreover, an exponential correlation of collision liquid length is formulated to predict the axial dispersion based on various critical conditions."
+      },
+      {
+        "paperId": "0035693f747b60bd9c478f9b9c4b1edad3c97b98",
+        "externalIds": {
+          "DOI": "10.1016/j.fuel.2021.122423",
+          "CorpusId": 243839025
+        },
+        "title": "Impacts of gasoline fuel components on GDI engine performances: Part 1, influence on gaseous toxic pollutants",
+        "year": 2021,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.fuel.2021.122423?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.fuel.2021.122423, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93557394",
+            "name": "Zhuoyao He"
+          },
+          {
+            "authorId": "2144530735",
+            "name": "Yaoyuan Zhang"
+          },
+          {
+            "authorId": "2112488643",
+            "name": "Liang Yu"
+          },
+          {
+            "authorId": "30973879",
+            "name": "Guibin Liu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "2155078455",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3377ca488c222c126b8beea3314e9931b8d3ea1c",
+        "externalIds": {
+          "MAG": "3120158315",
+          "DOI": "10.2514/6.2021-1368",
+          "CorpusId": 234247756
+        },
+        "title": "Computational Diagnostics for Reacting Flows with Global Pathway Analysis Aided by Chemical Explosive Mode Analysis",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2021-1368?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2021-1368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2118536114",
+            "name": "Hongyuan Zhang"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3e86030a31f78a79174739b666d5bb03010b349b",
+        "externalIds": {
+          "DOI": "10.1016/j.fuel.2021.122611",
+          "CorpusId": 244670304
+        },
+        "title": "Parametric study on dual-fuel ignition characteristics under marine engine-relevant conditions",
+        "year": 2021,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.fuel.2021.122611?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.fuel.2021.122611, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92384002",
+            "name": "Jizhen Zhu"
+          },
+          {
+            "authorId": "2152485592",
+            "name": "Yueying Liang"
+          },
+          {
+            "authorId": "97272115",
+            "name": "Sixu Wang"
+          },
+          {
+            "authorId": "92860792",
+            "name": "Liang Yu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "51195993",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cce4c8a94ba73df14a828d5775e9f2813eee7ea2",
+        "externalIds": {
+          "MAG": "3121246919",
+          "DOI": "10.1016/J.COMBUSTFLAME.2021.01.007",
+          "CorpusId": 233566925
+        },
+        "title": "Soot-based Global Pathway Analysis: Soot formation and evolution at elevated pressures in co-flow diffusion flames",
+        "year": 2021,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COMBUSTFLAME.2021.01.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COMBUSTFLAME.2021.01.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d942474d853d4b8516141981b44d555e840a8452",
+        "externalIds": {
+          "DOI": "10.1016/j.fuel.2021.122711",
+          "CorpusId": 244819305
+        },
+        "title": "Construction of a skeletal multi-component diesel surrogate model by integrating chemical lumping and genetic algorithm",
+        "year": 2021,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.fuel.2021.122711?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.fuel.2021.122711, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92384002",
+            "name": "Jizhen Zhu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "92860792",
+            "name": "Liang Yu"
+          },
+          {
+            "authorId": "47037423",
+            "name": "Yong Qian"
+          },
+          {
+            "authorId": "51195993",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e938b29275620d327917c8b855d49777770506de",
+        "externalIds": {
+          "DOI": "10.1080/13647830.2021.1950838",
+          "CorpusId": 237378377
+        },
+        "title": "An innovative, highly efficient and expertise-free mechanism reduction method: important species identification through species’ participation in element fluxes",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/13647830.2021.1950838?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/13647830.2021.1950838, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2118384818",
+            "name": "Han Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          }
+        ],
+        "abstract": "An innovative kinetic mechanism reduction method, Species’ Participation in Element Fluxes (SPEF), is developed in this study. It utilises species’ participation in element fluxes to evaluate the importance of the species during the combustion process. The SPEF method has two main benefits: (1) it targets at C, H and O elements instead of pre-selected target species and has only one variable threshold on species importance, which makes it feasible to obtain satisfactory skeletal mechanisms for researchers even without any mechanism reduction expertise; (2) it shows significantly low time complexity, which helps to achieve high computational efficiency in the reduction process. Three mechanisms with different sizes were reduced and utilised to investigate the reduction capability of the SPEF method. It has been observed that the reduction performance of the SPEF method is competitive with other widely used directed relation graph with error propagation (DRGEP), path flux analysis (PFA) and global pathway selection (GPS) methods. The effectiveness of the SPEF method was further demonstrated by extensively validating the SPEF-reduced mechanisms against the detailed mechanisms. In addition to the application to static reduction, this method could also be easily utilised for dynamic reduction to save computational efforts in reactive flow simulation while retaining satisfactory accuracy. An example was given by integrating the SPEF method into the KIVA4 code package to dynamically reduce chemical mechanisms in 3-D engine simulations. It has been proved that even for 3-D engine simulations with a highly compact mechanism, computational cost can still be saved in a considerable scale using the SPEF method."
+      },
+      {
+        "paperId": "15c8b2428383c150f6e22cb6ad9cfaa8ff8fcfbc",
+        "externalIds": {
+          "MAG": "2997370169",
+          "DOI": "10.2514/6.2020-1658",
+          "CorpusId": 213324914
+        },
+        "title": "A Numerical Study on Soot Formation and Evolution in Co-flow Diffusion Flames under Elevated Pressures",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2020-1658?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2020-1658, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "25082667",
+            "name": "Shufan Zou"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64edb05559f123351c626f98d2a2a3942a19eaa6",
+        "externalIds": {
+          "MAG": "3119361149",
+          "DOI": "10.2514/6.2021-0797",
+          "CorpusId": 234306749
+        },
+        "title": "Comparison between Flat and Creviced Pistons in a Controlled Trajectory Rapid Compression and Expansion Machine (CT-RCEM)",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2021-0797?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2021-0797, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1576680322",
+            "name": "Krishna C. Bavandla"
+          },
+          {
+            "authorId": "2106170",
+            "name": "Abhinav Tripathi"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2377424",
+            "name": "Zongxuan Sun"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "701242800945d204a2466380cfdc7039b564e1b7",
+        "externalIds": {
+          "MAG": "3094056362",
+          "DOI": "10.1615/atomizspr.2020034860",
+          "CorpusId": 226702382
+        },
+        "title": "EFFECTS OF EVAPORATION AND FUEL PROPERTIES ON LIQUID JETS IN SUPERSONIC CROSSFLOW: A COMPUTATIONAL STUDY USING A COMPRESSIBLE EULERIAN-LAGRANGIAN SOLVER",
+        "year": 2020,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1615/atomizspr.2020034860?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1615/atomizspr.2020034860, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25082667",
+            "name": "Shufan Zou"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "872aa6563c01ea7ad1922f514823fada8b6bd572",
+        "externalIds": {
+          "MAG": "3003852328",
+          "DOI": "10.1016/j.apenergy.2020.114542",
+          "CorpusId": 213000717
+        },
+        "title": "Effects of the three dual-fuel strategies on performance and emissions of a biodiesel engine",
+        "year": 2020,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.apenergy.2020.114542?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.apenergy.2020.114542, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49227606",
+            "name": "Xiang Kan"
+          },
+          {
+            "authorId": "50406471",
+            "name": "Liping Wei"
+          },
+          {
+            "authorId": "98228918",
+            "name": "Xian Li"
+          },
+          {
+            "authorId": "2118384818",
+            "name": "Han Li"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "8950187",
+            "name": "Chi‐Hwa Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9026487eb8fc9d0cbcce6fe6c2c06135619d2b33",
+        "externalIds": {
+          "MAG": "2997896309",
+          "DOI": "10.2514/6.2020-2139",
+          "CorpusId": 214505839
+        },
+        "title": "A robust reacting flow solver with detailed transport, chemistry, and steady-state preserving splitting schemes based on OpenFOAM and Cantera",
+        "year": 2020,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2020-2139?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2020-2139, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "982b0f96c44e858ea6f4d9241748da9b3e1392e6",
+        "externalIds": {
+          "MAG": "2972463646",
+          "DOI": "10.1080/13647830.2019.1662491",
+          "CorpusId": 203129071
+        },
+        "title": "Modelling internal combustion engines with dynamic staggered mesh refinement",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/13647830.2019.1662491?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/13647830.2019.1662491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "2108800850",
+            "name": "Liming Yang"
+          },
+          {
+            "authorId": "51195993",
+            "name": "Xingcai Lu"
+          }
+        ],
+        "abstract": "Modelling internal combustion engines (ICEs) with multidimensional computational fluid dynamics (CFD) is challenging due to the fuel spray, combustion chemistry and moving piston involved. To accurately simulate ICEs as well as to maintain acceptable computational cost, dynamic mesh refinement techniques could be applied. Although modelling ICEs with staggered mesh is ubiquitous in the engine combustion community, the dynamic refinement of staggered mesh in the context of multidimensional engine simulations is not reported in the literatures due to the numerical difficulties in the momentum solution at the gird fine-coarse interface and to deal with moving boundaries. To address these difficulties, we propose a dynamic refinement scheme to cell-by-cell refine the staggered mesh on-the-fly based on the fuel evaporation and thermochemical state in the multidimensional dynamic staggered mesh and it is able to handle the complexity caused by the moving boundaries in engine simulations and momentum solution at the fine-coarse interface in the dynamic mesh. This mesh refinement scheme is then implemented in the widely-used ICEs simulation codes for engine simulations with fuel sprays. A wide variety of computational examples including shock wave, compression, constant volume fuel spray, constant volume fuel spray combustion are first employed to test the scheme and finally, compression ignition combustion engine simulations are conducted with the proposed methodology."
+      },
+      {
+        "paperId": "9f7a3e9f7574e35b1b75524e359c148362ec41a4",
+        "externalIds": {
+          "MAG": "3039848904",
+          "CorpusId": 220381388
+        },
+        "title": "Assessment of airborne transmission potential of COVID-19 by asymptomatic individuals under different practical settings",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145496252",
+            "name": "Siyao Shao"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "1796346858",
+            "name": "Ruichen He"
+          },
+          {
+            "authorId": "2108992097",
+            "name": "Jiaqi Li"
+          },
+          {
+            "authorId": "25082667",
+            "name": "Shufan Zou"
+          },
+          {
+            "authorId": "89559403",
+            "name": "K. Mallery"
+          },
+          {
+            "authorId": "2109675011",
+            "name": "Santosh Kumar"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          },
+          {
+            "authorId": "2171451815",
+            "name": "Jiarong Hong"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a7550e2731f3202b96f9c4c65a6497ff38b27a77",
+        "externalIds": {
+          "MAG": "3023605505",
+          "DOI": "10.1016/j.fuel.2020.117975",
+          "CorpusId": 218964508
+        },
+        "title": "A multi-component reaction mechanism of n-butanol, n-octanol, and di-n-buthylether for engine combustion",
+        "year": 2020,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.fuel.2020.117975?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.fuel.2020.117975, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "db3201a9601bf7af33f19de9b378cec71960dc8c",
+        "externalIds": {
+          "PubMedCentral": "7493749",
+          "MAG": "3087516432",
+          "DOI": "10.1016/j.jaerosci.2020.105661",
+          "CorpusId": 220404586,
+          "PubMed": "32968325"
+        },
+        "title": "Risk assessment of airborne transmission of COVID-19 by asymptomatic individuals under different practical settings",
+        "year": 2020,
+        "citationCount": 197,
+        "openAccessPdf": {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7493749",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7493749, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145496252",
+            "name": "Siyao Shao"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "1796346858",
+            "name": "Ruichen He"
+          },
+          {
+            "authorId": "2108992097",
+            "name": "Jiaqi Li"
+          },
+          {
+            "authorId": "25082667",
+            "name": "Shufan Zou"
+          },
+          {
+            "authorId": "89559403",
+            "name": "K. Mallery"
+          },
+          {
+            "authorId": "2109675011",
+            "name": "Santosh Kumar"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          },
+          {
+            "authorId": "2171451815",
+            "name": "Jiarong Hong"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dc36cef3d82c1f023a617cf5dbaacefafbe9be11",
+        "externalIds": {
+          "MAG": "3119008780",
+          "DOI": "10.2514/6.2021-0189",
+          "CorpusId": 234123620
+        },
+        "title": "A Numerical Study on Soot Formation and Evolution in Pressurized Turbulent Sooting Flames",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://repository.kaust.edu.sa/bitstreams/3776c2f1-eea1-49e5-a1a4-4c990e211a0a/download",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2021-0189?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2021-0189, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2090586798",
+            "name": "Anders Vaage"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          },
+          {
+            "authorId": "13751177",
+            "name": "W. Boyette"
+          },
+          {
+            "authorId": "31094902",
+            "name": "T. Guiberti"
+          },
+          {
+            "authorId": "145926833",
+            "name": "W. Roberts"
+          }
+        ],
+        "abstract": "S. Yang gratefully acknowledges the faculty start-up funding from the University of Minnesota and the grant support from NSF CBET 2038173. Part of the simulation was conducted on the computational resources from the Minnesota Supercomputing Institute (MSI)."
+      },
+      {
+        "paperId": "e4fc43c8735a1d44eae265669d4f9035c86b17f3",
+        "externalIds": {
+          "MAG": "2998140268",
+          "DOI": "10.2514/6.2020-2147",
+          "CorpusId": 213240355
+        },
+        "title": "Numerical Simulation of a Controlled Trajectory Rapid Compression Machine",
+        "year": 2020,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2020-2147?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2020-2147, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1576680322",
+            "name": "Krishna C. Bavandla"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2106170",
+            "name": "Abhinav Tripathi"
+          },
+          {
+            "authorId": "2377424",
+            "name": "Zongxuan Sun"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ffed360ecf838e9ea2c250addd72c24d7de37600",
+        "externalIds": {
+          "MAG": "2998294364",
+          "DOI": "10.2514/6.2020-0872",
+          "CorpusId": 212767162
+        },
+        "title": "An OpenFOAM-based fully compressible reacting flow solver with detailed transport and chemistry for high-speed combustion simulations",
+        "year": 2020,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2020-0872?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2020-0872, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "25082667",
+            "name": "Shufan Zou"
+          },
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "29faf52a5df69513fe29b9b0e8946099bd4ba7df",
+        "externalIds": {
+          "MAG": "2964984038",
+          "DOI": "10.1016/J.APENERGY.2019.113661",
+          "CorpusId": 201238517
+        },
+        "title": "Implementation of an efficient method of moments for treatment of soot formation and oxidation processes in three-dimensional engine simulations",
+        "year": 2019,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2019.113661?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2019.113661, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5153676",
+            "name": "Shaohua Wu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "92ff80586d2276981d2597e8a97221b4ef362c6f",
+        "externalIds": {
+          "MAG": "2912159637",
+          "DOI": "10.1016/J.ENCONMAN.2019.02.007",
+          "CorpusId": 104456184
+        },
+        "title": "Development of a compact and robust Polyoxymethylene Dimethyl Ether 3 reaction mechanism for internal combustion engines",
+        "year": 2019,
+        "citationCount": 57,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENCONMAN.2019.02.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENCONMAN.2019.02.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2009722900",
+            "name": "Qinjie Lin"
+          },
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a658d14bfa1626cf3454e9d4a94f94617f1c237f",
+        "externalIds": {
+          "MAG": "2900302475",
+          "DOI": "10.1016/J.FUEL.2018.11.020",
+          "CorpusId": 105207291
+        },
+        "title": "Skeletal mechanism construction for heavy saturated methyl esters in real biodiesel fuels",
+        "year": 2019,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FUEL.2018.11.020?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FUEL.2018.11.020, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2118384818",
+            "name": "Han Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b64dbe8a166d2f23b0f0686de59c48f8dc8158ed",
+        "externalIds": {
+          "MAG": "2921611655",
+          "DOI": "10.1016/J.EGYPRO.2019.01.355",
+          "CorpusId": 116183336
+        },
+        "title": "Effects of effective compression ratio by modifying IVC timing and stroke length in a reactivity-controlled compression ignition engine",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.egypro.2019.01.355",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EGYPRO.2019.01.355?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EGYPRO.2019.01.355, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145272533",
+            "name": "X. Ling"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b887aef9ddb4d75875d6c3f818382e2593369486",
+        "externalIds": {
+          "MAG": "2919360926",
+          "DOI": "10.1016/J.APENERGY.2019.02.046",
+          "CorpusId": 117468264
+        },
+        "title": "CFD and kinetic modelling study of methane MILD combustion in O2/N2, O2/CO2 and O2/H2O atmospheres",
+        "year": 2019,
+        "citationCount": 74,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2019.02.046?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2019.02.046, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91474958",
+            "name": "Y. Tu"
+          },
+          {
+            "authorId": "14566165",
+            "name": "Mingchen Xu"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2144293688",
+            "name": "Qingxiang Wang"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "1575944057",
+            "name": "Hao Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d2463f935aedbe34627d07ffc16c57843e0e542a",
+        "externalIds": {
+          "MAG": "2993858506",
+          "CorpusId": 212766088
+        },
+        "title": "Soot chemical pathways under elevated pressures in co-flow ethylene flames.",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2115330563",
+            "name": "Suo Yang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2118536114",
+            "name": "Hongyuan Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0b6e612611bb28fdbe2e51947ddeeb715751c49a",
+        "externalIds": {
+          "MAG": "2789749681",
+          "DOI": "10.1016/J.APPLTHERMALENG.2018.03.066",
+          "CorpusId": 102583735
+        },
+        "title": "Numerical study of the effects of biodiesel unsaturation on combustion and emission characteristics in diesel engine",
+        "year": 2018,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APPLTHERMALENG.2018.03.066?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APPLTHERMALENG.2018.03.066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2118384818",
+            "name": "Han Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1be62f5c34c6696a283bc5190e561fe1b5078c59",
+        "externalIds": {
+          "MAG": "2776864712",
+          "DOI": "10.1016/J.APENERGY.2017.12.037",
+          "CorpusId": 117354958
+        },
+        "title": "An investigation on utilization of biogas and syngas produced from biomass waste in premixed spark ignition engine",
+        "year": 2018,
+        "citationCount": 79,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2017.12.037?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2017.12.037, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49227606",
+            "name": "Xiang Kan"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "98211314",
+            "name": "X. Zhai"
+          },
+          {
+            "authorId": "8950187",
+            "name": "Chi‐Hwa Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "61717de9324e646ac73c8165b6426c2221a07bee",
+        "externalIds": {
+          "MAG": "2810761519",
+          "DOI": "10.1016/J.COMBUSTFLAME.2018.06.008",
+          "CorpusId": 103578091
+        },
+        "title": "Computational acceleration of multi-dimensional reactive flow modelling using diesel/biodiesel/jet-fuel surrogate mechanisms via a clustered dynamic adaptive chemistry method",
+        "year": 2018,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COMBUSTFLAME.2018.06.008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COMBUSTFLAME.2018.06.008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "2118384818",
+            "name": "Han Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9098b00cf05e78a604cee48fbdd0b7c67b7ff88c",
+        "externalIds": {
+          "MAG": "2766856062",
+          "DOI": "10.1016/J.COMBUSTFLAME.2017.09.039",
+          "CorpusId": 102526931
+        },
+        "title": "A heterogeneous multiscale method for stiff combustion chemistry integration in reactive flows",
+        "year": 2018,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COMBUSTFLAME.2017.09.039?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COMBUSTFLAME.2017.09.039, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cae8d6ba874a6ee46bf25c970a181ee3325d976c",
+        "externalIds": {
+          "MAG": "2794796286",
+          "DOI": "10.1016/J.APENERGY.2018.03.055",
+          "CorpusId": 104162605
+        },
+        "title": "A numerical investigation on the injection timing of boot injection rate-shapes in a kerosene-diesel engine with a clustered dynamic adaptive chemistry method",
+        "year": 2018,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2018.03.055?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2018.03.055, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "91474958",
+            "name": "Y. Tu"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "143867084",
+            "name": "Dan Zhao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d934cf035d6475db902b3032b9d9017b95d66389",
+        "externalIds": {
+          "MAG": "2780869201",
+          "DOI": "10.1016/J.APENERGY.2017.11.062",
+          "CorpusId": 116785815
+        },
+        "title": "Numerical study on double injection techniques in a gasoline and biodiesel fueled RCCI (reactivity controlled compression ignition) engine",
+        "year": 2018,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2017.11.062?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2017.11.062, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145272533",
+            "name": "X. Ling"
+          },
+          {
+            "authorId": "2192015543",
+            "name": "Deman Liu"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "229004b65223acb6a75d8978d494d4461b5b94c8",
+        "externalIds": {
+          "MAG": "2620945933",
+          "DOI": "10.1016/J.EGYPRO.2017.03.504",
+          "CorpusId": 98928623
+        },
+        "title": "Efficient Combustion Modelling in RCCI Engine with Detailed Chemistry",
+        "year": 2017,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.egypro.2017.03.504",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EGYPRO.2017.03.504?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EGYPRO.2017.03.504, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "92614420",
+            "name": "S. Chou"
+          },
+          {
+            "authorId": "145605868",
+            "name": "M. Kraft"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4325495d905b957163a0525b8dee4f4c4b8ccd9c",
+        "externalIds": {
+          "MAG": "2747517659",
+          "DOI": "10.1016/J.APENERGY.2017.08.137",
+          "CorpusId": 96495607
+        },
+        "title": "Combustion modeling in RCCI engines with a hybrid characteristic time combustion and closed reactor model",
+        "year": 2017,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://dr.ntu.edu.sg/bitstream/10356/136824/2/Combustion%20modeling%20in%20RCCI%20engines%20with%20a%20hybrid%20characteristic%20time%20combustion%20and%20closed%20reactor%20model.pdf",
+          "status": "GREEN",
+          "license": "mit",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2017.08.137?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2017.08.137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "145605868",
+            "name": "M. Kraft"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "76d733c1622416e10d98d235b0a7a208fbf71511",
+        "externalIds": {
+          "MAG": "2554849507",
+          "DOI": "10.1016/J.APENERGY.2016.10.137",
+          "CorpusId": 113753893
+        },
+        "title": "Development of a three-step hybrid simulation approach (THSA) for engine combustion investigation coupled with a multistep phenomenon soot model and energy balance analysis",
+        "year": 2017,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2016.10.137?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2016.10.137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "46350638",
+            "name": "Feiyang Zhao"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "145674682",
+            "name": "B. Mohan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "77de6a27876e7ea92cad742a8cab7fbfd4894e83",
+        "externalIds": {
+          "MAG": "2531411623",
+          "DOI": "10.1016/J.FUEL.2016.10.054",
+          "CorpusId": 99486250
+        },
+        "title": "Numerical modelling of soot formation and oxidation using phenomenological soot modelling approach in a dual-fueled compression ignition engine",
+        "year": 2017,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FUEL.2016.10.054?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FUEL.2016.10.054, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46350638",
+            "name": "Feiyang Zhao"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "939859275170734932f9b2b02b5e6fefff4e3f74",
+        "externalIds": {
+          "MAG": "2522000906",
+          "DOI": "10.1080/13647830.2016.1231936",
+          "CorpusId": 99984829
+        },
+        "title": "Soot and NO emissions control in a natural gas/diesel fuelled RCCI engine by φ-T map analysis",
+        "year": 2017,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/13647830.2016.1231936?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/13647830.2016.1231936, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "95e91d0d5775b677b2d48eba0a87e3485b30ae9d",
+        "externalIds": {
+          "MAG": "2675020442",
+          "DOI": "10.1016/J.APENERGY.2017.06.021",
+          "CorpusId": 103434453
+        },
+        "title": "Dual-fuel RCCI engine combustion modeling with detailed chemistry considering flame propagation in partially premixed combustion",
+        "year": 2017,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2017.06.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2017.06.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "46350638",
+            "name": "Feiyang Zhao"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a0700a775a68bf67f10ee90805bc1793f448d915",
+        "externalIds": {
+          "MAG": "2791903289",
+          "DOI": "10.1016/J.EGYPRO.2017.12.352",
+          "CorpusId": 117230749
+        },
+        "title": "A Bundled Dynamic Adaptive Chemistry Method toward Accelerating Combustion Chemistry Integration",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.egypro.2017.12.352",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EGYPRO.2017.12.352?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EGYPRO.2017.12.352, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a0d1798a3d0bc70d60a5372e39c54e430af22fe9",
+        "externalIds": {
+          "MAG": "2621045565",
+          "DOI": "10.1016/J.APPLTHERMALENG.2017.05.175",
+          "CorpusId": 114528499
+        },
+        "title": "Development of a skeletal mechanism for heavy-duty engines fuelled by diesel and natural gas",
+        "year": 2017,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APPLTHERMALENG.2017.05.175?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APPLTHERMALENG.2017.05.175, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49260748",
+            "name": "Wensheng Zhao"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "5946546",
+            "name": "L. Fan"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "2206559979",
+            "name": "Xiuzhen Ma"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bc85e002058507aa00dbc14aaf6729023bb044c5",
+        "externalIds": {
+          "MAG": "2621291719",
+          "DOI": "10.1016/J.EGYPRO.2017.03.1002",
+          "CorpusId": 114103112
+        },
+        "title": "Effects of Injection Timing and Pilot Fuel on the Combustion of a Kerosene-diesel/Ammonia Dual Fuel Engine: A Numerical Study",
+        "year": 2017,
+        "citationCount": 63,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.egypro.2017.03.1002",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EGYPRO.2017.03.1002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EGYPRO.2017.03.1002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "92614420",
+            "name": "S. Chou"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          },
+          {
+            "authorId": "46350638",
+            "name": "Feiyang Zhao"
+          },
+          {
+            "authorId": "145674682",
+            "name": "B. Mohan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c63ba8b8230b2a6aa958486830c2b1e1672a7e27",
+        "externalIds": {
+          "MAG": "2597409736",
+          "DOI": "10.1016/J.APENERGY.2017.03.100",
+          "CorpusId": 99471087
+        },
+        "title": "Numerical investigation on the combustion and emissions of a kerosene-diesel fueled compression ignition engine assisted by ammonia fumigation",
+        "year": 2017,
+        "citationCount": 89,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2017.03.100?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2017.03.100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          },
+          {
+            "authorId": "46350638",
+            "name": "Feiyang Zhao"
+          },
+          {
+            "authorId": "92614420",
+            "name": "S. Chou"
+          },
+          {
+            "authorId": "145674682",
+            "name": "B. Mohan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f83ea7c1ba946f22c67f078a32cb5033ae4fcf52",
+        "externalIds": {
+          "MAG": "2553888165",
+          "DOI": "10.1016/J.RSER.2016.11.159",
+          "CorpusId": 114995865
+        },
+        "title": "Review on the management of RCCI engines",
+        "year": 2017,
+        "citationCount": 201,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.RSER.2016.11.159?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.RSER.2016.11.159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1d9e8ff01ffd1e4e41c3b3fb3ae75c37b488059a",
+        "externalIds": {
+          "MAG": "2285214659",
+          "DOI": "10.1016/J.ENCONMAN.2016.01.041",
+          "CorpusId": 101544485
+        },
+        "title": "Modeling study on the effect of piston bowl geometries in a gasoline/biodiesel fueled RCCI engine at high speed",
+        "year": 2016,
+        "citationCount": 44,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENCONMAN.2016.01.041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENCONMAN.2016.01.041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "85e63cf5e64adfe738e1e3e826dcada82d70ebcd",
+        "externalIds": {
+          "MAG": "2424591635",
+          "DOI": "10.1016/J.FUEL.2016.06.053",
+          "CorpusId": 99315642
+        },
+        "title": "Simplified fuel cracking process in reduced mechanism development: PRF – PAH kinetic models for combustion and soot prediction",
+        "year": 2016,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FUEL.2016.06.053?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FUEL.2016.06.053, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b2d20f3c77d45dac4c777f93de934224dc0ac24b",
+        "externalIds": {
+          "MAG": "2303737234",
+          "DOI": "10.1115/1.4032713",
+          "CorpusId": 102095396
+        },
+        "title": "An Enhanced Primary Reference Fuel Mechanism Considering Conventional Fuel Chemistry in Engine Simulation",
+        "year": 2016,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4032713?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4032713, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145605868",
+            "name": "M. Kraft"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cb7b1eb1393777f674e956df88a079a220115d8e",
+        "externalIds": {
+          "MAG": "2367451618",
+          "DOI": "10.1016/J.FUEL.2016.05.029",
+          "CorpusId": 100956224
+        },
+        "title": "Development of a reduced kerosene–diesel reaction mechanism with embedded soot chemistry for diesel engines",
+        "year": 2016,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FUEL.2016.05.029?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FUEL.2016.05.029, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "145674682",
+            "name": "B. Mohan"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          },
+          {
+            "authorId": "46350638",
+            "name": "Feiyang Zhao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d77e1f4975b129601443305ec5db9b8fbbdbdcf4",
+        "externalIds": {
+          "MAG": "2191685467",
+          "DOI": "10.1016/J.ENCONMAN.2015.11.018",
+          "CorpusId": 110457126
+        },
+        "title": "Development of a robust and compact kerosene–diesel reaction mechanism for diesel engines",
+        "year": 2016,
+        "citationCount": 53,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENCONMAN.2015.11.018?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENCONMAN.2015.11.018, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48449154",
+            "name": "K. Tay"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "145674682",
+            "name": "B. Mohan"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "12f22d37ae11af9d84272a03af7955d051759371",
+        "externalIds": {
+          "MAG": "2269280285",
+          "DOI": "10.1115/ICEF2015-1057",
+          "CorpusId": 100689361
+        },
+        "title": "AN ENHANCED PRF MECHANISM CONSIDERING CONVENTIONAL FUEL CHEMISTRY IN ENGINE SIMULATION",
+        "year": 2015,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/ICEF2015-1057?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/ICEF2015-1057, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145605868",
+            "name": "M. Kraft"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "415170b65741800ebaf83043bdba011a81f8d0b7",
+        "externalIds": {
+          "MAG": "2030239252",
+          "DOI": "10.1016/J.ENCONMAN.2014.11.031",
+          "CorpusId": 96244354
+        },
+        "title": "Modeling study of oxygenated fuels on diesel combustion: Effects of oxygen concentration, cetane number and C/H ratio",
+        "year": 2015,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENCONMAN.2014.11.031?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENCONMAN.2014.11.031, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6ef67406847cfa79c273dd326ac3e9ed92cfe812",
+        "externalIds": {
+          "MAG": "612181633",
+          "DOI": "10.1016/J.ENCONMAN.2015.06.008",
+          "CorpusId": 92967531
+        },
+        "title": "Modeling analysis of urea direct injection on the NOx emission reduction of biodiesel fueled diesel engines",
+        "year": 2015,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENCONMAN.2015.06.008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENCONMAN.2015.06.008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75f1e0f70fef489e7c7498017b994edfc2fb59ea",
+        "externalIds": {
+          "MAG": "2298984535",
+          "DOI": "10.1115/ICEF2015-1059",
+          "CorpusId": 100846095
+        },
+        "title": "Impact of Urea Direct Injection on NOx Emission Formation of Diesel Engines Fueled by Biodiesel",
+        "year": 2015,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/ICEF2015-1059?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/ICEF2015-1059, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "145605868",
+            "name": "M. Kraft"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "766f6d21a5d4921c75b113415649f059366f5860",
+        "externalIds": {
+          "MAG": "2016729838",
+          "DOI": "10.1016/J.ENCONMAN.2014.12.071",
+          "CorpusId": 95121947
+        },
+        "title": "Numerical investigation on the effect of reactivity gradient in an RCCI engine fueled with gasoline and diesel",
+        "year": 2015,
+        "citationCount": 100,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENCONMAN.2014.12.071?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENCONMAN.2014.12.071, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "47218140",
+            "name": "Wenbin Yu"
+          },
+          {
+            "authorId": "2144562372",
+            "name": "Jingwu Wang"
+          },
+          {
+            "authorId": "92788605",
+            "name": "Liantang Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "89b6b6a0f7fdd801566b3cbf811d2986aa636a4c",
+        "externalIds": {
+          "MAG": "1965137550",
+          "DOI": "10.1016/J.ENCONMAN.2014.10.054",
+          "CorpusId": 94454578
+        },
+        "title": "A numerical study on RCCI engine fueled by biodiesel/methanol",
+        "year": 2015,
+        "citationCount": 123,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENCONMAN.2014.10.054?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENCONMAN.2014.10.054, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "38804201",
+            "name": "C. Shu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8c218d4a01151d292d592666c8deffd536894cd9",
+        "externalIds": {
+          "MAG": "2266754921",
+          "DOI": "10.1115/1.4032712",
+          "CorpusId": 111603049
+        },
+        "title": "Application of Dynamic ϕ–T Map: Analysis on a Natural Gas/Diesel Fueled RCCI Engine",
+        "year": 2015,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4032712?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4032712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "145605868",
+            "name": "M. Kraft"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "92b8738a62d6269839fd95d8108a18dbe7ef9187",
+        "externalIds": {
+          "MAG": "2061618799",
+          "DOI": "10.1016/J.APENERGY.2015.02.058",
+          "CorpusId": 97412011
+        },
+        "title": "Application of CFD-chemical kinetics approach in detecting RCCI engine knocking fuelled with biodiesel/methanol",
+        "year": 2015,
+        "citationCount": 94,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APENERGY.2015.02.058?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APENERGY.2015.02.058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dd928cba90e11662c89aaac2962a8e06730b2382",
+        "externalIds": {
+          "MAG": "2562384464",
+          "DOI": "10.1115/ICEF2015-1056",
+          "CorpusId": 99998162
+        },
+        "title": "Application of Dynamic Φ-T Map: Analysis on a Natural Gas/Diesel Fueled RCCI Engine",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/ICEF2015-1056?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/ICEF2015-1056, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49298399",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "75132375",
+            "name": "Wenming Yang"
+          },
+          {
+            "authorId": "71041108",
+            "name": "H. An"
+          },
+          {
+            "authorId": "2130902233",
+            "name": "Dezhi Zhou"
+          },
+          {
+            "authorId": "145605868",
+            "name": "M. Kraft"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": "Pamela Mansutti",
+  "author_ids": [
+    "108163021"
+  ],
+  "author_data": {
+    "authorId": "108163021",
+    "name": "Pamela Mansutti",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "1ed49c8ebe9f302ae313ebc9454b68c836796a8c",
+        "externalIds": {
+          "DOI": "10.5406/2327753x.37.1.27",
+          "CorpusId": 256586289
+        },
+        "title": "No! In Whispers. The Rhetoric of Dissent in American Writing",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5406/2327753x.37.1.27?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5406/2327753x.37.1.27, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "108163021",
+            "name": "Pamela Mansutti"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "944eede7d6ee8809610ffba70a4cdfce9df43215",
+        "externalIds": {
+          "MAG": "2328737245",
+          "DOI": "10.5176/2251-3566_L313.108",
+          "CorpusId": 163609285
+        },
+        "title": "9/11 and the American Ethics of Language in Lynne Sharon Schwartz’s The Writing on the Wall (2005)",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5176/2251-3566_L313.108?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5176/2251-3566_L313.108, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "108163021",
+            "name": "Pamela Mansutti"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c7ec20e4886899a6f52d0f5ba69eadcf765cd950",
+        "externalIds": {
+          "MAG": "2203377257",
+          "CorpusId": 146282675
+        },
+        "title": "Trauma and Beyond: Ethical and Cultural Constructions of 9/11 in American Fiction",
+        "year": 2012,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "108163021",
+            "name": "Pamela Mansutti"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f67c79400ea667c9736acb878a6fbc5a9910b03f",
+        "externalIds": {
+          "MAG": "1846428792",
+          "DOI": "10.5250/SYMPLOKE.19.1-2.0247",
+          "CorpusId": 143126070
+        },
+        "title": "Attraction, Death, and Digital Jouissance in Robert Coover’s A Night at the Movies",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5250/SYMPLOKE.19.1-2.0247?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5250/SYMPLOKE.19.1-2.0247, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "108163021",
+            "name": "Pamela Mansutti"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d456b12cb473e246259ec8f311397d3ff615ee45",
+        "externalIds": {
+          "MAG": "1519150896",
+          "DOI": "10.13130/2035-7680/1297",
+          "CorpusId": 162167242
+        },
+        "title": "Ethno-religious Identities and Cosmopolitan Echoes in John Updike's 'Terrorist' (2006) and Joseph O'Neill's 'Netherland' (2008)",
+        "year": 2011,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.13130/2035-7680/1297?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.13130/2035-7680/1297, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "108163021",
+            "name": "Pamela Mansutti"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

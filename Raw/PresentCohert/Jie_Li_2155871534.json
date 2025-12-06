@@ -1,0 +1,189 @@
+{
+  "name": "Jie Li",
+  "author_ids": [
+    "2155871534"
+  ],
+  "author_data": {
+    "authorId": "2155871534",
+    "name": "Jie Li",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "7c661d06fdba040a5866d49a9b1bfa17143f676e",
+        "externalIds": {
+          "DBLP": "journals/aslib/LiHH22",
+          "DOI": "10.1108/ajim-09-2021-0262",
+          "CorpusId": 247395205
+        },
+        "title": "Millennials' online perceptions: the role of cultural characteristics in creating e-loyalty",
+        "year": 2022,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1108/ajim-09-2021-0262?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/ajim-09-2021-0262, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155871534",
+            "name": "Jie Li"
+          },
+          {
+            "authorId": "116273314",
+            "name": "Junaid Ul Haq"
+          },
+          {
+            "authorId": "48102549",
+            "name": "S. Hussain"
+          }
+        ],
+        "abstract": "PurposeMillennials, a cohort of young consumers, are the primary group of shoppers via e-commerce. This study aims to identify Chinese individual cultural values in millennials and examine the role of perceived shopping (hedonic and utilitarian) values in creating e-loyalty.Design/methodology/approachData were collected from 296 Chinese millennials who use online shopping websites and apps. Confirmatory factor analysis was used to examine the validity and reliability of the methodology. Structural equation modeling was employed to test the proposed hypotheses.FindingsAll hypotheses were supported except one: the respondents rejected the impact of the face value on utilitarianism. The findings confirmed that Chinese individual cultural characteristics (face and Yuan) impact perceived shopping values (hedonic and utilitarian). Furthermore, these shopping values significantly influence e-loyalty.Research limitations/implicationsThe study's findings suggest some implications that academicians and market practitioners should consider. Additional implications for business managers focus on cultural characteristics, strong local teams, market-based approaches and long-term strategies.Originality/valueThe present work highlights the online shopping behavior of Chinese millennials by exploring e-loyalty, considering its two dimensions."
+      },
+      {
+        "paperId": "29b7c1072c8616734cd2610bb4a074915e18aa54",
+        "externalIds": {
+          "MAG": "2991004749",
+          "DOI": "10.1108/apjml-04-2019-0225",
+          "CorpusId": 214014250
+        },
+        "title": "When others show off my brand: self-brand association and conspicuous consumption",
+        "year": 2019,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1108/apjml-04-2019-0225?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/apjml-04-2019-0225, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155871534",
+            "name": "Jie Li"
+          },
+          {
+            "authorId": "117559887",
+            "name": "Shuojia Guo"
+          },
+          {
+            "authorId": "1753620746",
+            "name": "Jonathan Z. Zhang"
+          },
+          {
+            "authorId": "2218985891",
+            "name": "Liben Sun"
+          }
+        ],
+        "abstract": "\nPurpose\nThe purpose of this paper is to investigate the effect of conspicuous consumption on brand attitudes in the context of luxury brands market in China.\n\n\nDesign/methodology/approach\nTwo studies are conducted to test three hypotheses. In Study 1, the authors examine the mediating effect of self-brand association (SBA) on the relationship between social class and conspicuous consumption (H1 and H2); In Study 2, the authors examine the effect of observing others’ conspicuous consumption on the observer’s SBA (H3).\n\n\nFindings\nResults show that SBA negatively mediates the relationship between social class and conspicuous consumption. Moreover, the negative effect on SBA of observing conspicuous brand usage varies by social class.\n\n\nResearch limitations/implications\nThe current study focused on the principal linkage between social class, SBA and conspicuousness, and future research could examine the influence of different personality traits on luxury consumption or the existence of sub-types or variants of conspicuous brand users.\n\n\nOriginality/value\nThe present study has important implications for luxury brand management, and provides rich insights to consumers’ motivations that lead to distinctive luxury consumption behaviors.\n"
+      },
+      {
+        "paperId": "8bcca4dcbb3ce508510ca89919db6fc1753b04ed",
+        "externalIds": {
+          "MAG": "2922948388",
+          "DOI": "10.1108/APJML-08-2017-0176",
+          "CorpusId": 155342387
+        },
+        "title": "Extrinsic cues, perceived quality, and purchase intention for private labels",
+        "year": 2019,
+        "citationCount": 54,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1108/APJML-08-2017-0176?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/APJML-08-2017-0176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71440330",
+            "name": "Liu Yan"
+          },
+          {
+            "authorId": "101624348",
+            "name": "Fanc Xiaojun"
+          },
+          {
+            "authorId": "2155871534",
+            "name": "Jie Li"
+          },
+          {
+            "authorId": "143692405",
+            "name": "Xuebing Dong"
+          }
+        ],
+        "abstract": "\nPurpose\nBased on the cue utilization theory and congruity theory, the purpose of this paper is to investigate the mediating effects of perceived quality on the relationships between category characteristics and purchase intention for private labels.\n\n\nDesign/methodology/approach\nTo examine the research hypotheses, the authors conducted a questionnaire survey on 703 adult consumers in China.\n\n\nFindings\nThe results show that perceived quality fully mediates the relationships between category complexity, risk importance, category quality variation, product signatureness and purchase intention. In addition, consumers’ knowledge moderates the relationship between perceived quality and purchase intention. The implications and future research directions are discussed in this study.\n\n\nOriginality/value\nThe results show that the category complexity is positively related to consumers’ perceived quality. Although opposite to the conclusions in prior research, the findings are consistent with the unique phenomenon in China, that is, to label the name and location of the contract manufacturers. The authors investigate the moderating role of consumer knowledge, which will provide meaningful guidance for the Chinese retailing market.\n"
+      },
+      {
+        "paperId": "29ff3b705d45675befa8c17331f23b09173e3df4",
+        "externalIds": {
+          "MAG": "2799762073",
+          "DOI": "10.1016/J.INDMARMAN.2018.04.010",
+          "CorpusId": 169814569
+        },
+        "title": "Digital enablement and its role in internal branding: A case study of HUANYI travel agency",
+        "year": 2018,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.INDMARMAN.2018.04.010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.INDMARMAN.2018.04.010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2209543794",
+            "name": "Chunqing Li"
+          },
+          {
+            "authorId": "117559887",
+            "name": "Shuojia Guo"
+          },
+          {
+            "authorId": "2119907628",
+            "name": "L. Cao"
+          },
+          {
+            "authorId": "2155871534",
+            "name": "Jie Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "59c5f2053c8dc96ffd88ab6597363e6f67d578ed",
+        "externalIds": {
+          "MAG": "2508342123",
+          "DOI": "10.1108/EJM-07-2014-0457",
+          "CorpusId": 151320410
+        },
+        "title": "Thinking styles affect reactions to brand crisis apologies",
+        "year": 2016,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1108/EJM-07-2014-0457?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/EJM-07-2014-0457, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47735367",
+            "name": "Liangyan Wang"
+          },
+          {
+            "authorId": "50695459",
+            "name": "Shijian Wang"
+          },
+          {
+            "authorId": "147325993",
+            "name": "L. Keller"
+          },
+          {
+            "authorId": "2155871534",
+            "name": "Jie Li"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

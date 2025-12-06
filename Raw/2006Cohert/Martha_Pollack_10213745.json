@@ -1,0 +1,5463 @@
+{
+  "name": "Martha Pollack",
+  "author_ids": [
+    "10213745"
+  ],
+  "author_data": {
+    "authorId": "10213745",
+    "name": "M. Pollack",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "b7d5d0a3b9348cfdaaa24ef767acea6a81a028ca",
+        "externalIds": {
+          "MAG": "3203875030",
+          "DOI": "10.4230/DAGSEMREP.383",
+          "CorpusId": 244341163
+        },
+        "title": "Plan-Based Control of Robotic Agents (Dagstuhl Seminar 03261)",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4230/DAGSEMREP.383?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4230/DAGSEMREP.383, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1746229",
+            "name": "M. Beetz"
+          },
+          {
+            "authorId": "2051367",
+            "name": "M. Ghallab"
+          },
+          {
+            "authorId": "1732149",
+            "name": "J. Hertzberg"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dbeb30742ae56b6d94a2d5a663aeaf4671666a11",
+        "externalIds": {
+          "MAG": "3203679700",
+          "DOI": "10.4230/DAGSEMREP.324",
+          "CorpusId": 244311182
+        },
+        "title": "Plan-based Control of Robotic Agents (Dagstuhl Seminar 01431)",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4230/DAGSEMREP.324?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4230/DAGSEMREP.324, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1746229",
+            "name": "M. Beetz"
+          },
+          {
+            "authorId": "2051367",
+            "name": "M. Ghallab"
+          },
+          {
+            "authorId": "1732149",
+            "name": "J. Hertzberg"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fde679668411efa26f8a96ec16d477bc8b3fe7d8",
+        "externalIds": {
+          "MAG": "2775048743",
+          "DOI": "10.1126/science.aar4638",
+          "CorpusId": 206665914,
+          "PubMed": "29242335"
+        },
+        "title": "A new data effort to inform career choices in biomedicine",
+        "year": 2017,
+        "citationCount": 75,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1126/science.aar4638?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1126/science.aar4638, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "38492804",
+            "name": "R. Blank"
+          },
+          {
+            "authorId": "2236035993",
+            "name": "Ronald J. Daniels"
+          },
+          {
+            "authorId": "47667584",
+            "name": "G. Gilliland"
+          },
+          {
+            "authorId": "40037582",
+            "name": "A. Gutmann"
+          },
+          {
+            "authorId": "6001566",
+            "name": "S. Hawgood"
+          },
+          {
+            "authorId": "6650281",
+            "name": "Freeman A. Hrabowski"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2074979703",
+            "name": "Vincent Price"
+          },
+          {
+            "authorId": "2236068664",
+            "name": "L. Rafael Reif"
+          },
+          {
+            "authorId": "4089438",
+            "name": "Mark Schlissel"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f8ef6789ceefe67e07fb23df5096ff65af5b4e6",
+        "externalIds": {
+          "MAG": "1941345868",
+          "CorpusId": 15217495
+        },
+        "title": "Flexible Dispatch of Disjunctive Plans",
+        "year": 2014,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "3196008",
+            "name": "Philip Ganchev"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f6c76d88ca1c8debbd7ce19ab472d1067c406722",
+        "externalIds": {
+          "CorpusId": 16373299
+        },
+        "title": "Cooperation Structures Cooperation Structures",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1721762",
+            "name": "Michael Luck"
+          },
+          {
+            "authorId": "48106342",
+            "name": "M. Wooldridge"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "255c4e2a4fc305c6b7dd1935dd5231dfebefb356",
+        "externalIds": {
+          "MAG": "1041032545",
+          "CorpusId": 107170670
+        },
+        "title": "Transdisciplinary Collaboration in Developing Robotic Assistive Technology for Older Adults",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1980722",
+            "name": "J. Matthews"
+          },
+          {
+            "authorId": "21889436",
+            "name": "Geoffrey J. Gordon"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "40242315",
+            "name": "Jared Glover"
+          },
+          {
+            "authorId": "2510169",
+            "name": "S. Engberg"
+          },
+          {
+            "authorId": "144072692",
+            "name": "J. Rogers"
+          },
+          {
+            "authorId": "144867807",
+            "name": "S. Thrun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2f2e26e9e7b1e86dd44e0c42c13d58f37d1d64dd",
+        "externalIds": {
+          "MAG": "2077575565",
+          "DBLP": "journals/anor/KorfMP10",
+          "DOI": "10.1007/s10479-008-0463-6",
+          "CorpusId": 9539544
+        },
+        "title": "Optimal rectangle packing",
+        "year": 2010,
+        "citationCount": 62,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10479-008-0463-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10479-008-0463-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1682627",
+            "name": "R. Korf"
+          },
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "54ec852ea93a6da80d611c2d43c3bfc447eb6001",
+        "externalIds": {
+          "MAG": "2071355846",
+          "DBLP": "conf/ACMdis/HuhPKSK10",
+          "DOI": "10.1145/1858171.1858226",
+          "CorpusId": 14489280
+        },
+        "title": "Incorporating user control in automated interactive scheduling systems",
+        "year": 2010,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1858171.1858226?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1858171.1858226, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "147083946",
+            "name": "J. Huh"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1754847",
+            "name": "Hadi Katebi"
+          },
+          {
+            "authorId": "1679181",
+            "name": "K. Sakallah"
+          },
+          {
+            "authorId": "48782974",
+            "name": "N. Kirsch"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "886a2f7b6ddf67e01b55ceed968d6711fbb990d9",
+        "externalIds": {
+          "MAG": "1835016572",
+          "DBLP": "conf/pervasive/HodgesKNP10",
+          "DOI": "10.1007/978-3-642-12654-3_12",
+          "CorpusId": 3129743
+        },
+        "title": "Automatic Assessment of Cognitive Impairment through Electronic Observation of Object Usage",
+        "year": 2010,
+        "citationCount": 33,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-12654-3_12?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-12654-3_12, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145628805",
+            "name": "Mark R. Hodges"
+          },
+          {
+            "authorId": "48782974",
+            "name": "N. Kirsch"
+          },
+          {
+            "authorId": "1725336",
+            "name": "Mark W. Newman"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b548903e0324208575ac529dffc0abe85018e0d9",
+        "externalIds": {
+          "MAG": "1637359803",
+          "DBLP": "journals/aim/PollackK10",
+          "DOI": "10.1609/aimag.v31i2.2308",
+          "CorpusId": 8188202
+        },
+        "title": "AAAI Leadership Transition",
+        "year": 2010,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://ojs.aaai.org/index.php/aimagazine/article/download/2308/2155",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1609/aimag.v31i2.2308?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/aimag.v31i2.2308, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1690271",
+            "name": "Henry A. Kautz"
+          }
+        ],
+        "abstract": "AAAI’s leadership underwent a major change in March of this year. Martha Pollack, who had been serving as AAAI president since July 2009 resigned her position, and Henry Kautz, who had been serving as AAAI president-elect assumed the duties and responsibilities of the president. As stipu- lated in the AAAI bylaws, Kautz will serve in this capacity until the 2010 AAAI annual business meeting, after which he will begin his full two-year term as president, starting one year ahead of schedule. In addi- tion, Eric Horvitz, who has already served one year as AAAI past president, has agreed to serve one addi- tional year so that the position will remain filled throughout Kautz’s tenure as president. An election will be held this year for the now-open position of president elect."
+      },
+      {
+        "paperId": "c9ca359a61485d94043182782da2a5c68472a130",
+        "externalIds": {
+          "DBLP": "journals/interactions/Pollack10",
+          "MAG": "2019362680",
+          "DOI": "10.1145/1649475.1649492",
+          "CorpusId": 38651125
+        },
+        "title": "TIMELINESReflections on the future of iSchools from a dean inspired by some junior faculty",
+        "year": 2010,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1649475.1649492?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1649475.1649492, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64380a2c18b1c16119404a62a6e518999bad932e",
+        "externalIds": {
+          "MAG": "2405003109",
+          "DBLP": "conf/aaaiss/HodgesNP09",
+          "CorpusId": 5917629
+        },
+        "title": "Object-Use Activity Monitoring: Feasibility for People with Cognitive Impairments",
+        "year": 2009,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145628805",
+            "name": "Mark R. Hodges"
+          },
+          {
+            "authorId": "1725336",
+            "name": "Mark W. Newman"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fbd77e4caed084288f73a1a6fece0c3df2ab74c9",
+        "externalIds": {
+          "MAG": "1596836157",
+          "DBLP": "conf/interact/WeberNP09",
+          "DOI": "10.1007/978-3-642-03655-2_31",
+          "CorpusId": 9647198
+        },
+        "title": "Multi-format Notifications for Multi-tasking",
+        "year": 2009,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/978-3-642-03655-2_31.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-03655-2_31?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-03655-2_31, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2862265",
+            "name": "J. Weber"
+          },
+          {
+            "authorId": "1725336",
+            "name": "Mark W. Newman"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "30e9bb6713b6696b497c5ec232d3ddeb36b7e2fb",
+        "externalIds": {
+          "MAG": "2026948610",
+          "DBLP": "conf/chi/WeberP08",
+          "DOI": "10.1145/1358628.1358789",
+          "CorpusId": 12766184
+        },
+        "title": "Evaluating user preferences for adaptive reminding",
+        "year": 2008,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1358628.1358789?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1358628.1358789, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2862265",
+            "name": "J. Weber"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eb14c2a8a3e66f7b67c6e6ca7b412ef2a77707d8",
+        "externalIds": {
+          "DBLP": "journals/todaes/MoffittRMP08",
+          "MAG": "2045766544",
+          "DOI": "10.1145/1391962.1391975",
+          "CorpusId": 52853256
+        },
+        "title": "Constraint-driven floorplan repair",
+        "year": 2008,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1391962.1391975?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1391962.1391975, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "145408724",
+            "name": "Jarrod A. Roy"
+          },
+          {
+            "authorId": "1698712",
+            "name": "I. Markov"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1e9b473ba8305fa34218ad6ecc30953af5556844",
+        "externalIds": {
+          "MAG": "49771811",
+          "DOI": "10.21236/ada474565",
+          "CorpusId": 59663119
+        },
+        "title": "Mixed-Initiative Development of Plans With Expressive Temporal Constraints",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "http://www.dtic.mil/dtic/tr/fulltext/u2/a474565.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada474565?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada474565, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "442b0e4df04987d1aa01141b63bcec14cf483b4b",
+        "externalIds": {
+          "MAG": "2144717869",
+          "DBLP": "journals/aim/MyersBBCGMMPPT07",
+          "DOI": "10.1609/aimag.v28i2.2039",
+          "CorpusId": 10087855
+        },
+        "title": "An Intelligent Personal Assistant for Task and Time Management",
+        "year": 2007,
+        "citationCount": 236,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1609/aimag.v28i2.2039?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/aimag.v28i2.2039, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "34670558",
+            "name": "Karen L. Myers"
+          },
+          {
+            "authorId": "2221993",
+            "name": "P. Berry"
+          },
+          {
+            "authorId": "143731071",
+            "name": "J. Blythe"
+          },
+          {
+            "authorId": "39652898",
+            "name": "Ken Conley"
+          },
+          {
+            "authorId": "2720925",
+            "name": "M. Gervasio"
+          },
+          {
+            "authorId": "1679913",
+            "name": "Deborah L. McGuinness"
+          },
+          {
+            "authorId": "32278841",
+            "name": "David N. Morley"
+          },
+          {
+            "authorId": "145668856",
+            "name": "Avi Pfeffer"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "143736701",
+            "name": "Milind Tambe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7769e2881e4260a1b64112f4d2802ca044ff7ff4",
+        "externalIds": {
+          "DBLP": "conf/um/Pollack07",
+          "MAG": "177089857",
+          "DOI": "10.1007/978-3-540-73078-1_3",
+          "CorpusId": 2248891
+        },
+        "title": "Intelligent Assistive Technology: The Present and the Future",
+        "year": 2007,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-73078-1_3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-73078-1_3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7db06c67e676ea284f03d48f3575e7dab8be7f92",
+        "externalIds": {
+          "DBLP": "conf/ijcai/MoffittP07",
+          "MAG": "1638794524",
+          "CorpusId": 2649715
+        },
+        "title": "Generalizing Temporal Controllability",
+        "year": 2007,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8bf24010015852e2387f1bbf99a38cf2253f9bc8",
+        "externalIds": {
+          "DBLP": "conf/aaaiss/WeberP07",
+          "MAG": "171992040",
+          "CorpusId": 6722993
+        },
+        "title": "Effective Interaction Strategies for Adaptive Reminding",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2862265",
+            "name": "J. Weber"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c39606077ed46105968ff463b8104f5ce0114cee",
+        "externalIds": {
+          "MAG": "1830572946",
+          "DBLP": "conf/huc/HodgesP07",
+          "DOI": "10.1007/978-3-540-74853-3_17",
+          "CorpusId": 7779850
+        },
+        "title": "An 'Object-Use Fingerprint': The Use of Electronic Sensors for Human Identification",
+        "year": 2007,
+        "citationCount": 53,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-74853-3_17?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-74853-3_17, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145628805",
+            "name": "Mark R. Hodges"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e6886996660691a815d806d638412880832b8fed",
+        "externalIds": {
+          "DBLP": "conf/iui/WeberP07",
+          "MAG": "2021507339",
+          "DOI": "10.1145/1216295.1216324",
+          "CorpusId": 14783385
+        },
+        "title": "Entropy-Driven online active learning for interactive calendar management",
+        "year": 2007,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1216295.1216324?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1216295.1216324, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2862265",
+            "name": "J. Weber"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "86fbf149e37b1dfce979b3f99778194f7f60668c",
+        "externalIds": {
+          "DBLP": "conf/aaai/MoffittP06",
+          "MAG": "1834175080",
+          "CorpusId": 12343955
+        },
+        "title": "Temporal Preference Optimization as Weighted Constraint Satisfaction",
+        "year": 2006,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c831fd93e0400cec6394a945b437cf2c8b1d1613",
+        "externalIds": {
+          "MAG": "1534428993",
+          "DBLP": "conf/aips/MoffittP06",
+          "CorpusId": 1866221
+        },
+        "title": "Optimal Rectangle Packing: A Meta-CSP Approach",
+        "year": 2006,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c83aae190a23ff9a165f195e728f73dccf40044a",
+        "externalIds": {
+          "DBLP": "conf/dac/MoffittNMP06",
+          "MAG": "2167851545",
+          "DOI": "10.1145/1146909.1147188",
+          "CorpusId": 3151401
+        },
+        "title": "Constraint-driven floorplan repair",
+        "year": 2006,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1146909.1147188?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1146909.1147188, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "1955503",
+            "name": "Aaron N. Ng"
+          },
+          {
+            "authorId": "1698712",
+            "name": "I. Markov"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ddb2372599fcf5aacb3785d154707cc7e09c4381",
+        "externalIds": {
+          "MAG": "230746965",
+          "CorpusId": 107480885
+        },
+        "title": "Autominder: A Case Study of Assistive Technology for Elders with Cognitive Impairment",
+        "year": 2006,
+        "citationCount": 44,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "efd23169ec07b2e54170f8692920e4c0c045ca13",
+        "externalIds": {
+          "MAG": "2023381949",
+          "DOI": "10.1038/441025A",
+          "CorpusId": 4419530,
+          "PubMed": "16672951"
+        },
+        "title": "Computing: report leaps geographical barriers but stumbles over gender",
+        "year": 2006,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/441025a.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/441025A?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/441025A, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1708512",
+            "name": "Susanne E. Hambrusch"
+          },
+          {
+            "authorId": "1743503",
+            "name": "C. Ellis"
+          },
+          {
+            "authorId": "1692242",
+            "name": "B. Grosz"
+          },
+          {
+            "authorId": "1788773",
+            "name": "J. Hodgins"
+          },
+          {
+            "authorId": "1784213",
+            "name": "R. Bajcsy"
+          },
+          {
+            "authorId": "1729374",
+            "name": "C. Brodley"
+          },
+          {
+            "authorId": "1754040",
+            "name": "L. Aiello"
+          },
+          {
+            "authorId": "1787933",
+            "name": "M. P. Bonacina"
+          },
+          {
+            "authorId": "1712081",
+            "name": "L. Clarke"
+          },
+          {
+            "authorId": "144049352",
+            "name": "Julia Hirschberg"
+          },
+          {
+            "authorId": "1956361",
+            "name": "M. Veloso"
+          },
+          {
+            "authorId": "1678972",
+            "name": "N. Amato"
+          },
+          {
+            "authorId": "1719425",
+            "name": "L. Sonenberg"
+          },
+          {
+            "authorId": "1739966",
+            "name": "E. Weyuker"
+          },
+          {
+            "authorId": "1699934",
+            "name": "L. Pollock"
+          },
+          {
+            "authorId": "143834548",
+            "name": "M. J. Irwin"
+          },
+          {
+            "authorId": "2836192",
+            "name": "L. Padgham"
+          },
+          {
+            "authorId": "9404966",
+            "name": "B. Ryder"
+          },
+          {
+            "authorId": "1772402",
+            "name": "T. Catarci"
+          },
+          {
+            "authorId": "1734707",
+            "name": "Kathleen F. McCoy"
+          },
+          {
+            "authorId": "1802725",
+            "name": "M. Klawe"
+          },
+          {
+            "authorId": "3326473",
+            "name": "S. Carberry"
+          },
+          {
+            "authorId": "2060872116",
+            "name": "Laura K. Dillon"
+          },
+          {
+            "authorId": "145590324",
+            "name": "K. McKeown"
+          },
+          {
+            "authorId": "1749399",
+            "name": "M. Soffa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f9ad23c7a0f4e79bd84243745f273d67753cb78c",
+        "externalIds": {
+          "MAG": "2486320246",
+          "DOI": "10.1201/9781420005332.CH2",
+          "CorpusId": 64077392
+        },
+        "title": "Computer science tools and techniques",
+        "year": 2006,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420005332.CH2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420005332.CH2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "08dbf1c82e1a711ec5c5ae0520b8ca16e125af82",
+        "externalIds": {
+          "DBLP": "conf/wsc/WeberP05",
+          "MAG": "2157600359",
+          "DOI": "10.1109/WSC.2005.1574357",
+          "CorpusId": 911114
+        },
+        "title": "Simulating users to support the design of activity management systems",
+        "year": 2005,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WSC.2005.1574357?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WSC.2005.1574357, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2862265",
+            "name": "J. Weber"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1eb1aa163da9b676fb5cd65d88eb3feafb443b49",
+        "externalIds": {
+          "MAG": "1500406210",
+          "DBLP": "conf/cp/SheiniPSP05",
+          "DOI": "10.1007/11564751_45",
+          "CorpusId": 14729817
+        },
+        "title": "On Solving Soft Temporal Constraints Using SAT Techniques",
+        "year": 2005,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11564751_45?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11564751_45, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3031022",
+            "name": "Hossein M. Sheini"
+          },
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "1679181",
+            "name": "K. Sakallah"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1eea999549154f0468ced9c83440a78abbd061b8",
+        "externalIds": {
+          "DBLP": "journals/aim/Pollack05",
+          "MAG": "2122929515",
+          "DOI": "10.1609/aimag.v26i2.1810",
+          "CorpusId": 7510605
+        },
+        "title": "Intelligent Technology for an Aging Population: The Use of AI to Assist Elders with Cognitive Impairment",
+        "year": 2005,
+        "citationCount": 562,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1609/aimag.v26i2.1810?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/aimag.v26i2.1810, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "32d56afda3ee0d6b60be2432bc2a7f756db14d08",
+        "externalIds": {
+          "DBLP": "conf/aaai/PeintnerP05",
+          "MAG": "1927303403",
+          "CorpusId": 5509110
+        },
+        "title": "Anytime, Complete Algorithm for Finding Utilitarian Optimal Solutions to STPPs",
+        "year": 2005,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "364c453f864fbca648e8cddc5d73574319673f2c",
+        "externalIds": {
+          "MAG": "2500997652",
+          "DOI": "10.4018/978-1-59140-450-7.CH009",
+          "CorpusId": 124340626
+        },
+        "title": "Efficiently Dispatching Plans Encoded as Simple Temporal Problems",
+        "year": 2005,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4018/978-1-59140-450-7.CH009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4018/978-1-59140-450-7.CH009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3dbb1ee1ebabaea8d6b73889579f4b6215e58729",
+        "externalIds": {
+          "MAG": "89494941",
+          "DBLP": "conf/aaai/MoffittPP05",
+          "CorpusId": 14706536
+        },
+        "title": "Augmenting Disjunctive Temporal Problems with Finite-Domain Constraints",
+        "year": 2005,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6f2d939a60cc075df94ba60294d4da4bdc461e12",
+        "externalIds": {
+          "MAG": "82261834",
+          "DBLP": "conf/ijcai/MoffittP05",
+          "CorpusId": 11217548
+        },
+        "title": "Applying Local Search to Disjunctive Temporal Problems",
+        "year": 2005,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8eaf508a3b95376c07b15fb603301234bf78a826",
+        "externalIds": {
+          "MAG": "2396596719",
+          "DBLP": "conf/aaaiss/BerryGUPM05",
+          "CorpusId": 233049
+        },
+        "title": "A Personalized Time Management Assistant: Research Directions",
+        "year": 2005,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2221993",
+            "name": "P. Berry"
+          },
+          {
+            "authorId": "2720925",
+            "name": "M. Gervasio"
+          },
+          {
+            "authorId": "2098850",
+            "name": "Tomás E. Uribe"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b42ba3ccacdd1b30cea411c1d62240f88279206b",
+        "externalIds": {
+          "MAG": "1842365153",
+          "DBLP": "conf/aips/PeintnerMP05",
+          "CorpusId": 5965905
+        },
+        "title": "Solving Over-constrained Disjunctive Temporal Problems with Preferences",
+        "year": 2005,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "beb3ff279429f669c60b96413b373d9da059768f",
+        "externalIds": {
+          "CorpusId": 15892214
+        },
+        "title": "Two Approaches to Semi-Dynamic Disjunctive Temporal Problems",
+        "year": 2005,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2052557702",
+            "name": "P. Schwartz"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ea86745d24d4cb6ae7f604cd4fe17c9632239f8e",
+        "externalIds": {
+          "DBLP": "conf/flairs/MoffittP05",
+          "MAG": "20590834",
+          "CorpusId": 366161
+        },
+        "title": "Partial Constraint Satisfaction of Disjunctive Temporal Problems",
+        "year": 2005,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f05c103610f517fef8b843bef9f83ad73cb58fe3",
+        "externalIds": {
+          "MAG": "2154372106",
+          "DBLP": "conf/iui/GervasioMPTU05",
+          "DOI": "10.1145/1040830.1040857",
+          "CorpusId": 6160656
+        },
+        "title": "Active preference learning for personalized calendar scheduling assistance",
+        "year": 2005,
+        "citationCount": 74,
+        "openAccessPdf": {
+          "url": "http://www.ai.sri.com/~gervasio/pubs/gervasio-iui05.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1040830.1040857?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1040830.1040857, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2720925",
+            "name": "M. Gervasio"
+          },
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2110317262",
+            "name": "Joseph M. Taylor"
+          },
+          {
+            "authorId": "2098850",
+            "name": "Tomás E. Uribe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f0c02a929cee22bae09ce58de59321f297c9a19a",
+        "externalIds": {
+          "MAG": "2598934401",
+          "DBLP": "conf/ijcai/LiffitonMPS05",
+          "CorpusId": 7279969
+        },
+        "title": "Identifying Conflicts in Overconstrained Temporal Problems",
+        "year": 2005,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2396107",
+            "name": "Mark H. Liffiton"
+          },
+          {
+            "authorId": "3254446",
+            "name": "Michael D. Moffitt"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1679181",
+            "name": "K. Sakallah"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "32984210605010e94025b5c1f6dfaa0f13870998",
+        "externalIds": {
+          "MAG": "2618598675",
+          "CorpusId": 114510775
+        },
+        "title": "Robotic assistants for the elderly: Designing and conducting field studies",
+        "year": 2004,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1980722",
+            "name": "J. Matthews"
+          },
+          {
+            "authorId": "2510169",
+            "name": "S. Engberg"
+          },
+          {
+            "authorId": "40242315",
+            "name": "Jared Glover"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "144867807",
+            "name": "S. Thrun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "68900a5093d0a25f4a26acd2607a166165901a87",
+        "externalIds": {
+          "MAG": "153950521",
+          "DOI": "10.21236/ada424483",
+          "CorpusId": 108130718
+        },
+        "title": "Development of a Formal Theory of Agent-Based Computing for System Evaluation and System-Design Guidance",
+        "year": 2004,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "http://www.dtic.mil/dtic/tr/fulltext/u2/a424483.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada424483?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada424483, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "739124d79b57cbd91c7c52d9818845b2a4fac9cd",
+        "externalIds": {
+          "CorpusId": 16485625
+        },
+        "title": "Planning with Disjunctive Temporal Constraints",
+        "year": 2004,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2052557702",
+            "name": "P. Schwartz"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f935d82e83377a4219619b5cbd433ca0231cb82",
+        "externalIds": {
+          "MAG": "300809414",
+          "CorpusId": 15346414
+        },
+        "title": "Plan-graph Based Heuristics for Conformant Probabilistic Planning",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "39206484",
+            "name": "S. Ramakrishnan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2152360468",
+            "name": "David E. Smith"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "abfcd14669ecde0c060d74fe4bc3528c1d8611e8",
+        "externalIds": {
+          "MAG": "2604058356",
+          "CorpusId": 196101264
+        },
+        "title": "Reinforcement learning for adaptive cognitive orthotics",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1773939",
+            "name": "Matthew R. Rudary"
+          },
+          {
+            "authorId": "1699868",
+            "name": "Satinder Singh"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e89d92b045f21e97c321a403703f7f800682cd99",
+        "externalIds": {
+          "MAG": "2152729845",
+          "DBLP": "conf/icml/RudarySP04",
+          "DOI": "10.1145/1015330.1015411",
+          "CorpusId": 8876915
+        },
+        "title": "Adaptive cognitive orthotics: combining reinforcement learning and constraint-based temporal reasoning",
+        "year": 2004,
+        "citationCount": 63,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1015330.1015411?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1015330.1015411, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1773939",
+            "name": "Matthew R. Rudary"
+          },
+          {
+            "authorId": "1699868",
+            "name": "Satinder Singh"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f2483d887a2adbb23112d777143285190409a745",
+        "externalIds": {
+          "DBLP": "conf/aaai/PeintnerP04",
+          "MAG": "1545562596",
+          "CorpusId": 91058
+        },
+        "title": "Low-cost Addition of Preferences to DTPs and TCSPs",
+        "year": 2004,
+        "citationCount": 56,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1ce52cb50bcdc21b4564d445b441c79316d80f9f",
+        "externalIds": {
+          "MAG": "2156818308",
+          "CorpusId": 14066210
+        },
+        "title": "Assessing the Probability of Legal Execution of Plans with Temporal Uncertainty",
+        "year": 2003,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "26999575",
+            "name": "S. Ramakrishnan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21cc2c056feec209f0851a76053f2dae8c1a8414",
+        "externalIds": {
+          "MAG": "2546732126",
+          "CorpusId": 125527290
+        },
+        "title": "The Meaning of Intonational Contours in the Interpretation of Discourse",
+        "year": 2003,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "29680e935bb208925f752f7208fb47697df7a9b8",
+        "externalIds": {
+          "MAG": "2544600264",
+          "CorpusId": 126390289
+        },
+        "title": "The Pierrehumber-Hirschberg Theory of Intonational Meaning Made Simple: Comments on Pierrehumbert and Hirschberg",
+        "year": 2003,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3ad7dd0aaa933ce0a22e788b40ea6fa9d6990650",
+        "externalIds": {
+          "MAG": "2551608990",
+          "DOI": "10.7551/mitpress/3839.003.0025",
+          "CorpusId": 185116864
+        },
+        "title": "Referring as a Collaborative Process",
+        "year": 2003,
+        "citationCount": 1071,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0025?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0025, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4291f28b83420bcc6ebd7552307cfc61630f2b45",
+        "externalIds": {
+          "MAG": "2533415406",
+          "DOI": "10.7551/mitpress/3839.003.0021",
+          "CorpusId": 157813476
+        },
+        "title": "Collective Intentions and Actions",
+        "year": 2003,
+        "citationCount": 640,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "46168ec891b9e8762e03ed868b639663caade618",
+        "externalIds": {
+          "MAG": "2554616936",
+          "CorpusId": 151377048
+        },
+        "title": "On Plans and Plan Recognition: Comments on Pollack and on Kautz",
+        "year": 2003,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "477276bca01e23efd0fd5b80bb86a92b3a110143",
+        "externalIds": {
+          "CorpusId": 14798067
+        },
+        "title": "A Roadmap for Research in Robot Planning",
+        "year": 2003,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2051367",
+            "name": "M. Ghallab"
+          },
+          {
+            "authorId": "145443442",
+            "name": "R. Alami"
+          },
+          {
+            "authorId": "1732149",
+            "name": "J. Hertzberg"
+          },
+          {
+            "authorId": "31343933",
+            "name": "B. Williams"
+          },
+          {
+            "authorId": "2750210",
+            "name": "B. Schattenberg"
+          },
+          {
+            "authorId": "1788554",
+            "name": "D. Borrajo"
+          },
+          {
+            "authorId": "144862176",
+            "name": "P. Doherty"
+          },
+          {
+            "authorId": "2286641014",
+            "name": "Jos Manuel Morina"
+          },
+          {
+            "authorId": "15018120",
+            "name": "P. Fabiani"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "51c1428bc1ffc0432a3f10fa9e66edf460eeb8aa",
+        "externalIds": {
+          "MAG": "2089110971",
+          "DBLP": "journals/ai/TsamardinosP03",
+          "DOI": "10.1016/S0004-3702(03)00113-9",
+          "CorpusId": 525183
+        },
+        "title": "Efficient solution techniques for disjunctive temporal reasoning problems",
+        "year": 2003,
+        "citationCount": 133,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/s0004-3702(03)00113-9",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0004-3702(03)00113-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0004-3702(03)00113-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "57a078dc1507dea32157a8b30c20e1d66ac3422d",
+        "externalIds": {
+          "MAG": "2539066785",
+          "DOI": "10.7551/mitpress/3839.003.0022",
+          "CorpusId": 64138045
+        },
+        "title": "Plans for Discourse",
+        "year": 2003,
+        "citationCount": 267,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "76ff0648993c87ad1501f2c2fe5c8230a5541824",
+        "externalIds": {
+          "MAG": "23010510",
+          "DOI": "10.7551/mitpress/3839.003.0007",
+          "CorpusId": 18390610
+        },
+        "title": "Plans as Complex Mental Attitudes",
+        "year": 2003,
+        "citationCount": 206,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8501e75e99c2bab2a78f491bfe8ebd4ea06116f5",
+        "externalIds": {
+          "MAG": "2547440153",
+          "CorpusId": 184533022
+        },
+        "title": "What Is Intention",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "855110c1b0e267e6ba6b3ed854f44728822fc1e2",
+        "externalIds": {
+          "MAG": "2544431294",
+          "CorpusId": 63249805
+        },
+        "title": "An Application of Default Logic to Speech Act Theory",
+        "year": 2003,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "86bce5953a9eacd735f0e417f85ddcc87ef5fde9",
+        "externalIds": {
+          "MAG": "2543136087",
+          "CorpusId": 151371809
+        },
+        "title": "Artificial Intelligence and Collective Intentionality: Comments on Searle and on Grosz and Sidner",
+        "year": 2003,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a15fb468828b0cefe2fad228f6ed3ed967abedb",
+        "externalIds": {
+          "MAG": "2545185700",
+          "CorpusId": 64233921
+        },
+        "title": "A Circumscriptive Theory of Plan Recognition",
+        "year": 2003,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8c568ce44d66f75570753c7efc56d6875bce01a2",
+        "externalIds": {
+          "MAG": "2541531497",
+          "CorpusId": 151662724
+        },
+        "title": "Two Views of Intention: Comments on Bratman and on Cohen and Levesque",
+        "year": 2003,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a612f0a02e63cd6bae5a2c95e11c51d4cda931d7",
+        "externalIds": {
+          "MAG": "2536164864",
+          "DOI": "10.7551/mitpress/3839.003.0010",
+          "CorpusId": 64463852
+        },
+        "title": "Toward a Formal Theory of Communication and Speech Acts",
+        "year": 2003,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ad8d4598a1fff33c5b8695a3ea891b3e8e15d8f0",
+        "externalIds": {
+          "MAG": "2557006248",
+          "CorpusId": 151478614
+        },
+        "title": "Communicative Intentions, Plan Recognition, and Pragmatics: Comments on Thomason and on Litman and Allen",
+        "year": 2003,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bd6f040202860315c8a0e5418f851b5ed24b4be8",
+        "externalIds": {
+          "MAG": "2541753651",
+          "DOI": "10.7551/mitpress/3839.003.0019",
+          "CorpusId": 64310262
+        },
+        "title": "Discourse Processing and Commonsense Plans",
+        "year": 2003,
+        "citationCount": 94,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0019?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bfea2dc76f286c099a740090fd5fe7732e5fc9a5",
+        "externalIds": {
+          "MAG": "2536633316",
+          "DOI": "10.7551/mitpress/3839.003.0012",
+          "CorpusId": 185026670
+        },
+        "title": "Comments on Jones and on Perrault",
+        "year": 2003,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c40e858606b8a9515718bc537961e790f7205d9f",
+        "externalIds": {
+          "MAG": "2542354204",
+          "CorpusId": 151984496
+        },
+        "title": "Accommodation, Meaning, and Implicature: Interdisciplinary Foundations for Pragmatics",
+        "year": 2003,
+        "citationCount": 167,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4f508f1f53c666c6e8f57d7f77b875c91cd5870",
+        "externalIds": {
+          "MAG": "1978640248",
+          "DBLP": "journals/ras/PollackBCMOPRT03",
+          "DOI": "10.1016/S0921-8890(03)00077-0",
+          "CorpusId": 14624292
+        },
+        "title": "Autominder: an intelligent cognitive orthotic system for people with memory impairment",
+        "year": 2003,
+        "citationCount": 408,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0921-8890(03)00077-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0921-8890(03)00077-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2116858683",
+            "name": "Laura E. Brown"
+          },
+          {
+            "authorId": "2205218",
+            "name": "D. Colbry"
+          },
+          {
+            "authorId": "49464778",
+            "name": "C. McCarthy"
+          },
+          {
+            "authorId": "13880530",
+            "name": "C. Orosz"
+          },
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "26999575",
+            "name": "S. Ramakrishnan"
+          },
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cb8ddc2199e0737def11bcbc48bb037efc7f9823",
+        "externalIds": {
+          "DBLP": "conf/dagstuhl/2001robagents",
+          "MAG": "2479341561",
+          "DOI": "10.1007/3-540-37724-7",
+          "CorpusId": 6686841
+        },
+        "title": "Advances in Plan-Based Control of Robotic Agents",
+        "year": 2003,
+        "citationCount": 76,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/bfm:978-3-540-37724-5/1?pdf=chapter%20toc",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-37724-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-37724-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1746229",
+            "name": "M. Beetz"
+          },
+          {
+            "authorId": "1732149",
+            "name": "J. Hertzberg"
+          },
+          {
+            "authorId": "2051367",
+            "name": "M. Ghallab"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d8b83505add294b4dfd9dd2aee34516183cc9601",
+        "externalIds": {
+          "MAG": "2553614767",
+          "DOI": "10.7551/mitpress/3839.003.0013",
+          "CorpusId": 126409202
+        },
+        "title": "On the Unification of Speech Act Theory and Formal Semantics",
+        "year": 2003,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dd69c1c94454268abb63a113a3e02aba09a6be1b",
+        "externalIds": {
+          "MAG": "2547558606",
+          "DOI": "10.7551/mitpress/3839.003.0015",
+          "CorpusId": 57254999
+        },
+        "title": "Comments on Vanderveken and on Cohen and Levesque",
+        "year": 2003,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0015?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0015, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e2e0a41850551a382a6e2ce45acdf63e97553edc",
+        "externalIds": {
+          "MAG": "2532684423",
+          "DOI": "10.7551/mitpress/3839.003.0024",
+          "CorpusId": 151314399
+        },
+        "title": "A Reply to Hobbs",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7551/mitpress/3839.003.0024?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7551/mitpress/3839.003.0024, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "edadbcbf2fff1ccd27f19945be6f26c456cce8ac",
+        "externalIds": {
+          "DBLP": "journals/constraints/TsamardinosVP03",
+          "MAG": "1596577245",
+          "DOI": "10.1023/A:1025894003623",
+          "CorpusId": 1554799
+        },
+        "title": "CTP: A New Constraint-Based Formalism for Conditional, Temporal Planning",
+        "year": 2003,
+        "citationCount": 155,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1023/A:1025894003623?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1023/A:1025894003623, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          },
+          {
+            "authorId": "47148267",
+            "name": "Thierry Vidal"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f01719eef39adbbc6376b89e99900ff0b4de3fed",
+        "externalIds": {
+          "MAG": "1967769980",
+          "DBLP": "journals/ras/PineauMPRT03",
+          "DOI": "10.1016/S0921-8890(02)00381-0",
+          "CorpusId": 6957672
+        },
+        "title": "Towards robotic assistants in nursing homes: Challenges and results",
+        "year": 2003,
+        "citationCount": 721,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0921-8890(02)00381-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0921-8890(02)00381-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145134886",
+            "name": "Joelle Pineau"
+          },
+          {
+            "authorId": "143645532",
+            "name": "Michael Montemerlo"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "143724999",
+            "name": "N. Roy"
+          },
+          {
+            "authorId": "144867807",
+            "name": "S. Thrun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f08490f7955ef516ededdda87b04fed136e4613f",
+        "externalIds": {
+          "CorpusId": 16777017
+        },
+        "title": "Probablistic Control of Human Robot Interaction : Experiments with A Robotic Assistant for Nursing Homes",
+        "year": 2003,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145134886",
+            "name": "Joelle Pineau"
+          },
+          {
+            "authorId": "143645532",
+            "name": "Michael Montemerlo"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "143724999",
+            "name": "N. Roy"
+          },
+          {
+            "authorId": "144867807",
+            "name": "S. Thrun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "164225ad68b22044ef2c9e476537fc2c2b631ca9",
+        "externalIds": {
+          "MAG": "2083125128",
+          "DOI": "10.4017/GT.2002.02.01.059.00",
+          "CorpusId": 111085908
+        },
+        "title": "An intelligent, adaptive cognitive orthotic",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4017/GT.2002.02.01.059.00?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4017/GT.2002.02.01.059.00, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1bc1535414684083ecef597f704bb069a6b6f38f",
+        "externalIds": {
+          "MAG": "148285220",
+          "CorpusId": 1983455
+        },
+        "title": "Pearl: A Mobile Robotic Assistant for the Elderly",
+        "year": 2002,
+        "citationCount": 386,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2116861249",
+            "name": "L. Brown"
+          },
+          {
+            "authorId": "2205218",
+            "name": "D. Colbry"
+          },
+          {
+            "authorId": "13880530",
+            "name": "C. Orosz"
+          },
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "26999575",
+            "name": "S. Ramakrishnan"
+          },
+          {
+            "authorId": "2510169",
+            "name": "S. Engberg"
+          },
+          {
+            "authorId": "1980722",
+            "name": "J. Matthews"
+          },
+          {
+            "authorId": "1431411405",
+            "name": "J. Dunbar-Jacob"
+          },
+          {
+            "authorId": "49464778",
+            "name": "C. McCarthy"
+          },
+          {
+            "authorId": "144867807",
+            "name": "S. Thrun"
+          },
+          {
+            "authorId": "143645532",
+            "name": "Michael Montemerlo"
+          },
+          {
+            "authorId": "145134886",
+            "name": "Joelle Pineau"
+          },
+          {
+            "authorId": "143724999",
+            "name": "N. Roy"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1e77f967e1def9baaab1027633a23d42a694566c",
+        "externalIds": {
+          "MAG": "2463161752",
+          "CorpusId": 147744435
+        },
+        "title": "A plan-based cognitive orthotic for reminding",
+        "year": 2002,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "49464778",
+            "name": "C. McCarthy"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4a5baad4a1f931d9682335b6e73502ab180ffbcb",
+        "externalIds": {
+          "MAG": "183189304",
+          "CorpusId": 15095912
+        },
+        "title": "Quantitative Temporal Relationships in Dynamic Bayesian Models",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2205218",
+            "name": "D. Colbry"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5fe920257b4db4a07997633a5bba49593985bb56",
+        "externalIds": {
+          "MAG": "123994226",
+          "CorpusId": 2039413
+        },
+        "title": "Execution monitoring with quantitative temporal Bayesian networks",
+        "year": 2002,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2205218",
+            "name": "D. Colbry"
+          },
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64c5413a3b89556a99a93fd66fa5fa1219a1f0ae",
+        "externalIds": {
+          "MAG": "66179208",
+          "DBLP": "conf/aips/McCarthyP02",
+          "CorpusId": 8871479
+        },
+        "title": "A Plan-Based Personalized Cognitive Orthotic",
+        "year": 2002,
+        "citationCount": 54,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "49464778",
+            "name": "C. McCarthy"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6eef6cecd9bfca4dc95f940f36924a0447d0ae81",
+        "externalIds": {
+          "DBLP": "conf/ride/BerfieldCTPB02",
+          "MAG": "2146339604",
+          "DOI": "10.1109/RIDE.2002.995107",
+          "CorpusId": 15200958
+        },
+        "title": "A scheme for integrating e-services in establishing virtual enterprises",
+        "year": 2002,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/RIDE.2002.995107?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/RIDE.2002.995107, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2529489",
+            "name": "Alan Berfield"
+          },
+          {
+            "authorId": "1728643",
+            "name": "Panos K. Chrysanthis"
+          },
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2111264084",
+            "name": "S. Banerjee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "88cbf6eeb12871f0790de399a8fee1feda66b338",
+        "externalIds": {
+          "MAG": "172050321",
+          "CorpusId": 59861941
+        },
+        "title": "Autominder: A Planning, Monitoring, and Reminding Assistive Agent",
+        "year": 2002,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "49464778",
+            "name": "C. McCarthy"
+          },
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          },
+          {
+            "authorId": "26999575",
+            "name": "S. Ramakrishnan"
+          },
+          {
+            "authorId": "2116861088",
+            "name": "Lauren E. Brown"
+          },
+          {
+            "authorId": "145486982",
+            "name": "S. Carrion"
+          },
+          {
+            "authorId": "2205218",
+            "name": "D. Colbry"
+          },
+          {
+            "authorId": "13880530",
+            "name": "C. Orosz"
+          },
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8c8dd73462940b776fa68a610432d061e7170a14",
+        "externalIds": {
+          "MAG": "168040530",
+          "DOI": "10.21236/ada408497",
+          "CorpusId": 108132749
+        },
+        "title": "Plan Management Capabilities for Autonomous Agents: Extending the Basic Mechanisms",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada408497?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada408497, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8d021db17df4470035bccb2e9aa3c0c73d120a11",
+        "externalIds": {
+          "MAG": "2150008385",
+          "DBLP": "conf/aips/Pollack02",
+          "CorpusId": 7078235
+        },
+        "title": "Planning Technology for Intelligent Cognitive Orthotics",
+        "year": 2002,
+        "citationCount": 66,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9cd5428d1726c8de0a8cfe45eed8be96ff8fd660",
+        "externalIds": {
+          "DBLP": "conf/aips/ColbryPP02",
+          "MAG": "195209317",
+          "CorpusId": 28304809
+        },
+        "title": "Execution Monitoring with Quantitative Temporal Dynamic Bayesian Networks",
+        "year": 2002,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2205218",
+            "name": "D. Colbry"
+          },
+          {
+            "authorId": "2123347",
+            "name": "Bart Peintner"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dc8653c725a3c358631a444cd6863e404aaa25ba",
+        "externalIds": {
+          "DBLP": "journals/sigcse/PearlPRTWW02",
+          "MAG": "2153604855",
+          "DOI": "10.1145/543812.543847",
+          "CorpusId": 18965186
+        },
+        "title": "Becoming a computer scientist",
+        "year": 2002,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/543812.543847?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/543812.543847, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49303714",
+            "name": "A. Pearl"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1788775",
+            "name": "E. Riskin"
+          },
+          {
+            "authorId": "2064789065",
+            "name": "B. Thomas"
+          },
+          {
+            "authorId": "2053078069",
+            "name": "Elizabeth Wolf"
+          },
+          {
+            "authorId": "2075410625",
+            "name": "Alice Wu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0488e1f94e3c0ce262fba3cf69db0defd59b5264",
+        "externalIds": {
+          "MAG": "317695690",
+          "DOI": "10.21236/ada426744",
+          "CorpusId": 60335601
+        },
+        "title": "Increasing the Efficiency Function and Scope of Plan Management Agents",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada426744?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada426744, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "133cfc10a0dabdcd41d08674f5c47b614a426659",
+        "externalIds": {
+          "DBLP": "conf/sigsoft/MemonSP01",
+          "MAG": "2023027674",
+          "DOI": "10.1145/503209.503244",
+          "CorpusId": 12947762
+        },
+        "title": "Coverage criteria for GUI testing",
+        "year": 2001,
+        "citationCount": 277,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/503209.503244?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/503209.503244, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144660366",
+            "name": "A. Memon"
+          },
+          {
+            "authorId": "1749399",
+            "name": "M. Soffa"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1cf896a7a244e6051dae505d474148a7f9c78942",
+        "externalIds": {
+          "MAG": "229385048",
+          "DOI": "10.21236/ada388226",
+          "CorpusId": 107642148
+        },
+        "title": "Agents for Dynamic Plan Management",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada388226?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada388226, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "27c593d8b1a3b6d51d33e13a0fc75052dd921775",
+        "externalIds": {
+          "MAG": "2659751431",
+          "CorpusId": 125591273
+        },
+        "title": "Journal of Artificial Intelligence Research: Preface",
+        "year": 2001,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6576c53bb2b8888dc390e4bf179d298415fe9892",
+        "externalIds": {
+          "MAG": "68629246",
+          "CorpusId": 115168716
+        },
+        "title": "Constraint-based temporal reasoning algorithms with applications to planning",
+        "year": 2001,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "78507472369675053591e8bd652d027d06812880",
+        "externalIds": {
+          "MAG": "2149648529",
+          "DBLP": "conf/dagstuhl/PollackMRT01",
+          "DOI": "10.1007/3-540-37724-7_11",
+          "CorpusId": 14255465
+        },
+        "title": "Execution-Time Plan Management for a Cognitive Orthotic System",
+        "year": 2001,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-37724-7_11?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-37724-7_11, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "49464778",
+            "name": "C. McCarthy"
+          },
+          {
+            "authorId": "26999575",
+            "name": "S. Ramakrishnan"
+          },
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "89856dcbe615acb570df2e32f4bd95913558aaf3",
+        "externalIds": {
+          "DBLP": "journals/ai/HortyP01",
+          "MAG": "2161885088",
+          "DOI": "10.1016/S0004-3702(01)00060-1",
+          "CorpusId": 15837530
+        },
+        "title": "Evaluating new options in the context of existing plans",
+        "year": 2001,
+        "citationCount": 61,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/s0004-3702(01)00060-1",
+          "status": "HYBRID",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0004-3702(01)00060-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0004-3702(01)00060-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d23964c48259d9089a249f3bb86c279d28ccbae5",
+        "externalIds": {
+          "CorpusId": 202751451
+        },
+        "title": "Coverage Criteria for GU ! Testing",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144660366",
+            "name": "A. Memon"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dc6cd452821bdda6132f9eb448e1dc5852c8068e",
+        "externalIds": {
+          "MAG": "2167762898",
+          "DBLP": "journals/tse/MemonPS01",
+          "DOI": "10.1109/32.908959",
+          "CorpusId": 6955377
+        },
+        "title": "Hierarchical GUI Test Case Generation Using Automated Planning",
+        "year": 2001,
+        "citationCount": 319,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/32.908959?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/32.908959, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144660366",
+            "name": "A. Memon"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1749399",
+            "name": "M. Soffa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0c049b026a54b40bee8b03cb7ea3d1c63d01a22f",
+        "externalIds": {
+          "MAG": "2150370510",
+          "DBLP": "conf/aips/MemonPS00",
+          "CorpusId": 10797412
+        },
+        "title": "Plan Generation for GUI Testing",
+        "year": 2000,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144660366",
+            "name": "A. Memon"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1749399",
+            "name": "M. Soffa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1b0d64dd5e74511e32cbbef668b6187e0651b057",
+        "externalIds": {
+          "DBLP": "conf/sigsoft/MemonPS00",
+          "MAG": "1964446022",
+          "DOI": "10.1145/355045.355050",
+          "CorpusId": 2786937
+        },
+        "title": "Automated test oracles for GUIs",
+        "year": 2000,
+        "citationCount": 186,
+        "openAccessPdf": {
+          "url": "http://www.cc.gatech.edu/morale/tools/isvis/2009/summaries/Automated_Test_Oracles_for_GUIs.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/355045.355050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/355045.355050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144660366",
+            "name": "A. Memon"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1749399",
+            "name": "M. Soffa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1ed7fd8a88dc5757ab967e24aed745745b0f6a35",
+        "externalIds": {
+          "CorpusId": 17982735
+        },
+        "title": "SHORTAGE OF INFORMATION TECHNOLOGY WORKERS OR NOT ?",
+        "year": 2000,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2102049047",
+            "name": "Mary Lou SoffaMy"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "438e4ac019ce556f63ed51c1456cad95ced276c6",
+        "externalIds": {
+          "CorpusId": 15583317
+        },
+        "title": "Rational Communication in Multi-Agent Environments",
+        "year": 2000,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1699246",
+            "name": "K. Poh"
+          },
+          {
+            "authorId": "145479841",
+            "name": "E. Horvitz"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "144580830",
+            "name": "P. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "35648451",
+            "name": "A. Jameson"
+          },
+          {
+            "authorId": "92671216",
+            "name": "Ralph Shaefer"
+          },
+          {
+            "authorId": "20912099",
+            "name": "Joep Simons"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "714c6436dd6b0fe89c0b7364ed1319bbefe5a4bb",
+        "externalIds": {
+          "MAG": "182214077",
+          "CorpusId": 9525607
+        },
+        "title": "A Planning-based Approach to GUI Testing∗",
+        "year": 2000,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144660366",
+            "name": "A. Memon"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1749399",
+            "name": "M. Soffa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7c0851f1eb7431a73053e886bc615e40b1062815",
+        "externalIds": {
+          "DBLP": "conf/aips/TsamardinosPH00",
+          "MAG": "177384999",
+          "CorpusId": 8600991
+        },
+        "title": "Merging Plans with Quantitative Temporal Constraints, Temporally Extended Actions, and Conditional Branches",
+        "year": 2000,
+        "citationCount": 53,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b7a04af7e72fb27087ae79b8ce61c6121f6751e0",
+        "externalIds": {
+          "MAG": "59290995",
+          "DBLP": "conf/aaai/RamakrishnanP00",
+          "CorpusId": 31337964
+        },
+        "title": "Intelligent Monitoring in a Robotic Assistant for the Elderly",
+        "year": 2000,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "26999575",
+            "name": "S. Ramakrishnan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "03c416f6def4ea4991e98deec31b1d77f709fa6c",
+        "externalIds": {
+          "DBLP": "journals/aim/PollackH99",
+          "MAG": "2099729738",
+          "DOI": "10.1609/aimag.v20i4.1481",
+          "CorpusId": 6327251
+        },
+        "title": "There's More to Life than Making Plans: Plan Management in Dynamic, Multiagent Environments",
+        "year": 1999,
+        "citationCount": 97,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1609/aimag.v20i4.1481?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/aimag.v20i4.1481, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0ef659a0a0c6dfcf3951c4cdb48f36cf1b26b12b",
+        "externalIds": {
+          "DBLP": "conf/ecrts/MossePR99",
+          "MAG": "1676957146",
+          "DOI": "10.1109/EMRTS.1999.777475",
+          "CorpusId": 15805666
+        },
+        "title": "Value-density algorithms to handle transient overloads in scheduling",
+        "year": 1999,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/EMRTS.1999.777475?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/EMRTS.1999.777475, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7930552",
+            "name": "D. Mossé"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "30392070",
+            "name": "Y. Ronén"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "11ab8668bb11245bd757b217ac09d8c9f16e8a9d",
+        "externalIds": {
+          "DBLP": "conf/icse/MemonPS99",
+          "MAG": "2125753667",
+          "DOI": "10.1145/302405.302632",
+          "CorpusId": 6493377
+        },
+        "title": "Using a goal-driven approach to generate test cases for GUIs",
+        "year": 1999,
+        "citationCount": 124,
+        "openAccessPdf": {
+          "url": "http://www.cs.virginia.edu/~soffa/Soffa_Pubs_all/Conferences/Using.Memon.1999.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/302405.302632?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/302405.302632, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144660366",
+            "name": "A. Memon"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1749399",
+            "name": "M. Soffa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4dcc6d6aaa92ac5fecfc9af2d3dd65eb43daf7a5",
+        "externalIds": {
+          "MAG": "1564547580",
+          "CorpusId": 10169445
+        },
+        "title": "Adjustable Autonomy for a Plan Management Agent",
+        "year": 1999,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6c8ff9ad1e18d6f58dd3c4861d3b92dd77c85363",
+        "externalIds": {
+          "MAG": "3013899916",
+          "DBLP": "conf/cira/PollackM99",
+          "DOI": "10.1109/CIRA.1999.810023",
+          "CorpusId": 6463686
+        },
+        "title": "Towards Focused Plan Monitoring: A Technique and an Application to Mobile Robots",
+        "year": 1999,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CIRA.1999.810023?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CIRA.1999.810023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49464778",
+            "name": "C. McCarthy"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d5b7609166c709f2288f801981c241456e46374f",
+        "externalIds": {
+          "MAG": "1595732048",
+          "DBLP": "conf/aaai/OnderP99",
+          "CorpusId": 2794920
+        },
+        "title": "Conditional, Probabilistic Planning: A Unifying Algorithm and Effective Search Control Mechanisms",
+        "year": 1999,
+        "citationCount": 77,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2309069",
+            "name": "Nilufer Onder"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ef99086a4aecc4ec8f2ed403e71bd38e1e658bc3",
+        "externalIds": {
+          "MAG": "138919529",
+          "CorpusId": 16058908
+        },
+        "title": "The Situation Assessment Problem: Toward a Research Agenda",
+        "year": 1999,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144233778",
+            "name": "A. Kott"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1808438",
+            "name": "B. Krogh"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f98eb32099bb8935370c2dea4c3f61ac152023be",
+        "externalIds": {
+          "CorpusId": 14801771
+        },
+        "title": "There's More to Life than Making Plans: Plan Management in Dynamic, Multi-agent Environments Abbreviated Title: Plan Management in Dynamic Environments",
+        "year": 1999,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1d16691f754d0adcb7ab300769c472211f45d7cd",
+        "externalIds": {
+          "MAG": "209187380",
+          "DOI": "10.21236/ada384859",
+          "CorpusId": 107953149
+        },
+        "title": "Search Control for Automatic Plan Generation",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "http://www.dtic.mil/dtic/tr/fulltext/u2/a384859.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada384859?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada384859, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "67b90b1bae441763c4d103ff119bd119a3e0218c",
+        "externalIds": {
+          "MAG": "2060835518",
+          "DBLP": "conf/tark/HortyP98",
+          "CorpusId": 45062389
+        },
+        "title": "Evaluating Qptions in a Context",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "768d36767c5ceeacc5ac1c716f6aa0b75f42de71",
+        "externalIds": {
+          "DBLP": "conf/atal/GeorgeffPPTW98",
+          "MAG": "1544123977",
+          "DOI": "10.1007/3-540-49057-4_1",
+          "CorpusId": 5639896
+        },
+        "title": "The Belief-Desire-Intention Model of Agency",
+        "year": 1998,
+        "citationCount": 695,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-49057-4_1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-49057-4_1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1694809",
+            "name": "M. Georgeff"
+          },
+          {
+            "authorId": "145044563",
+            "name": "B. Pell"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "143736701",
+            "name": "Milind Tambe"
+          },
+          {
+            "authorId": "48106342",
+            "name": "M. Wooldridge"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7ea2c283669a32af859bfa000f7ccae451984575",
+        "externalIds": {
+          "MAG": "101989155",
+          "DOI": "10.1007/978-94-015-8994-9_9",
+          "CorpusId": 141397245
+        },
+        "title": "How Commitment Leads to Coordination: The Effect of Individual Reasoning Strategies on Multi-Agent Interaction",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-94-015-8994-9_9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-94-015-8994-9_9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ac651e31b43eaba278ec8259d8c5b2358cfba9d2",
+        "externalIds": {
+          "MAG": "2001582534",
+          "CorpusId": 120014657
+        },
+        "title": "Evaluating options in a context",
+        "year": 1998,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "addcdc35bf28fda6d2e37dbf26137a6d5f3db78e",
+        "externalIds": {
+          "DBLP": "conf/aips/VelosoPC98",
+          "MAG": "123976040",
+          "CorpusId": 14066609
+        },
+        "title": "Rationale-Based Monitoring for Planning in Dynamic Environments",
+        "year": 1998,
+        "citationCount": 105,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1956361",
+            "name": "M. Veloso"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2219654",
+            "name": "Michael T. Cox"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ae778be8bc4f6491ceddcb9858d75d4ab0ba4c8d",
+        "externalIds": {
+          "DBLP": "journals/ijmms/BicchieriPRT98",
+          "MAG": "2009036470",
+          "DOI": "10.1006/ijhc.1997.0158",
+          "CorpusId": 12266237
+        },
+        "title": "The potential for the evolution of co-operation among web agents",
+        "year": 1998,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1006/ijhc.1997.0158?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1006/ijhc.1997.0158, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1915197",
+            "name": "C. Bicchieri"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2717866",
+            "name": "C. Rovelli"
+          },
+          {
+            "authorId": "3032369",
+            "name": "I. Tsamardinos"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "af4a3a3cfab7f8042f868c2d188657e181c53c59",
+        "externalIds": {
+          "MAG": "78302855",
+          "CorpusId": 2760670
+        },
+        "title": "Plan Management Issues for Cognitive Robotics: Project Overview",
+        "year": 1998,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b4be71728728b07d9665f12f4c38c37d5ed82441",
+        "externalIds": {
+          "MAG": "179335207",
+          "CorpusId": 18722293
+        },
+        "title": "Using Value-Density Algorithms to Handle Transient Overloads in Deliberation Scheduling",
+        "year": 1998,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c500c34b89de8448849d8c7ac948f7ba118eaa71",
+        "externalIds": {
+          "DBLP": "conf/icmas/Pollack98",
+          "MAG": "1910627404",
+          "DOI": "10.1109/ICMAS.1998.699023",
+          "CorpusId": 732181
+        },
+        "title": "Plan generation, plan management, and the design of computational agents",
+        "year": 1998,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICMAS.1998.699023?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICMAS.1998.699023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e2db1c7164f180fb287e8df2606244db14b81074",
+        "externalIds": {
+          "MAG": "2162921642",
+          "CorpusId": 13085811
+        },
+        "title": "A Unifying Algorithm for Conditional, Probabilistic Planning",
+        "year": 1998,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2309069",
+            "name": "Nilufer Onder"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1960795",
+            "name": "J. Horty"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "028cf23e7cf14860a10cbce5667b7df3bd4cfcb6",
+        "externalIds": {
+          "DBLP": "journals/cbm/AliferisCPBW97",
+          "MAG": "2036841951",
+          "DOI": "10.1016/S0010-4825(97)00013-9",
+          "CorpusId": 7419061,
+          "PubMed": "9397342"
+        },
+        "title": "Representing and developing temporally abstracted knowledge as a means towards facilitating time modeling in medical decision-support systems",
+        "year": 1997,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0010-4825(97)00013-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0010-4825(97)00013-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1803212",
+            "name": "C. Aliferis"
+          },
+          {
+            "authorId": "1726406",
+            "name": "G. Cooper"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1740513",
+            "name": "B. Buchanan"
+          },
+          {
+            "authorId": "2871870",
+            "name": "M. Wagner"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2130996477cbc968c6292731b7971a2fca00c85f",
+        "externalIds": {
+          "MAG": "654985109",
+          "CorpusId": 160225795
+        },
+        "title": "IJCAI-97 : proceedings of the Fifteenth International Joint Conference on Artificial Intelligence, Nagoya, Japan, August 23-29, 1997",
+        "year": 1997,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "66799902",
+            "name": "人工知能学会"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "56a65628da96cb1e5c8c56d4175c12c29ef79803",
+        "externalIds": {
+          "DBLP": "conf/ecp/OnderP97",
+          "MAG": "1593088614",
+          "DOI": "10.1007/3-540-63912-8_99",
+          "CorpusId": 6053105
+        },
+        "title": "Contingency Selection in Plan Generation",
+        "year": 1997,
+        "citationCount": 54,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-63912-8_99?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-63912-8_99, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2309069",
+            "name": "Nilufer Onder"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "56d16ebf87698952888eb3bd824a76f3edae9d68",
+        "externalIds": {
+          "MAG": "1525104532",
+          "ArXiv": "cs/9706101",
+          "DBLP": "journals/jair/PollackJP97",
+          "DOI": "10.1613/jair.393",
+          "CorpusId": 2502114
+        },
+        "title": "Flaw Selection Strategies for Partial-Order Planning",
+        "year": 1997,
+        "citationCount": 65,
+        "openAccessPdf": {
+          "url": "https://jair.org/index.php/jair/article/download/10188/24192",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/cs/9706101, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "145564827",
+            "name": "D. Joslin"
+          },
+          {
+            "authorId": "25158291",
+            "name": "M. Paolucci"
+          }
+        ],
+        "abstract": "Several recent studies have compared the relative efficiency of alternative flaw selection strategies for partial-order causal link (POCL) planning. We review this literature, and present new experimental results that generalize the earlier work and explain some of the discrepancies in it. In particular, we describe the Least-Cost Flaw Repair (LCFR) strategy developed and analyzed by Joslin and Pollack (1994), and compare it with other strategies, including Gerevini and Schubert's (1996) ZLIFO strategy. LCFR and ZLIFO make very different, and apparently conflicting claims about the most effective way to reduce search-space size in POCL planning. We resolve this conflict, arguing that much of the benefit that Gerevini and Schubert ascribe to the LIFO component of their ZLIFO strategy is better attributed to other causes. We show that for many problems, a strategy that combines least-cost flaw selection with the delay of separable threats will be effective in reducing search-space size, and will do so without excessive computational overhead. Although such a strategy thus provides a good default, we also show that certain domain characteristics may reduce its effectiveness."
+      },
+      {
+        "paperId": "7bbf144f5107fcb08542ade66abb965d6e25950f",
+        "externalIds": {
+          "MAG": "2912714967",
+          "CorpusId": 117378275
+        },
+        "title": "Proceedings of the 15th international joint conference on Artifical intelligence - Volume 1",
+        "year": 1997,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce91849ee34d95fc3d4defec991612e35907c787",
+        "externalIds": {
+          "MAG": "2118024780",
+          "CorpusId": 62763489
+        },
+        "title": "Generating descriptions of complex activities",
+        "year": 1997,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "47147237",
+            "name": "Johanna D. Moore"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "145513579",
+            "name": "R. Young"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f0fd271f3f0e43a0dbf730a0c165010c96c3ea04",
+        "externalIds": {
+          "MAG": "2913262190",
+          "CorpusId": 116761361
+        },
+        "title": "Proceedings of the Fifteenth international joint conference on Artifical intelligence - Volume 2",
+        "year": 1997,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f4340e4df0e9223eb710e9032fe7d31766ab074d",
+        "externalIds": {
+          "MAG": "80307160",
+          "CorpusId": 18863188
+        },
+        "title": "Handling Contingency Selection Using Goal Values",
+        "year": 1997,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2309069",
+            "name": "Nilufer Onder"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "18b5277e18fac5b58366e664ed8d07dcbeee8686",
+        "externalIds": {
+          "DBLP": "journals/sigart/RonenMP96",
+          "MAG": "1994629155",
+          "DOI": "10.1145/242587.242598",
+          "CorpusId": 11900672
+        },
+        "title": "Value-density algorithms for the deliberation-scheduling problem",
+        "year": 1996,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/242587.242598?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/242587.242598, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30392070",
+            "name": "Y. Ronén"
+          },
+          {
+            "authorId": "7930552",
+            "name": "D. Mossé"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "30d5d43d4fe0eaaa57311a4b666aff077a46e0ee",
+        "externalIds": {
+          "MAG": "1843145778",
+          "CorpusId": 10334662
+        },
+        "title": "Passive and active decision postponement in plan generation",
+        "year": 1996,
+        "citationCount": 62,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "145564827",
+            "name": "D. Joslin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "48eb1db77a037b4c2f3d7cca75e77b7ae89350b0",
+        "externalIds": {
+          "MAG": "127209729",
+          "DBLP": "conf/ai/Pollack96",
+          "DOI": "10.1007/3-540-61291-2_72",
+          "CorpusId": 44785243
+        },
+        "title": "Planning Algorithms and Planning Problems (Abstract)",
+        "year": 1996,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-61291-2_72?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-61291-2_72, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "507d2c114fe492655110f838cd737e93c63099d3",
+        "externalIds": {
+          "MAG": "202117100",
+          "DBLP": "conf/aaai/EphratiPM96",
+          "CorpusId": 1929692
+        },
+        "title": "A Cost-Directed Planner: Preliminary Report",
+        "year": 1996,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1739449",
+            "name": "E. Ephrati"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "3099076",
+            "name": "M. Milshtein"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75b476d30b9923495ab583702ab3d203150804d9",
+        "externalIds": {
+          "MAG": "201962594",
+          "CorpusId": 16128899
+        },
+        "title": "The Potential for Cooperation among Web Agents",
+        "year": 1996,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1915197",
+            "name": "C. Bicchieri"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2717866",
+            "name": "C. Rovelli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b8b919ea258436efa5573a3a13afefb983082b8c",
+        "externalIds": {
+          "MAG": "203600713",
+          "CorpusId": 14864764
+        },
+        "title": "Planning in Dynamic Environments: The DIPART System",
+        "year": 1996,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c87848a5b2fac33454123eca0883cea2b3e1e9f4",
+        "externalIds": {
+          "DBLP": "conf/aaai/JoslinP96",
+          "MAG": "2170663792",
+          "CorpusId": 11521886
+        },
+        "title": "Is \"Early Commitment\" in Plan Generation Ever a Good Idea?",
+        "year": 1996,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145564827",
+            "name": "D. Joslin"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "20a5fb9f85fd3aeabc17b0a6068dac1e58436fdd",
+        "externalIds": {
+          "MAG": "2071978065",
+          "DBLP": "journals/sigart/Pollack95",
+          "DOI": "10.1145/202187.202189",
+          "CorpusId": 15196975
+        },
+        "title": "Evaluating planners, plans, and planning agents",
+        "year": 1995,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/202187.202189?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/202187.202189, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "30d640caeb6ce0fbccb760b52cfad1358c1e15f5",
+        "externalIds": {
+          "MAG": "247784881",
+          "DOI": "10.21236/ada305403",
+          "CorpusId": 60075851
+        },
+        "title": "Strategies for the Control of Reasoning in Dynamic Environment.",
+        "year": 1995,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.21236/ada305403?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21236/ada305403, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8ccfff1dff912932a6ad92d1674a57f89eaad0dd",
+        "externalIds": {
+          "DBLP": "conf/icmas/EphratiPR95",
+          "MAG": "1782179248",
+          "CorpusId": 7623120
+        },
+        "title": "A Tractable Heuristic that Maximizes Global Utility through Local Plan Combination",
+        "year": 1995,
+        "citationCount": 47,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1739449",
+            "name": "E. Ephrati"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1735970",
+            "name": "J. Rosenschein"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "90e3eb7c5e614b1bccef4739b0e16145fbb79930",
+        "externalIds": {
+          "DBLP": "conf/ijcai/EphratiPU95",
+          "MAG": "84046394",
+          "CorpusId": 14425311
+        },
+        "title": "Deriving Multi-Agent Coordination through Filtering Strategies",
+        "year": 1995,
+        "citationCount": 56,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1739449",
+            "name": "E. Ephrati"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "3092628",
+            "name": "Sigalit Ur"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "205fdc2110193616f0a12737edc390b4fad3cd3a",
+        "externalIds": {
+          "CorpusId": 375184
+        },
+        "title": "Decomposition and Causality in Partial Order Planning Decomposition and Causality in Partial-order Planning",
+        "year": 1994,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "47147237",
+            "name": "Johanna D. Moore"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "23478b9d68adc15379a4ffb3a7b4ce259e85c1a6",
+        "externalIds": {
+          "MAG": "1916930570",
+          "DBLP": "conf/anss/ZnatiP94",
+          "DOI": "10.1109/SIMSYM.1994.283092",
+          "CorpusId": 12070180
+        },
+        "title": "DIPART, an interactive simulation platform for studying plan development and monitoring in dynamic environments",
+        "year": 1994,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SIMSYM.1994.283092?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SIMSYM.1994.283092, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1711470",
+            "name": "T. Znati"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "249edb929da08355fdf0064314899ea89518ca4f",
+        "externalIds": {
+          "MAG": "2622977818",
+          "DBLP": "conf/aips/1994",
+          "CorpusId": 37350497
+        },
+        "title": "Proceedings of the Second International Conference on Artificial Intelligence Planning Systems, University of Chicago, Chicago, Illinois, USA, June 13-15, 1994",
+        "year": 1994,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145513579",
+            "name": "R. Young"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "47147237",
+            "name": "Johanna D. Moore"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4045bfa409c5e0bf8331ab82e568d32a1904f22e",
+        "externalIds": {
+          "DBLP": "conf/aips/YoungPM94",
+          "MAG": "2115942597",
+          "CorpusId": 2713779
+        },
+        "title": "Decomposition and Causality in Partial-order Planning",
+        "year": 1994,
+        "citationCount": 179,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145513579",
+            "name": "R. Young"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "47147237",
+            "name": "Johanna D. Moore"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7d2a10a3a20cb4f3141cb7c9eb8798f7e2215f74",
+        "externalIds": {
+          "MAG": "118327351",
+          "CorpusId": 111182
+        },
+        "title": "The DIPART Project: A Status Report",
+        "year": 1994,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144541506",
+            "name": "A. Nunes"
+          },
+          {
+            "authorId": "2081928417",
+            "name": "David Joslin"
+          },
+          {
+            "authorId": "1739449",
+            "name": "E. Ephrati"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2309069",
+            "name": "Nilufer Onder"
+          },
+          {
+            "authorId": "116479203",
+            "name": "Ur Sigalit"
+          },
+          {
+            "authorId": "3309570",
+            "name": "Sylvain Lauzac"
+          },
+          {
+            "authorId": "1711470",
+            "name": "T. Znati"
+          },
+          {
+            "authorId": "30392070",
+            "name": "Y. Ronén"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "937bb495a9ac4ef607a1d8ec91dc524dd4adf06b",
+        "externalIds": {
+          "MAG": "1587067659",
+          "CorpusId": 16236895
+        },
+        "title": "Experimental Investigation Of An Agent Commitment Strategy",
+        "year": 1994,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144541506",
+            "name": "A. Nunes"
+          },
+          {
+            "authorId": "2081928417",
+            "name": "David Joslin"
+          },
+          {
+            "authorId": "1739449",
+            "name": "E. Ephrati"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "116479203",
+            "name": "Ur Sigalit"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c2d3e0f545cd1088301aa938407d9a24809db009",
+        "externalIds": {
+          "MAG": "2184591264",
+          "CorpusId": 14181897
+        },
+        "title": "¯ Exploitation of Decision Theory Techniques in Multi-Agent Planning (Preliminary Report)",
+        "year": 1994,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1739449",
+            "name": "E. Ephrati"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1735970",
+            "name": "J. Rosenschein"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d8e2634a16fd588af524885a4cb607cdd05df795",
+        "externalIds": {
+          "DBLP": "conf/aaai/JoslinP94",
+          "MAG": "188429163",
+          "CorpusId": 9477
+        },
+        "title": "Least-Cost Flaw Repair: A Plan Refinement Strategy for Partial-Order Planning",
+        "year": 1994,
+        "citationCount": 76,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145564827",
+            "name": "D. Joslin"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d97c171121ef973af7426f68d3c31729439ba786",
+        "externalIds": {
+          "MAG": "833805487",
+          "CorpusId": 60421710
+        },
+        "title": "Filtering as a reasoning-control strategy: An experimental assessment",
+        "year": 1994,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "03bfa6a81a24870142ad5f18ec96fcad2cc57b7e",
+        "externalIds": {
+          "MAG": "1877676982",
+          "DBLP": "conf/ijcai/KonoligeP93",
+          "CorpusId": 13458234
+        },
+        "title": "A Representationalist Theory of Intention",
+        "year": 1993,
+        "citationCount": 132,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1781188",
+            "name": "K. Konolige"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "763276d60f31e32eba068d761d7b8ae6927f18ca",
+        "externalIds": {
+          "MAG": "49896130",
+          "DBLP": "journals/aim/HanksPC93",
+          "DOI": "10.1609/aimag.v14i4.1066",
+          "CorpusId": 28891
+        },
+        "title": "Benchmarks, Test Beds, Controlled Experimentation, and the Design of Agent Architectures",
+        "year": 1993,
+        "citationCount": 234,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1609/aimag.v14i4.1066?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/aimag.v14i4.1066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "38413017",
+            "name": "S. Hanks"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "144580830",
+            "name": "P. Cohen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bdfad3534cc740f02e8501aa29b113857e5457b6",
+        "externalIds": {
+          "CorpusId": 8982283
+        },
+        "title": "Benchmarks, Testbeds, Controlled Experimentation, and the Design of Agent Architectures Experimentation, and the Design of Agent Architectures",
+        "year": 1993,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "144580830",
+            "name": "P. Cohen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4289a2f5f4f272208cad91b2d509ed8ee9937803",
+        "externalIds": {
+          "MAG": "2320125666",
+          "DOI": "10.2307/416961",
+          "CorpusId": 147002325
+        },
+        "title": "Intentions in Communication",
+        "year": 1992,
+        "citationCount": 664,
+        "openAccessPdf": {
+          "url": "https://dialnet.unirioja.es/descarga/articulo/4510713.pdf",
+          "status": "GREEN",
+          "license": "mit",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2307/416961?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/416961, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93440787",
+            "name": "K. Turner"
+          },
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": "WINTER 1991 93 ing primarily through the work of Philip Cohen, C. Raymond Perrault, and James Allen (Cohen and Perrault 1979; Allen and Perrault 1980; Perrault and Allen 1980). In their work, plan recognition was applied to the processing of dialogues (particularly those between a customer and a ticket clerk at a railway station). Programs were developed that reasoned from the explicit utterances of the customer and from facts about the situation to the goals of the customer and then to the formulation of an appropriate response. This reasoning could lead to better responses, as in the following case: Patron: When does the Montreal train leave? Clerk: 3:15 at gate 7. Here, the clerk adds the information about the gate number to the response explicitly requested (Allen and Perrault 1980). This review is organized around three of the themes that are sounded in Intentions in Communication: (1) foundational work on intention and its relation to speech act theory, (2) the problems of group intentions, and (3) intentions and plan recognition. The last theme is the topic closest to my heart. My biases and the constraints of space dictate some omissions in this review. One theme sounded by the collection that is skirted is the relationship of truth-conditional semantics to speech act theories that rely on notions of intention. Two other papers that have to go without critical comment are Janet Pierrehumbert and Julia Hirschberg’s paper on intonation and Herbert Clark and Deanna Wilkes-Gibbs’s paper on reference. I am not qualified to evaluate either of these papers."
+      },
+      {
+        "paperId": "4c3dbac2ad027a3514b0856f42e8efebbc57bee1",
+        "externalIds": {
+          "MAG": "2040784953",
+          "DBLP": "journals/ai/Pollack92",
+          "DOI": "10.1016/0004-3702(92)90104-6",
+          "CorpusId": 8883171
+        },
+        "title": "The Uses of Plans",
+        "year": 1992,
+        "citationCount": 232,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0004-3702(92)90104-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0004-3702(92)90104-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "57d78d899b1977c8170a9d2ca98b07ad0e71a832",
+        "externalIds": {
+          "ACL": "J92-4007",
+          "MAG": "2133695336",
+          "CorpusId": 6817372
+        },
+        "title": "A Problem for RST: The Need for Multi-Level Discourse Analysis",
+        "year": 1992,
+        "citationCount": 336,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://aclanthology.org/J92-4007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47147237",
+            "name": "Johanna D. Moore"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e8f2c4a2018999e5cfa355dd7c57c2cc11e5ad29",
+        "externalIds": {
+          "MAG": "2003138733",
+          "DBLP": "journals/umuai/AppletP92",
+          "DOI": "10.1007/BF01101857",
+          "CorpusId": 7779749
+        },
+        "title": "Weighted abduction for plan ascription",
+        "year": 1992,
+        "citationCount": 65,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF01101857?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF01101857, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2467091",
+            "name": "Douglas E. Applet"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1af7eeba9f99eb670ee81e97acae349a0e567a2b",
+        "externalIds": {
+          "CorpusId": 16438242
+        },
+        "title": "Overloading Intentions for Eecient Practical Reasoning",
+        "year": 1991,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f4dea2325636a132d0cc47e3c77e7442c02e20f",
+        "externalIds": {
+          "ACL": "J91-2007",
+          "CorpusId": 42269515
+        },
+        "title": "Intentions in Communication",
+        "year": 1991,
+        "citationCount": 306,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://aclanthology.org/J91-2007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2305444",
+            "name": "Philip R. Cohen"
+          },
+          {
+            "authorId": "143736777",
+            "name": "J. Morgan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b5fbdf9cdce35046d85e709435e862486d7245ec",
+        "externalIds": {
+          "MAG": "2569206825",
+          "DOI": "10.2307/2216076",
+          "CorpusId": 64321445
+        },
+        "title": "Overloading Intentions for Efficient Practical Reasoning",
+        "year": 1991,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2216076?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2216076, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ec9966b6757f20107f6b7d8caa390065a1436498",
+        "externalIds": {
+          "MAG": "2912532330",
+          "DBLP": "journals/ai/PereiraP91",
+          "DOI": "10.1016/0004-3702(91)90090-7",
+          "CorpusId": 18969093
+        },
+        "title": "Incremental Interpretation",
+        "year": 1991,
+        "citationCount": 91,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0004-3702(91)90090-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0004-3702(91)90090-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145366908",
+            "name": "Fernando C Pereira"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1e0242c9f1930511ba67b7ba21eaa765bd3e4d97",
+        "externalIds": {
+          "DBLP": "journals/cacm/PeralPRTWW90",
+          "MAG": "1980385897",
+          "DOI": "10.1145/92755.92757",
+          "CorpusId": 16435751
+        },
+        "title": "Becoming a computer scientist",
+        "year": 1990,
+        "citationCount": 130,
+        "openAccessPdf": {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/92755.92757",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/92755.92757?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/92755.92757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49303714",
+            "name": "A. Pearl"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1788775",
+            "name": "E. Riskin"
+          },
+          {
+            "authorId": "2064789065",
+            "name": "B. Thomas"
+          },
+          {
+            "authorId": "2053078069",
+            "name": "Elizabeth Wolf"
+          },
+          {
+            "authorId": "2075410625",
+            "name": "Alice Wu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e8a5f2ad2df297e4427a9a15ce04daf03823a277",
+        "externalIds": {
+          "MAG": "2156750468",
+          "DBLP": "conf/aaai/PollackR90",
+          "CorpusId": 5244426
+        },
+        "title": "Introducing the Tileworld: Experimentally Evaluating Agent Architectures",
+        "year": 1990,
+        "citationCount": 415,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "2697855",
+            "name": "M. Ringuette"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cc5c189f597d89c7d9d2ac48d27231986091c6d3",
+        "externalIds": {
+          "DBLP": "conf/ijcai/KonoligeP89",
+          "MAG": "63724894",
+          "CorpusId": 17151057
+        },
+        "title": "Ascribing Plans to Agents",
+        "year": 1989,
+        "citationCount": 62,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1781188",
+            "name": "K. Konolige"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1ef8981c314ce27d05ec4f01c887ceba3a5e8ecd",
+        "externalIds": {
+          "MAG": "2140404954",
+          "ACL": "P88-1010",
+          "DBLP": "conf/acl/PollackP88",
+          "DOI": "10.3115/982023.982033",
+          "CorpusId": 7531745
+        },
+        "title": "An Integrated Framework for Semantic and Pragmatic Interpretation",
+        "year": 1988,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "https://dl.acm.org/doi/pdf/10.3115/982023.982033",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://aclanthology.org/P88-1010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "145366908",
+            "name": "Fernando C Pereira"
+          }
+        ],
+        "abstract": "We report on a mechanism for semantic and pragmatic interpretation that has been designed to take advantage of the generally compositional nature of semantic analysis, without unduly constraining the order in which pragmatic decisions are made. To achieve this goal, we introduce the idea of a conditional interpretation: one that depends upon a set of assumptions about subsequent pragmatic processing. Conditional interpretations are constructed compositionally according to a set of declaratively specified interpretation rules. The mechanism can handle a wide range of pragmatic phenomena and their interactions."
+      },
+      {
+        "paperId": "895c3859f486a3267ce5ebe3aa77de4097076c3a",
+        "externalIds": {
+          "MAG": "3022275254",
+          "ACL": "P86-1032",
+          "DBLP": "conf/acl/Pollack86",
+          "DOI": "10.3115/981131.981160",
+          "CorpusId": 1897737
+        },
+        "title": "A Model of Plan Inference That Distinguishes Between the Beliefs of Actors and Observers",
+        "year": 1986,
+        "citationCount": 188,
+        "openAccessPdf": {
+          "url": "https://dl.acm.org/doi/pdf/10.3115/981131.981160",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://aclanthology.org/P86-1032, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": "Existing models of plan inference (PI) in conversation have assumed that the agent whose plan is being inferred (the actor) and the agent drawing the inference (the observer) have identical beliefs about actions in the domain. I argue that this assumption often results in failure of both the PI process and the communicative process that PI is meant to support. In particular, it precludes the principled generation of appropriate responses to queries that arise from invalied plans. I describe a model of PI that abandons this assumption. It rests on an analysis of plans as mental phenomena. Judgements that a plan is invalid are associated with particular discrepancies between the beliefs that the observer ascribes to the actor when the former believes that the latter has some plan, and the beliefs that the observer herself holds. I show that the content of an appropriate response to a query is affected by the types of any such discrepancies of belief judged to be present in the plan inferred to underlie that query. The PI model described here has been implemented in SPIRIT, a small demonstration system that answers questions about the domain of computer mail."
+      },
+      {
+        "paperId": "a165c9c4f21e17d90cff8a61c31faae90cc68db4",
+        "externalIds": {
+          "MAG": "1483299674",
+          "CorpusId": 60984849
+        },
+        "title": "Inferring domain plans in question-answering",
+        "year": 1986,
+        "citationCount": 212,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "908fdcea7569112d1326b8f60cceaa2d9417bd90",
+        "externalIds": {
+          "DBLP": "conf/chi/Pollack85",
+          "MAG": "2048796557",
+          "DOI": "10.1145/317456.317486",
+          "CorpusId": 17393087
+        },
+        "title": "Information sought and information provided: an empirical study of user/expert dialogues",
+        "year": 1985,
+        "citationCount": 49,
+        "openAccessPdf": {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/1165385.317486",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/317456.317486?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/317456.317486, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "79d87845d01eafd43264ec640d572a5cfa6c68a5",
+        "externalIds": {
+          "DBLP": "conf/aaai/PollackHW82",
+          "MAG": "129924514",
+          "CorpusId": 3226723
+        },
+        "title": "User Participation in the Reasoning Processes of Expert Systems",
+        "year": 1982,
+        "citationCount": 147,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "144049352",
+            "name": "Julia Hirschberg"
+          },
+          {
+            "authorId": "1736049",
+            "name": "B. Webber"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "38de11bba486310468e026602e7b7a65d698f278",
+        "externalIds": {
+          "DBLP": "journals/mima/ForbesLPA92",
+          "PubMedCentral": "5313757",
+          "DOI": "10.1007/BF00261292",
+          "CorpusId": 4759565
+        },
+        "title": "Book Reviews",
+        "year": 1866,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5313757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2246922",
+            "name": "G. Forbes"
+          },
+          {
+            "authorId": "2321882",
+            "name": "W. Lycan"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1697386",
+            "name": "D. Appelt"
+          }
+        ],
+        "abstract": "This book contains twelve papers, most of which were presented at a 1988 conference in Minneapolis on propositional attitudes. Since the contributors are leading researchers in this area, the quality of the papers is good. Still, a caveat emptor applies. One or two of the papers have already appeared elsewhere, perhaps in slightly different form, and many (though not all) go over familiar ground without adding much that is new. As the editors say, the papers naturally fall into four groups. In the first group are three pieces in philosophical logic: “Quine on Quantifying In”, by Kit Fine; “Prolegomena to a Structural Theory of Belief”, by Hans Kamp; and “A Study in Comparative Semantics”, by Ernest Lepore and Barry Loewer. Fine’s paper criticizes Quine’s arguments against the coherence of de re quantification in modal contexts; the relevance to propositional-attitude contexts, in my view, is to bring out more exactly in what respects the latter fail to satisfy the conditions that Fine isolates as permitting coherent de r-e modality. The paper by Kamp, the longest in the collection, is an accessible account of Discourse Representation Theory by its originator, and gives an application to attitude ascriptions. The piece by Lepore and Loewer compares Frege’s semantics for attitude ascriptions with Davidson’s paratactic account and concludes that each account has the resources to deflect a variety of standard objections. But I was unpersuaded that ‘Galileo believed something with the same content as the following: the Earth moves’ is anything more than a consequence of the fact that Galileo believed that the Earth moves. The next group of papers “Wherein Is Language Social,” by Tyler Burge; “Narrow Content”, by Robert Stalnaker; “Cognitive Access and Semantic Puzzles”, by Joseph Owens; and “On Some Thought Experiments about Mind and Meaning”, by John Wallace and H. E. Mason concern various aspects of the narrow content/wide content dispute. The Wallace and Mason paper is notable for challenging current orthodoxy, in particular for providing reasons to doubt the judgments that Burge makes about his thought experiment, both as to whether Bertrand in the actual situation believes he has arthritis and as to whether, in the counterfactual situation, he has beliefs involving our concept arthritis. However, I thought the authors underestimated the force of the parallel between ‘arthritis’ as a name of a disease and ordinary names, which can be correctly used in opaque specification of the content of a subject’s belief despite very great misconceptions"
+      },
+      {
+        "paperId": "6eba3b42b55643cb21c9dbc72c2575cef515a882",
+        "externalIds": {
+          "CorpusId": 15351360
+        },
+        "title": "Comparing Causal-Link and Propositional Planners : Tradeoffs between Plan Length and Domain Size",
+        "year": null,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144660366",
+            "name": "A. Memon"
+          },
+          {
+            "authorId": "10213745",
+            "name": "M. Pollack"
+          },
+          {
+            "authorId": "1749399",
+            "name": "M. Soffa"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "name": "Zijie Qu",
+  "author_ids": [
+    "35648610"
+  ],
+  "author_data": {
+    "authorId": "35648610",
+    "name": "Zijie Qu",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "5be4644f8eeb34cb939a2b8d6efa0418ae3911bb",
+        "externalIds": {
+          "DOI": "10.1039/d2ce00466f",
+          "CorpusId": 250231676
+        },
+        "title": "Controllable synthesis of NiCo layered double hydroxide sheets on laser-induced graphene as electrodes for high-performance supercapacitors",
+        "year": 2022,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/d2ce00466f?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/d2ce00466f, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152232610",
+            "name": "Xinru Xing"
+          },
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "2099039662",
+            "name": "Lei Ge"
+          },
+          {
+            "authorId": "2947225",
+            "name": "Xinzhi Sun"
+          },
+          {
+            "authorId": "2146314610",
+            "name": "Feng Li"
+          }
+        ],
+        "abstract": "NiCo-LDH@P12-LIG electrodes are prepared using the laser-induced graphene under hydrothermal conditions, showing an areal specific capacitance of 2072 mF cm−2."
+      },
+      {
+        "paperId": "8db56fe76742643bb4324132f5f649ae6eb6c798",
+        "externalIds": {
+          "ArXiv": "2101.08464",
+          "CorpusId": 231662489
+        },
+        "title": "Programming Boundary Deformation Patterns in Active Networks",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2101.08464, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "144116770",
+            "name": "Jialong Jiang"
+          },
+          {
+            "authorId": "121405582",
+            "name": "Heun‐Jin Lee"
+          },
+          {
+            "authorId": "143609420",
+            "name": "R. Phillips"
+          },
+          {
+            "authorId": "87336837",
+            "name": "S. Shadkhoo"
+          },
+          {
+            "authorId": "39492372",
+            "name": "Matt Thomson"
+          }
+        ],
+        "abstract": "Active materials take advantage of their internal sources of energy to self-organize in an automated manner. This feature provides a novel opportunity to design micron-scale machines with minimal required control. However, self-organization goes hand in hand with predetermined dynamics that are hardly susceptible to environmental perturbations. Therefore utilizing this feature of active systems requires harnessing and directing the macroscopic dynamics to achieve specific functions; which in turn necessitates understanding the underlying mechanisms of active forces. Here we devise an optical control protocol to engineer the dynamics of active networks composed of microtubules and light-activatable motor proteins. The protocol enables carving activated networks of different shapes, and isolating them from the embedding solution. Studying a large set of shapes, we observe that the active networks contract in a shape-preserving manner that persists over the course of contraction. We formulate a coarse-grained theory and demonstrate that self-similarity of contraction is associated with viscous-like active stresses. These findings help us program the dynamics of the network through manipulating the light intensity in space and time, and maneuver the network into bending in specific directions, as well as temporally alternating directions. Our work improves understanding the active dynamics in contractile networks, and paves a new path towards engineering the dynamics of a large class of active materials."
+      },
+      {
+        "paperId": "1f6e6f9e69f9c7c7c6781f5f3093c87467387fe5",
+        "externalIds": {
+          "MAG": "3093017580",
+          "ArXiv": "2010.08112",
+          "DOI": "10.1038/s42005-021-00703-3",
+          "CorpusId": 223960910
+        },
+        "title": "Persistent fluid flows defined by active matter boundaries",
+        "year": 2020,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s42005-021-00703-3.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2010.08112, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "51106775",
+            "name": "Dominik Schildknecht"
+          },
+          {
+            "authorId": "87336837",
+            "name": "S. Shadkhoo"
+          },
+          {
+            "authorId": "144434749",
+            "name": "E. Amaya"
+          },
+          {
+            "authorId": "144116770",
+            "name": "Jialong Jiang"
+          },
+          {
+            "authorId": "121405582",
+            "name": "Heun‐Jin Lee"
+          },
+          {
+            "authorId": "50686553",
+            "name": "D. Larios"
+          },
+          {
+            "authorId": "2158030370",
+            "name": "Fan Yang"
+          },
+          {
+            "authorId": "143609420",
+            "name": "R. Phillips"
+          },
+          {
+            "authorId": "39492372",
+            "name": "Matt Thomson"
+          }
+        ],
+        "abstract": "Biological systems control ambient fluids through the self-organization of active protein structures, including flagella, cilia, and cytoskeletal networks. Self-organization of protein components enables the control and modulation of fluid flow fields on micron scales, however, the physical principles underlying the organization and control of active-matter-driven fluid flows are poorly understood. Here, we use an optically-controlled active-matter system composed of microtubule filaments and light-switchable kinesin motor proteins to analyze the emergence of persistent flow fields. Using light, we form contractile microtubule networks of varying size and shape, and demonstrate that the geometry of microtubule flux at the corners of contracting microtubule networks predicts the architecture of fluid flow fields across network geometries through a simple point force model. Our work provides a foundation for programming microscopic fluid flows with controllable active matter and could enable the engineering of versatile and dynamic microfluidic devices. Controlling active matter represents an exciting avenue for studying collective pattern formation. In this article the authors present optical control of persistent flows of active filaments-motor protein mixtures and show how boundaries determine the architecture of active flows"
+      },
+      {
+        "paperId": "9cbe9679845b441b616b0c99c2a8c7feb54c146f",
+        "externalIds": {
+          "MAG": "3101007068",
+          "ArXiv": "2004.10729",
+          "DOI": "10.1103/PHYSREVFLUIDS.5.073103",
+          "CorpusId": 216056149
+        },
+        "title": "Effects of shear-thinning viscosity and viscoelastic stresses on flagellated bacteria motility",
+        "year": 2020,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "https://authors.library.caltech.edu/records/8nnjc-m8s82/files/PhysRevFluids.5.073103.pdf?download=1",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.10729, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "2211838",
+            "name": "K. Breuer"
+          }
+        ],
+        "abstract": "The behavior of flagellated bacteria swimming in non-Newtonian media remains an area with contradictory and conflicting results. We report on the behavior of wild-type and smooth-swimming E. coli in Newtonian, shear thinning and viscoelastic media, measuring their trajectories and swimming speed using a three dimensional real-time tracking microscope. We conclude that the speed enhancement in Methocel solution at higher concentration is due to shear-thinning and an analytical model is used to support our experimental result. We argue that shear-induced normal stresses reduce the wobbling behavior during cell swimming but do not significantly affect swimming speed. However, the normal stresses play an important role in decreasing the flagellar bundling time which changes the swimming speed distribution. A dimensionless number, the \"Strangulation number\" (Str) is proposed and used to characterize this effect."
+      },
+      {
+        "paperId": "f6b0704c0ed839c3581bd94cc290d1f6ee9ebb3d",
+        "externalIds": {
+          "MAG": "3019155316",
+          "ArXiv": "2004.10930",
+          "DOI": "10.1016/j.flowmeasinst.2022.102270",
+          "CorpusId": 216080832
+        },
+        "title": "Measuring the viscoelastic behavior of dilute polymer solutions using high-speed statistical particle microrheology",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S0955598622001455",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.10930, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "66667733",
+            "name": "Xiongfeng Yi"
+          },
+          {
+            "authorId": "2211838",
+            "name": "K. Breuer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "34a1c0b56ceeead11d802f806164dcddf684ac63",
+        "externalIds": {
+          "PubMedCentral": "6719720",
+          "MAG": "2966023021",
+          "ArXiv": "1812.09418",
+          "DOI": "10.1038/s41586-019-1447-1",
+          "CorpusId": 56895532,
+          "PubMed": "31391558"
+        },
+        "title": "Controlling Organization and Forces in Active Matter Through Optically-Defined Boundaries",
+        "year": 2018,
+        "citationCount": 116,
+        "openAccessPdf": {
+          "url": "https://authors.library.caltech.edu/records/kp5yc-avm39/files/nihms-1531196.pdf?download=1",
+          "status": "GREEN",
+          "license": "unspecified-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1812.09418, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "20680201",
+            "name": "T. Ross"
+          },
+          {
+            "authorId": "121405582",
+            "name": "Heun‐Jin Lee"
+          },
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "38541295",
+            "name": "R. Banks"
+          },
+          {
+            "authorId": "143609420",
+            "name": "R. Phillips"
+          },
+          {
+            "authorId": "39492372",
+            "name": "Matt Thomson"
+          }
+        ],
+        "abstract": "Living systems are capable of locomotion, reconfiguration and replication. To perform these tasks, cells spatiotemporally coordinate the interactions of force-generating, ‘active’ molecules that create and manipulate non-equilibrium structures and force fields of up to millimetre length scales1–3. Experimental active-matter systems of biological or synthetic molecules are capable of spontaneously organizing into structures4,5 and generating global flows6–9. However, these experimental systems lack the spatiotemporal control found in cells, limiting their utility for studying non-equilibrium phenomena and bioinspired engineering. Here we uncover non-equilibrium phenomena and principles of boundary-mediated control by optically modulating structures and fluid flow in an engineered system of active biomolecules. Our system consists of purified microtubules and light-activatable motor proteins that crosslink and organize the microtubules into distinct structures upon illumination. We develop basic operations—defined as sets of light patterns—to create, move and merge the microtubule structures. By combining these operations, we create microtubule networks that span several hundred micrometres in length and contract at speeds up to an order of magnitude higher than the speed of an individual motor protein. We manipulate these contractile networks to generate and sculpt persistent fluid flows. The principles of boundary-mediated control that we uncover may be used to study emergent cellular structures and forces and to develop programmable active-matter devices. Light is used to guide the behaviour of an engineered active-matter system, producing structures and properties that can be dynamically manipulated and controlled."
+      },
+      {
+        "paperId": "b21cc749b14a9b85f7b12fce0e2e01043b1cd1e9",
+        "externalIds": {
+          "MAG": "3004581808",
+          "CorpusId": 217069760
+        },
+        "title": "Flagellated bacteria swimming in polymer solutions",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9825f2b28ed79e073933cbebbd02e5bd00e204e8",
+        "externalIds": {
+          "MAG": "2804943148",
+          "ArXiv": "1708.01168",
+          "DOI": "10.1073/pnas.1714187115",
+          "CorpusId": 37799908,
+          "PubMed": "29434037"
+        },
+        "title": "Changes in the flagellar bundling time account for variations in swimming behavior of flagellated bacteria in viscous media",
+        "year": 2017,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "https://www.pnas.org/content/pnas/115/8/1707.full.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1708.01168, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "2370608",
+            "name": "F. Z. Temel"
+          },
+          {
+            "authorId": "35430890",
+            "name": "René J. M. Henderikx"
+          },
+          {
+            "authorId": "2211838",
+            "name": "K. Breuer"
+          }
+        ],
+        "abstract": "Significance Changes in the swimming speed and behavior of wild-type Escherichia coli in Newtonian fluids of varying viscosity are described. Individual cells exhibit both “run-and-tumble” and “slow random-walk” modes of motility. As the solution viscosity rises, variations in the flagellar bundling time account for changes in the swimming behavior of the cells. A unique contribution is the identification of the skewness of the speed distribution as a key parameter for characterizing different swimming behaviors. The skewness is shown to be solely a function of viscosity and independent of the cell’s metabolic activity. Using both numerical simulation and resistive force theory, we compute the flagellar bundling time as a function of viscosity and achieve good agreement with direct observations. Although the motility of the flagellated bacteria, Escherichia coli, has been widely studied, the effect of viscosity on swimming speed remains controversial. The swimming mode of wild-type E. coli is often idealized as a run-and-tumble sequence in which periods of swimming at a constant speed are randomly interrupted by a sudden change of direction at a very low speed. Using a tracking microscope, we follow cells for extended periods of time in Newtonian liquids of varying viscosity and find that the swimming behavior of a single cell can exhibit a variety of behaviors, including run and tumble and “slow random walk” in which the cells move at a relatively low speed. Although the characteristic swimming speed varies between individuals and in different polymer solutions, we find that the skewness of the speed distribution is solely a function of viscosity and can be used, in concert with the measured average swimming speed, to determine the effective running speed of each cell. We hypothesize that differences in the swimming behavior observed in solutions of different viscosity are due to changes in the flagellar bundling time, which increases as the viscosity rises, due to the lower rotation rate of the flagellar motor. A numerical simulation and the use of resistive force theory provide support for this hypothesis."
+      },
+      {
+        "paperId": "2fda7b5159ad3af2b65565b04198e570a0d9c189",
+        "externalIds": {
+          "MAG": "2564927596",
+          "DOI": "10.1155/2016/5729503",
+          "CorpusId": 55833899
+        },
+        "title": "Optimization of CO2 Absorption Characteristic under the Influence of SO2 in Flue Gas by Hollow Fiber Membrane Contactor",
+        "year": 2016,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "http://downloads.hindawi.com/journals/jchem/2016/5729503.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1155/2016/5729503?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1155/2016/5729503, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "2152827709",
+            "name": "Li Zhang"
+          },
+          {
+            "authorId": "47971274",
+            "name": "Yunfei Yan"
+          },
+          {
+            "authorId": "39970539",
+            "name": "S. Ju"
+          }
+        ],
+        "abstract": "Hollow fiber membrane contactor is a new, highly efficient, and the most promising technology for CO2 absorption in flue gas. There is still SO2 that exists in the flue gas after desulfurization tower of power plant. This paper studied the influence of SO2 on CO2 absorption characteristic in flue gas by hollow fiber membrane contactor with absorbent of EDA, EDA + MEA (0.6 : 0.4), and EDA + MEA + PZ (0.4 : 0.4 : 0.2). The influences of SO2 concentration, cycle absorption and desorption characteristic of absorbent, absorbent concentration, and liquid-gas flow rate ratio are studied to analyze the influence of SO2 on CO2 absorption characteristic. The appropriate absorbent composition ratio and appropriate parameter range that can inhibit the influence of SO2 are proposed by studying the hybrid sorbent with activating agent, appropriate absorbent concentration, and ratio of liquid-gas flow rate. Among the three kinds of absorbents, EDA + MEA + PZ (0.4 : 0.4 : 0.2) had the best tolerance ability to SO2 and the highest efficiency. With comprehensive consideration of CO2 removal efficiency and operating cost, under the condition of 1000 ppm SO2, the appropriate concentration and liquid-gas flow rate ratio of EDA, EDA + MEA, and EDA + MEA + PZ are proposed."
+      },
+      {
+        "paperId": "7de1965370b0a18f2741e6f43f46cab2475f18b0",
+        "externalIds": {
+          "MAG": "2597629721",
+          "CorpusId": 136195147
+        },
+        "title": "The swimming behavior of flagellated bacteria in viscous and viscoelastic media",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "35430890",
+            "name": "René J. M. Henderikx"
+          },
+          {
+            "authorId": "2211838",
+            "name": "K. Breuer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0e3fa06e773c6ac00f8349fc2be22ed416d53eed",
+        "externalIds": {
+          "MAG": "2096367844",
+          "DOI": "10.1039/C4RA08376H",
+          "CorpusId": 98303857
+        },
+        "title": "Numerical investigation of the effects of polypropylene hollow fibre membrane structure on the performance of CO2 removal from flue gas",
+        "year": 2015,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C4RA08376H?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C4RA08376H, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152827709",
+            "name": "Li Zhang"
+          },
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "47971274",
+            "name": "Yunfei Yan"
+          },
+          {
+            "authorId": "39970539",
+            "name": "S. Ju"
+          },
+          {
+            "authorId": "10389367",
+            "name": "Zhien Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "232783be799854a7e7adfefadc63b47a460f13f7",
+        "externalIds": {
+          "MAG": "2246120935",
+          "CorpusId": 86154168
+        },
+        "title": "Motility modes of the parasite \\textit{Trypanosoma brucei}",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2370608",
+            "name": "F. Z. Temel"
+          },
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "4206460",
+            "name": "Michael R. McAllaster"
+          },
+          {
+            "authorId": "26605011",
+            "name": "Christopher L. de Graffenried"
+          },
+          {
+            "authorId": "2211838",
+            "name": "K. Breuer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a54d2adcc0e74306e1b021deb4ab89329533b36",
+        "externalIds": {
+          "MAG": "3014295696",
+          "CorpusId": 218034846
+        },
+        "title": "Motility modes of the parasite Trypanosoma brucei",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2370608",
+            "name": "F. Z. Temel"
+          },
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "4206460",
+            "name": "Michael R. McAllaster"
+          },
+          {
+            "authorId": "26605011",
+            "name": "Christopher L. de Graffenried"
+          },
+          {
+            "authorId": "2211838",
+            "name": "K. Breuer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "288a893846d6a2352a8b8b8123e6ea90ff59beb8",
+        "externalIds": {
+          "MAG": "2049178413",
+          "DOI": "10.1080/10789669.2013.834778",
+          "CorpusId": 14773767
+        },
+        "title": "Systematic study of person-to-person contaminant transport in mechanically ventilated spaces (RP-1458)",
+        "year": 2014,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10789669.2013.834778?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10789669.2013.834778, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2135187843",
+            "name": "Chun Chen"
+          },
+          {
+            "authorId": "2146280280",
+            "name": "Juncheng Zhu"
+          },
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "1926800",
+            "name": "Chao-Hsin Lin"
+          },
+          {
+            "authorId": "50676484",
+            "name": "Zheng Jiang"
+          },
+          {
+            "authorId": "31306055",
+            "name": "Qingyan Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f82931abcf6ae6f24af0bf0368f7e521f957c844",
+        "externalIds": {
+          "MAG": "106950904",
+          "CorpusId": 128339124
+        },
+        "title": "Experimental characterization of the PT asymmetry with balanced inflow and outflow at different Reynolds numbers",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "35648610",
+            "name": "Zijie Qu"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

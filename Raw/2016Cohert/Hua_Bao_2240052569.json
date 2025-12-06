@@ -1,0 +1,872 @@
+{
+  "name": "Hua Bao",
+  "author_ids": [
+    "2240052569"
+  ],
+  "author_data": {
+    "authorId": "2240052569",
+    "name": "Hua Bao",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "3824ae26e55bdb9e1719014503d422469f8467b9",
+        "externalIds": {
+          "DOI": "10.1063/5.0279339",
+          "CorpusId": 280584185
+        },
+        "title": "Non-Fourier thermal analysis of the self-heating effect in CMOS logic circuits",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0279339?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0279339, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2329711635",
+            "name": "Yonglin Xia"
+          },
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2220543413",
+            "name": "Ru Jia"
+          },
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "Accurate thermal analysis is essential for modern integrated circuit design. This becomes particularly critical as semiconductor process technology advances into the post-Moore era, where non-Fourier effects dominate thermal transport in nanoscale transistors. Conventional circuit-level thermal analysis primarily relies on thermal compact models and the equivalent thermal resistance (RC) network. However, these methods are based on the heat diffusion equation, failing to accurately capture non-Fourier effects and thermal coupling effects between cells in circuits. In this work, we develop the phonon Boltzmann Transport Equation (BTE)-based framework for transient thermal analysis of standard CMOS logic circuits with advanced technology nodes, enabling a comprehensive consideration of non-Fourier effects and thermal coupling effects. Using the inverter cell as a demonstration, we investigate the transient self-heating effect (SHE) under varying slew-load combinations and derive a temperature-power model based on the non-gray phonon BTE. Our results demonstrate that SHE can lead to a 2.3% reduction in noise margin and a 9.2% increase in the propagation delay of the inverter, thereby posing a considerable threat to circuit functionality. Furthermore, the mixed-mode simulation is applied to analyze the electrothermal behavior of multi-stage ring oscillators to demonstrate the scalability of our approach to larger circuits. This work provides a precise demonstration of the thermal behavior of logic circuits and thermal-aware reliability challenges in both transistors and circuits, providing valuable insights for optimizing integrated circuit design and thermal management."
+      },
+      {
+        "paperId": "3d09a99246b958e90f42b637d84db0415dd47d06",
+        "externalIds": {
+          "ArXiv": "2505.13179",
+          "DOI": "10.1063/5.0275820",
+          "CorpusId": 278768527
+        },
+        "title": "Lattice thermal conductivity of 16 elemental metals from molecular dynamics simulations with a unified neuroevolution potential",
+        "year": 2025,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.13179, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2290070231",
+            "name": "Shuo Cao"
+          },
+          {
+            "authorId": "2362513047",
+            "name": "Ao Wang"
+          },
+          {
+            "authorId": "2329917478",
+            "name": "Zheyong Fan"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          },
+          {
+            "authorId": "2297773741",
+            "name": "Ping Qian"
+          },
+          {
+            "authorId": "2109826760",
+            "name": "Ye Su"
+          },
+          {
+            "authorId": "2254170899",
+            "name": "Yu Yan"
+          }
+        ],
+        "abstract": "Metals play a crucial role in heat management in electronic devices, such as integrated circuits, making it vital to understand heat transport in elementary metals and alloys. In this work, we systematically study phonon thermal transport in 16 metals using the efficient homogeneous nonequilibrium molecular dynamics (HNEMD) method and the recently developed unified neuroevolution potential version 1 (UNEP-v1) for 16 metals and their alloys. We compare our results with existing ones based on the Boltzmann transport equation (BTE) approach and find that our HNEMD results align well with BTE results obtained by considering phonon–phonon scattering only. By contrast, HNEMD results based on the conventional embedded-atom method potential show less satisfactory agreement with BTE ones. Given the high accuracy of the UNEP-v1 model demonstrated in various metal alloys, we anticipate that the HNEMD method combined with the UNEP-v1 model will be a promising tool for exploring phonon thermal transport properties in complex systems such as high-entropy alloys."
+      },
+      {
+        "paperId": "50ff1313073a02ce5dab0b1a4d0f73d5c647875e",
+        "externalIds": {
+          "DOI": "10.1038/s41893-024-01485-6",
+          "CorpusId": 275346600
+        },
+        "title": "Large-scale implementation of solar interfacial desalination",
+        "year": 2025,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s41893-024-01485-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s41893-024-01485-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2248128946",
+            "name": "Yushi Chen"
+          },
+          {
+            "authorId": "2340181197",
+            "name": "Leshan Shen"
+          },
+          {
+            "authorId": "2302291290",
+            "name": "Zhifu Qi"
+          },
+          {
+            "authorId": "2089708160",
+            "name": "Zhouyang Luo"
+          },
+          {
+            "authorId": "2108749717",
+            "name": "Xiangyu Li"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6446fe3a02032fd6d3c633fb1e89ace48a6ebcb0",
+        "externalIds": {
+          "DOI": "10.1063/5.0289819",
+          "CorpusId": 281913822
+        },
+        "title": "Phonon Olympics: Phonon property and lattice thermal conductivity benchmarking from open-source packages",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0289819?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0289819, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "102380244",
+            "name": "A. McGaughey"
+          },
+          {
+            "authorId": "2358264204",
+            "name": "Lucas Lindsay"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          },
+          {
+            "authorId": "2375489879",
+            "name": "Tomu Hamakawa"
+          },
+          {
+            "authorId": "40901671",
+            "name": "R. Juneja"
+          },
+          {
+            "authorId": "96566050",
+            "name": "Shouhang Li"
+          },
+          {
+            "authorId": "2277391694",
+            "name": "Wu Li"
+          },
+          {
+            "authorId": "1446586593",
+            "name": "Ryota Masuki"
+          },
+          {
+            "authorId": "2117813126",
+            "name": "Fanchen Meng"
+          },
+          {
+            "authorId": "2385490441",
+            "name": "Han Meng"
+          },
+          {
+            "authorId": "2331072706",
+            "name": "Tribhuwan Pandey"
+          },
+          {
+            "authorId": "2318440481",
+            "name": "Cheng Shao"
+          },
+          {
+            "authorId": "2290761999",
+            "name": "J. Shiomi"
+          },
+          {
+            "authorId": "32185525",
+            "name": "T. Tadano"
+          },
+          {
+            "authorId": "2281946028",
+            "name": "Atsushi Togo"
+          },
+          {
+            "authorId": "2115849637",
+            "name": "Ao Wang"
+          },
+          {
+            "authorId": "2298895041",
+            "name": "Xinyun Zhang"
+          }
+        ],
+        "abstract": "Three widely used open-source packages for determining phonon properties and lattice thermal conductivities (ALAMODE, phono3py, and ShengBTE) are benchmarked by teams of expert users and the package developers. The phonons for Ge, RbBr, monolayer MoSe2, and AlN are modeled at zero temperature, and they scatter through three-phonon and phonon-isotope processes, with thermal conductivities obtained from the linearized Peierls–Boltzmann transport equation with input from density functional theory calculations. Over a wide range of temperatures, the thermal conductivities calculated by the teams fall within at most ±15% of their mean values for each of the four materials. The phonon frequencies, obtained from the harmonic force constants, do not show large differences between the calculations, indicating that the modal heat capacities and group velocities are not responsible for the thermal conductivity variations. It is the lifetimes associated with three-phonon scattering, obtained from the cubic force constants, that drive the variations. The many decisions required to calculate the cubic force constants (e.g., supercell size, atomic displacement, neighbor cutoff, and application of symmetries) make identification of the precise origin of the thermal conductivity variations challenging. The calculated thermal conductivities do not generally show agreement with experimental measurements, which is attributed to the limitations of the density functional theory calculations. Guidance for the development of best practices is provided, which will help to standardize protocols needed for building thermal conductivity databases. The results provide a baseline for future benchmarking of other packages and more advanced calculations."
+      },
+      {
+        "paperId": "7fb3186d6932ae8ab5f216349d6366d945b145cd",
+        "externalIds": {
+          "DOI": "10.1109/TED.2025.3574127",
+          "CorpusId": 279135633
+        },
+        "title": "Isovalent Doping Reduces Channel Temperature Within Nanoscale Devices",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TED.2025.3574127?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TED.2025.3574127, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2365310021",
+            "name": "Zhongyong Wang"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "Thermal bottleneck has become one of the main challenges for advanced semiconductor devices. Self-heating in transistors generates nanoscale hotspots with significant channel temperature rises that can deteriorate electrical performance and reliability. In this work, we propose a novel strategy that introduces simple isovalent channel doping to effectively reduce the high temperature rise within silicon-based FinFETs. By conducting a rigorous electrothermal simulation using the first-principles-based phonon Boltzmann transport equation (BTE), it is found that the temperature near hotspots in the channel significantly decreases after introducing isovalent doping, without inducing additional carriers to affect the device electrical performance. Germanium dopants with a concentration of less than 1% can lead to a decrease in the average channel temperature rise by more than 20%. It is revealed that this effect originates from suppressed phonon nonequilibrium by phonon-dopant scattering, resulting in more effective phonon transport near nanoscale hotspots. This mechanism has been demonstrated to be universal for other isovalent dopants, such as carbon, and is also more effective when the device is operating at low ambient temperatures. This work proposes a promising pathway for reducing the high channel temperature within FinFET-based electronics through device-level design, which is simple and compatible with current semiconductor process technologies. It can also be applied to new transistor architectures such as GAAFETs."
+      },
+      {
+        "paperId": "86cddf6d1ae1eef1a05f55303378ff3585d9eb2d",
+        "externalIds": {
+          "DOI": "10.1002/andp.202500126",
+          "CorpusId": 280800528
+        },
+        "title": "Hot Electron Dynamics Modulated by Nonequilibrium Phonon Excitations",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/andp.202500126?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/andp.202500126, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2377229480",
+            "name": "Weikang Li"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "With advances in device miniaturization, understanding and manipulating nanoscale hot electron dynamics in semiconductors is recognized as an essential factor for improving performance and energy efficiency in optoelectronics and logic devices in the post‐Moore era. This work demonstrates an effective strategy to modulate hot electron dynamics through nonequilibrium phonon excitations, utilizing first‐principles‐based mode‐resolved electron‐phonon coupled Boltzmann transport equation calculations. Two different phonon‐mediated pathways for perturbing hot electron relaxation dynamics in doped semiconductors are illustrated, i.e., high‐frequency optical phonons (e.g., longitudinal optical phonons in GaN) and low‐frequency acoustic phonons, both of which exhibit strong coupling with electrons. While exciting high‐frequency optical phonons to significant nonequilibrium states can quickly reheat and elevate electron temperatures, their rapid energy decay to other phonons fails to continuously slow down the subsequent hot electron relaxation. In contrast, the weak coupling of low‐frequency acoustic phonons with other phonons facilitates the excitation of long‐lived phonon nonequilibrium, which effectively prolongs the hot electron relaxation process from a few to tens of picoseconds for GaN, AlN, and Si. These findings reveal a general mechanism to modulate hot electron dynamics in device semiconductors, offering promising approaches to enhance the energy efficiency of advanced nanoscale devices."
+      },
+      {
+        "paperId": "961beaafaf1fefc1efc0ca9b2472233e918e0389",
+        "externalIds": {
+          "PubMedCentral": "11861899",
+          "DOI": "10.1038/s41467-025-57224-8",
+          "CorpusId": 276613849,
+          "PubMed": "40000655"
+        },
+        "title": "Electrically-driven reversible phonon transport manipulation in two-dimensional heterostructures",
+        "year": 2025,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1038/s41467-025-57224-8",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11861899, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2310856283",
+            "name": "Hongxin Zhu"
+          },
+          {
+            "authorId": "2249884045",
+            "name": "Siqi Xie"
+          },
+          {
+            "authorId": "144381785",
+            "name": "Q. Lv"
+          },
+          {
+            "authorId": "2350999243",
+            "name": "Huaqing Xie"
+          },
+          {
+            "authorId": "2145332885",
+            "name": "Haidong Wang"
+          },
+          {
+            "authorId": "2240161366",
+            "name": "Ruitao Lv"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "Phonon transport manipulation is crucial for various technological applications, such as thermal management in electronic devices, thermoelectric energy conversion, and thermal insulation. However, to date, viable approaches for manipulating phonon transport remain limited, particularly in achieving reversible manipulation. Here, we achieve reversible manipulation of phonon transport in a monolayer MoSe2-WSe2 heterojunction, by modulating phonon thermal conductivity through the switching of bias voltage. The measured thermal conductivity under electrical forward bias is significantly lower than that observed under reverse cutoff. This effect becomes more pronounced with decreasing temperature. Through theoretical modeling supported by device simulation and first-principles calculation, the decrease in thermal conductivity under forward bias can be elucidated by higher carrier concentrations and electron temperatures. Our results provide an electrically-driven phonon transport manipulation approach, potentially opening up possibilities for dynamical and reversible thermal design in advanced semiconductor technologies. Phonon transport manipulation is highly desirable in various nano-technological applications. Here, the authors achieve flexible and reversible phonon transport manipulation in a two-dimensional heterojunction via electron-phonon interactions."
+      },
+      {
+        "paperId": "bcc3a5a6fb6f4e6da2a3436733f6766b089db385",
+        "externalIds": {
+          "DOI": "10.1109/TED.2025.3592887",
+          "CorpusId": 280517771
+        },
+        "title": "Multiscale Thermal Simulation for GAAFET With First-Principles-Based Boltzmann Transport Equation",
+        "year": 2025,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TED.2025.3592887?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TED.2025.3592887, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2329711635",
+            "name": "Yonglin Xia"
+          },
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2108710726",
+            "name": "Shuying Wang"
+          },
+          {
+            "authorId": "3382378",
+            "name": "P. Ren"
+          },
+          {
+            "authorId": "2099823508",
+            "name": "Zhigang Ji"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "For next-generation advanced logic devices, gate-all-around field-effect transistors (GAAFETs) with characteristic size reaching the 10 nm scale, necessitate thorough consideration of nanoscale thermal transport to assess the impact of self-heating on device performance and reliability. However, previous studies predominantly relied on simplified or fitting models to directly adjust the effective thermal conductivities of various device components within the heat diffusion equation (HDE) or thermal resistance networks. These methods are inadequate for fully capturing nanoscale thermal transport. Here, we perform multiscale thermal simulations of GAAFETs by integrating first-principles-based nongray Boltzmann transport equation (BTE) with the HDE. By comparing the temperature distributions calculated using the gray BTE and HDE, we demonstrate the necessity of employing the nongray phonon BTE for accurate simulation of the active region. We further discover that the size-dependent thermal conductivity of metal regions should be incorporated using the electron–phonon BTE. Moreover, based on comprehensive thermal simulations of a stacked nanosheet GAAFET, we identify that the amorphous passive layer, interfacial thermal resistance between different layers, along with the thermal resistance of the STI/BDI layers and interconnections, are key factors limiting heat dissipation. Our approach fully incorporates nanoscale thermal transport while eliminating reliance on empirical parameters and facilitates multiscale simulations from materials to structures to devices, with potential applicability to circuit-level simulations."
+      },
+      {
+        "paperId": "dd8a47d8b109a08e4256f255db0543dca23f087d",
+        "externalIds": {
+          "DOI": "10.1063/5.0255108",
+          "CorpusId": 280256479
+        },
+        "title": "Dealing with coupling effect for accurate thermal profile prediction of BEOL interconnect in advanced technology nodes",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0255108?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0255108, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108710726",
+            "name": "Shuying Wang"
+          },
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2329711635",
+            "name": "Yonglin Xia"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          },
+          {
+            "authorId": "3382378",
+            "name": "P. Ren"
+          },
+          {
+            "authorId": "2323724074",
+            "name": "Runsheng Wang"
+          },
+          {
+            "authorId": "2099823508",
+            "name": "Zhigang Ji"
+          }
+        ],
+        "abstract": "As semiconductor technology progresses to advanced nodes, the thermal issue of back-end-of-line (BEOL) interconnect has become a critical challenge due to increased power density and reduced metal pitches. This study introduces an efficient approach for predicting the temperature distribution in BEOL interconnects featuring the consideration of thermal coupling, leveraging nanoscale thermal conductivity and the “dual-plane image heat source” equivalence method to account for severe thermal coupling effects. This approach significantly improves computational efficiency, requiring only 6% of the time of finite element simulations while maintaining high accuracy. Key findings highlight that the cross-layer thermal coupling profoundly impacts interconnect temperature profiles, particularly for emerging post-Cu materials and advanced interconnect geometries."
+      },
+      {
+        "paperId": "0b250c434633d1de4009b0f7b5caa9ad3e74e6cf",
+        "externalIds": {
+          "DOI": "10.1063/5.0206103",
+          "CorpusId": 269998713
+        },
+        "title": "Size-dependent thermal transport properties of advanced metallic nanowire interconnects",
+        "year": 2024,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0206103?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0206103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115849637",
+            "name": "Ao Wang"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "Thermal transport properties of metallic nanowires are crucial to the near-junction heat dissipation of transistors. However, the understanding of the size-dependent thermal conductivity of these advanced interconnect metals is still limited. In this work, we select nine candidate metals and investigate the size effect on thermal transport properties by the mode-level first-principles method combining with the Boltzmann transport equation. Their thermal conductivity, the phonon contribution, and the Lorenz ratio in nanowires with characteristic size from 3 to 30 nm are analyzed. While all these metals have lower bulk thermal conductivity than Cu, we find some of these metals have larger thermal conductivity with characteristic size smaller than 10 nm. We identified that their smaller electron mean free path is the key factor. Moreover, the contribution of phonon thermal conductivity is smaller than 25% to total thermal conductivity. The Lorenz ratio is found to be slightly larger than the Sommerfeld value, mainly due to the phonon contribution. This work can provide important guidance for selecting advanced interconnects in the development of next-generation integrated circuits."
+      },
+      {
+        "paperId": "3a267f8c35e0c527a05743fcbb7d0b5707ef864c",
+        "externalIds": {
+          "ArXiv": "2401.05758",
+          "CorpusId": 266933580
+        },
+        "title": "Analytical impact excitation of Er/O/B co-doped Si light emitting diodes",
+        "year": 2024,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.05758, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108685770",
+            "name": "Xiaoming Wang"
+          },
+          {
+            "authorId": "50774854",
+            "name": "Jiajing He"
+          },
+          {
+            "authorId": "2115849637",
+            "name": "Ao Wang"
+          },
+          {
+            "authorId": "2279174801",
+            "name": "Kun Zhang"
+          },
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2283543188",
+            "name": "Weida Hu"
+          },
+          {
+            "authorId": "2279151055",
+            "name": "Chaoyuan Jin"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": "Er doped Si light emitting diodes may find important applications in the generation and storage of quantum information. These diodes exhibit an emission efficiency two orders of magnitude higher at reverse bias than forward bias due to impact excitation. However, physics of impact excitation in these devices remains largely unexplored. In this work, we fabricated an Er/O/B co-doped Si light emitting diode which exhibits a strong electro-luminescence by the impact excitation of electrons inelastically colliding the Er ions. An analytical impact excitation theory was established to predict the electroluminescence intensity and internal quantum efficiency which fit well with the experimental data. From the fittings, we find that the excitable Er ions reach a record concentration of 1.9 x 10^19 cm-3 and up to 45% of them are in excitation state by impact excitation. This work has important implications for developing efficient classical and quantum light sources based on rare earth elements."
+      },
+      {
+        "paperId": "412ddce5788556f91a7a2e7a08791ff71c49f16e",
+        "externalIds": {
+          "DOI": "10.1103/physrevlett.132.246901",
+          "CorpusId": 270399671,
+          "PubMed": "38949330"
+        },
+        "title": "Analytical Impact-Excitation Theory of Er/O/B Codoped Si Light-Emitting Diodes.",
+        "year": 2024,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1103/physrevlett.132.246901?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/physrevlett.132.246901, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108685770",
+            "name": "Xiaoming Wang"
+          },
+          {
+            "authorId": "50774854",
+            "name": "Jiajing He"
+          },
+          {
+            "authorId": "2115849637",
+            "name": "Ao Wang"
+          },
+          {
+            "authorId": "2279174801",
+            "name": "Kun Zhang"
+          },
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2303499161",
+            "name": "Weida Hu"
+          },
+          {
+            "authorId": "2279151055",
+            "name": "Chaoyuan Jin"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": "Er doped Si light-emitting diodes may find important applications in silicon photonics and optical quantum computing. These diodes exhibit an emission efficiency 2 orders of magnitude higher at reverse bias than forward bias due to impact excitation. However, physics of impact excitation in these devices remains largely unexplored. In this work, we fabricated an Er/O/B codoped Si light-emitting diode which exhibits a strong electroluminescence by the impact excitation of electrons inelastically colliding the Er ions. An analytical impact-excitation theory was established to predict the electroluminescence intensity and internal quantum efficiency which fit well with the experimental data. From the fittings, we find that the excitable Er ions reach a record concentration of 1.8×10^{19}  cm^{-3} and up to 45% of them is in an excitation state by impact excitation. This work has important implications for developing efficient classical and quantum light sources based on rare earth elements in semiconductors."
+      },
+      {
+        "paperId": "52aef1fdfbe43db40a3a93611b014af4d7061498",
+        "externalIds": {
+          "DOI": "10.1103/physrevb.110.224301",
+          "CorpusId": 274563295
+        },
+        "title": "Cryogenic thermal transport properties from accelerated first-principles calculations: Role of boundary and isotope scattering",
+        "year": 2024,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1103/physrevb.110.224301?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/physrevb.110.224301, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2298895041",
+            "name": "Xinyun Zhang"
+          },
+          {
+            "authorId": "2318440481",
+            "name": "Cheng Shao"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "53a1c227b2a16be36682699f2e813508846e4e45",
+        "externalIds": {
+          "DOI": "10.1088/1361-648X/ad8f82",
+          "CorpusId": 273875532,
+          "PubMed": "39504652"
+        },
+        "title": "Critical factors influencing electron and phonon thermal conductivity in metallic materials using first-principles calculations",
+        "year": 2024,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1361-648X/ad8f82?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1361-648X/ad8f82, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2329711635",
+            "name": "Yonglin Xia"
+          },
+          {
+            "authorId": "2298895041",
+            "name": "Xinyun Zhang"
+          },
+          {
+            "authorId": "2115849637",
+            "name": "Ao Wang"
+          },
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2323529164",
+            "name": "Han Xie"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "Understanding the thermal transport of various metals is crucial for many energy-transfer applications. However, due to the complex transport mechanisms varying among different metals, current research on metallic thermal transport has been focusing on case studies of specific types of metallic materials. A general understanding of the transport mechanisms across a broad spectrum of metallic materials is still lacking. In this work, we perform first-principles calculations to determine the thermal conductivity of 40 representative metallic materials, within a range of 8–456 W mK−1. Our predicted values of electrical and thermal conductivity are in good agreement with available experimental results. Based on the data of separated electron and phonon thermal conductivity, we employ a statistical approach to examine nine factors derived from previous understandings and identify the critical factors determining these properties. For electrons, although a high electron density of states around the Fermi level implies more conductive electrons, we find it counterintuitively correlates with low electron thermal conductivity. This is attributed to the enlarged electron–phonon scattering channels induced by substantial electrons around the Fermi level. Regarding phonons, we demonstrate that among all the studied factors, Debye temperature plays the most significant role in determining the phonon thermal conductivity, despite the phonon–electron scattering being non-negligible in some transition metals. Correlation analysis suggests that Debye temperature has the highest positive correlation coefficient with phonon thermal conductivity, as it corresponds to a large phonon group velocity. Additionally, Young’s modulus is found to be closely correlated with high phonon thermal conductivity and contribution. Our findings of simple factors that closely correlate with the electron and phonon thermal conductivity provide a general understanding of various metallic materials. They may facilitate the discovery of novel materials with extremely high or low thermal conductivity, or be used as descriptors in machine learning to accurately predict the thermal conductivity of metals in the future."
+      },
+      {
+        "paperId": "842e699eff5105615f12af7a8f922e2479389e79",
+        "externalIds": {
+          "PubMedCentral": "11024214",
+          "DOI": "10.1038/s41467-024-47716-4",
+          "CorpusId": 269213521,
+          "PubMed": "38632242"
+        },
+        "title": "Defect scattering can lead to enhanced phonon transport at nanoscale",
+        "year": 2024,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41467-024-47716-4.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11024214, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283010307",
+            "name": "Yue Hu"
+          },
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2249529772",
+            "name": "Xiulin Ruan"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "Defect scattering is well known to suppress thermal transport. In this study, however, we perform both molecular dynamics and Boltzmann transport equation calculations, to demonstrate that introducing defect scattering in nanoscale heating zone could surprisingly enhance thermal conductance of the system by up to 75%. We further reveal that the heating zone without defects yields directional nonequilibrium with overpopulated oblique-propagating phonons which suppress thermal transport, while introducing defects redirect phonons randomly to restore directional equilibrium, thereby enhancing thermal conductance. We demonstrate that defect scattering can enable such thermal transport enhancement in a wide range of temperatures, materials, and sizes, and offer an unconventional strategy for enhancing thermal transport via the manipulation of phonon directional nonequilibrium. Defects in materials are well known to suppress thermal transport. Here, the authors demonstrate that introducing defects in nanoscale heating zone enhances thermal conductance by up to 75% through reducing directional phonon nonequilibrium."
+      },
+      {
+        "paperId": "d814ff12e675e6756f6b892cdccacde38f785b24",
+        "externalIds": {
+          "DOI": "10.1016/j.actamat.2024.120160",
+          "CorpusId": 270978892
+        },
+        "title": "Understanding Thermal Transport in Magnesium Solid Solutions through First-Principles Approaches and Machine Learning Feature Screening",
+        "year": 2024,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.actamat.2024.120160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.actamat.2024.120160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2298895041",
+            "name": "Xinyun Zhang"
+          },
+          {
+            "authorId": "2115849637",
+            "name": "Ao Wang"
+          },
+          {
+            "authorId": "2365005480",
+            "name": "Cheng Shao"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed1a6e5bd95fe15f4668ea66e1f031892481a133",
+        "externalIds": {
+          "DOI": "10.1109/TED.2024.3357440",
+          "CorpusId": 267503043
+        },
+        "title": "Integrating First-Principles-Based Non-Fourier Thermal Analysis Into Nanoscale Device Simulation",
+        "year": 2024,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TED.2024.3357440?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TED.2024.3357440, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2108710726",
+            "name": "Shuying Wang"
+          },
+          {
+            "authorId": "2283010307",
+            "name": "Yue Hu"
+          },
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2099823508",
+            "name": "Zhigang Ji"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "Thermal analysis is an essential component of semiconductor device simulation for device design and thermal management. The prevalent approach of device thermal analysis uses Fourier-law-based heat diffusion equation (HDE). However, Fourier’s law is known to fail when the characteristic length is smaller than the phonon mean free path (MFP), resulting in a significant underestimation of local temperature rise. In this study, we implement non-Fourier thermal analysis on nanoscale devices using the first-principles-based nongray Boltzmann transport equation (BTE). A 3-D structure of nanoscale silicon-based FinFET is adopted as a case study. Non-Fourier effects are considered in both thermal generation and transport processes. In the thermal generation process, we use first-principles methods to investigate the selective electron–phonon energy transfer process and obtain the mode-level phonon generation rates. In the thermal transport process, we solve the nongray phonon BTE to determine the temperature distribution of the devices, in which the material-dependent phonon properties are calculated by first-principles methods. Through comparisons with HDE and previous models, we demonstrate the considerable impact of non-Fourier effects on temperature rise and electrical performance, highlighting the significance of incorporating non-Fourier thermal analysis into nanoscale device simulations. Our method also shows good agreement with experimental temperature measurements, which can be readily extended to a variety of devices and operating conditions."
+      },
+      {
+        "paperId": "36b2a77ce504a5d630be61949490fccf371170dc",
+        "externalIds": {
+          "DOI": "10.1007/s12598-023-02354-5",
+          "CorpusId": 263237627
+        },
+        "title": "Thermal transport mechanism of electrons and phonons in pristine and defective HfB_2",
+        "year": 2023,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12598-023-02354-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12598-023-02354-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115849637",
+            "name": "Ao Wang"
+          },
+          {
+            "authorId": "2248795869",
+            "name": "Shou-Hang Li"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f9a9b228320ee1a3797f45f8296f464a984f680b",
+        "externalIds": {
+          "DOI": "10.1016/j.ijheatmasstransfer.2023.124671",
+          "CorpusId": 261794387
+        },
+        "title": "Physics-informed neural networks for studying heat transfer in porous media",
+        "year": 2023,
+        "citationCount": 63,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijheatmasstransfer.2023.124671?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijheatmasstransfer.2023.124671, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2109394473",
+            "name": "Han Wei"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1979f7894c8753f64e91f47c407b92b07fa750f6",
+        "externalIds": {
+          "DOI": "10.1016/j.ijthermalsci.2024.109446",
+          "CorpusId": 272976366
+        },
+        "title": "The effective thermal conductivity of micro/nanofilm under different heating conditions using nongray Boltzmann transport equation",
+        "year": null,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijthermalsci.2024.109446?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijthermalsci.2024.109446, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2220543413",
+            "name": "Ru Jia"
+          },
+          {
+            "authorId": "2279038447",
+            "name": "Yufei Sheng"
+          },
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2323529164",
+            "name": "Han Xie"
+          },
+          {
+            "authorId": "2240052569",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

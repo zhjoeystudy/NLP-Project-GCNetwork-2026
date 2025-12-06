@@ -1,0 +1,294 @@
+{
+  "name": "Jaehyung Ju",
+  "author_ids": [
+    "2238684808"
+  ],
+  "author_data": {
+    "authorId": "2238684808",
+    "name": "Jaehyung Ju",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "58bb7e5d2eba086007ff8aa2e9b2052fce45cbec",
+        "externalIds": {
+          "DOI": "10.1002/admt.202401979",
+          "CorpusId": 275808163
+        },
+        "title": "Advancing Mechanical Computing: Modular Design and Multi‐Dimensional Signal Transmission",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/admt.202401979?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/admt.202401979, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2120933964",
+            "name": "Bihui Zou"
+          },
+          {
+            "authorId": "2271405024",
+            "name": "Zhipeng Liu"
+          },
+          {
+            "authorId": "2273650111",
+            "name": "Qinyun Ding"
+          },
+          {
+            "authorId": "2191060401",
+            "name": "Dijia Zhong"
+          },
+          {
+            "authorId": "2261361475",
+            "name": "Yuhao Wang"
+          },
+          {
+            "authorId": "2341643969",
+            "name": "Jingjing Zhang"
+          },
+          {
+            "authorId": "2238684808",
+            "name": "Jaehyung Ju"
+          }
+        ],
+        "abstract": "Mechanical computing, while not poised to replace electronic computing, presents a complementary solution in areas where electronic systems face challenges like high power consumption and environmental vulnerability. Despite the inherent limitations of mechanical systems in speed, size, and functional scalability, their unique 2D and 3D geometries offer multi‐dimensional signal transmission and non‐volatile logic computing, potentially enhancing computational density. However, a lack of advanced modular design strategies for complex systems has hindered progress in mechanical computing. This study introduces a top‐down design approach to non‐volatile logic mechanical computing using multi‐output logic gates designed with square lattices and bistable beams, addressing functional scalability through a modular design that facilitates the assembly of mechanical circuits. This innovation not only enhances computational density but also reduces system size, offering new avenues for research in fields like soft robotics and active metamaterials, and setting the stage for advances in mechanical computing systems."
+      },
+      {
+        "paperId": "676ec4fabb11b4eac22d4ed2d891c0c219e86aa9",
+        "externalIds": {
+          "DOI": "10.1016/j.compstruct.2025.119436",
+          "CorpusId": 279881621
+        },
+        "title": "Meta-Wheel Mechanics: Analytical modeling of laminated rings with nonreciprocal spoke interactions",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.compstruct.2025.119436?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.compstruct.2025.119436, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2271405024",
+            "name": "Zhipeng Liu"
+          },
+          {
+            "authorId": "2238684808",
+            "name": "Jaehyung Ju"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "712f946c5f7c538d06e179fd898d9b4ba603eea5",
+        "externalIds": {
+          "DOI": "10.1016/j.compstruct.2025.119182",
+          "CorpusId": 278020388
+        },
+        "title": "Design and analysis of the thick-wall cylindrical origami metamaterials based on tessellation principles",
+        "year": 2025,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.compstruct.2025.119182?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.compstruct.2025.119182, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2357018563",
+            "name": "Zihang Ma"
+          },
+          {
+            "authorId": "13095280",
+            "name": "Keyao Song"
+          },
+          {
+            "authorId": "2238684808",
+            "name": "Jaehyung Ju"
+          },
+          {
+            "authorId": "2357025301",
+            "name": "Yongbin Wang"
+          },
+          {
+            "authorId": "2357864998",
+            "name": "He Jia"
+          },
+          {
+            "authorId": "2246672394",
+            "name": "Xiang Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3c8f99315ba15eb8ba5d7aa12de7a6d2f78d3149",
+        "externalIds": {
+          "ArXiv": "2411.17142",
+          "CorpusId": 274280640
+        },
+        "title": "Unveiling New Mechanical Couplings in 3D Lattices: Axial-Bending and the Role of Symmetry Breaking",
+        "year": 2024,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.17142, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2191060401",
+            "name": "Dijia Zhong"
+          },
+          {
+            "authorId": "2332349355",
+            "name": "Duo Qi"
+          },
+          {
+            "authorId": "2238684808",
+            "name": "Jaehyung Ju"
+          }
+        ],
+        "abstract": "Mechanical couplings with symmetry breaking open up novel applications such as robotic metamaterials and directional mechanical signal guidance. However, most studies on 3D mechanical couplings have been limited to ad-hoc axial-twist designs due to a lack of comprehensive understanding of 3D non-centrosymmetry and chirality. Few theoretical methods exist to identify and quantify mechanical couplings in non-centrosymmetric and chiral lattices, typically relying on crystal physics (point group symmetry) and generalized constitutive equations. By extending symmetry breaking to mirror and inversion symmetries, we identify a broader range of mechanical couplings beyond axial-twist, such as axial-bending couplings. We develop a generalized 3D micropolar model of curved cubic lattices, encompassing both non-centrosymmetric achiral and chiral geometries, to quantify anisotropic physical properties and mechanical couplings as functions of curvature and handedness. Integrating point group symmetry operations with micropolar homogenized constitutive equations for curved cubic lattices, including mirror and inversion symmetry breaking, provides a clear design framework for identifying and quantifying anisotropic physical properties and mechanical couplings beyond axial-twist. This study uncovers a novel axial-bending coupling in non-centrosymmetric structures and highlights the weak correlation between chirality and both axial-bending and axial-twisting couplings. It also offers design guidelines for achieving multimodal couplings. The relationship between metamaterials' geometry and physical properties aligns with Neumann's principle. This work presents a robust framework for understanding mechanical couplings related to symmetry breaking and spatial anisotropy in metamaterial design, drawing an analogy to crystal physics and crystal chemistry."
+      },
+      {
+        "paperId": "f07ddeb5c115b9d4672d7ed5fad633765d0b6489",
+        "externalIds": {
+          "DOI": "10.1002/adfm.202401244",
+          "CorpusId": 268463577
+        },
+        "title": "Thermal Computing with Mechanical Transistors",
+        "year": 2024,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adfm.202401244?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adfm.202401244, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2123906864",
+            "name": "Huyue Chen"
+          },
+          {
+            "authorId": "2292390511",
+            "name": "Chao Song"
+          },
+          {
+            "authorId": "2269417904",
+            "name": "Jiahao Wu"
+          },
+          {
+            "authorId": "2120933964",
+            "name": "Bihui Zou"
+          },
+          {
+            "authorId": "2109086588",
+            "name": "Zhihan Zhang"
+          },
+          {
+            "authorId": "2273564769",
+            "name": "Zhiyuan Hu"
+          },
+          {
+            "authorId": "2218802242",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "2291962039",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2291908674",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "2266725652",
+            "name": "Zhuoqing Yang"
+          },
+          {
+            "authorId": "2285544145",
+            "name": "Wenming Zhang"
+          },
+          {
+            "authorId": "2067609804",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "2238684808",
+            "name": "Jaehyung Ju"
+          }
+        ],
+        "abstract": "Mechanical computing has garnered significant interest as a supplement to traditional electronic computing, which often grapples with issues like high power consumption, security vulnerabilities, and susceptibility to extreme environmental conditions such as intense heat and radiation. Yet, most research in mechanical computing has been limited to the ad hoc design of simple logic gates and has not fully achieved the implementation of simple arithmetic computation within an electricity‐free framework. Additionally, progress in environmentally adaptive computing, crucial for decentralized intelligence, has also been slow. New ground is broken with the development of a mechanical transistor that synergizes a Kirigami thermomechanical sensor and a bistable actuator, enabling in‐memory computing for combinational and sequential logic. The design stands out by employing modular construction, symmetry breaking, and nonlinear materials, crafting logic gates, and memory units that respond to environmental stimuli through thermal delay. These transistors integrate design and material intelligence to establish nonvolatile memories, essential for logic‐in‐memory, and align thermal transport with mechanical deformation for environmental responsiveness. The mechanical transistor heralds a new age in mechanical computing, proving to be as versatile and vital as the electronic transistor has been in the era of modern computing."
+      },
+      {
+        "paperId": "97482bb8580aeff2eb645fb45bde3d2f583a4a7b",
+        "externalIds": {
+          "DOI": "10.1016/j.ijmecsci.2023.108729",
+          "CorpusId": 261675493
+        },
+        "title": "Curved-creased Origami Mechanical Metamaterials with Programmable Stabilities and Stiffnesses",
+        "year": 2023,
+        "citationCount": 55,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijmecsci.2023.108729?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijmecsci.2023.108729, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2238902882",
+            "name": "Yucong Sun"
+          },
+          {
+            "authorId": "13095280",
+            "name": "Keyao Song"
+          },
+          {
+            "authorId": "2238684808",
+            "name": "Jaehyung Ju"
+          },
+          {
+            "authorId": "50177639",
+            "name": "Xiaoping Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eacd0bdfce3d0a3bc9e1f92e13ab97f179e12562",
+        "externalIds": {
+          "DOI": "10.1016/j.ijsolstr.2025.113665",
+          "CorpusId": 281481640
+        },
+        "title": "Analytical modeling of laminated composite rings on nonreciprocal elastic foundations under non-axisymmetric loading",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijsolstr.2025.113665?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijsolstr.2025.113665, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2271405024",
+            "name": "Zhipeng Liu"
+          },
+          {
+            "authorId": "2238684808",
+            "name": "Jaehyung Ju"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

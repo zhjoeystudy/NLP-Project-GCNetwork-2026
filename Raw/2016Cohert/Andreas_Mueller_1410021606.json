@@ -1,0 +1,1227 @@
+{
+  "name": "Andreas Mueller",
+  "author_ids": [
+    "1410021606"
+  ],
+  "author_data": {
+    "authorId": "1410021606",
+    "name": "A. Mueller",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "1a8c1f225b8095bdddd749d483a881ef70a032c6",
+        "externalIds": {
+          "MAG": "3159212938",
+          "DOI": "10.1007/978-3-030-75259-0_9",
+          "CorpusId": 235531846
+        },
+        "title": "Assessment of Universal Robot Force Control and External Force Compliance Device for Surface Treatment",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-75259-0_9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-75259-0_9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2101274021",
+            "name": "Stefan Gadringer"
+          },
+          {
+            "authorId": "1770609",
+            "name": "H. Gattringer"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64f3ce6baf90ea0a7e65f1851a9b09052e82324c",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2103-05941",
+          "ArXiv": "2103.05941",
+          "DOI": "10.1109/ICRA48506.2021.9561773",
+          "CorpusId": 232170309
+        },
+        "title": "Nth Order Analytical Time Derivatives of Inverse Dynamics in Recursive and Closed Forms",
+        "year": 2021,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2103.05941",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.05941, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1491201970",
+            "name": "Shivesh Kumar"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": "Derivatives of equations of motion describing the rigid body dynamics are becoming increasingly relevant for the robotics community and find many applications in design and control of robotic systems. Controlling robots, and multibody systems comprising elastic components in particular, not only requires smooth trajectories but also the time derivatives of the control forces/torques, hence of the equations of motion (EOM). This paper presents novel nth order time derivatives of the EOM in both closed and recursive forms. While the former provides a direct insight into the structure of these derivatives, the latter leads to their highly efficient implementation for large degree of freedom robotic system."
+      },
+      {
+        "paperId": "2470cfa72c830dd4c872bea4bb3472e102c59815",
+        "externalIds": {
+          "DBLP": "conf/etfa/OrtnerGGMN20",
+          "MAG": "3091861319",
+          "DOI": "10.1109/ETFA46521.2020.9211891",
+          "CorpusId": 222220485
+        },
+        "title": "Automatized Insertion of Multipolar Electric Plugs by Means of Force Controlled Industrial Robots",
+        "year": 2020,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ETFA46521.2020.9211891?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ETFA46521.2020.9211891, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144398352",
+            "name": "M. Ortner"
+          },
+          {
+            "authorId": "2101274021",
+            "name": "Stefan Gadringer"
+          },
+          {
+            "authorId": "1770609",
+            "name": "H. Gattringer"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "3335053",
+            "name": "Ronald Naderer"
+          }
+        ],
+        "abstract": "Quality assessment of products produced in small numbers requires discontinuous allocation of work forces. Automatizing these processes leads to a significant increase in cost efficiency. In this paper the testing of a mechatronic product is addressed, which requires in particular connecting it to a controller by means of an electric plug. The paper presents a robotic solution that allows to robustly accomplish the electric connection. The solution relies on a model-based hybrid force-position control of an industrial robot. The particular challenge is that the electric plug is multipolar, i.e. it must be inserted with a certain orientation. The latter necessitates a two stage approach for insertion, which distinguishes this problem from the classical peg-in-the-hole problem. Experimental results are presented for a prototype implementation on the real hardware. These results show a high success rate, and prove the practical applicability of the developed method."
+      },
+      {
+        "paperId": "2a402c614c198776b5c54a6647a68be366169a95",
+        "externalIds": {
+          "MAG": "2986589440",
+          "DOI": "10.1115/1.4045428",
+          "CorpusId": 209912448
+        },
+        "title": "Dynamics Modeling of Topologically Simple Parallel Kinematic Manipulators: A Geometric Approach",
+        "year": 2020,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4045428?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4045428, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": "\n Dynamics modeling is indispensable for the design and control of dexterous parallel kinematic manipulators/machines (PKM). Various modeling approaches proposed in the literature build upon the classical formulations for serial manipulators, and thus, inherit those modeling conventions that tend to be restrictive rather than user-friendly. Moreover, the special kinematic topology of PKM is treated either ad hoc or by resolving loop constraints using standard methods from multibody dynamics. Geometric formulations on the other hand, more precisely Lie group formulations, were developed over the last decades that provide a flexible and user-friendly approach to the modeling of robotic systems in general. A dedicated formulation for topologically simple PKM has not yet been proposed, however. Such a formulation is presented in this paper. The frame invariance of the geometric formulation gives rise to a modular modeling approach that further reduces the modeling effort. The equations of motion (EOM) in terms of task space coordinates as well as in actuator coordinates are presented for kinematically nonredundant and redundant topologically simple PKMs. A PKM is topologically simple if its moving platform is connected to the base by simple serial kinematic chains and if there are no other kinematic chains than these. The majority of PKMs are topologically simple, including fully parallel PKM. Applications of the EOM for dynamics simulation and model-based control are briefly discussed. The paper also provides a literature review of approaches to dynamics modeling of PKM."
+      },
+      {
+        "paperId": "97a9478f49aabe86087a4532c4c1599cfc1bd220",
+        "externalIds": {
+          "MAG": "3006640759",
+          "DBLP": "journals/jcise/BricherM20",
+          "DOI": "10.1115/1.4046332",
+          "CorpusId": 212815167
+        },
+        "title": "A Supervised Machine Learning Approach for Intelligent Process Automation in Container Logistics",
+        "year": 2020,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4046332?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4046332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9133512",
+            "name": "David Bricher"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": "\n Process control in manufacturing industries usually lacks flexibility and adaptability. The process planning is traditionally pursued within the production scheduling and then remains unchanged until a major overhaul is necessary. Consequently, no process knowledge acquired by the machine operators is used to adapt, and thus improve, the process control. In this paper, a fully automated process control solution for container logistics is proposed, which is based on deep neural networks and has been trained from process steering decisions made by employees. Further, a fully automated framework for the labeling of container images is introduced, making use of inherent properties of the logistic process. This allows to automatically generate data sets without the need for manual labeling by an operator."
+      },
+      {
+        "paperId": "b713db4db5f7ab3e5bc2476f5070aa358d074904",
+        "externalIds": {
+          "MAG": "3155531283",
+          "DOI": "10.1016/J.IFACOL.2020.12.1433",
+          "CorpusId": 235018898
+        },
+        "title": "Time-Optimal Path Following for Robotic Manipulation of Loosely Placed Objects: Modeling and Experiment",
+        "year": 2020,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.ifacol.2020.12.1433",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IFACOL.2020.12.1433?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IFACOL.2020.12.1433, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1770609",
+            "name": "H. Gattringer"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "3455869",
+            "name": "Matthias Oberherber"
+          },
+          {
+            "authorId": "35379952",
+            "name": "Dominik Kaserer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1d67f949a2dbb5768584cba229f6697a06b71fbc",
+        "externalIds": {
+          "MAG": "2984561126",
+          "DOI": "10.1109/MCS.2019.2937265",
+          "CorpusId": 208033954
+        },
+        "title": "Modern Robotics: Mechanics, Planning, and Control [Bookshelf]",
+        "year": 2019,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/5488303/8897097/08897162.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MCS.2019.2937265?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MCS.2019.2937265, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": "This book offers a comprehensive contemporary approach to the modeling and control of robotic mechanisms. It presents results on stability analysis and control design of networked teleoperation systems. The text overviews commonly encountered nonlinear teleoperation systems, including the stability analysis of teleoperation systems with asymmetric time-varying delays and interval time delays. This book also presents several high-performance control schemes for teleoperation systems with and without velocity measurements and for systems with nonlinear inputs. The results presented here should be of interest to researchers and students in robotic control theory, nonlinear control theory, and networked control system theory. It is not just another undergraduate textbook on robotics. It offers a comprehensive contemporary approach to the modeling and control of robotic mechanisms. Methods and algorithms for modeling; motion planning; and control of serial, parallel, and mobile robots are introduced along with a thorough (yet accessible) treatment of the geometry of motion. It is the pedagogical strength of this book that concepts from Lie group theory (which form the building blocks of modern kinematics) are presented in a way that will appeal to undergraduate students as well as to researchers and roboticists in general. The reader is given the necessary tools to model the kinematics and dynamics of a robot, plan its motion, and control it. These are the features that distinguish this book from other excellent references in the area of advanced modeling and control of robotic systems."
+      },
+      {
+        "paperId": "88c59896fd7a5bec22f9a41559ded81193c066db",
+        "externalIds": {
+          "MAG": "2990512535",
+          "DOI": "10.1115/detc2019-97115",
+          "CorpusId": 214315072
+        },
+        "title": "An Analytical and Modular Software Workbench for Solving Kinematics and Dynamics of Series-Parallel Hybrid Robots",
+        "year": 2019,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/detc2019-97115?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/detc2019-97115, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1491201970",
+            "name": "Shivesh Kumar"
+          },
+          {
+            "authorId": "14424125",
+            "name": "Kai Alexander von Szadkowski"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "143719278",
+            "name": "F. Kirchner"
+          }
+        ],
+        "abstract": "\n Parallel mechanisms are increasingly being used as modular subsystem units in various robots and man-machine interfaces for their superior stiffness, payload-to-weight ratio, and dynamic properties. This leads to series-parallel hybrid robotic systems that are challenging to model and control due to the presence of various closed loops. Most model-based kinematic and dynamic modeling tools resolve loop closure constraints numerically and hence suffer from inefficiency and accuracy issues. Additionally, they do not exploit the modularity in robot design. In this paper, we present a modular and analytical approach toward kinematic and dynamic modeling of series-parallel hybrid robots. This approach has been implemented in a software framework called hybrid robot dynamics (hyrodyn) and its application is demonstrated with the help of a series-parallel hybrid humanoid robot recently developed at DFKI-RIC."
+      },
+      {
+        "paperId": "1c87067f5e070424841ba1cd6d57a0ea8f9819bb",
+        "externalIds": {
+          "MAG": "2883126185",
+          "DOI": "10.1115/1.4039203",
+          "CorpusId": 204182184
+        },
+        "title": "Special Issue: Selected Papers From IDETC 2017",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://asmedigitalcollection.asme.org/mechanismsrobotics/article-pdf/10/2/020201/6257602/jmr_010_02_020201.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4039203?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4039203, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "39134971",
+            "name": "A. Murray"
+          },
+          {
+            "authorId": "47313839",
+            "name": "V. Krovi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5294d6ac21ff05b37e1553c0b134086866b97266",
+        "externalIds": {
+          "MAG": "2730283531",
+          "DOI": "10.1007/978-3-319-60867-9_14",
+          "CorpusId": 125531883
+        },
+        "title": "Kinematic Analysis of Active Ankle Using Computational Algebraic Geometry",
+        "year": 2018,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-60867-9_14?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-60867-9_14, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1491201970",
+            "name": "Shivesh Kumar"
+          },
+          {
+            "authorId": "50811896",
+            "name": "Abhilash Nayak"
+          },
+          {
+            "authorId": "3061047",
+            "name": "Bertold Bongardt"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "143719278",
+            "name": "F. Kirchner"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ff837d6d25b3addb7e0a25c8947e83de71a3904",
+        "externalIds": {
+          "MAG": "2780695280",
+          "DOI": "10.1007/978-94-007-6046-2_65",
+          "CorpusId": 67338128
+        },
+        "title": "Dynamic Formulations and Computational Algorithms",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-94-007-6046-2_65?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-94-007-6046-2_65, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1770609",
+            "name": "H. Gattringer"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8042a1e745193dbf8cc5dbbfffd41bab08b28d3e",
+        "externalIds": {
+          "MAG": "2899202799",
+          "DOI": "10.1115/DETC2018-85381",
+          "CorpusId": 115294309
+        },
+        "title": "Flexibility in Upper Limb Rehabilitation With the Use of 1-DOF Fourbar Linkages",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2018-85381?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2018-85381, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "101536371",
+            "name": "S. Kurmashev"
+          },
+          {
+            "authorId": "89251040",
+            "name": "S. Ospanov"
+          },
+          {
+            "authorId": "100604560",
+            "name": "Aryslan Malik"
+          },
+          {
+            "authorId": "51897003",
+            "name": "E. Xydas"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": "In robotic rehabilitation the interaction is usually implemented by means of robots based on multi-Degree of Freedom (DOF) open kinematic chains. Despite their inherent flexibility these machines are expensive, complex and require routine maintenance and IT support. In contrast, mechanisms based on closed kinematic chains and especially 1-DOF four- and six bar linkages are simple, yet capable of generating paths with complex kinematic characteristics. These mechanisms are preferable when simplicity and cost are the major criteria, for example in the case of community-based rehabilitation in developing countries. On the other hand, rehabilitation using 1-DOF limits flexibility and potentially impairs the exercise effectiveness, since the patient does not have access to a variety of kinematic challenges. Nevertheless, by careful ergonomic design and by considering varying time constraints, link rotation ranges and varying link lengths this limitation can be overcome. This work aims to demonstrate the potential of 1-DOF four-bar linkages to provide flexibility in therapy by considering a Hoeken’s straight line four-bar linkage. After the mechanism is dimensioned, a previously developed method is employed for establishing a final prototype design which accounts for significant neurophysiological models such as Minimum Jerk Model, Fitts’s Law and Just Noticeable Differences. Given the mechanism characteristics, its potential for generation of exercises that vary with respect to temporal and spatial characteristics is demonstrated."
+      },
+      {
+        "paperId": "bf11bbae4ad2bbb2dbce316ed11cf223cf34d07e",
+        "externalIds": {
+          "MAG": "2770014303",
+          "DOI": "10.1115/1.4038528",
+          "CorpusId": 125904025
+        },
+        "title": "Higher-Order Analysis of Kinematic Singularities of Lower Pair Linkages and Serial Manipulators",
+        "year": 2018,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4038528?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4038528, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "43191da3ac0084806b28ec44781590d17db77b75",
+        "externalIds": {
+          "MAG": "2765627469",
+          "DOI": "10.1115/DETC2017-67925",
+          "CorpusId": 125788673
+        },
+        "title": "Applications of Constraint Graphs and Assur Groups in Mechanism Analysis and Synthesis",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2017-67925?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2017-67925, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71188185",
+            "name": "E. Hahn"
+          },
+          {
+            "authorId": "2609385",
+            "name": "Adnan Sljoka"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "174aeb44b850fb1bb6f55d410ed6736f7ad5eeb6",
+        "externalIds": {
+          "MAG": "2519208835",
+          "DOI": "10.1007/978-3-319-32703-7_116",
+          "CorpusId": 114529242
+        },
+        "title": "Effect of Links’ Center of Gravity Position on the Performance of a Four-Bar Linkage as an Upper Limb Rehabilitation Mechanism: A Parametric Study",
+        "year": 2016,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-32703-7_116?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-32703-7_116, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51897003",
+            "name": "E. Xydas"
+          },
+          {
+            "authorId": "2377983694",
+            "name": "P. Herodotou"
+          },
+          {
+            "authorId": "144872458",
+            "name": "L. Louca"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5d0ca7a975e7f3e0de7b56bc8c4c235359370a70",
+        "externalIds": {
+          "MAG": "3030468013",
+          "CorpusId": 230766144
+        },
+        "title": "Aircraft Attitude Dynamics in Terms of Quaternions Using a Non-Redundant ODE Lie-Group Formulation",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2456018",
+            "name": "Z. Terze"
+          },
+          {
+            "authorId": "96530240",
+            "name": "Dario Zlatar"
+          },
+          {
+            "authorId": "144438315",
+            "name": "Vrdoljak Milan"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75626a1fba2963c317b4c514dad64b5275291287",
+        "externalIds": {
+          "MAG": "2738059534",
+          "DOI": "10.1007/978-3-319-59972-4_10",
+          "CorpusId": 64968306
+        },
+        "title": "Minimally Actuated Four-Bar Linkages for Upper Limb Rehabilitation",
+        "year": 2016,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-59972-4_10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-59972-4_10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51897003",
+            "name": "E. Xydas"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "144872458",
+            "name": "L. Louca"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "502fd9bb65f15114f492e3c2aad7baa3323b7093",
+        "externalIds": {
+          "MAG": "2317226629",
+          "DOI": "10.1115/DETC2015-46828",
+          "CorpusId": 113224062
+        },
+        "title": "Dynamic Performance Analysis of Minimally Actuated 4-Bar Linkages for Upper Limb Rehabilitation",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2015-46828?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2015-46828, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51897003",
+            "name": "E. Xydas"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "83a3b92bec66d2621eae6ee2d781638d06d1b3d3",
+        "externalIds": {
+          "CorpusId": 121176795
+        },
+        "title": "AN EXPERIMENTAL STUDY OF ROTATIONAL PRESSURE LOSS IN ROTOR DUCTS",
+        "year": 2015,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2328583",
+            "name": "Y. C. Chong"
+          },
+          {
+            "authorId": "92272355",
+            "name": "E. Chong"
+          },
+          {
+            "authorId": "3827384",
+            "name": "D. Staton"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "2116235411",
+            "name": "M. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d59348c7984ee5f325b326000908780cab97096e",
+        "externalIds": {
+          "MAG": "2308935428",
+          "DOI": "10.1115/DSCC2015-9916",
+          "CorpusId": 112520130
+        },
+        "title": "Analysis and Passive Control of a Four-Bar Linkage for the Rehabilitation of Upper-Limb Motion",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DSCC2015-9916?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DSCC2015-9916, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51897003",
+            "name": "E. Xydas"
+          },
+          {
+            "authorId": "144872458",
+            "name": "L. Louca"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "00c250a5c3b7549582c5e0d1e4ea34f3a2c90c04",
+        "externalIds": {
+          "MAG": "2082002703",
+          "DOI": "10.1016/J.PROENG.2014.06.034",
+          "CorpusId": 110894378
+        },
+        "title": "Permanent RFID Timing System in a Track and Field Athletic Stadium for Training and Analysing Purposes",
+        "year": 2014,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.proeng.2014.06.034",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PROENG.2014.06.034?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PROENG.2014.06.034, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9401265",
+            "name": "H. Woellik"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "116223749",
+            "name": "J. Herriger"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cef90540db282ca9c69c847c7e96023d7e2c905c",
+        "externalIds": {
+          "MAG": "2335504237",
+          "DOI": "10.1115/DETC2014-35118",
+          "CorpusId": 123330096
+        },
+        "title": "Redundancy-Free Integration of Rotational Quaternions in Minimal Form",
+        "year": 2014,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2014-35118?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2014-35118, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2456018",
+            "name": "Z. Terze"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "96530240",
+            "name": "Dario Zlatar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4728b85355ef0acdef28aa2c178f652cc3ada646",
+        "externalIds": {
+          "MAG": "2166320573",
+          "DOI": "10.1115/DETC2013-12308",
+          "CorpusId": 54731015
+        },
+        "title": "Störmer-Verlet Integration Scheme for Multibody System Dynamics in Lie-Group Setting",
+        "year": 2013,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2013-12308?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2013-12308, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2456018",
+            "name": "Z. Terze"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "96530240",
+            "name": "Dario Zlatar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "276a41adaa32700cd11ca0216fec029729c1d602",
+        "externalIds": {
+          "MAG": "2020613277",
+          "DOI": "10.1115/1.4007775",
+          "CorpusId": 108719768
+        },
+        "title": "Numerical Investigation of the Flow in a Hydrodynamic Thrust Bearing With Floating Disk",
+        "year": 2012,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4007775?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4007775, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2224524",
+            "name": "M. Fischer"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "2213395",
+            "name": "B. Rembold"
+          },
+          {
+            "authorId": "103597420",
+            "name": "Bruno Ammann"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5aed6fc2399e338d54217a7f6e448f037d6e47cf",
+        "externalIds": {
+          "MAG": "2608531606",
+          "CorpusId": 113627932
+        },
+        "title": "DAE Index 1 Formulation for Multibody System Dynamics in Lie-Group Setting",
+        "year": 2012,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2456018",
+            "name": "Z. Terze"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "96530240",
+            "name": "Dario Zlatar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ecbc1da431542120ed866c653fd09fe1633075c9",
+        "externalIds": {
+          "MAG": "2766645106",
+          "CorpusId": 115743752
+        },
+        "title": "Numerical Integration Algorithm in Lie - Group Setting for Dynamics of Mechanical Systems",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2456018",
+            "name": "Z. Terze"
+          },
+          {
+            "authorId": "96530240",
+            "name": "Dario Zlatar"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "aa7e8deea255c7553c828aacbe347defc7d67d8c",
+        "externalIds": {
+          "MAG": "2496849089",
+          "DOI": "10.5772/709",
+          "CorpusId": 115012610
+        },
+        "title": "Recent Advances in Robust Control - Theory and Applications in Robotics and Electromechanics",
+        "year": 2011,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5772/709?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5772/709, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b2d7e132b69c8d62fb9d83116e8c41da4d9102d5",
+        "externalIds": {
+          "MAG": "2480676768",
+          "DOI": "10.5772/1023",
+          "CorpusId": 63285924
+        },
+        "title": "Recent Advances in Robust Control - Novel Approaches and Design Methods",
+        "year": 2011,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5772/1023?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5772/1023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e69bf856194cb988a0fff845df8e361b58a0998d",
+        "externalIds": {
+          "MAG": "1600275439",
+          "DOI": "10.5772/18240",
+          "CorpusId": 1989289
+        },
+        "title": "Robust Modeling and Control Issues of Parallel Manipulators with Actuation Redundancy",
+        "year": 2011,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://www.intechopen.com/citation-pdf-url/14975",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5772/18240?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5772/18240, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": "Parallel manipulators, often called parallel kinematics machines (PKM), are controlled non-linear dynamical systems. From a mechanical point of view PKM are (holonomically) constrained mechanical systems characterized by a power transmission between input and output. A so-called end-effector (EE), representing the mechanical output, is connected to a fixed platform by several (often identical) serial linkages, and the constraints reflect the existence of closed loops formed by these chains. Each chain is equipped with one or more actuators, representing the mechanical inputs. The modeling, identification, and control of PKM have advanced in the last decades culminating in successful industrial implementations. Yet the acceptance of PKM is far beyond that of the well-established serial manipulators. This is mainly due to the limited workspace, drastically varying static and dynamic properties, the abundance of singularities within the workspace, and the seemingly complex control. Traditionally the number of mechanical inputs of a PKM equals its mechanical degree-of-freedom(DOF) so that the PKM is non-redundantly actuated. Ameans to overcome the aforementioned mechanical limitations is the inclusion of additional actuators, commonly by adding further limbs to the moving platform without increasing the DOF of the PKM. As a simple example consider the PKM in figure 1. The EE can be positioned in the plane thus possesses 2 degrees of freedom. Also the PKM as a whole has the DOF 2 so that two actuators would be sufficient for controlling this PKM. Yet the PKM is actuated by 3 actuators, which gives rise to actuation redundancy in the sense that the actuator forces are not independent. Such actuation redundancy has the potential to increase the EE-acceleration, to homogenize stiffness and manipulability, and to eliminate input singularities (where the motion of the moving platform is not controllable by the actuators), and thus to increase the usable workspace. The design of RA-PKM, and the possible dexterity improvement were addressed in several publications as for instance Garg et al. (2009); Gogu (2007); Krut et al. (2004); Kurtz & Hayward (1992); Lee et al. (1998); Nahon & Angeles (1989); O’Brien & Wen (1999); Shin et al. (2011); Wu et al. (2009). The existence of redundant actuators allows for control forces that have no effect on the PKM motion but rather lead to mechanical prestress within the PKM. This effect can be exploited for different second-level control tasks such as backlash avoidance and stiffness control. In"
+      },
+      {
+        "paperId": "f11a688ae62dc02242846ef7d5e82c99a7a105ec",
+        "externalIds": {
+          "MAG": "2924763302",
+          "CorpusId": 126546941
+        },
+        "title": "A method of operating an internal combustion engine, in which actuates a solenoid valve for injecting fuel",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "108669120",
+            "name": "E. Gfroerer"
+          },
+          {
+            "authorId": "153658812",
+            "name": "M. Krieg"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "100780873",
+            "name": "Markus Rueckle"
+          },
+          {
+            "authorId": "2058912214",
+            "name": "A. Schmitt"
+          },
+          {
+            "authorId": "2099342568",
+            "name": "Matthias Schnell"
+          },
+          {
+            "authorId": "101997710",
+            "name": "M. Siedentopf"
+          },
+          {
+            "authorId": "71792673",
+            "name": "Erik Tonner"
+          },
+          {
+            "authorId": "83523137",
+            "name": "B. Wichert"
+          },
+          {
+            "authorId": "103949993",
+            "name": "Thomas Wuerzbach"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "14c239a9c71e42a6c9f17b8c586991bc22577c84",
+        "externalIds": {
+          "MAG": "1542761374",
+          "DOI": "10.4271/2009-24-0079",
+          "CorpusId": 60629984
+        },
+        "title": "Closed Loop Control of an HCCI Multi-Cylinder Engine and Corresponding Adaptation Strategies",
+        "year": 2009,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2009-24-0079?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2009-24-0079, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2086380931",
+            "name": "Johannes Franz"
+          },
+          {
+            "authorId": "2058911464",
+            "name": "F. Schwarz"
+          },
+          {
+            "authorId": "2104276050",
+            "name": "M. Guenthner"
+          },
+          {
+            "authorId": "2095570682",
+            "name": "Joerg Reissing"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "98867998",
+            "name": "Christian Donn"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4743ac28feddbf1d333d8dc087d28595a38ecbb8",
+        "externalIds": {
+          "ArXiv": "0809.4676",
+          "MAG": "1504134844",
+          "CorpusId": 115174187
+        },
+        "title": "Deconvolving oscillatory transients with a Kalman filter",
+        "year": 2008,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/0809.4676, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": "This paper describes a method to filter oscillatory transients from measurements of a time series which were at least an order of magnitude larger than the signal to be measured. Based on a Kalman filter, it has an optimality property and a natural scaling parameter that allows to tune it to high resolution or low noise."
+      },
+      {
+        "paperId": "3a772affe34f0ac19157935ac3a3677199c0292e",
+        "externalIds": {
+          "MAG": "2773537860",
+          "CorpusId": 139120877
+        },
+        "title": "Method for functional diagnosis of a controllable tank ventilation valve of a fuel tank system of an internal combustion engine",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145492447",
+            "name": "A. Baumann"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "133643810",
+            "name": "A. Pape"
+          },
+          {
+            "authorId": "145374092",
+            "name": "R. Gal"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75a73bbafa34eb4edfa9cba8434fcad24d9e56c8",
+        "externalIds": {
+          "MAG": "2787850348",
+          "CorpusId": 116357789
+        },
+        "title": "Method for testing the operability of a tank ventilation system of a motor vehicle with an internal combustion engine",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "72838764",
+            "name": "A. Hassdenteufel"
+          },
+          {
+            "authorId": "152530722",
+            "name": "K.-B. Lederle"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "73928203",
+            "name": "M. Pfeil"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ad775aac2108a6a64bc964237eadd7d623a68005",
+        "externalIds": {
+          "MAG": "2790988491",
+          "CorpusId": 104001409
+        },
+        "title": "A method for tank ventilation in an internal combustion engine",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "52397879",
+            "name": "M. Streib"
+          },
+          {
+            "authorId": "72838764",
+            "name": "A. Hassdenteufel"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b0cf5a0d05a56ed7414618d7d71d565108fdce88",
+        "externalIds": {
+          "MAG": "1565216162",
+          "DOI": "10.4271/2001-01-1428",
+          "CorpusId": 108993138
+        },
+        "title": "Sounddesign - the BMW Inline Six-Cylinder Engine in Different Vehicle Applications",
+        "year": 2001,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2001-01-1428?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2001-01-1428, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2073214753",
+            "name": "U. Lindner"
+          },
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bc23bad8ba535ea76c66a683cb66e64bb29ea880",
+        "externalIds": {
+          "MAG": "2995827101",
+          "CorpusId": 215862238
+        },
+        "title": "On-line detection system with evaluation section for wheel- and track-related data for high-speed trains",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "73335198",
+            "name": "Dietmar Weider"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c01a7f5071eabbe81fc329a12f375c4c198a5331",
+        "externalIds": {
+          "MAG": "2786139239",
+          "CorpusId": 215768014
+        },
+        "title": "On-line recording system with evaluation unit for wheel and track-related data for high-speed trains",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1410021606",
+            "name": "A. Mueller"
+          },
+          {
+            "authorId": "73335198",
+            "name": "Dietmar Weider"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

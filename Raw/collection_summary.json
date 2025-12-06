@@ -1,0 +1,36 @@
+{
+  "collection_date": "2025-12-06 14:28:50",
+  "total_cohorts": 3,
+  "overall_stats": {
+    "total_authors": 103,
+    "successful_fetches": 103,
+    "failed_fetches": 0,
+    "success_rate": 100.0
+  },
+  "cohort_results": [
+    {
+      "cohort_name": "2006Cohert",
+      "total_authors": 27,
+      "successful_fetches": 27,
+      "failed_fetches": 0,
+      "saved_files": 27,
+      "failed_author_names": []
+    },
+    {
+      "cohort_name": "2016Cohert",
+      "total_authors": 24,
+      "successful_fetches": 24,
+      "failed_fetches": 0,
+      "saved_files": 24,
+      "failed_author_names": []
+    },
+    {
+      "cohort_name": "PresentCohert",
+      "total_authors": 52,
+      "successful_fetches": 52,
+      "failed_fetches": 0,
+      "saved_files": 52,
+      "failed_author_names": []
+    }
+  ]
+}

@@ -1,0 +1,2060 @@
+{
+  "name": "Z. Ren",
+  "author_ids": [
+    "31946279"
+  ],
+  "author_data": {
+    "authorId": "31946279",
+    "name": "Z. Ren",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "3bb22c6e95442776b195e85785ac01231da87f82",
+        "externalIds": {
+          "DBLP": "journals/tase/RenRC25",
+          "DOI": "10.1109/TASE.2024.3466183",
+          "CorpusId": 273046037
+        },
+        "title": "A Bounded Sub-Optimal Approach for Multi-Agent Combinatorial Path Finding",
+        "year": 2025,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TASE.2024.3466183?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TASE.2024.3466183, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Multi-Agent Path Finding (MAPF) seeks collision-free paths for multiple agents from start to goal locations. This paper considers a generalization of MAPF called Multi-Agent Combinatorial Path Finding (MCPF) where agents must collectively visit a set of intermediate target locations before reaching their goals. MCPF is challenging as it involves both planning collision-free paths for multiple agents and target sequencing, i.e., assigning targets to and computing the visiting order for each agent. A recent method Conflict-Based Steiner Search (CBSS) is developed to solve MCPF to optimality, which, however, does not scale well when the number of agents or targets is large (e.g. 50 targets). While MAPF research has developed methods to plan bounded sub-optimality paths for many agents, it remains unknown how to find bounded sub-optimal solutions in the presence of many targets. This paper fills this gap by developing a method AK* for target sequencing (A for Approximation and K* for K-best), which leverages approximation algorithms for traveling salesman problems. AK* is motivated by MCPF, but is a standalone method that can solve K-best routing problems in general. We prove that AK* has worst-case polynomial runtime complexity and finds bounded sub-optimal solutions. With AK*, we develop two CBSS variants that find bounded sub-optimal paths for MCPF. Our results verify the fast running speeds of our methods with up to 200 targets. Note to Practitioners—The motivation of this paper originates from the need to plan conflict-free paths for multiple mobile robots in cluttered environment in warehouse logistics, manufacturing and inspection. While existing methods for multi-agent planning typically consider finding paths from starts to goals, this paper investigates the case, where agents must collectively visit a set of intermediate target locations before reaching their goals, for the purpose of inspection, picking or placing parts, etc. To solve the problem, this paper first develops an algorithm to find K-best solutions for traveling salesman problems with bounded sub-optimality, which then leads to two multi-agent planners that can handle hundreds of targets and tens of agents. We provide a Gazebo simulation to showcase the usage of the planner in a warehouse like environment."
+      },
+      {
+        "paperId": "6ba1042c3d66b006170727acd56181c012ac029c",
+        "externalIds": {
+          "DBLP": "journals/trob/PhilipRRC25",
+          "DOI": "10.1109/TRO.2025.3588754",
+          "CorpusId": 266162971
+        },
+        "title": "C$^{*}$: A New Bounding Approach for the Moving-Target Traveling Salesman Problem",
+        "year": 2025,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TRO.2025.3588754?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TRO.2025.3588754, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2273549758",
+            "name": "Allen George Philip"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "70e0b166a9e44c9815c0b30d6aa5ebf31ce5a89f",
+        "externalIds": {
+          "DBLP": "journals/ai/RenHLFKSRC25",
+          "DOI": "10.1016/j.artint.2024.104260",
+          "CorpusId": 274494311
+        },
+        "title": "EMOA*: A framework for search-based multi-objective path planning",
+        "year": 2025,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.artint.2024.104260?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.artint.2024.104260, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2334233882",
+            "name": "Carlos Hernández"
+          },
+          {
+            "authorId": "2288575679",
+            "name": "Maxim Likhachev"
+          },
+          {
+            "authorId": "2304080880",
+            "name": "Ariel Felner"
+          },
+          {
+            "authorId": "2286938089",
+            "name": "Sven Koenig"
+          },
+          {
+            "authorId": "2342450638",
+            "name": "Oren Salzman"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "73b3169d8a1dfee752af9dda9af3ee13e1273b37",
+        "externalIds": {
+          "DBLP": "conf/icra/ChenXCWRCS25",
+          "DOI": "10.1109/ICRA55743.2025.11128392",
+          "CorpusId": 281095131
+        },
+        "title": "Propagative Distance Optimization for Motion Planning",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICRA55743.2025.11128392?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICRA55743.2025.11128392, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2295855894",
+            "name": "Yu Chen"
+          },
+          {
+            "authorId": "2295768540",
+            "name": "Jinyun Xu"
+          },
+          {
+            "authorId": "2309657486",
+            "name": "Yilin Cai"
+          },
+          {
+            "authorId": "2379280943",
+            "name": "Ting-Wei Wong"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          },
+          {
+            "authorId": "2307000619",
+            "name": "Guanya Shi"
+          }
+        ],
+        "abstract": "This paper focuses on the motion planning problem for serial articulated robots with revolute joints under kinematic constraints. Many motion planners leverage iterative local optimization methods but are often trapped in local minima due to non-convexity of the problem. A key reason for the non-convexity is the trigonometric term when parameterizing the kinematics using joint angles. Recent distance-based formulations can eliminate these trigonometric terms by formulating the kinematics based on distances, and has shown superior performance against classic joint angle based formulations in domains like inverse kinematics (IK). However, distance-based kinematics formulations have not yet been studied for motion planning, and naively applying them for motion planning may lead to poor computational efficiency. In particular, IK seeks one configuration while motion planning seeks a sequence of configurations, which greatly increases the scale of the underlying optimization problem. This paper proposes Propagative Distance Optimization for Motion Planning (PDOMP), which addresses the challenge by (i) introducing a new compact representation that reduces the number of variables in the distance-based formulation, and (ii) leveraging the chain structure to efficiently compute forward kinematics and Jacobians of the robot among waypoints along a path. Test results show that PDOMP runs up to 10 times faster than the sampling-based and angle-based-optimization baseline methods."
+      },
+      {
+        "paperId": "958a2a53d82d65f6befd1617a42af816cf715b41",
+        "externalIds": {
+          "ArXiv": "2509.08743",
+          "DBLP": "journals/corr/abs-2509-08743",
+          "DOI": "10.48550/arXiv.2509.08743",
+          "CorpusId": 281243821
+        },
+        "title": "Parallel, Asymptotically Optimal Algorithms for Moving Target Traveling Salesman Problems",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.08743, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321408172",
+            "name": "Anoop Bhat"
+          },
+          {
+            "authorId": "1492122304",
+            "name": "Geordan Gutow"
+          },
+          {
+            "authorId": "2278342809",
+            "name": "Bhaskar Vundurthy"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "The Moving Target Traveling Salesman Problem (MT-TSP) seeks an agent trajectory that intercepts several moving targets, within a particular time window for each target. In the presence of generic nonlinear target trajectories or kinematic constraints on the agent, no prior algorithm guarantees convergence to an optimal MT-TSP solution. Therefore, we introduce the Iterated Random Generalized (IRG) TSP framework. The key idea behind IRG is to alternate between randomly sampling a set of agent configuration-time points, corresponding to interceptions of targets, and finding a sequence of interception points by solving a generalized TSP (GTSP). This alternation enables asymptotic convergence to the optimum. We introduce two parallel algorithms within the IRG framework. The first algorithm, IRG-PGLNS, solves GTSPs using PGLNS, our parallelized extension of the state-of-the-art solver GLNS. The second algorithm, Parallel Communicating GTSPs (PCG), solves GTSPs corresponding to several sets of points simultaneously. We present numerical results for three variants of the MT-TSP: one where intercepting a target only requires coming within a particular distance, another where the agent is a variable-speed Dubins car, and a third where the agent is a redundant robot arm. We show that IRG-PGLNS and PCG both converge faster than a baseline based on prior work."
+      },
+      {
+        "paperId": "9f1ec41a4a179f875a4c8dc33dbb6de9ae9a6eec",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2504-14680",
+          "ArXiv": "2504.14680",
+          "DOI": "10.1109/ICRA55743.2025.11128828",
+          "CorpusId": 277955805
+        },
+        "title": "A Complete and Bounded-Suboptimal Algorithm for a Moving Target Traveling Salesman Problem with Obstacles in 3D*",
+        "year": 2025,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.14680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321408172",
+            "name": "Anoop Bhat"
+          },
+          {
+            "authorId": "1492122304",
+            "name": "Geordan Gutow"
+          },
+          {
+            "authorId": "2278342809",
+            "name": "Bhaskar Vundurthy"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "The moving target traveling salesman problem with obstacles (MT-TSP-O) seeks an obstacle-free trajectory for an agent that intercepts a given set of moving targets, each within specified time windows, and returns to the agent's starting position. Each target moves with a constant velocity within its time windows, and the agent has a speed limit no smaller than any target's speed. We present FMC*-TSP, the first complete and bounded-suboptimal algorithm for the MT-TSP-O, and results for an agent whose configuration space is $\\mathbb{R}^{3}$. Our algorithm interleaves a high-level search and a lowlevel search, where the high-level search solves a generalized traveling salesman problem with time windows (GTSP-TW) to find a sequence of targets and corresponding time windows for the agent to visit. Given such a sequence, the low-level search then finds an associated agent trajectory. To solve the low-level planning problem, we develop a new algorithm called FMC*, which finds a shortest path on a graph of convex sets (GCS) via implicit graph search and pruning techniques specialized for problems with moving targets. We test FMC*-TSP on 280 problem instances with up to 40 targets and demonstrate its smaller median runtime than a baseline based on prior work."
+      },
+      {
+        "paperId": "d09c3088d3bb8f765bf0e49a65e04a42b6b7b4b7",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2501-06130",
+          "ArXiv": "2501.06130",
+          "DOI": "10.1109/CASE58245.2025.11163754",
+          "CorpusId": 275458659
+        },
+        "title": "A Mixed-Integer Conic Program for the Multi-Agent Moving-Target Traveling Salesman Problem",
+        "year": 2025,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.06130, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2273549758",
+            "name": "Allen George Philip"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "The Moving-Target Traveling Salesman Problem (MT-TSP) seeks a shortest path for an agent that starts at a stationary depot, visits a set of moving targets exactly once, each within one of their respective time windows, and returns to the depot. In this paper, we introduce a new Mixed-Integer Conic Program (MICP) formulation for the Multi-Agent Moving-Target Traveling Salesman Problem (MA-MT-TSP), a generalization of the MT-TSP involving multiple agents. Our approach begins by restating the current state-of-the-art MICP formulation for MA-MT-TSP as a Nonconvex Mixed-Integer Nonlinear Program (MINLP), followed by a novel reformulation into a new MICP. We present computational results demonstrating that our formulation outperforms the state-of-the-art, achieving up to two orders of magnitude reduction in runtime, and over 90% improvement in optimality gap."
+      },
+      {
+        "paperId": "7933176f5412832f59f4e7d90eba852d2ee75393",
+        "externalIds": {
+          "ArXiv": "2406.11572",
+          "DBLP": "journals/corr/abs-2406-11572",
+          "DOI": "10.48550/arXiv.2406.11572",
+          "CorpusId": 270560506
+        },
+        "title": "Propagative Distance Optimization for Constrained Inverse Kinematics",
+        "year": 2024,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.11572, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2295855894",
+            "name": "Yu Chen"
+          },
+          {
+            "authorId": "2233758437",
+            "name": "Yilin Cai"
+          },
+          {
+            "authorId": "2295768540",
+            "name": "Jinyun Xu"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2307000619",
+            "name": "Guanya Shi"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "This paper investigates a constrained inverse kinematic (IK) problem that seeks a feasible configuration of an articulated robot under various constraints such as joint limits and obstacle collision avoidance. Due to the high-dimensionality and complex constraints, this problem is often solved numerically via iterative local optimization. Classic local optimization methods take joint angles as the decision variable, which suffers from non-linearity caused by the trigonometric constraints. Recently, distance-based IK methods have been developed as an alternative approach that formulates IK as an optimization over the distances among points attached to the robot and the obstacles. Although distance-based methods have demonstrated unique advantages, they still suffer from low computational efficiency, since these approaches usually ignore the chain structure in the kinematics of serial robots. This paper proposes a new method called propagative distance optimization for constrained inverse kinematics (PDO-IK), which captures and leverages the chain structure in the distance-based formulation and expedites the optimization by computing forward kinematics and the Jacobian propagatively along the kinematic chain. Test results show that PDO-IK runs up to two orders of magnitude faster than the existing distance-based methods under joint limits constraints and obstacle avoidance constraints. It also achieves up to three times higher success rates than the conventional joint-angle-based optimization methods for IK problems. The high runtime efficiency of PDO-IK allows the real-time computation (10$-$1500 Hz) and enables a simulated humanoid robot with 19 degrees of freedom (DoFs) to avoid moving obstacles, which is otherwise hard to achieve with the baselines."
+      },
+      {
+        "paperId": "86ab62dfa8429ef42383f1f2a502fe3ba0772413",
+        "externalIds": {
+          "DBLP": "conf/socs/Zhang0R24",
+          "DOI": "10.1609/socs.v17i1.31591",
+          "CorpusId": 270206114
+        },
+        "title": "A Short Summary of Multi-Agent Combinatorial Path Finding with Heterogeneous Task Duration (Extended Abstract)",
+        "year": 2024,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://ojs.aaai.org/index.php/SOCS/article/download/31591/33751",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1609/socs.v17i1.31591?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/socs.v17i1.31591, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2268430402",
+            "name": "Yuanhang Zhang"
+          },
+          {
+            "authorId": "2268461415",
+            "name": "Hesheng Wang"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          }
+        ],
+        "abstract": "Multi-Agent Combinatorial Path Finding (MCPF) seeks collision-free paths for multiple agents from their initial locations to destinations, visiting a set of intermediate target locations in the middle of the paths, while minimizing the sum of arrival times. While a few approaches have been developed to handle MCPF, most of them simply direct the agent to visit the targets without considering the task duration, i.e., the amount of time needed for an agent to execute the task (such as picking an item) at a target location. MCPF is NP-hard to solve to optimality, and the inclusion of task duration further complicates the problem. To handle task duration, we develop two methods, where the first method post-processes the paths planned by any MCPF planner to include the task duration and has no solution optimality guarantee; and the second method considers task duration during planning and is able to ensure solution optimality. The numerical and simulation results show that our methods can handle up to 20 agents and 50 targets in the presence of task duration, and can execute the paths subject to robot motion disturbance."
+      },
+      {
+        "paperId": "929fd846b778f988dd098323da31772b9ac3601b",
+        "externalIds": {
+          "DBLP": "conf/socs/CaoX0CR24",
+          "DOI": "10.1609/socs.v17i1.31537",
+          "CorpusId": 270201864
+        },
+        "title": "Heuristic Search for the Orienteering Problem with Time-Varying Reward",
+        "year": 2024,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://ojs.aaai.org/index.php/SOCS/article/download/31537/33697",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1609/socs.v17i1.31537?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/socs.v17i1.31537, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2304349858",
+            "name": "Chao Cao"
+          },
+          {
+            "authorId": "2295768540",
+            "name": "Jinyun Xu"
+          },
+          {
+            "authorId": "2304361314",
+            "name": "Ji Zhang"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          }
+        ],
+        "abstract": "The Orienteering Problem (OP) seeks a path on a graph to maximize total rewards collected subject to a path length budget. Typically, a reward is achieved by visiting a vertex in the graph, and such a reward is constant for all time. This paper considers a variant of OP where the reward of each vertex is an arbitrary time-dependent function, and hence the name time-varying reward OP (TR-OP). To solve this problem, we develop a novel heuristic search algorithm called Reward Maximization A* (RMA*), which is guaranteed to find an optimal solution to TR-OP. We also develop a fast method to compute an admissible heuristic for RMA* that can effectively direct the search to save computational effort. Furthermore, we introduce a hyper-parameter in RMA* that trades off between solution quality and runtime efficiency for RMA*. We benchmark RMA* against a recent dynamic programming (DP) approach, which runs fast in practice, but has no guarantee of the solution optimality. In our tests, RMA* reduces the runtime by up to 70% compared to DP. By adjusting the hyper-parameter, RMA* is able to find solutions with up to 30% more rewards than those found by DP."
+      },
+      {
+        "paperId": "cc1b751d556fe68d5743ca1c73c8eccf033d82bd",
+        "externalIds": {
+          "DBLP": "conf/iros/PhilipRRC24",
+          "ArXiv": "2403.04917",
+          "DOI": "10.1109/IROS58592.2024.10802374",
+          "CorpusId": 268297013
+        },
+        "title": "A Mixed-Integer Conic Program for the Moving-Target Traveling Salesman Problem based on a Graph of Convex Sets",
+        "year": 2024,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2403.04917",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.04917, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2273549758",
+            "name": "Allen George Philip"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "This paper introduces a new formulation that finds the optimum for the Moving-Target Traveling Salesman Problem (MT-TSP), which seeks to find a shortest path for an agent, that starts at a depot, visits a set of moving targets exactly once within their assigned time-windows, and returns to the depot. The formulation relies on the key idea that when the targets move along lines, their trajectories become convex sets within the space-time coordinate system. The problem then reduces to finding the shortest path within a graph of convex sets, subject to some speed constraints. We compare our formulation with the current state-of-the-art Mixed Integer Conic Program (MICP) formulation for the MT-TSP. The experimental results show that our formulation outperforms the MICP for instances with up to 20 targets, with up to two orders of magnitude reduction in runtime, and up to a 60% tighter optimality gap. We also show that the solution cost from the convex relaxation of our formulation provides significantly tighter lower-bounds for the MT-TSP than the ones from the MICP."
+      },
+      {
+        "paperId": "fd834b30d0d2bdd2693283cfb305e1f75b4180a9",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2409-09852",
+          "ArXiv": "2409.09852",
+          "DOI": "10.48550/arXiv.2409.09852",
+          "CorpusId": 272689149
+        },
+        "title": "A Complete Algorithm for a Moving Target Traveling Salesman Problem with Obstacles",
+        "year": 2024,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.09852, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321408172",
+            "name": "Anoop Bhat"
+          },
+          {
+            "authorId": "1492122304",
+            "name": "Geordan Gutow"
+          },
+          {
+            "authorId": "2278342809",
+            "name": "Bhaskar Vundurthy"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "The moving target traveling salesman problem with obstacles (MT-TSP-O) is a generalization of the traveling salesman problem (TSP) where, as its name suggests, the targets are moving. A solution to the MT-TSP-O is a trajectory that visits each moving target during a certain time window(s), and this trajectory avoids stationary obstacles. We assume each target moves at a constant velocity during each of its time windows. The agent has a speed limit, and this speed limit is no smaller than any target's speed. This paper presents the first complete algorithm for finding feasible solutions to the MT-TSP-O. Our algorithm builds a tree where the nodes are agent trajectories intercepting a unique sequence of targets within a unique sequence of time windows. We generate each of a parent node's children by extending the parent's trajectory to intercept one additional target, each child corresponding to a different choice of target and time window. This extension consists of planning a trajectory from the parent trajectory's final point in space-time to a moving target. To solve this point-to-moving-target subproblem, we define a novel generalization of a visibility graph called a moving target visibility graph (MTVG). Our overall algorithm is called MTVG-TSP. To validate MTVG-TSP, we test it on 570 instances with up to 30 targets. We implement a baseline method that samples trajectories of targets into points, based on prior work on special cases of the MT-TSP-O. MTVG-TSP finds feasible solutions in all cases where the baseline does, and when the sum of the targets' time window lengths enters a critical range, MTVG-TSP finds a feasible solution with up to 38 times less computation time."
+      },
+      {
+        "paperId": "0ceb03c6f43e5f4b48b6ea031f7bfd3d8bc57a74",
+        "externalIds": {
+          "DBLP": "journals/tits/RenRSRC23",
+          "DOI": "10.1109/TITS.2023.3293039",
+          "CorpusId": 260069456
+        },
+        "title": "ERCA*: A New Approach for the Resource Constrained Shortest Path Problem",
+        "year": 2023,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TITS.2023.3293039?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TITS.2023.3293039, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2409488",
+            "name": "Zachary B. Rubinstein"
+          },
+          {
+            "authorId": "2111046427",
+            "name": "Stephen F. Smith"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "The Resource Constrained Shortest Path Problem (RCSPP) seeks to determine a minimum-cost path between a start and a goal location while ensuring that one or multiple types of resource consumed along the path do not exceed their limits. This problem is often solved on a graph where a path is incrementally built from the start towards the goal during the search. RCSPP is computationally challenging as comparing these partial solution paths is based on multiple criteria (i.e., the accumulated cost and resource along the path), and in general, there does not exist a single path that optimizes all criteria simultaneously. Consequently, the search needs to maintain and explore a large number of partial paths in order to find an optimal solution. While a variety of algorithms have been developed to solve RCSPP, they either have little consideration about efficiently comparing and maintaining the partial paths, which reduces their overall runtime efficiency, or are restricted to handle only one resource constraint as opposed to multiple resource constraints. This paper develops Enhanced Resource Constrained A* (ERCA*), a fast A*-based algorithm that can find an optimal solution while satisfying multiple resource constraints. ERCA* leverages both the recent advances in multi-objective path planning to efficiently compare and maintain partial paths, and techniques from the existing RCSPP literature. Furthermore, ERCA* has a functional parameter to broker a trade-off between solution quality and runtime efficiency. The results show ERCA* often runs several orders of magnitude faster than an existing leading algorithm for RCSPP."
+      },
+      {
+        "paperId": "137b60601e4276ec1072cd778611e7dccb09d3f6",
+        "externalIds": {
+          "ArXiv": "2311.15330",
+          "DBLP": "journals/corr/abs-2311-15330",
+          "DOI": "10.48550/arXiv.2311.15330",
+          "CorpusId": 265456240
+        },
+        "title": "Multi-Agent Combinatorial Path Finding with Heterogeneous Task Duration",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2311.15330, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2268430402",
+            "name": "Yuanhang Zhang"
+          },
+          {
+            "authorId": "2268461415",
+            "name": "Hesheng Wang"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          }
+        ],
+        "abstract": "Multi-Agent Combinatorial Path Finding (MCPF) seeks collision-free paths for multiple agents from their initial locations to destinations, visiting a set of intermediate target locations in the middle of the paths, while minimizing the sum of arrival times. While a few approaches have been developed to handle MCPF, most of them simply direct the agent to visit the targets without considering the task duration, i.e., the amount of time needed for an agent to execute the task (such as picking an item) at a target location. MCPF is NP-hard to solve to optimality, and the inclusion of task duration further complicates the problem. This paper investigates heterogeneous task duration, where the duration can be different with respect to both the agents and targets. We develop two methods, where the first method post-processes the paths planned by any MCPF planner to include the task duration and has no solution optimality guarantee; and the second method considers task duration during planning and is able to ensure solution optimality. The numerical and simulation results show that our methods can handle up to 20 agents and 50 targets in the presence of task duration, and can execute the paths subject to robot motion disturbance."
+      },
+      {
+        "paperId": "159a747a8801ebd28a4157b76a1ec6582bc27790",
+        "externalIds": {
+          "DBLP": "conf/aips/Ren00KRC23",
+          "DOI": "10.1609/icaps.v33i1.27214",
+          "CorpusId": 231573496
+        },
+        "title": "Binary Branching Multi-Objective Conflict-Based Search for Multi-Agent Path Finding",
+        "year": 2023,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://ojs.aaai.org/index.php/ICAPS/article/download/27214/26987",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1609/icaps.v33i1.27214?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1609/icaps.v33i1.27214, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "5663878",
+            "name": "Jiaoyang Li"
+          },
+          {
+            "authorId": null,
+            "name": "Han Zhang"
+          },
+          {
+            "authorId": "1779724",
+            "name": "Sven Koenig"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "This paper considers a multi-agent multi-objective path-finding problem that requires not only finding collision-free paths for multiple agents from their respective start locations to their respective goal locations but also optimizing multiple objectives simultaneously. In general, there is no single solution that optimizes all the objectives simultaneously, and the problem is thus to find the so-called Pareto-optimal frontier. To solve this problem, an algorithm called Multi-Objective Conflict-Based Search (MO-CBS) was recently developed and is guaranteed to find the exact Pareto-optimal frontier. However, MO-CBS does not scale well with the number of agents due to the large branching factor of the search, which leads to a lot of duplicated effort in agent-agent collision resolution. This paper therefore develops a new algorithm called Binary Branching MO-CBS (BB-MO-CBS) that reduces the branching factor as well as the duplicated collision resolution during the search, which expedites the search as a result. Our experimental results show that BB-MO-CBS reduces the number of conflicts by up to two orders of magnitude and often doubles or triples the success rates of MO-CBS on various maps given a runtime limit."
+      },
+      {
+        "paperId": "578aa1d0f694f0d0ba5ec64ec00df7cd2547c22c",
+        "externalIds": {
+          "ArXiv": "2312.05499",
+          "DBLP": "journals/corr/abs-2312-05499",
+          "DOI": "10.48550/arXiv.2312.05499",
+          "CorpusId": 280692909
+        },
+        "title": "C*: A New Bounding Approach for the Moving-Target Traveling Salesman Problem",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2312.05499, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2273549758",
+            "name": "Allen George Philip"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "We introduce a new bounding approach called Continuity* C*, which provides optimality guarantees for the Moving-Target Traveling Salesman Problem (MT-TSP). Our approach relaxes the continuity constraints on the agent's tour by partitioning the targets' trajectories into smaller segments. This allows the agent to arrive at any point within a segment and depart from any point in the same segment when visiting each target. This formulation enables us to pose the bounding problem as a Generalized Traveling Salesman Problem (GTSP) on a graph, where the cost of traveling along an edge requires solving a new problem called the Shortest Feasible Travel (SFT). We present various methods for computing bounds for the SFT problem, leading to several variants of C*. We first prove that the proposed algorithms provide valid lower-bounds for the MT-TSP. Additionally, we provide computational results to validate the performance of all C* variants on instances with up to 15 targets. For the special case where targets move along straight lines, we compare our C* variants with a mixed-integer Second Order Conic Program (SOCP) based method, the current state-of-the-art solver for the MT-TSP. While the SOCP-based method performs well on instances with 5 and 10 targets, C* outperforms it on instances with 15 targets. For the general case, on average, our approaches find feasible solutions within approximately 4.5% of the lower-bounds for the tested instances."
+      },
+      {
+        "paperId": "8ea83f78f020e9cd8fbb58efb9c19e976b4853af",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2309-10796",
+          "ArXiv": "2309.10796",
+          "DOI": "10.1109/LRA.2025.3540736",
+          "CorpusId": 262053678
+        },
+        "title": "Heuristic Search for Path Finding With Refuelling",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2309.10796",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.10796, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2335620816",
+            "name": "Shizhe Zhao"
+          },
+          {
+            "authorId": "2242865548",
+            "name": "Anushtup Nandy"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          }
+        ],
+        "abstract": "This letter considers a generalization of the Path Finding (PF) problem with refuelling constraints referred to as the Gas Station Problem (GSP). Similar to PF, given a graph where vertices are gas stations with known fuel prices, and edge costs are the gas consumption between the two vertices, GSPseeks a minimum-cost path from the start to the goal vertex for a robot with a limited gas tank and a limited number of refuelling stops. While GSPis polynomial-time solvable, it remains a challenge to quickly compute an optimal solution in practice since it requires simultaneously determine the path, where to make the stops, and the amount to refuel at each stop. This letter develops a heuristic search algorithm called <inline-formula><tex-math notation=\"LaTeX\">$\\text{Refuel A}^*$</tex-math></inline-formula> (<inline-formula><tex-math notation=\"LaTeX\">$\\text{RF-A}^*$</tex-math></inline-formula>) that iteratively constructs partial solution paths from the start to the goal guided by a heuristic while leveraging dominance rules for pruning during planning. <inline-formula><tex-math notation=\"LaTeX\">$\\text{RF-A}^*$</tex-math></inline-formula>is guaranteed to find an optimal solution and often runs 2 to 8 times faster than the existing approaches in large city maps with several hundreds of gas stations."
+      },
+      {
+        "paperId": "9d718281b9a32cbe13f1a047b7a65d043cc2dbc8",
+        "externalIds": {
+          "DBLP": "conf/iros/SrinivasanGRAVC23",
+          "DOI": "10.1109/IROS55552.2023.10341353",
+          "CorpusId": 264041658
+        },
+        "title": "Multi-Agent Multi-Objective Ergodic Search Using Branch and Bound",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IROS55552.2023.10341353?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IROS55552.2023.10341353, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1653666061",
+            "name": "A. Srinivasan"
+          },
+          {
+            "authorId": "1492122304",
+            "name": "Geordan Gutow"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2257979125",
+            "name": "Ian Abraham"
+          },
+          {
+            "authorId": "2278342809",
+            "name": "Bhaskar Vundurthy"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Search and rescue applications often need multiple agents to complete a set of conflicting tasks. This paper studies a Multi-Agent Multi-Objective Ergodic Search (MA-MO-ES) approach to this problem where each objective or task is to cover a domain subject to an information map. The goal is to allocate coverage tasks to agents so that all maps are explored ergodically. The combinatorial nature of task allocation makes it computationally expensive to solve for optimal allocation using brute force. Apart from a large number of possible allocations, computing the cost of a task allocation is itself an expensive planning problem. To mitigate the computational challenge, we present a branch and bound-based algorithm with pruning techniques that reduce the number of allocations to be searched to find optimal coverage task allocation. We also present an approach to leverage the similarity between information maps to further reduce computation. Extensive testing on 147 randomly generated test cases shows an order of magnitude improvement in runtime compared to an exhaustive brute force approach."
+      },
+      {
+        "paperId": "b0829ecc45895e41ce6beaa770a0f45507a4cd04",
+        "externalIds": {
+          "DBLP": "conf/socs/RenRC23",
+          "DOI": "10.1109/ICRA48891.2023.10160864",
+          "CorpusId": 262056177
+        },
+        "title": "Search Algorithms for Multi-Agent Teamwise Cooperative Path Finding",
+        "year": 2023,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICRA48891.2023.10160864?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICRA48891.2023.10160864, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2256775663",
+            "name": "Chaoran Zhang"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Multi-Agent Path Finding (MA-PF) computes a set of collision-free paths for multiple agents from their respective starting locations to destinations. This paper considers a generalization of MA-PF called Multi-Agent Teamwise Cooperative Path Finding (MA-TC-PF), where agents are grouped as multiple teams and each team has its own objective to be minimized. For example, an objective can be the sum or max of individual arrival times of the agents. In general, there is more than one team, and MA-TC-PF is thus a multi-objective planning problem with the goal of finding the entire Pareto-optimal front that represents all possible trade-offs among the objectives of the teams. To solve MA-TC-PF, we propose two algorithms TC-CBS and TC-M*, which leverage the existing CBS and M* for conventional MA-PF. We discuss the conditions under which the proposed algorithms are complete and are guaranteed to find the Pareto-optimal front. We present numerical results for several types of MA-TC-PF problems."
+      },
+      {
+        "paperId": "ca934fb063dc16f89712de7bd1834e60f5f3299e",
+        "externalIds": {
+          "DBLP": "journals/ral/YanLRZYCYZS23",
+          "DOI": "10.1109/LRA.2023.3281262",
+          "CorpusId": 259121829
+        },
+        "title": "MUI-TARE: Cooperative Multi-Agent Exploration With Unknown Initial Position",
+        "year": 2023,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LRA.2023.3281262?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LRA.2023.3281262, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2185745209",
+            "name": "Jingtian Yan"
+          },
+          {
+            "authorId": "2220591832",
+            "name": "Xingqiao Lin"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2143848689",
+            "name": "Shiqi Zhao"
+          },
+          {
+            "authorId": "88919489",
+            "name": "Jieqiong Yu"
+          },
+          {
+            "authorId": "1959840144",
+            "name": "Chao Cao"
+          },
+          {
+            "authorId": "2055975387",
+            "name": "Peng Yin"
+          },
+          {
+            "authorId": "2116921472",
+            "name": "Ji Zhang"
+          },
+          {
+            "authorId": "32634992",
+            "name": "S. Scherer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce8bcd8db8abfb3a2f39819c9b8af31bdfd22d13",
+        "externalIds": {
+          "DBLP": "conf/mrs/TangRLS23",
+          "ArXiv": "2307.00663",
+          "DOI": "10.1109/MRS60187.2023.10416794",
+          "CorpusId": 259316496
+        },
+        "title": "Solving Multi-Agent Target Assignment and Path Finding with a Single Constraint Tree",
+        "year": 2023,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2307.00663",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2307.00663, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31431646",
+            "name": "Yimin Tang"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "5663878",
+            "name": "Jiaoyang Li"
+          },
+          {
+            "authorId": "9076478",
+            "name": "K. Sycara"
+          }
+        ],
+        "abstract": "The Combined Target-Assignment and Path-Finding (TAPF) problem requires simultaneously assigning targets to agents and planning collision-free paths for them from their start locations to their assigned targets. As a leading approach to addressing TAPF, Conflict-Based Search with Target Assignment (CBS-TA) leverages K-best target assignments to create multiple search trees and Conflict-Based Search (CBS) to resolve collisions in each tree. While CBSTA finds optimal solutions, it faces scalability challenges due to the duplicated collision resolution in multiple trees and the expensive computation of K-best assignments. We introduce Incremental Target Assignment CBS (ITA-CBS) to bypass these two computational bottlenecks. ITA-CBS generates only a single search tree and avoids computing K-best assignments by incrementally computing new 1 -best assignments during the search. We show that ITA-CBS, in theory, is guaranteed to find optimal solutions and, in practice, runs faster than CBS-TA in 96.1% of 6,334 test cases."
+      },
+      {
+        "paperId": "cf95a77a85d8633f09b97b76600c2e2e0960eb10",
+        "externalIds": {
+          "DBLP": "journals/trob/RenRC23",
+          "DOI": "10.1109/TRO.2023.3266993",
+          "CorpusId": 258392454
+        },
+        "title": "CBSS: A New Approach for Multiagent Combinatorial Path Finding",
+        "year": 2023,
+        "citationCount": 36,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TRO.2023.3266993?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TRO.2023.3266993, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Conventional multiagent path finding (MAPF) problems aim to compute an ensemble of collision-free paths for multiple agents from their respective starting locations to preallocated destinations. This article considers a generalized version of MAPF called multiagent combinatorial path finding, where agents must collectively visit a large number of intermediate target locations along their paths before arriving at destinations. This problem involves not only planning collision-free paths for multiple agents but also assigning targets and specifying the visiting order for each agent (i.e., target sequencing). To solve the problem, we leverage conflict-based search (CBS) for MAPF and propose a novel approach called conflict-based Steiner search (CBSS). CBSS interleaves 1) the collision resolution strategy in CBS to bypass the curse of dimensionality in MAPF and 2) multiple traveling salesman algorithms to handle the combinatorics in target sequencing, to compute optimal or bounded suboptimal paths for agents while visiting all the targets. We also develop two variants of CBSS that trade off runtime against solution optimality. Our test results verify the advantage of CBSS over the baselines in terms of computing cheaper paths and improving success rates within a runtime limit for up to 20 agents and 50 targets. Finally, we run both Gazebo simulation and physical robot tests to validate that the planned paths are executable."
+      },
+      {
+        "paperId": "e1b0d0517f9ce94d286a71b55534b83a49a1fa20",
+        "externalIds": {
+          "DBLP": "journals/trob/RenSVAC23",
+          "DOI": "10.1109/TRO.2023.3284358",
+          "CorpusId": 259417371
+        },
+        "title": "A Pareto-Optimal Local Optimization Framework for Multiobjective Ergodic Search",
+        "year": 2023,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TRO.2023.3284358?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TRO.2023.3284358, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "1653666061",
+            "name": "A. Srinivasan"
+          },
+          {
+            "authorId": "2278342809",
+            "name": "Bhaskar Vundurthy"
+          },
+          {
+            "authorId": "144452150",
+            "name": "Ian Abraham"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Our work is motivated by humanitarian assistant and disaster relief (HADR) where often it is critical to find signs of life in the presence of conflicting criteria, objectives, and information. We believe ergodic search can provide a framework for exploiting available information as well as exploring for new information in applications, such as HADR. Existing ergodic search methods typically consider search using only a single information map. However, one can readily envision many scenarios where multiple information maps that encode different types of relevant information are used. Ergodic search methods currently do not possess the ability to simultaneously search multiple information maps, nor do they have a way to balance which information gets priority. This leads us to formulate a multiobjective ergodic search (MO-ES) problem, which aims to find the so-called Pareto-optimal solutions, for the purpose of providing human decision makers various solutions that trade off among conflicting criteria. To efficiently solve MO-ES, we develop a framework called sequential local ergodic search (SL-ES), which leverages the recent advances in ergodic search methods as well as the idea of local optimization to efficiently compute Pareto-optimal solutions. Our numerical results show that SL-ES computes solutions of better quality and runs faster than the baselines."
+      },
+      {
+        "paperId": "e463aa54338491a77b937a3003a276f86a549071",
+        "externalIds": {
+          "DBLP": "journals/scirobotics/CaoZRCZ23",
+          "DOI": "10.1126/scirobotics.adf0970",
+          "CorpusId": 259975388,
+          "PubMed": "37467309"
+        },
+        "title": "Representation granularity enables time-efficient autonomous exploration in large, complex worlds",
+        "year": 2023,
+        "citationCount": 68,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1126/scirobotics.adf0970?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1126/scirobotics.adf0970, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1959840144",
+            "name": "Chao Cao"
+          },
+          {
+            "authorId": "48809155",
+            "name": "H. Zhu"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          },
+          {
+            "authorId": "2116921472",
+            "name": "Ji Zhang"
+          }
+        ],
+        "abstract": "We propose a dual-resolution scheme to achieve time-efficient autonomous exploration with one or many robots. The scheme maintains a high-resolution local map of the robot’s immediate vicinity and a low-resolution global map of the remaining areas of the environment. We believe that the strength of our approach lies in this low- and high-resolution representation of the environment: The high-resolution local map ensures that the robots observe the entire region in detail, and because the local map is bounded, so is the computation burden to process it. The low-resolution global map directs the robot to explore the broad space and only requires lightweight computation and low bandwidth to communicate among the robots. This paper shows the strength of this approach for both single-robot and multirobot exploration. For multirobot exploration, we also introduce a “pursuit” strategy for sharing information among robots with limited communication. This strategy directs the robots to opportunistically approach each other. We found that the scheme could produce exploration paths with a bounded difference in length compared with the theoretical shortest paths. Empirically, for single-robot exploration, our method produced 80% higher time efficiency with 50% lower computational runtimes than state-of-the-art methods in more than 300 simulation and real-world experiments. For multirobot exploration, our pursuit strategy demonstrated higher exploration time efficiency than conventional strategies in more than 3400 simulation runs with up to 20 robots. Last, we discuss how our method was deployed in the DARPA Subterranean Challenge and demonstrated the fastest and most complete exploration among all teams. Description A dual-resolution framework for autonomous exploration delivers planning advancement and computational efficiency."
+      },
+      {
+        "paperId": "f83a000fac6e2698e17cc70500c5456e2bc3d52f",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2312-06314",
+          "ArXiv": "2312.06314",
+          "DOI": "10.1109/LRA.2024.3436333",
+          "CorpusId": 271618560
+        },
+        "title": "DMS*: Towards Minimizing Makespan for Multi-Agent Combinatorial Path Finding",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2312.06314",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2312.06314, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2242865548",
+            "name": "Anushtup Nandy"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Multi-Agent Combinatorial Path Finding (MCPF) seeks collision-free paths for multiple agents from their start to goal locations, while visiting a set of intermediate target locations in the middle of the paths. MCPF is challenging as it involves both planning collision-free paths for multiple agents and target sequencing, i.e., solving traveling salesman problems to assign targets to and find the visiting order for the agents. Recent work develops methods to address MCPF while minimizing the sum of individual arrival times at goals. Such a problem formulation may result in paths with different arrival times and lead to a long makespan, the maximum arrival time, among the agents. This letter proposes a min-max variant of MCPF, denoted as MCPF-max, that minimizes the makespan of the agents. While the existing methods (such as <monospace>MS*</monospace>) for MCPF can be adapted to solve MCPF-max, we further develop two new techniques based on <monospace>MS*</monospace> to defer the expensive target sequencing during planning to expedite the overall computation. We analyze the properties of the resulting algorithm Deferred <monospace>MS*</monospace> (<monospace>DMS*</monospace>), and test <monospace>DMS*</monospace> with up to 20 agents and 80 targets. We demonstrate the use of <monospace>DMS*</monospace> on differential-drive robots."
+      },
+      {
+        "paperId": "0c0b391a759c1ab5acf880424816949d39373f66",
+        "externalIds": {
+          "DBLP": "conf/rss/RenRC22",
+          "DOI": "10.15607/rss.2022.xviii.058",
+          "CorpusId": 248942342
+        },
+        "title": "Conflict-Based Steiner Search for Multi-Agent Combinatorial Path Finding",
+        "year": 2022,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.15607/rss.2022.xviii.058",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.15607/rss.2022.xviii.058?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.15607/rss.2022.xviii.058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "—Conventional Multi-Agent Path Finding (MAPF) problems aim to compute an ensemble of collision-free paths for multiple agents from their respective starting locations to pre-allocated destinations. This work considers a generalized version of MAPF called Multi-Agent Combinatorial Path Finding (MCPF) where agents must collectively visit a large number of intermediate target locations along their paths before arriving at destinations. This problem involves not only planning collision-free paths for multiple agents but also assigning targets and specifying the visiting order for each agent (i.e. multi-target sequencing). To solve the problem, we leverage the well-known Conflict-Based Search (CBS) for MAPF and propose a novel framework called Conflict-Based Steiner Search (CBSS). CBSS interleaves (1) the conflict resolving strategy in CBS to bypass the curse of dimensionality in MAPF and (2) multiple traveling salesman algorithms to handle the combinatorics in multi-target sequencing, to compute optimal or bounded sub-optimal paths for agents while visiting all the targets. Our extensive tests verify the advantage of CBSS over baseline approaches in terms of computing shorter paths and improving success rates within a runtime limit for up to 20 agents and 50 targets. We also evaluate CBSS with several MCPF variants, which demonstrates the generality of our problem formulation and the CBSS framework."
+      },
+      {
+        "paperId": "28fa9e9fafcd88e1c83f18e4017735e5e23082ed",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2209-10775",
+          "ArXiv": "2209.10775",
+          "DOI": "10.48550/arXiv.2209.10775",
+          "CorpusId": 252438975
+        },
+        "title": "MUI-TARE: Multi-Agent Cooperative Exploration with Unknown Initial Position",
+        "year": 2022,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2209.10775",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2209.10775, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2185745209",
+            "name": "Jingtian Yan"
+          },
+          {
+            "authorId": "2143612128",
+            "name": "Xing-Cheng Lin"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2143848689",
+            "name": "Shiqi Zhao"
+          },
+          {
+            "authorId": "88919489",
+            "name": "Jieqiong Yu"
+          },
+          {
+            "authorId": "1959840144",
+            "name": "Chao Cao"
+          },
+          {
+            "authorId": "2055975387",
+            "name": "Peng Yin"
+          },
+          {
+            "authorId": "2116921472",
+            "name": "Ji Zhang"
+          },
+          {
+            "authorId": "32634992",
+            "name": "S. Scherer"
+          }
+        ],
+        "abstract": "Multi-agent exploration of a bounded 3D environment with unknown initial positions of agents is a challenging problem. It requires quickly exploring the environments as well as robustly merging the sub-maps built by the agents. We take the view that the existing approaches are either aggressive or conservative: Aggressive strategies merge two sub-maps built by different agents together when overlap is detected, which can lead to incorrect merging due to the false-positive detection of the overlap and is thus not robust. Conservative strategies direct one agent to revisit an excessive amount of the historical trajectory of another agent for verification before merging, which can lower the exploration efficiency due to the repeated exploration of the same space. To intelligently balance the robustness of sub-map merging and exploration efficiency, we develop a new approach for lidar-based multi-agent exploration, which can direct one agent to repeat another agent's trajectory in an \\emph{adaptive} manner based on the quality indicator of the sub-map merging process. Additionally, our approach extends the recent single-agent hierarchical exploration strategy to multiple agents in a \\emph{cooperative} manner by planning for agents with merged sub-maps together to further improve exploration efficiency. Our experiments show that our approach is up to 50\\% more efficient than the baselines on average while merging sub-maps robustly."
+      },
+      {
+        "paperId": "335e7421d12764bbb8af6f97ce3410bec05dabd0",
+        "externalIds": {
+          "DBLP": "conf/rss/RenSCAC22",
+          "ArXiv": "2207.02923",
+          "DOI": "10.15607/RSS.2022.XVIII.052",
+          "CorpusId": 248941712
+        },
+        "title": "A Local Optimization Framework for Multi-Objective Ergodic Search",
+        "year": 2022,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.15607/rss.2022.xviii.052",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2207.02923, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "1653666061",
+            "name": "A. Srinivasan"
+          },
+          {
+            "authorId": "134051837",
+            "name": "Howard E. Coffin"
+          },
+          {
+            "authorId": "144452150",
+            "name": "Ian Abraham"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Robots have the potential to perform search for a variety of applications under different scenarios. Our work is motivated by humanitarian assistant and disaster relief (HADR) where often it is critical to find signs of life in the presence of conflicting criteria, objectives, and information. We believe ergodic search can provide a framework for exploiting available information as well as exploring for new information for applications such as HADR, especially when time is of the essence. Ergodic search algorithms plan trajectories such that the time spent in a region is proportional to the amount of information in that region, and is able to naturally balance exploitation (myopically searching high-information areas) and exploration (visiting all locations in the search space for new information). Existing ergodic search algorithms, as well as other information-based approaches, typically consider search using only a single information map. However, in many scenarios, the use of multiple information maps that encode different types of relevant information is common. Ergodic search methods currently do not possess the ability for simultaneous nor do they have a way to balance which information gets priority. This leads us to formulate a Multi-Objective Ergodic Search (MOES) problem, which aims at finding the so-called Pareto-optimal solutions, for the purpose of providing human decision makers various solutions that trade off between conflicting criteria. To efficiently solve MOES, we develop a framework called Sequential Local Ergodic Search (SLES) that converts a MOES problem into a\"weight space coverage\"problem. It leverages the recent advances in ergodic search methods as well as the idea of local optimization to efficiently approximate the Pareto-optimal front. Our numerical results show that SLES runs distinctly faster than the baseline methods."
+      },
+      {
+        "paperId": "60b483b5155ae79ce4bc5bff971a1bb4ae90f2ce",
+        "externalIds": {
+          "ArXiv": "2212.03712",
+          "CorpusId": 259502234
+        },
+        "title": "Enhanced Multi-Objective A* with Partial Expansion",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.03712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2193802911",
+            "name": "Valmiki Kothare"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "The Multi-Objective Shortest Path Problem (MO-SPP), typically posed on a graph, determines a set of paths from a start vertex to a destination vertex while optimizing multiple objectives. In general, there does not exist a single solution path that can simultaneously optimize all the objectives and the problem thus seeks to find a set of so-called Pareto-optimal solutions. To address this problem, several Multi-Objective A* (MOA*) algorithms were recently developed to quickly compute solutions with quality guarantees. However, these MOA* algorithms often suffer from high memory usage, especially when the branching factor (i.e. the number of neighbors of any vertex) of the graph is large. This work thus aims at reducing the high memory consumption of MOA* with little increase in the runtime. By generalizing and unifying several single- and multi-objective search algorithms, we develop the Runtime and Memory Efficient MOA* (RME-MOA*) approach, which can balance between runtime and memory efficiency by tuning two user-defined hyper-parameters."
+      },
+      {
+        "paperId": "7283ae30bcada28fc34bf2143738897fc8340101",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2212-03712",
+          "DOI": "10.48550/arXiv.2212.03712",
+          "CorpusId": 254366592
+        },
+        "title": "Enhanced Multi-Objective A* with Partial Expansion",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2212.03712",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2212.03712?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2212.03712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2193802911",
+            "name": "Valmiki Kothare"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "73402dc50cc80ed084fc6c5000ccfc3ff96a3b05",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2202-07409",
+          "ArXiv": "2202.07409",
+          "DOI": "10.1007/978-3-031-21090-7_32",
+          "CorpusId": 246863736
+        },
+        "title": "A Lower Bounding Framework for Motion Planning amid Dynamic Obstacles in 2D",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2202.07409",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.07409, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": ". This work considers a Motion Planning Problem with Dynamic Obstacles (MPDO) in 2D that requires ﬁnding a minimum-arrival-time collision-free trajectory for a point robot between its start and goal locations amid dynamic obstacles moving along known trajectories. Ex-isting methods, such as continuous Dijkstra paradigm, can ﬁnd an optimal solution by restricting the shape of the obstacles or the motion of the robot, while this work makes no such assumptions. Other methods, such as search-based planners and sampling-based approaches can compute a feasible solution to this problem but do not provide approximation bounds. Since ﬁnding the optimum is challenging for MPDO, this paper develops a framework that can provide tight lower bounds to the optimum. These bounds act as proxies for the optimum which can then be used to bound the deviation of a feasible solution from the optimum. To accomplish this, we develop a framework that consists of (i) a bi-level discretization approach that converts the MPDO to a relaxed path planning problem, and (ii) an algorithm that can solve the relaxed problem to obtain lower bounds. We also present numerical results to corroborate the performance of the proposed framework. These results show that the bounds obtained by our approach for some instances are up to twice tighter than a baseline approach showcasing potential advantages of the proposed approach."
+      },
+      {
+        "paperId": "8b2da94382b2ff9d422cad5dd8ffa5782e2cbd18",
+        "externalIds": {
+          "DBLP": "conf/cvpr/WangGXGHQLYMPAX23",
+          "ArXiv": "2209.15428",
+          "DOI": "10.1109/CVPR52729.2023.02109",
+          "CorpusId": 252668436
+        },
+        "title": "PyPose: A Library for Robot Learning with Physics-based Optimization",
+        "year": 2022,
+        "citationCount": 51,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2209.15428",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2209.15428, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2405565",
+            "name": "Chen Wang"
+          },
+          {
+            "authorId": "1894982568",
+            "name": "Dasong Gao"
+          },
+          {
+            "authorId": "46321355",
+            "name": "Kuan Xu"
+          },
+          {
+            "authorId": "2052582704",
+            "name": "Junyi Geng"
+          },
+          {
+            "authorId": "2113665545",
+            "name": "Yaoyu Hu"
+          },
+          {
+            "authorId": "31079591",
+            "name": "Yuheng Qiu"
+          },
+          {
+            "authorId": "2145532746",
+            "name": "Bowen Li"
+          },
+          {
+            "authorId": "2156127483",
+            "name": "Fan Yang"
+          },
+          {
+            "authorId": "51246343",
+            "name": "Brady G. Moon"
+          },
+          {
+            "authorId": "2070536571",
+            "name": "Abhinav Pandey"
+          },
+          {
+            "authorId": "2186739463",
+            "name": "Aryan"
+          },
+          {
+            "authorId": "2186776880",
+            "name": "Jiahe Xu"
+          },
+          {
+            "authorId": "2112662906",
+            "name": "Tianhao Wu"
+          },
+          {
+            "authorId": "2110434779",
+            "name": "Hao He"
+          },
+          {
+            "authorId": "79363271",
+            "name": "Daning Huang"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "22593755",
+            "name": "Shibo Zhao"
+          },
+          {
+            "authorId": "98389259",
+            "name": "Tai Fu"
+          },
+          {
+            "authorId": "145178213",
+            "name": "Pranay Reddy"
+          },
+          {
+            "authorId": "2183849416",
+            "name": "Xiaodi Lin"
+          },
+          {
+            "authorId": "3174935",
+            "name": "Wenshan Wang"
+          },
+          {
+            "authorId": "95677827",
+            "name": "J. Shi"
+          },
+          {
+            "authorId": "2847423",
+            "name": "Rajat Talak"
+          },
+          {
+            "authorId": "2113289445",
+            "name": "Han Wang"
+          },
+          {
+            "authorId": "30863117",
+            "name": "Huai Yu"
+          },
+          {
+            "authorId": "14506399",
+            "name": "Shan-zheng Wang"
+          },
+          {
+            "authorId": "79446889",
+            "name": "A. Kashyap"
+          },
+          {
+            "authorId": "2186739067",
+            "name": "Rohan Bandaru"
+          },
+          {
+            "authorId": "3119495",
+            "name": "Karthik Dantu"
+          },
+          {
+            "authorId": "3045089",
+            "name": "Jiajun Wu"
+          },
+          {
+            "authorId": "1710879",
+            "name": "L. Carlone"
+          },
+          {
+            "authorId": "14349870",
+            "name": "Marco Hutter"
+          },
+          {
+            "authorId": "32634992",
+            "name": "S. Scherer"
+          }
+        ],
+        "abstract": "Deep learning has had remarkable success in robotic perception, but its data-centric nature suffers when it comes to generalizing to ever-changing environments. By contrast, physics-based optimization generalizes better, but it does not perform as well in complicated tasks due to the lack of high-level semantic information and reliance on manual parametric tuning. To take advantage of these two complementary worlds, we present PyPose: a robotics-oriented, PyTorch-based library that combines deep perceptual models with physics-based optimization. PyPose's architecture is tidy and well-organized, it has an imperative style interface and is efficient and user-friendly, making it easy to integrate into real-world robotic applications. Besides, it supports parallel computing of any order gradients of Lie groups and Lie algebras and 2nd-order optimizers, such as trust region methods. Experiments show that PyPose achieves more than 10× speedup in computation compared to the state-of-the-art libraries. To boost future research, we provide concrete examples for several fields of robot learning, including SLAM, planning, control, and inertial navigation."
+      },
+      {
+        "paperId": "93dce985bc45fcd71d260575fceed85637924b3a",
+        "externalIds": {
+          "DBLP": "conf/socs/RenZRLC22",
+          "ArXiv": "2202.08992",
+          "DOI": "10.1609/socs.v15i1.21764",
+          "CorpusId": 246996508
+        },
+        "title": "Enhanced Multi-Objective A* Using Balanced Binary Search Trees",
+        "year": 2022,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "https://ojs.aaai.org/index.php/SOCS/article/download/21764/21528",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.08992, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "145371551",
+            "name": "Maxim Likhachev"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "This work addresses a Multi-Objective Shortest Path Problem (MO-SPP) on a graph where the goal is to find a set of Pareto-optimal solutions from a start node to a destination in the graph. A family of approaches based on MOA* have been developed to solve MO-SPP in the literature. Typically, these approaches maintain a \"frontier\" set at each node during the search process to keep track of the non-dominated, partial paths to reach that node. This search process becomes computationally expensive when the number of objectives increases as the number of Pareto-optimal solutions becomes large. In this work, we introduce a new method to efficiently maintain these frontiers for multiple objectives by incrementally constructing balanced binary search trees within the MOA* search framework. We first show that our approach correctly finds the Pareto-optimal front, and then provide extensive simulation results for problems with three, four and five objectives to show that our method runs faster than existing techniques by up to an order of magnitude."
+      },
+      {
+        "paperId": "caf3cf6efc2593b0e2d969096a5fe918bfe6c146",
+        "externalIds": {
+          "DBLP": "journals/ral/RenRLC22a",
+          "DOI": "10.1109/LRA.2022.3187270",
+          "CorpusId": 250207612
+        },
+        "title": "Multi-Objective Safe-Interval Path Planning With Dynamic Obstacles",
+        "year": 2022,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/lra.2022.3187270",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LRA.2022.3187270?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LRA.2022.3187270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "145371551",
+            "name": "Maxim Likhachev"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Path planning among dynamic obstacles is a fundamental problem in Robotics with numerous applications. In this work, we investigate a problem called Multi-Objective Path Planning with Dynamic Obstacles (MOPPwDO), which requires finding collision-free Pareto-optimal paths amid obstacles moving along known trajectories while simultaneously optimizing multiple conflicting objectives, such as arrival time, communication robustness and obstacle clearance. Most of the existing multi-objective A*-like planners consider no dynamic obstacles, and naively applying them to address MOPPwDO can lead to large computation times. On the other hand, efficient algorithms such as Safe-Interval Path Planing (SIPP) can handle dynamic obstacles but for a single objective. In this work, we develop an algorithm called MO-SIPP by leveraging both the notion of safe intervals from SIPP to efficiently represent the search space in the presence of dynamic obstacles, and search techniques from multi-objective A* algorithms. We show that MO-SIPP is guaranteed to find the entire Pareto-optimal front, and verify MO-SIPP with extensive numerical tests with two and three objectives. The results show that the MO-SIPP runs up to an order of magnitude faster than the conventional alternates."
+      },
+      {
+        "paperId": "e2f097a4c2e2fd3e554739dd45673c7c7078954b",
+        "externalIds": {
+          "PubMedCentral": "9782332",
+          "DOI": "10.3390/pathogens11121531",
+          "CorpusId": 254726275,
+          "PubMed": "36558864"
+        },
+        "title": "Progress of the COVID-19: Persistence, Effectiveness, and Immune Escape of the Neutralizing Antibody in Convalescent Serum",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2076-0817/11/12/1531/pdf?version=1672299757",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9782332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2150074111",
+            "name": "D. Liang"
+          },
+          {
+            "authorId": "2144543235",
+            "name": "Guanting Zhang"
+          },
+          {
+            "authorId": "3797636",
+            "name": "Mingxing Huang"
+          },
+          {
+            "authorId": "50876633",
+            "name": "L. xilinx Wang"
+          },
+          {
+            "authorId": "4730597",
+            "name": "W. Hong"
+          },
+          {
+            "authorId": "2141520298",
+            "name": "An’an Li"
+          },
+          {
+            "authorId": "2152485430",
+            "name": "Yufeng Liang"
+          },
+          {
+            "authorId": "2156018570",
+            "name": "Tao Wang"
+          },
+          {
+            "authorId": "2155595675",
+            "name": "Jiahui Lu"
+          },
+          {
+            "authorId": "2132274279",
+            "name": "M. Ou"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2115781854",
+            "name": "Hui Lu"
+          },
+          {
+            "authorId": "2147254043",
+            "name": "Rutian Zheng"
+          },
+          {
+            "authorId": "2149789767",
+            "name": "Xionghui Cai"
+          },
+          {
+            "authorId": "12491029",
+            "name": "Xingfei Pan"
+          },
+          {
+            "authorId": "6361210",
+            "name": "J. Xia"
+          },
+          {
+            "authorId": "144558101",
+            "name": "C. Ke"
+          }
+        ],
+        "abstract": "Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2), a new coronavirus causing Coronavirus Disease 2019 (COVID-19), is a major topic of global human health concern. The Delta and Omicron variants have caused alarming responses worldwide due to their high transmission rates and a number of mutations. During a one-year follow-up (from June 2020 to June 2021), we included 114 patients with SARS-CoV-2 infection to study the long-term dynamics and the correlative factors of neutralizing antibodies (NAbs) in convalescent patients. The blood samples were collected at two detection time points (at 6 and 12 months after discharge). We evaluated the NAbs response of discharged patients by performing a micro-neutralization assay using a SARS-CoV-2 wild type. In addition, a total of 62 serum samples from discharged COVID-19 patients with Alpha, Beta, Delta, and Omicron variants of infection were enrolled to perform cross-neutralization tests using the original SARS-CoV-2 strain and VOCs variants (including Alpha, Beta, Gamma, Delta, and Omicron variants) and to assess the ability of NAbs against the SARS-CoV-2 variants. NAbs seroconversion occurred in 91.46% of patients (n = 82) in the first timepoint and in 89.29% of patients (n = 84) in the second detection point, and three kinds of NAbs kinetics curves were perceived. The NAbs levels in young patients had higher values than those in elder patients. The kinetics of disease duration was accompanied by an opposite trend in NAbs levels. Despite a declining NAbs response, NAbs activity was still detectable in a substantial proportion of recovered patients one year after discharge. Compared to the wild strain, the Omicron strain could lead to a 23.44-, 3.42-, 8.03-, and 2.57-fold reduction in neutralization capacity in “SAlpha”, “SBeta”, “SDelta”, and “SOmicron”, respectively, and the NAbs levels against the Omicron strain were significantly lower than those of the Beta and Delta variants. Remarkably, the NAbs activity of convalescent serum with Omicron strain infection was most obviously detectable against six SARS-CoV-2 strains in our study. The role of the vaccination history in NAbs levels further confirmed the previous study that reported vaccine-induced NAbs as the convincing protection mechanism against SARS-CoV-2. In conclusion, our findings highlighted the dynamics of the long-term immune responses after the disappearance of symptoms and revealed that NAbs levels varied among all types of convalescent patients with COVID-19 and that NAbs remained detectable for one year, which is reassuring in terms of protection against reinfection. Moreover, a moderate correlation between the duration of disease and Nabs titers was observed, whereas age was negatively correlated with Nabs titers. On the other hand, compared with other VOCs, the Omicron variant was able to escape the defenses of the immune system more significantly, and the convalescent serum infected with the Omicron variant played a critical part in protection against different SARS-CoV-2 variants. Recovery serum from individuals vaccinated with inactivated vaccine preceding infection with the Omicron strain had a high efficacy against the original strain and the VOCs variants, whereas the convalescent serum of persons vaccinated by inactivated vaccine prior to infection with the Delta variant was only potent against the wild-type strain."
+      },
+      {
+        "paperId": "f079947b00edbf3c0e5af761b1ed9b9bf9951609",
+        "externalIds": {
+          "CorpusId": 260715663
+        },
+        "title": "Search Algorithms for Teamwise Cooperative Multi-Agent Path Finding",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "2256775663",
+            "name": "Chaoran Zhang"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "04b5f78ae093889fceb4f3391552d10083bd9d0f",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2103-04516",
+          "ArXiv": "2103.04516",
+          "DOI": "10.1109/IROS51168.2021.9636683",
+          "CorpusId": 232147272
+        },
+        "title": "Loosely Synchronized Search for Multi-agent Path Finding with Asynchronous Actions",
+        "year": 2021,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2103.04516",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.04516, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Multi-agent path finding (MAPF) determines an ensemble of collision-free paths for multiple agents between their respective start and goal locations. Among the available MAPF planners for workspace modeled as a graph, A*-based approaches have been widely investigated due to their guarantees on completeness and solution optimality, and have demonstrated their efficiency in many scenarios. However, almost all of these A*-based methods assume that each agent executes an action concurrently in that all agents start and stop together. This article presents a natural generalization of MAPF with asynchronous actions (MAPF-AA) where agents do not necessarily start and stop concurrently. The main contribution of the work is a proposed approach called Loosely Synchronized Search (LSS) that extends A*-based MAPF planners to handle asynchronous actions. We show LSS is complete and finds an optimal solution if one exists. We also combine LSS with other existing MAPF methods that aims to trade-off optimality for computational efficiency. Numerical results are presented to corroborate the performance of LSS and the applicability of the proposed method is verified in the Robotarium, a remotely accessible swarm robotics research platform."
+      },
+      {
+        "paperId": "1b0e308f3f5bf0613dcf2d61027e4fd98afeb178",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2109-14695",
+          "ArXiv": "2109.14695",
+          "CorpusId": 238226800
+        },
+        "title": "Subdimensional Expansion Using Attention-Based Learning For Multi-Agent Path Finding",
+        "year": 2021,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2109.14695, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1452351588",
+            "name": "Lakshay Virmani"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Multi-Agent Path Finding (MAPF) finds conflict-free paths for multiple agents from their respective start to goal locations. MAPF is challenging as the joint configuration space grows exponentially with respect to the number of agents. Among MAPF planners, search-based methods, such as CBS and M*, effectively bypass the curse of dimensionality by employing a dynamically-coupled strategy: agents are planned in a fully decoupled manner at first, where potential conflicts between agents are ignored; and then agents either follow their individual plans or are coupled together for planning to resolve the conflicts between them. In general, the number of conflicts to be resolved decides the run time of these planners and most of the existing work focuses on how to efficiently resolve these conflicts. In this work, we take a different view and aim to reduce the number of conflicts (and thus improve the overall search efficiency) by improving each agent's individual plan. By leveraging a Visual Transformer, we develop a learning-based single-agent planner, which plans for a single agent while paying attention to both the structure of the map and other agents with whom conflicts may happen. We then develop a novel multi-agent planner called LM* by integrating this learning-based single-agent planner with M*. Our results show that for both\"seen\"and\"unseen\"maps, in comparison with M*, LM* has fewer conflicts to be resolved and thus, runs faster and enjoys higher success rates. We empirically show that MAPF solutions computed by LM* are near-optimal. Our code is available at https://github.com/lakshayvirmani/learning-assisted-mstar ."
+      },
+      {
+        "paperId": "3ce019c83de31a476bb290f1098b8080240fd2df",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2102-01353",
+          "ArXiv": "2102.01353",
+          "DOI": "10.1109/LRA.2021.3096744",
+          "CorpusId": 231750009
+        },
+        "title": "Subdimensional Expansion for Multi-Objective Multi-Agent Path Finding",
+        "year": 2021,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2102.01353",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2102.01353, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Conventional multi-agent path planners typically determine a path that optimizes a single objective, such as path length. Many applications, however, may require multiple objectives, say time-to-completion and fuel use, to be simultaneously optimized in the planning process. Often, these criteria may not be directly compared and sometimes lie in competition with each other. Simply applying standard multi-objective search algorithms to multi-agent path finding may prove to be inefficient because the size of the space of possible solutions, i.e., the Pareto-optimal set, can grow exponentially with the number of agents. This letter presents an approach that bypasses this so-called curse of dimensionality by leveraging our prior multi-agent work with a framework called subdimensional expansion. One example of subdimensional expansion, when applied to A<inline-formula><tex-math notation=\"LaTeX\">$^*$</tex-math></inline-formula>, is called M<inline-formula><tex-math notation=\"LaTeX\">$^*$</tex-math></inline-formula> and M<inline-formula><tex-math notation=\"LaTeX\">$^*$</tex-math></inline-formula> was limited to a single objective function. We combine principles of dominance and subdimensional expansion to create a new algorithm, named multi-objective M<inline-formula><tex-math notation=\"LaTeX\">$^*$</tex-math></inline-formula> (MOM<inline-formula><tex-math notation=\"LaTeX\">$^*$</tex-math></inline-formula>), which dynamically couples agents for planning only when those agents have to “interact” with each other. MOM<inline-formula><tex-math notation=\"LaTeX\">$^*$</tex-math></inline-formula> computes the complete Pareto-optimal set for multiple agents efficiently and naturally trades off sub-optimal approximations of the Pareto-optimal set and computational efficiency. Our approach is able to find the complete Pareto-optimal set for problem instances with hundreds of solutions which the standard multi-objective A<inline-formula><tex-math notation=\"LaTeX\">$^*$</tex-math></inline-formula> algorithms could not find within a bounded time."
+      },
+      {
+        "paperId": "42800a3398a817ccda0df34855861f2c5e452730",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2108-00745",
+          "ArXiv": "2108.00745",
+          "CorpusId": 236772035
+        },
+        "title": "Multi-objective Conflict-based Search Using Safe-interval Path Planning",
+        "year": 2021,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.00745, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "This paper addresses a generalization of the well known multi-agent path finding (MAPF) problem that optimizes multiple conflicting objectives simultaneously such as travel time and path risk. This generalization, referred to as multi-objective MAPF (MOMAPF), arises in several applications ranging from hazardous material transportation to construction site planning. In this paper, we present a new multi-objective conflict-based search (MO-CBS) approach that relies on a novel multi-objective safe interval path planning (MO-SIPP) algorithm for its low-level search. We first develop the MO-SIPP algorithm, show its properties and then embed it in MO-CBS. We present extensive numerical results to show that (1) there is an order of magnitude improvement in the average low level search time, and (2) a significant improvement in the success rates of finding the Pareto-optimal front can be obtained using the proposed approach in comparison with the previous MO-CBS."
+      },
+      {
+        "paperId": "588b995c15af83a6e27c842520df2e687382783d",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2101-03805",
+          "DOI": "10.1109/ICRA48506.2021.9560985",
+          "CorpusId": 263873433
+        },
+        "title": "Multi-objective Conflict-based Search for Multi-agent Path Finding",
+        "year": 2021,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICRA48506.2021.9560985?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICRA48506.2021.9560985, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Conventional multi-agent path planners typically compute an ensemble of paths while optimizing a single objective, such as path length. However, many applications may require multiple objectives, say fuel consumption and completion time, to be simultaneously optimized during planning and these criteria may not be readily compared and sometimes lie in competition with each other. Naively applying existing multi-objective search algorithms to multi-agent path finding may prove to be inefficient as the size of the space of possible solutions, i.e., the Pareto-optimal set, can grow exponentially with the number of agents (the dimension of the search space). This article presents an approach named Multi-objective Conflict-based Search (MO-CBS) that bypasses this so-called curse of dimensionality by leveraging prior Conflict-based Search (CBS), a well-known algorithm for single-objective multi-agent path finding, and principles of dominance from multi-objective optimization literature. We prove that MO-CBS is able to compute the entire Pareto-optimal set. Our results show that MO-CBS can solve problem instances with hundreds of Pareto-optimal solutions which the standard multi-objective A* algorithms could not find within a bounded time."
+      },
+      {
+        "paperId": "7d334ba00ac72239ea441e0329eadebefbd636fc",
+        "externalIds": {
+          "MAG": "3191403143",
+          "DOI": "10.21203/rs.3.rs-731817/v1",
+          "CorpusId": 238834955
+        },
+        "title": "The Dynamics of Neutralizing Antibody Level in One Year After SARS-CoV-2 Infection",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.21203/rs.3.rs-731817/v1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21203/rs.3.rs-731817/v1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30334886",
+            "name": "Dan-Mei Liang"
+          },
+          {
+            "authorId": "2119057607",
+            "name": "Guan-Qi Zhang"
+          },
+          {
+            "authorId": "3797636",
+            "name": "Mingxing Huang"
+          },
+          {
+            "authorId": "4730597",
+            "name": "W. Hong"
+          },
+          {
+            "authorId": "2141520298",
+            "name": "An’an Li"
+          },
+          {
+            "authorId": "2152485430",
+            "name": "Yufeng Liang"
+          },
+          {
+            "authorId": "2156631226",
+            "name": "Tao Wang"
+          },
+          {
+            "authorId": "2107276868",
+            "name": "Jia-ming Lu"
+          },
+          {
+            "authorId": "2132274279",
+            "name": "M. Ou"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "1820741319",
+            "name": "hui lu"
+          },
+          {
+            "authorId": "2147254043",
+            "name": "Rutian Zheng"
+          },
+          {
+            "authorId": "2149789767",
+            "name": "Xionghui Cai"
+          },
+          {
+            "authorId": "12491029",
+            "name": "Xingfei Pan"
+          },
+          {
+            "authorId": "6361210",
+            "name": "J. Xia"
+          },
+          {
+            "authorId": "144558101",
+            "name": "C. Ke"
+          }
+        ],
+        "abstract": "\n Background: A lot of recent researches have focused on the duration of the nature immunity elicited by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection. An improved understanding of the immunity offered by the antibodies developed against SARS-CoV-2 in recovered patients is critical for the development of diagnostic tests and vaccines. Methods: We enrolled 114 donors, which providing blood samples after discharge for half a year and one year. Neutralizing antibodies (NAbs) were tested using a micro-neutralization assay. Results: In two tests, 82 of 114 recovered patients completed the first test half a year after discharge and NAbs remained detectable in the vast majority of patients (75/82, 91.46%). In the comparison of the two intervals, 50% (27/54) of individuals had increased NAbs titers. when 31.48% (17/54) of patients remained unchanged. Conclusion: Our results suggest that immune ability is acquired in most individuals infected with SARS-CoV-2 and is sustained in a majority of patients for up to a year after recovery."
+      },
+      {
+        "paperId": "98b8d550eec9f2e024fcb5fcbc873288b6777ea2",
+        "externalIds": {
+          "DBLP": "journals/tase/RenRC23",
+          "ArXiv": "2101.03805",
+          "DOI": "10.1109/TASE.2022.3183183",
+          "CorpusId": 244731266
+        },
+        "title": "A Conflict-Based Search Framework for Multiobjective Multiagent Path Finding",
+        "year": 2021,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2101.03805",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2101.03805, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Conventional multi-agent path planners typically compute an ensemble of paths while optimizing a single objective, such as path length. However, many applications may require multiple objectives, say fuel consumption and completion time, to be simultaneously optimized during planning and these criteria may not be readily compared and sometimes lie in competition with each other. The goal of the problem is thus to find a Pareto-optimal set of solutions instead of a single optimal solution. Naively applying existing multi-objective search algorithms, such as multi-objective A* (MOA*), to multi-agent path finding may prove to be inefficient as the dimensionality of the search space grows exponentially with the number of agents. This article presents an approach named Multi-Objective Conflict-Based Search (MO-CBS) that attempts to address this so-called curse of dimensionality by leveraging prior Conflict-Based Search (CBS), a well-known algorithm for single-objective multi-agent path finding, and principles of dominance from multi-objective optimization literature. We also develop several variants of MO-CBS to improve its performance. We prove that MO-CBS and its variants can compute the entire Pareto-optimal set. Numerical results show that MO-CBS outperforms MOM*, a recently developed state-of-the-art multi-objective multi-agent planner. Note to Practitioners—The motivation of this article originates from the need to optimize multiple path criteria when planning conflict-free paths for multiple mobile robots in applications such as warehouse logistics, surveillance, construction site routing, and hazardous material transportation. Existing methods for multi-agent planning typically consider optimizing a single path criteria. This article develops a novel multi-objective multi-agent planner as well as its variants that are guaranteed to find all Pareto-optimal solutions for the problem. We also provide an illustrative example of the algorithm to plan paths for multiple agents that transport materials in a construction site while optimizing both path length and risk. In this example, computing and visualizing a set of Pareto-optimal solutions makes it intuitive for the practitioner to understand the underlying trade-off between conflicting objectives and to choose the most preferred solution for execution based on their domain knowledge."
+      },
+      {
+        "paperId": "b4232cc91fad1d5caf9580924fefe4d2a0d11048",
+        "externalIds": {
+          "ArXiv": "2103.09979",
+          "DBLP": "conf/icra/RenRC21a",
+          "DOI": "10.1109/ICRA48506.2021.9561779",
+          "CorpusId": 232269687
+        },
+        "title": "MS*: A New Exact Algorithm for Multi-agent Simultaneous Multi-goal Sequencing and Path Finding",
+        "year": 2021,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2103.09979",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.09979, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "In multi-agent applications such as surveillance and logistics, fleets of mobile agents are often expected to coordinate and safely visit a large number of goal locations as efficiently as possible. The multi-agent planning problem in these applications involves allocating and sequencing goals for each agent while simultaneously producing conflict-free paths for the agents. In this article, we introduce a new algorithm called MS* which computes an optimal solution for this multi-agent problem by fusing and advancing state of the art solvers for multi-agent path finding (MAPF) and multiple travelling salesman problem (mTSP). MS* leverages our prior subdimensional expansion approach for MAPF and embeds the mTSP solvers to optimally allocate and sequence goals for agents. Numerical results show that our new algorithm can solve the multi-agent problem with 20 agents and 50 goals in a minute of CPU time on a standard laptop."
+      },
+      {
+        "paperId": "c512ca55e4b5a8e50585d406e3a8ac5e47d85ae7",
+        "externalIds": {
+          "ArXiv": "2108.00710",
+          "DBLP": "journals/ral/RenRLC22",
+          "DOI": "10.1109/LRA.2022.3146918",
+          "CorpusId": 236772475
+        },
+        "title": "Multi-Objective Path-Based D* Lite",
+        "year": 2021,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/lra.2022.3146918",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.00710, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "10674664",
+            "name": "S. Rathinam"
+          },
+          {
+            "authorId": "145371551",
+            "name": "Maxim Likhachev"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Incrementalgraph search algorithms such as D* Lite reuse previous, and perhaps partial, searches to expedite subsequent path planning tasks. In this article, we are interested in developing incremental graph search algorithms for path finding problems to simultaneously optimize multiple objectives such as travel risk, arrival time, etc. This is challenging because in a multi-objective setting, the number of “Pareto-optimal” solutions can grow exponentially with respect to the size of the graph. This article presents a new multi-objective incremental search algorithm called Multi-Objective Path-Based D* Lite (MOPBD*) which leverages a path-based expansion strategy to prune dominated solutions. Additionally, we introduce a sub-optimal variant of MOPBD* to improve search efficiency while approximating the Pareto-optimal front. We numerically evaluate the performance of MOPBD* and its variants in various maps with two and three objectives. Results show that our approach is more efficient than search from scratch, and runs up to an order of magnitude faster than the existing incremental method for multi-objective path planning."
+      },
+      {
+        "paperId": "82289ba263f9593218a1c66a04f871ec8840f20c",
+        "externalIds": {
+          "MAG": "2900683290",
+          "DOI": "10.1115/DSCC2018-9144",
+          "CorpusId": 126133026
+        },
+        "title": "Geometric Motion Planning for Systems With Toroidal and Cylindrical Shape Spaces",
+        "year": 2018,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DSCC2018-9144?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DSCC2018-9144, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1708203",
+            "name": "Chaohui Gong"
+          },
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "143754470",
+            "name": "Julian Whitman"
+          },
+          {
+            "authorId": "3402430",
+            "name": "J. Grover"
+          },
+          {
+            "authorId": "48452082",
+            "name": "Baxi Chong"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": "Kinematic motion planning using geometric mechanics tends to prescribe a trajectory in a parameterization of a shape space and determine its displacement in a position space. Often this trajectory is called a gait. Previous works assumed that the shape space is Euclidean when often it is not, either because the robotic joints can spin around forever (i.e., has an 𝕊1 configuration space component, or its parameterization has an 𝕊1 dimension). Consider a shape space that is a torus; gaits that “wrap” around the full range of a shape variable and return to its starting configuration are valid gaits in the shape space yet appear as line segments in the parameterization. Since such a gait does not form a closed loop in the parameterization, existing geometric mechanics methods cannot properly consider them. By explicitly analyzing the topology of the underlying shape space, we derive geometric tools to consider systems with toroidal and cylindrical shape spaces."
+      },
+      {
+        "paperId": "6d82cd4f3ec8c13171c23e6c1934f1fc5752a741",
+        "externalIds": {
+          "MAG": "2774734932",
+          "DBLP": "conf/iros/RenGC17",
+          "DOI": "10.1109/IROS.2017.8206534",
+          "CorpusId": 25816871
+        },
+        "title": "Deformed state lattice planning",
+        "year": 2017,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IROS.2017.8206534?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IROS.2017.8206534, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          },
+          {
+            "authorId": "1708203",
+            "name": "Chaohui Gong"
+          },
+          {
+            "authorId": "1742948",
+            "name": "H. Choset"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "260a1ccaee609ca34c9a117c321a5bfa0bf1e34d",
+        "externalIds": {
+          "DOI": "10.1109/lra.2022.3146918/mm1",
+          "CorpusId": 246524476
+        },
+        "title": "supp1-3146918.mp4",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/lra.2022.3146918/mm1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/lra.2022.3146918/mm1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31946279",
+            "name": "Z. Ren"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

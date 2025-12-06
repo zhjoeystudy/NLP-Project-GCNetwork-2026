@@ -1,0 +1,2807 @@
+{
+  "name": "Yongxing Shen",
+  "author_ids": [
+    "92171390"
+  ],
+  "author_data": {
+    "authorId": "92171390",
+    "name": "Yongxing Shen",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "1495aa435b0df7c9f265b9f0f3b4368d5f8e071c",
+        "externalIds": {
+          "DOI": "10.1016/j.powtec.2023.118345",
+          "CorpusId": 256918305
+        },
+        "title": "A phase field model for the solid-state sintering with parametric proper generalized decomposition",
+        "year": 2023,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.powtec.2023.118345?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.powtec.2023.118345, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111664754",
+            "name": "Weixin Ma"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "185b552b0f1eed5c0e4cfe5937b1256ace40da59",
+        "externalIds": {
+          "DOI": "10.1007/s40195-023-01593-w",
+          "CorpusId": 261010954
+        },
+        "title": "Development of Phase-Field Modeling in Materials Science in China: A Review",
+        "year": 2023,
+        "citationCount": 93,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s40195-023-01593-w?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s40195-023-01593-w, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109815831",
+            "name": "Yuhong Zhao"
+          },
+          {
+            "authorId": "2057293087",
+            "name": "H. Xing"
+          },
+          {
+            "authorId": "2143382668",
+            "name": "Lijun Zhang"
+          },
+          {
+            "authorId": "15087139",
+            "name": "Houbing Huang"
+          },
+          {
+            "authorId": "9823607",
+            "name": "Dongke Sun"
+          },
+          {
+            "authorId": "2241779085",
+            "name": "Xianglei Dong"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2115712297",
+            "name": "Jincheng Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2380f04f1b422324b7f2305c7b86c0fec6186a44",
+        "externalIds": {
+          "DOI": "10.1016/j.engfracmech.2023.109419",
+          "CorpusId": 259468464
+        },
+        "title": "A review on phase field models for fracture and fatigue",
+        "year": 2023,
+        "citationCount": 112,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfracmech.2023.109419?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfracmech.2023.109419, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "150261966",
+            "name": "Peidong Li"
+          },
+          {
+            "authorId": "2108663489",
+            "name": "Weidong Li"
+          },
+          {
+            "authorId": "2145533423",
+            "name": "Biao Li"
+          },
+          {
+            "authorId": "2133294859",
+            "name": "Shuo Yang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2258298779",
+            "name": "Qingyuan Wang"
+          },
+          {
+            "authorId": "2075360690",
+            "name": "Kun Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2c1aec8292e499149c8d16e70131f1df0338869a",
+        "externalIds": {
+          "DOI": "10.2139/ssrn.4376066",
+          "CorpusId": 257319739
+        },
+        "title": "An Acceleration Scheme for the Phase Field Fatigue Fracture Simulation with a Concurrent Temporal Homogenization Method",
+        "year": 2023,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2139/ssrn.4376066?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/ssrn.4376066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155665250",
+            "name": "Shuo Yang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": ","
+      },
+      {
+        "paperId": "34fe6e148557609cd2c074bf8b280477be942018",
+        "externalIds": {
+          "ArXiv": "2306.14181",
+          "DOI": "10.1088/1361-648X/acfdea",
+          "CorpusId": 259252208,
+          "PubMed": "37757854"
+        },
+        "title": "GiftBTE: an efficient deterministic solver for non-gray phonon Boltzmann transport equation",
+        "year": 2023,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2306.14181",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.14181, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112321147",
+            "name": "Yue Hu"
+          },
+          {
+            "authorId": "2220543413",
+            "name": "Ru Jia"
+          },
+          {
+            "authorId": "2139101108",
+            "name": "Jiaxuan Xu"
+          },
+          {
+            "authorId": "2153762727",
+            "name": "Y. Sheng"
+          },
+          {
+            "authorId": "35542273",
+            "name": "Minhua Wen"
+          },
+          {
+            "authorId": "2154892293",
+            "name": "James Lin"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2144216153",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "Advances in nanotechnology have facilitated the exploration of submicron thermal transport. At this scale, Fourier’s law is no longer applicable, and the governing equation for thermal transport is the phonon Boltzmann transport equation (BTE). However, the availability of open-source solvers for the phonon BTE is limited, impeding progress in this field. This study introduces an open-source package, GiftBTE, for numerically solving the non-gray phonon BTE. GiftBTE employs deterministic solutions and provides both steady-state and transient solvers. For the steady-state solver, GiftBTE employs the implicit discrete ordinates method (DOM) with second-order spatial accuracy and the synthetic iterative scheme. For the transient solver, GiftBTE employs the explicit DOM with second-order spatial accuracy. This package demonstrates excellent computational efficiency, enabling realistic three-dimensional simulations of devices and materials. By interfacing with first-principles calculations, this solver enables parameter-free computation of submicron thermal transport. The application of GiftBTE includes, but is not limited to, computing the thermal conductivity of nanostructures, predicting temperature rises in transistors, and simulating laser heating processes."
+      },
+      {
+        "paperId": "603e87a07e22ff9470df5a5a200344df15c8d192",
+        "externalIds": {
+          "DOI": "10.32604/icces.2023.09314",
+          "CorpusId": 261421550
+        },
+        "title": "Energy Relations in the Phase Field Approach to Fracture",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://file.techscience.com/uploads/attached/file/20230830/20230830105539_91458.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.32604/icces.2023.09314?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.32604/icces.2023.09314, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6a47d938c496c427c6dd49ce2573c3284b131820",
+        "externalIds": {
+          "DOI": "10.1007/s10704-023-00712-z",
+          "CorpusId": 259663915
+        },
+        "title": "A phase-field-cohesive-zone framework to simulate multiple failure mechanisms of elastoplastic fiber-reinforced composites",
+        "year": 2023,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10704-023-00712-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10704-023-00712-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2004495160",
+            "name": "Zhaoyang Hu"
+          },
+          {
+            "authorId": "2100563753",
+            "name": "Xufei Suo"
+          },
+          {
+            "authorId": "48958081",
+            "name": "Minjuan Wang"
+          },
+          {
+            "authorId": "2069986341",
+            "name": "Feng Jiang"
+          },
+          {
+            "authorId": "2143568164",
+            "name": "Hao Huang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "72bf25387b91cb0cd6268726d4fc58c2ff135555",
+        "externalIds": {
+          "DOI": "10.32604/icces.2023.09336",
+          "CorpusId": 261417713
+        },
+        "title": "An Efficient Solution Strategy for Phase Field Model of Dynamic Fracture Problems Based on Domain Decomposition",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://file.techscience.com/uploads/attached/file/20230830/20230830110233_13966.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.32604/icces.2023.09336?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.32604/icces.2023.09336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104404143",
+            "name": "Shou Hao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7327373346b074a7d3782f4afc02a72f3c8ac752",
+        "externalIds": {
+          "DOI": "10.1016/j.compstruct.2023.117477",
+          "CorpusId": 261140335
+        },
+        "title": "A reduced-order peridynamic model for predicting nonlocal heat conduction in nanocomposites",
+        "year": 2023,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.compstruct.2023.117477?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.compstruct.2023.117477, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2089127945",
+            "name": "T. Zhao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "87a8268b98806c4ed675b2ccf8997bd2f388b0a9",
+        "externalIds": {
+          "DOI": "10.1021/acs.energyfuels.3c00513",
+          "CorpusId": 258195462
+        },
+        "title": "Thermal Expansion and Adsorption Characteristics of Coal Based on Temperature Change and Its Influence on the Slippage Effect",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.energyfuels.3c00513?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.energyfuels.3c00513, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2106354517",
+            "name": "Xiaoyu Su"
+          },
+          {
+            "authorId": "2329054639",
+            "name": "Zengchao Feng"
+          },
+          {
+            "authorId": "3211891",
+            "name": "Yuanping Cheng"
+          },
+          {
+            "authorId": "2136331297",
+            "name": "Tingting Cai"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "01f7395ca8c2e65fc4ba9601deeaa84a178684e0",
+        "externalIds": {
+          "DOI": "10.1016/j.mtcomm.2022.104343",
+          "CorpusId": 248234081
+        },
+        "title": "Numerical investigation on spall fracture in a metallic material caused by laser shock peening",
+        "year": 2022,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.mtcomm.2022.104343?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.mtcomm.2022.104343, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2089160952",
+            "name": "Shuaipeng Qi"
+          },
+          {
+            "authorId": "2163245516",
+            "name": "Hua Bao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0877f1b06710aeb6577d461d01df293cd7383d5d",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2203-08797",
+          "ArXiv": "2203.08797",
+          "DOI": "10.1002/nme.7127",
+          "CorpusId": 247476182
+        },
+        "title": "An asynchronous variational integrator for the phase field approach to dynamic fracture",
+        "year": 2022,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2203.08797",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.08797, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2026464377",
+            "name": "Zong-zhen Niu"
+          },
+          {
+            "authorId": "1409261577",
+            "name": "V. Ziaei-Rad"
+          },
+          {
+            "authorId": "2109558114",
+            "name": "Zong-Han Wu"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": "The phase field approach is widely used to model fracture behaviors due to the absence of the need to track the crack topology and the ability to predict crack nucleation and branching. In this work, the asynchronous variational integrator (AVI) is adapted for the phase field approach of dynamic brittle fracture. The AVI is derived from Hamilton's principle and allows each element in the mesh to have its own local time step that may be different from others'. While the displacement field is explicitly updated, the phase field is implicitly solved, with upper and lower bounds strictly and conveniently enforced. In particular, two important variants of the phase field approach, the AT1 and AT2 models, are equally easily implemented. Several benchmark problems are used to study the performances of both the AT1 and AT2 models, and the results show that the AVI for the phase field approach significantly speeds up the computational efficiency and successfully captures the complicated dynamic fracture behavior."
+      },
+      {
+        "paperId": "1c2f921ea50e3dc9a59b8885c95080942ce75fc1",
+        "externalIds": {
+          "DOI": "10.1155/2022/7848388",
+          "CorpusId": 247415893
+        },
+        "title": "Coal Permeability Variation during the Heating Process considering Thermal Expansion and Desorption Shrinkage",
+        "year": 2022,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://downloads.hindawi.com/journals/ast/2022/7848388.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1155/2022/7848388?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1155/2022/7848388, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2106354517",
+            "name": "Xiaoyu Su"
+          },
+          {
+            "authorId": "2328796619",
+            "name": "Zengchao Feng"
+          },
+          {
+            "authorId": "2136331297",
+            "name": "Tingting Cai"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": "In order to explore the influence of coal deformation caused by temperature and desorption on seepage characteristics in the process of heat injection mining of coalbed methane, the permeability test, thermal expansion, and constant temperature adsorption desorption of coal samples under different temperature and stress states were carried out using the high temperature multifunctional triaxial test system, and the influence of thermal expansion and desorption deformation effect on coal permeability in the process of temperature increase is studied. The results show that (1) with the increase of temperature, the sensitivity of coal thermal expansion deformation to temperature decreases gradually. The thermal expansion deformation makes the coal matrix expand, and the seepage channel is squeezed and the permeability decreases. (2) The effect of thermal expansion deformation is related to the porosity of coal. When the porosity of coal is high, the thermal expansion deformation reduces the permeability; on the contrary, the inward expansion of thermal expansion deformation is limited, and the effect on permeability is weakened. (3) The desorption of coal cause matrix shrinkage. The higher the desorption amount, the more obvious the shrinkage and the higher the permeability. Increasing temperature promotes desorption deformation of coal and increases permeability. (4) In the process of increasing temperature, the change of coal permeability is affected by thermal expansion deformation and desorption deformation. With the increase of temperature, when the influence of thermal expansion deformation on coal permeability is dominant, the permeability decreases gradually, and when desorption deformation is dominant on coal permeability, the permeability increases gradually. (5) With the increase of axial pressure, confining pressure, and pore pressure, the decrease of coal porosity is smaller. When the temperature increases, the temperature corresponding to the minimum permeability point is smaller. The research conclusion provides a basis for the technology of heat injection mining coalbed methane."
+      },
+      {
+        "paperId": "2408dd84973660844c1d4f6eee519cbb6fca1c98",
+        "externalIds": {
+          "DOI": "10.1016/j.finel.2021.103652",
+          "CorpusId": 240442750
+        },
+        "title": "A phase field model for high-speed impact based on the updated Lagrangian formulation",
+        "year": 2022,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.finel.2021.103652?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.finel.2021.103652, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104404143",
+            "name": "Shou Hao"
+          },
+          {
+            "authorId": "2116613438",
+            "name": "Yihao Chen"
+          },
+          {
+            "authorId": "102594531",
+            "name": "Jun-bo Cheng"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4a089b82e720f81b6f979cc3b49b166bfa619620",
+        "externalIds": {
+          "PubMedCentral": "11330117",
+          "DOI": "10.1016/j.fmre.2022.06.007",
+          "CorpusId": 250157596,
+          "PubMed": "39156572"
+        },
+        "title": "Ultra-efficient and parameter-free computation of submicron thermal transport with phonon Boltzmann transport equation",
+        "year": 2022,
+        "citationCount": 36,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.fmre.2022.06.007",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11330117, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112321147",
+            "name": "Yue Hu"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2144216153",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a6ab68bdac84a164bc54fdfec30e9be5704a7c3b",
+        "externalIds": {
+          "DOI": "10.1016/j.engfracmech.2021.108142",
+          "CorpusId": 245643047
+        },
+        "title": "Phase field formulation for the fracture of a metal under impact with a fluid formulation",
+        "year": 2022,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfracmech.2021.108142?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfracmech.2021.108142, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104404143",
+            "name": "Shou Hao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "102594531",
+            "name": "Jun-bo Cheng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bd2b8d4ec612fa1eb112e24fa8b2ce5b77068797",
+        "externalIds": {
+          "DOI": "10.1016/j.xcrp.2022.100938",
+          "CorpusId": 249595743
+        },
+        "title": "3D stress mapping reveals the origin of lithium-deposition heterogeneity in solid-state lithium-metal batteries",
+        "year": 2022,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.xcrp.2022.100938",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.xcrp.2022.100938?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.xcrp.2022.100938, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143972778",
+            "name": "Jinhua Hu"
+          },
+          {
+            "authorId": "1399908724",
+            "name": "Zhetao Sun"
+          },
+          {
+            "authorId": "16605800",
+            "name": "Yirong Gao"
+          },
+          {
+            "authorId": "2158236145",
+            "name": "Ping Li"
+          },
+          {
+            "authorId": "2108742005",
+            "name": "Yifan Wu"
+          },
+          {
+            "authorId": "3391923",
+            "name": "Shiyun Chen"
+          },
+          {
+            "authorId": "2109482741",
+            "name": "Ruibing Wang"
+          },
+          {
+            "authorId": "2157950338",
+            "name": "Nana Li"
+          },
+          {
+            "authorId": "4219846",
+            "name": "Wenge Yang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "93906486",
+            "name": "Shou‐Hang Bo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cc886314a0a3a03878822703361894c0cb105c30",
+        "externalIds": {
+          "DOI": "10.1007/s10704-022-00630-6",
+          "CorpusId": 248120705
+        },
+        "title": "A hybrid damage model for simulating adiabatic shear bands",
+        "year": 2022,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10704-022-00630-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10704-022-00630-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2004495160",
+            "name": "Zhaoyang Hu"
+          },
+          {
+            "authorId": "2100563753",
+            "name": "Xufei Suo"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2162246943",
+            "name": "Yu-Xi Jiang"
+          },
+          {
+            "authorId": "102594531",
+            "name": "Jun-bo Cheng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d99a376c3139595f593ae6af58a4ac9d626b5322",
+        "externalIds": {
+          "ArXiv": "2204.06319",
+          "DBLP": "journals/corr/abs-2204-06319",
+          "DOI": "10.1016/j.cma.2022.115708",
+          "CorpusId": 248157390
+        },
+        "title": "A \"parallel universe\" scheme for crack nucleation in the phase field approach to fracture",
+        "year": 2022,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2204.06319",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2204.06319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116613438",
+            "name": "Yihao Chen"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ef13ee932fc8772022a187a143fe415683005947",
+        "externalIds": {
+          "DOI": "10.1007/s11069-022-05365-0",
+          "CorpusId": 248508805
+        },
+        "title": "Study on precursor information of rock instability based on displacement increments measured at multiple points",
+        "year": 2022,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11069-022-05365-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11069-022-05365-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2329054639",
+            "name": "Zengchao Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "121fb0fa3191c4a177ece7f9c7bc146c1103bc68",
+        "externalIds": {
+          "DOI": "10.1002/nme.6887",
+          "CorpusId": 244536102
+        },
+        "title": "Numerical scheme solving the temperature of the interface between gas and heterogeneous solid with phase change",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/nme.6887?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/nme.6887, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92636042",
+            "name": "Yu Cang"
+          },
+          {
+            "authorId": "2112321147",
+            "name": "Yue Hu"
+          },
+          {
+            "authorId": "2119226208",
+            "name": "Lipo Wang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": "To solve the temperature at the fluid‐solid interface in conjugate heat transfer simulations, a partitioned yet non‐iterative scheme with desirable accuracy has been developed. It takes into account the involved complex effects, for example, heterogeneous solid structure, moving interface, and phase change. The fluid and solid phases are discretized by standard Cartesian and unstructured tetrahedron meshes, respectively. At each time step the moving fluid‐solid interface is tracked with the level‐set function. The non‐iterative solution is achieved by formulating a linear system formed from the discretized interface elements, each of which, either triangular or quadrilateral, is assigned with a respective control volume constructed from adjacent grid points in both fluid and solid phases. The temperature gradient operator is treated by the node‐based Green‐Gauss formula for better robustness if the interface geometry (or mesh) is highly skewed. Numerical results demonstrate the second‐order accuracy with satisfactory robustness even on highly skewed interfaces."
+      },
+      {
+        "paperId": "2d07171455c90a1dd85a071b75abcde9f6873e1e",
+        "externalIds": {
+          "MAG": "3158214006",
+          "DOI": "10.1016/J.FINEL.2021.103560",
+          "CorpusId": 235516641
+        },
+        "title": "A mixed formulation of proper generalized decomposition for solving the Allen-Cahn and Cahn-Hilliard equations",
+        "year": 2021,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FINEL.2021.103560?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FINEL.2021.103560, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111664754",
+            "name": "Weixin Ma"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "425b452261129fd5b7d4f6d9eff819a326ecc9f6",
+        "externalIds": {
+          "MAG": "3199445893",
+          "DOI": "10.1016/j.engfracmech.2021.107995",
+          "CorpusId": 240503142
+        },
+        "title": "A phase field method for plane-stress fracture problems with tension-compression asymmetry",
+        "year": 2021,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfracmech.2021.107995?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfracmech.2021.107995, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109752771",
+            "name": "Zhibin Li"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2000134847",
+            "name": "F. Han"
+          },
+          {
+            "authorId": "1589704545",
+            "name": "Zihao Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4418486f923d250585d4a237eaee8c7ae3588226",
+        "externalIds": {
+          "MAG": "3156147131",
+          "DOI": "10.1016/J.MECHRESCOM.2021.103695",
+          "CorpusId": 234840625
+        },
+        "title": "Elastic solution for a rotating bi-material ring with thermal mismatch",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MECHRESCOM.2021.103695?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MECHRESCOM.2021.103695, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2100563753",
+            "name": "Xufei Suo"
+          },
+          {
+            "authorId": "2155390941",
+            "name": "Ting Wang"
+          },
+          {
+            "authorId": "3109291",
+            "name": "Zefang Li"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6595506076e70c489356780687ad09357c718fd5",
+        "externalIds": {
+          "MAG": "3129281662",
+          "DOI": "10.1007/s12204-021-2275-7",
+          "CorpusId": 233948789
+        },
+        "title": "Scaling Relation of the Scalar Diffusion in a Rotating Mixer",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-021-2275-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-021-2275-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113242858",
+            "name": "Na Sun"
+          },
+          {
+            "authorId": "46659335",
+            "name": "Lipo Wang"
+          },
+          {
+            "authorId": "2343118916",
+            "name": "Yuanbo Li"
+          },
+          {
+            "authorId": "2109137477",
+            "name": "Lin Li"
+          },
+          {
+            "authorId": "2089160952",
+            "name": "Shuaipeng Qi"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8fd2a3ac030b4ff084884a10ed74986312023d2a",
+        "externalIds": {
+          "ArXiv": "2110.12892",
+          "CorpusId": 239768449
+        },
+        "title": "A minimalistic approach to simulate multiple failure mechanisms of metal matrix fiber-reinforced composites by the phase field and cohesive zone models",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2110.12892, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2004495160",
+            "name": "Zhaoyang Hu"
+          },
+          {
+            "authorId": "2100563753",
+            "name": "Xufei Suo"
+          },
+          {
+            "authorId": "2069986341",
+            "name": "Feng Jiang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": "The mechanical properties of metal matrix fiber-reinforced composites depend on many aspects of their structure in a complicated way. In this paper, we propose a \\emph{minimalistic} approach to study interface debonding, matrix cracking, and their competition in metal matrix fiber-reinforced elastoplastic composites by numerical simulation. This approach combines a cohesive zone model for interface debonding and a phase field model for matrix cracking. The features of this framework are: (1) crack nucleation, propagation, and branching can be easily tracked without the need of geometric programming; (2) the interface debonding is determined merely by the CZM, but not interfered by the phase field in the bulk; (3) the cohesive interface has zero thickness instead of being regularized; (4) any reasonable cohesive law of interest is readily incorporated with very few constraints; (5) elastoplasticity of the matrix is conveniently taken into account, as strains in the model are all well defined; (6) the competition of the two failure mechanisms, namely, matrix cracking and interface debonding, is accurately captured. Accuracy of this framework is verified with existing analytical and numerical results. The proposed framework shows a potential in investigating various complicated crack behaviors in composites."
+      },
+      {
+        "paperId": "9971b5859953d6ca765108f38d85d5ae04b4676e",
+        "externalIds": {
+          "ArXiv": "2109.13545",
+          "DOI": "10.1115/1.4054300",
+          "CorpusId": 238198176
+        },
+        "title": "Optimized Phonon Band Discretization Scheme for Efficiently Solving the Non-Gray Boltzmann Transport Equation",
+        "year": 2021,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2109.13545",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2109.13545, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112321147",
+            "name": "Yue Hu"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "50490948",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": "\n Phonon Boltzmann transport equation (BTE) is an important tool for studying the nanoscale thermal transport. Because phonons have a large spread in their properties, the non-gray (i.e. considering different phonon bands) phonon BTE is needed to accurately capture the nanoscale transport phenomena. However, BTE solvers generally require large computational cost. Non-gray modeling imposes significant additional complexity to the numerical simulations, which hinders the modeling of real nanoscale systems. In this work, we address this issue by a systematic investigation on the phonon band discretization scheme using real material properties of four representative materials, including silicon, gallium arsenide, diamond, and lead telluride. We find that the schemes used in previous studies require at least a few tens of bands to ensure the accuracy, which requires large computational costs. We then propose an improved band discretization scheme, in which we divide the mean free path domain into two subdomains, one on either side of the inflection point of the mean free path accumulated thermal conductivity and adopt the Gauss-Legendre quadrature for each subdomain. With this scheme, the solution of phonon BTE converges (error < 1%) with less than 10 phonon bands for all these materials. The proposed scheme allows to significantly reduce the time and memory consumption of the numerical BTE solver, which is an important step towards large-scale phonon BTE simulation for real materials."
+      },
+      {
+        "paperId": "9ac9469c55646d2ee5c88d7bf343d5805edf8fa8",
+        "externalIds": {
+          "MAG": "3175625855",
+          "DOI": "10.5194/egusphere-egu21-12893",
+          "CorpusId": 238005090
+        },
+        "title": "CO2 fracturing using the phase field approach for the brittle fracture",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5194/egusphere-egu21-12893?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5194/egusphere-egu21-12893, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2336675206",
+            "name": "Mostafa Mollaali"
+          },
+          {
+            "authorId": "1409261577",
+            "name": "V. Ziaei-Rad"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": "<p>To simulate CO<sub>2</sub> fracturing under an isothermal condition, we propose a phase field model. We take advantage of the ability of the phase field approach to predict fracture initiation and branching, as well as to avoid tracking the fracture path. We model the CO<sub>2</sub> as a compressible fluid by modifying Darcy's law. In particular, we assume that the permeability is correlated to the value of the phase field by the exponential function. The dependence of the CO<sub>2</sub> density as a function of the pressure is captured by the Span-Wagner state equation. The computed pressure breakdown values show good agreement with analytical solutions and experimental results.</p>"
+      },
+      {
+        "paperId": "b8fddda1b713034bfd46a03cb7fac76e0a364421",
+        "externalIds": {
+          "MAG": "3169123008",
+          "DOI": "10.1108/EC-05-2020-0246",
+          "CorpusId": 236227091
+        },
+        "title": "A quasi-nonlocal coupling method for bond-based peridynamics with classical continuum mechanics",
+        "year": 2021,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1108/EC-05-2020-0246?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/EC-05-2020-0246, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2069986341",
+            "name": "Feng Jiang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": "PurposeThe purpose of this paper is to propose a novel quasi-nonlocal coupling of the bond-based peridynamic model with the classical continuum mechanics model to fully take advantage of their merits and be free of ghost forces.Design/methodology/approachThis study reconstructs a total energy functional by introducing a coupling parameter that alters only the nonlocal interactions in the coupling region rather than the whole region and a modified elasticity tensor that affects the local interactions. Then, the consistency of force patch test is enforced in the coupling region to completely eliminate the ghost force in a general energy-based coupling scheme. For a one-dimensional problem, these coupling parameters are further determined through an energy patch test to preserve the energy equivalence or through an l1-regularization. And, for a two- or three-dimensional problem, depending on the existence of a solution to the discretized force patch test, they are determined through an l1-minimization or l1-regularization.FindingsOne- and two-dimensional numerical examples under affine deformation have been conducted to verify the accuracy of the quasi-nonlocal coupling method, which exhibits no ghost force. Moreover, the coupling model can reproduce almost the same deformation behaviors of points near the crack for a cracked plate under tension as that from a pure peridynamic model, the former with a rather low computational cost and an easier application of boundary conditions.Originality/valueThis work is aiming at getting over long-standing ghost force issues in the energy-based coupling scheme. The numerical results from the cracked plate problem are exhibited promising extension to dynamic problems."
+      },
+      {
+        "paperId": "d68b575d63b46874c2cf4bfa3f4f53539fbc3c52",
+        "externalIds": {
+          "MAG": "3160277332",
+          "DOI": "10.1016/J.IJHEATMASSTRANSFER.2021.121195",
+          "CorpusId": 236253545
+        },
+        "title": "An embedded discontinuity peridynamic model for nonlocal heat conduction with interfacial thermal resistance",
+        "year": 2021,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJHEATMASSTRANSFER.2021.121195?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJHEATMASSTRANSFER.2021.121195, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2089127945",
+            "name": "T. Zhao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3e237ca29f30d33389857228edf4c8c5476e820b",
+        "externalIds": {
+          "MAG": "3042024770",
+          "ArXiv": "2007.03757",
+          "DBLP": "journals/corr/abs-2007-03757",
+          "DOI": "10.1016/j.engfracmech.2020.107358",
+          "CorpusId": 220404534
+        },
+        "title": "A micromechanics-informed phase field model for brittle fracture accounting for the unilateral constraint",
+        "year": 2020,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2007.03757",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2007.03757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92991244",
+            "name": "Yangyuanchen Liu"
+          },
+          {
+            "authorId": "120623857",
+            "name": "Cheng Cheng"
+          },
+          {
+            "authorId": "1409261577",
+            "name": "V. Ziaei-Rad"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4b948f2582da4ceced6abe1abf7d22834213832f",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2007-09912",
+          "ArXiv": "2007.09912",
+          "MAG": "3103649124",
+          "DOI": "10.1007/s42452-020-03468-6",
+          "CorpusId": 220646784
+        },
+        "title": "A manifold learning approach to accelerate phase field fracture simulations in the representative volume element",
+        "year": 2020,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2007.09912",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2007.09912, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92991244",
+            "name": "Yangyuanchen Liu"
+          },
+          {
+            "authorId": "2065691114",
+            "name": "Kexin Weng"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": "The multiscale simulation of heterogeneous materials is a popular and important subject in solid mechanics and materials science due to the wide application of composite materials. However, the classical FE2\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$^2$$\\end{document} (finite element2\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$^2$$\\end{document}) scheme can be costly, especially when the microproblem is nonlinear. In this paper, we consider the case when the microproblem is the phase field formulation for fracture. We adopt the locally linear embedding (LLE) manifold learning approach, a method for non-linear dimension reduction, to extract the manifold that contains a collection of phase-field-represented initial microcrack patterns in the representative volume element (RVE). Then the output data corresponding to any other microcrack pattern, e.g., the evolved phase field at a fixed load, can be accurately reconstructed using the learned manifold with minimum computation. The method has two features: a minimum number of parameters for the scheme, and an input-specific error bar. The latter feature enables an adaptive strategy for any new input on whether to use the proposed, less expensive reconstruction, or to use an accurate but costly high-fidelity computation instead."
+      },
+      {
+        "paperId": "59c88658fb73580fa0b7e8ffb5eed40049919331",
+        "externalIds": {
+          "MAG": "3000436863",
+          "DOI": "10.1016/j.cma.2019.112787",
+          "CorpusId": 214143841
+        },
+        "title": "Phase field modeling of brittle fracture in an Euler–Bernoulli beam accounting for transverse part-through cracks",
+        "year": 2020,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "https://upcommons.upc.edu/bitstream/2117/340338/1/CMAME-D-18-01625R1.pdf",
+          "status": "GREEN",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.cma.2019.112787?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.cma.2019.112787, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2054939268",
+            "name": "W. Lai"
+          },
+          {
+            "authorId": "2149256631",
+            "name": "Jian Gao"
+          },
+          {
+            "authorId": "2110453189",
+            "name": "Yihuan Li"
+          },
+          {
+            "authorId": "143793923",
+            "name": "M. Arroyo"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "77972422793aac51f860f2cc2051e83c98bbdbc2",
+        "externalIds": {
+          "MAG": "3090134361",
+          "DOI": "10.1016/J.ENGFRACMECH.2020.107316",
+          "CorpusId": 224997830
+        },
+        "title": "An energy-based ghost-force-free multivariate coupling scheme for bond-based peridynamics and classical continuum mechanics",
+        "year": 2020,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENGFRACMECH.2020.107316?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENGFRACMECH.2020.107316, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2069986341",
+            "name": "Feng Jiang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "102594531",
+            "name": "Jun-bo Cheng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a691b3ae2c5eb7a66074db60c16b0bcdf558a80",
+        "externalIds": {
+          "MAG": "3026349898",
+          "DBLP": "journals/corr/abs-2005-09076",
+          "ArXiv": "2005.09076",
+          "DOI": "10.1016/J.IJMECSCI.2021.106301",
+          "CorpusId": 218684760
+        },
+        "title": "A Nonlocal Model for Dislocations with Embedded Discontinuity Peridynamics",
+        "year": 2020,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2005.09076",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.09076, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2089127945",
+            "name": "T. Zhao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9af42ae92525f2e89a35cfb7e607de0ce731da21",
+        "externalIds": {
+          "MAG": "3010152293",
+          "DOI": "10.1016/j.petrol.2020.107141",
+          "CorpusId": 216332032
+        },
+        "title": "The study of the local area density homogenization effect of meso-structures in coal during methane adsorption",
+        "year": 2020,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.petrol.2020.107141?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.petrol.2020.107141, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144066012",
+            "name": "Dong Zhou"
+          },
+          {
+            "authorId": "2116220282",
+            "name": "Zhixiang Liu"
+          },
+          {
+            "authorId": "2328796619",
+            "name": "Zengchao Feng"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2155154553",
+            "name": "Yucheng Wu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b27dfb4323a0de6dd49e70590877a32a763b27fb",
+        "externalIds": {
+          "MAG": "3013325357",
+          "DOI": "10.1088/2515-7655/ab83e1",
+          "CorpusId": 216204765
+        },
+        "title": "Fracture behavior in battery materials",
+        "year": 2020,
+        "citationCount": 75,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1088/2515-7655/ab83e1",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/2515-7655/ab83e1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/2515-7655/ab83e1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2158236145",
+            "name": "Ping Li"
+          },
+          {
+            "authorId": "2344415984",
+            "name": "Yibo Zhao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "93906486",
+            "name": "Shou‐Hang Bo"
+          }
+        ],
+        "abstract": "The fracture of battery materials is one of the main causes of battery degradation. This issue is further amplified in emerging solid-state batteries, where the more robust interface between the liquid electrolyte and solid electrode in conventional batteries is replaced by a brittle solid–solid interface. In this review, we summarize the observed fracture behavior in battery materials, the origin of fracture initiation and propagation, as well as the factors that affect the fracture processes of battery materials. Both experimental and modeling analyses are presented. Finally, future developments regarding the quantification of fracture, the interplay of chemo-mechanical factors, and battery lifespan design are discussed along with a proposed theoretical framework, in analogy to fatigue damage, to better understand battery material fracture upon extended cycling."
+      },
+      {
+        "paperId": "d0cab9ca63f7db321cb1c5e877e8eb2c69cb1d01",
+        "externalIds": {
+          "MAG": "3068737930",
+          "DOI": "10.1016/j.mtcomm.2020.101579",
+          "CorpusId": 225150595
+        },
+        "title": "Powder sintering mechanisms during the pre-heating procedure of electron beam additive manufacturing",
+        "year": 2020,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.mtcomm.2020.101579?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.mtcomm.2020.101579, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "150340809",
+            "name": "Wentao Yan"
+          },
+          {
+            "authorId": "2111664754",
+            "name": "Weixin Ma"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d293bae0da8b7cd66d8aa7e7ea7966cf9d57b08d",
+        "externalIds": {
+          "MAG": "3087156067",
+          "DOI": "10.1002/fld.4917",
+          "CorpusId": 224912477
+        },
+        "title": "An exact Riemann solver for one‐dimensional multimaterial elastic‐plastic flows with Mie‐Grüneisen equation of state without vacuum",
+        "year": 2020,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/167106/1/fld4917.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/fld.4917?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/fld.4917, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2150979614",
+            "name": "Li Liu"
+          },
+          {
+            "authorId": "102594531",
+            "name": "Jun-bo Cheng"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": "In this article, we present exact Riemann solvers for the Riemann problem and the half Riemann problem, respectively, for one‐dimensional multimaterial elastic‐plastic flows with the Mie‐Grüneisen equation of state (EOS), hypoelastic constitutive model, and the von Mises' yielding condition. We first analyze the Jacobian matrices in the elastic and plastic states, and then build the relations of different variables across different type of waves. Based on these formulations, an exact Riemann solver is constructed with totally 36 possible cases of wave structures. A large number of tests prove the rightness of the new exact Riemann solver. Moreover, an exact Riemann solver is also deduced for the half Riemann problem and its validity is tested by two examples."
+      },
+      {
+        "paperId": "042d8a962fc767a760a4c9ed815e86b63560498b",
+        "externalIds": {
+          "MAG": "2935884604",
+          "DOI": "10.1016/J.IJHEATMASSTRANSFER.2019.04.056",
+          "CorpusId": 146000386
+        },
+        "title": "A semi-Lagrangian method to solve the nongray phonon Boltzmann transport equation",
+        "year": 2019,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJHEATMASSTRANSFER.2019.04.056?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJHEATMASSTRANSFER.2019.04.056, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2516379",
+            "name": "S. Zahiri"
+          },
+          {
+            "authorId": "2012233225",
+            "name": "Zhan Xu"
+          },
+          {
+            "authorId": "2112321147",
+            "name": "Yue Hu"
+          },
+          {
+            "authorId": "50490948",
+            "name": "Hua Bao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0cba74ddbbe5d090990d31847e0036401ff6c299",
+        "externalIds": {
+          "DBLP": "journals/cad/WanXS19",
+          "MAG": "2914471126",
+          "DOI": "10.1016/J.CAD.2019.01.005",
+          "CorpusId": 91185742
+        },
+        "title": "The successive node snapping scheme for an evolving branched curve in 2D and 3D",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.CAD.2019.01.005?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.CAD.2019.01.005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2075390196",
+            "name": "Y. Wan"
+          },
+          {
+            "authorId": "89799181",
+            "name": "T. Xue"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "18972ac409ac84434d6d3e97dd38f0039a5af3f4",
+        "externalIds": {
+          "MAG": "2900489323",
+          "DOI": "10.1016/J.FINEL.2018.10.003",
+          "CorpusId": 126230729
+        },
+        "title": "The successive node snapping scheme: A method to obtain conforming meshes for an evolving curve in 2D and 3D",
+        "year": 2019,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FINEL.2018.10.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FINEL.2018.10.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2075390196",
+            "name": "Y. Wan"
+          },
+          {
+            "authorId": "89799181",
+            "name": "T. Xue"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d00092ced0fd9ce1f2c10de207be7739ea6cf61a",
+        "externalIds": {
+          "MAG": "2947757865",
+          "DOI": "10.1007/s10704-019-00372-y",
+          "CorpusId": 189871538
+        },
+        "title": "Variational h-adaption method for the phase field approach to fracture",
+        "year": 2019,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10704-019-00372-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10704-019-00372-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110453189",
+            "name": "Yihuan Li"
+          },
+          {
+            "authorId": "2054939268",
+            "name": "W. Lai"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e753a26dbae62f47682ac3366a5dc512e3ce7104",
+        "externalIds": {
+          "MAG": "2949262291",
+          "DOI": "10.1016/J.JNGSE.2019.102905",
+          "CorpusId": 196889797
+        },
+        "title": "Numerical modeling of CO2 fracturing by the phase field approach",
+        "year": 2019,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JNGSE.2019.102905?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JNGSE.2019.102905, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2336675206",
+            "name": "Mostafa Mollaali"
+          },
+          {
+            "authorId": "1409261577",
+            "name": "V. Ziaei-Rad"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e77e074708f571996099d4e0b5d1c0c7ba92e602",
+        "externalIds": {
+          "CorpusId": 201679493
+        },
+        "title": "A Homogenization-Based Phase Field Approach to Fracture with Explicit Dependence on Local Crack Orientation",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "120623857",
+            "name": "Cheng Cheng"
+          },
+          {
+            "authorId": "92991244",
+            "name": "Yangyuanchen Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "28436711e207c8cbaeb419f8cf2ebef690629090",
+        "externalIds": {
+          "MAG": "2793435217",
+          "DOI": "10.1007/S12204-018-1921-1",
+          "CorpusId": 126329604
+        },
+        "title": "Mapped Displacement Discontinuity Method: Numerical Implementation and Analysis for Crack Problems",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-018-1921-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-018-1921-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2069986341",
+            "name": "Feng Jiang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "53834fa39a1ea25aea66117204703c676b6bf961",
+        "externalIds": {
+          "MAG": "2803803429",
+          "DOI": "10.1016/J.APPLTHERMALENG.2018.05.100",
+          "CorpusId": 116056044
+        },
+        "title": "Numerical investigation of ballistic-diffusive heat transfer through a constriction with the Boltzmann transport equation",
+        "year": 2018,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APPLTHERMALENG.2018.05.100?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APPLTHERMALENG.2018.05.100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2516379",
+            "name": "S. Zahiri"
+          },
+          {
+            "authorId": "2057461861",
+            "name": "J. Zuo"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "50490948",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "96b507feb32a6f5c5a8349a340dd8554598dffff",
+        "externalIds": {
+          "MAG": "2796084013",
+          "DOI": "10.1007/s10704-018-0282-y",
+          "CorpusId": 139754339
+        },
+        "title": "An Elrod–Adams-model-based method to account for the fluid lag in hydraulic fracturing in 2D and 3D",
+        "year": 2018,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10704-018-0282-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10704-018-0282-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2336675206",
+            "name": "Mostafa Mollaali"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "992e878a0f3dd78e346491321ebc3b215dac6531",
+        "externalIds": {
+          "DOI": "10.1007/s12204-018-1922-0",
+          "CorpusId": 255528438
+        },
+        "title": "Implementation Details for the Phase Field Approaches to Fracture",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-018-1922-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-018-1922-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2336675206",
+            "name": "Mostafa Mollaali"
+          },
+          {
+            "authorId": "2110453189",
+            "name": "Yihuan Li"
+          },
+          {
+            "authorId": "2111664754",
+            "name": "Weixin Ma"
+          },
+          {
+            "authorId": "2149532000",
+            "name": "Jiahao Jiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c14b9f472f178370e4cd26933a608b0629cfcc16",
+        "externalIds": {
+          "MAG": "2792110494",
+          "DOI": "10.1007/S12204-018-1922-0",
+          "CorpusId": 125610751
+        },
+        "title": "Implementation Details for the Phase Field Approaches to Fracture",
+        "year": 2018,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-018-1922-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-018-1922-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2336675206",
+            "name": "Mostafa Mollaali"
+          },
+          {
+            "authorId": "2110453189",
+            "name": "Yihuan Li"
+          },
+          {
+            "authorId": "2111664754",
+            "name": "Weixin Ma"
+          },
+          {
+            "authorId": "2149532000",
+            "name": "Jiahao Jiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e568d52df8b004edd8298c808d1eab44e1358b9a",
+        "externalIds": {
+          "DOI": "10.1007/s12204-018-1921-1",
+          "CorpusId": 255536851
+        },
+        "title": "Mapped Displacement Discontinuity Method: Numerical Implementation and Analysis for Crack Problems",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-018-1921-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-018-1921-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2069986341",
+            "name": "Feng Jiang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3b82850da4314a57026ab6c55279d7b931f2ea9e",
+        "externalIds": {
+          "MAG": "2753902674",
+          "DOI": "10.2495/CMEM170111",
+          "CorpusId": 125111377
+        },
+        "title": "TRANSIENT MICRO-NANO HEAT CONDUCTION ANALYSIS USING A COMBINATION OF THE FINITE DIFFERENCE METHOD, THE COLLOCATION MESHFREE METHOD AND THE DISCRETE ORDINATE METHOD",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "http://www.witpress.com/Secure/elibrary/papers/CMEM17/CMEM17011FU1.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2495/CMEM170111?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2495/CMEM170111, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2516379",
+            "name": "S. Zahiri"
+          },
+          {
+            "authorId": "2143425220",
+            "name": "Jie Song"
+          },
+          {
+            "authorId": "50490948",
+            "name": "Hua Bao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "42be87c1fb9e6100099dc9664932556b8e23dd9a",
+        "externalIds": {
+          "MAG": "2768399993",
+          "DOI": "10.1016/J.ENG.2017.05.021",
+          "CorpusId": 117453946
+        },
+        "title": "Modeling and Experimental Validation of the Electron Beam Selective Melting Process",
+        "year": 2017,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.eng.2017.05.021",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENG.2017.05.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENG.2017.05.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "150340809",
+            "name": "Wentao Yan"
+          },
+          {
+            "authorId": "152151957",
+            "name": "Ya Qian"
+          },
+          {
+            "authorId": "2111664754",
+            "name": "Weixin Ma"
+          },
+          {
+            "authorId": "12948473",
+            "name": "Bin Zhou"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "96284770",
+            "name": "F. Lin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "532c5af5986e48164f242ddc3f251caca92336d9",
+        "externalIds": {
+          "MAG": "2562275974",
+          "DOI": "10.1002/nme.5486",
+          "CorpusId": 125183361
+        },
+        "title": "Mapped finite element methods: High‐order approximations of problems on domains with cracks and corners",
+        "year": 2017,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/137746/1/nme5486.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/nme.5486?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/nme.5486, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49822120",
+            "name": "Maurizio M. Chiaramonte"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "69f64910b6b49262a0496f0366bb60ab441d6525",
+        "externalIds": {
+          "MAG": "2592425380",
+          "DOI": "10.1016/J.FINEL.2016.12.003",
+          "CorpusId": 125889533
+        },
+        "title": "Universal meshes for a branched crack",
+        "year": 2017,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FINEL.2016.12.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FINEL.2016.12.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2124845500",
+            "name": "Can Wu"
+          },
+          {
+            "authorId": "2075390196",
+            "name": "Y. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8b89cd4b2a266e43a5aaf93f0727b7ab5c02f6e9",
+        "externalIds": {
+          "MAG": "2776427613",
+          "DOI": "10.1016/j.eng.2017.12.012",
+          "CorpusId": 117693544
+        },
+        "title": "Erratum to ‘‘Modeling and Experimental Validation of the Electron Beam Selective Melting Process” [Engineering 3 (2017) 701–707]",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.eng.2017.12.012",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.eng.2017.12.012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.eng.2017.12.012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "150340809",
+            "name": "Wentao Yan"
+          },
+          {
+            "authorId": "152151957",
+            "name": "Ya Qian"
+          },
+          {
+            "authorId": "2111664754",
+            "name": "Weixin Ma"
+          },
+          {
+            "authorId": "12948473",
+            "name": "Bin Zhou"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "96284770",
+            "name": "F. Lin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "62c4f01b4d8a3bf3f3ca49e220553a7ee951a8e3",
+        "externalIds": {
+          "MAG": "2527492582",
+          "DOI": "10.1080/10407790.2016.1215719",
+          "CorpusId": 125217556
+        },
+        "title": "Collocation mesh-free method to solve the gray phonon Boltzmann transport equation",
+        "year": 2016,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10407790.2016.1215719?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10407790.2016.1215719, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2516379",
+            "name": "S. Zahiri"
+          },
+          {
+            "authorId": "152277754",
+            "name": "Cheng Shao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "50490948",
+            "name": "Hua Bao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7acbdc2f72e968f8d5ba7b6679f219e999cc2a75",
+        "externalIds": {
+          "MAG": "2908554175",
+          "CorpusId": 68216849
+        },
+        "title": "The successive node snapping scheme: A method to obtain conforming meshes for propagating cracks and evolving domains",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2075389389",
+            "name": "Yang Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b89f7e6b697a6405d2b73aaef588a1c1c7e0a792",
+        "externalIds": {
+          "MAG": "2346876245",
+          "DOI": "10.1016/J.CMA.2016.04.013",
+          "CorpusId": 124842554
+        },
+        "title": "Massive parallelization of the phase field formulation for crack propagation with time adaptivity",
+        "year": 2016,
+        "citationCount": 84,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.CMA.2016.04.013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.CMA.2016.04.013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1409261577",
+            "name": "V. Ziaei-Rad"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bf2a305d4d3f6bd54545b510d709a7f98a7ea7c4",
+        "externalIds": {
+          "MAG": "2920255760",
+          "CorpusId": 139612995
+        },
+        "title": "Universal meshes for a crack with triple junctions",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2124845500",
+            "name": "Can Wu"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e58771d6200d0a550109efbf6bfac6d4b8f1c726",
+        "externalIds": {
+          "MAG": "2523398342",
+          "DOI": "10.1016/J.CMA.2016.08.025",
+          "CorpusId": 126063481
+        },
+        "title": "Identifying the crack path for the phase field approach to fracture with non-maximum suppression",
+        "year": 2016,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.CMA.2016.08.025?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.CMA.2016.08.025, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1409261577",
+            "name": "V. Ziaei-Rad"
+          },
+          {
+            "authorId": "2121271460",
+            "name": "Li Shen"
+          },
+          {
+            "authorId": "2149532000",
+            "name": "Jiahao Jiang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "12de6f29ebc7fe15cf82e02272e0f14bd606f4d3",
+        "externalIds": {
+          "MAG": "1582184847",
+          "ArXiv": "1501.03710",
+          "DOI": "10.1002/nme.4938",
+          "CorpusId": 118693734
+        },
+        "title": "Computing stress intensity factors for curvilinear cracks",
+        "year": 2015,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/113722/1/nme4938.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1501.03710, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49822120",
+            "name": "Maurizio M. Chiaramonte"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2118946",
+            "name": "L. Keer"
+          },
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          }
+        ],
+        "abstract": "The use of the interaction integral to compute stress intensity factors around a crack tip requires selecting an auxiliary field and a material variation field. We formulate a family of these fields accounting for the curvilinear nature of cracks that, in conjunction with a discrete formulation of the interaction integral, yield optimally convergent stress intensity factors. In particular, we formulate three pairs of auxiliary and material variation fields chosen to yield a simple expression of the interaction integral for different classes of problems. The formulation accounts for crack face tractions and body forces. Distinct features of the fields are their ease of construction and implementation. The resulting stress intensity factors are observed converging at a rate that doubles that of the stress field. We provide a sketch of the theoretical justification for the observed convergence rates and discuss issues such as quadratures and domain approximations needed to attain such convergent behavior. Through two representative examples, a circular arc crack and a loaded power function crack, we illustrate the convergence rates of the computed stress intensity factors. The numerical results also show the independence of the method from the size of the domain of integration. Copyright © 2015 John Wiley & Sons, Ltd."
+      },
+      {
+        "paperId": "8dbbc56c047d9bdbe71743c6e42e0d3a5b4dbd6d",
+        "externalIds": {
+          "MAG": "2603025855",
+          "DOI": "10.7712/120115.3458.1050",
+          "CorpusId": 62880030
+        },
+        "title": "A VARIATIONAL FORMULATION OF DISCONTINUOUS-GALERKIN TIME INTEGRATORS",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.7712/120115.3458.1050",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7712/120115.3458.1050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7712/120115.3458.1050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "96447806",
+            "name": "Pablo Mata Almonacid"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "1409261577",
+            "name": "V. Ziaei-Rad"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bd42060058ff85c4222005d775fef16f35176e0b",
+        "externalIds": {
+          "MAG": "1534773537",
+          "DOI": "10.1002/nme.4731",
+          "CorpusId": 117712991
+        },
+        "title": "Simulating curvilinear crack propagation in two dimensions with universal meshes",
+        "year": 2015,
+        "citationCount": 53,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/111278/1/nme4731.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/nme.4731?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/nme.4731, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1994655",
+            "name": "R. Rangarajan"
+          },
+          {
+            "authorId": "49822120",
+            "name": "Maurizio M. Chiaramonte"
+          },
+          {
+            "authorId": "93956364",
+            "name": "Michael J. Hunsweck"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "14cf48eeb29f05ca17c22f07936e6331dd953604",
+        "externalIds": {
+          "MAG": "2089001764",
+          "DOI": "10.1016/J.CMA.2014.01.006",
+          "CorpusId": 122869475
+        },
+        "title": "A variational inequality formulation to incorporate the fluid lag in fluid-driven fracture propagation",
+        "year": 2014,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.CMA.2014.01.006?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.CMA.2014.01.006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1a563ee32c895a575eebdfcb6625528c42412dcd",
+        "externalIds": {
+          "MAG": "2078667564",
+          "DOI": "10.1016/J.CMA.2014.01.017",
+          "CorpusId": 34980765
+        },
+        "title": "A locking-free and optimally convergent discontinuous-Galerkin-based extended finite element method for cracked nearly incompressible solids",
+        "year": 2014,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.CMA.2014.01.017?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.CMA.2014.01.017, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "20e074012717718a2451513b86f93bab2d76185a",
+        "externalIds": {
+          "CorpusId": 199536234
+        },
+        "title": "A MASSIVELY PARALLEL PROGRAM TO MODEL BRITTLE CRACK PROPAGATION WITH THE PHASE FIELD FORMULATION",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1409261577",
+            "name": "V. Ziaei-Rad"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2d28fd3783fcb8bc81a530703758a530ba77e4c6",
+        "externalIds": {
+          "MAG": "1595232380",
+          "DOI": "10.1002/nag.1131",
+          "CorpusId": 54085619
+        },
+        "title": "A finite element approach to the simulation of hydraulic fractures with lag",
+        "year": 2013,
+        "citationCount": 108,
+        "openAccessPdf": {
+          "url": "https://upcommons.upc.edu/bitstream/2117/27865/1/2013-IJNAMG-HYL-blanc.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/nag.1131?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/nag.1131, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93956364",
+            "name": "Michael J. Hunsweck"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "319d811acdd36c130555949d6eec6ffbceb458d4",
+        "externalIds": {
+          "MAG": "235817171",
+          "CorpusId": 118308968
+        },
+        "title": "Numerical simulation of soil-water jet interaction with smoothed particle hydrodynamics",
+        "year": 2013,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "46673452",
+            "name": "Zhiming Guo"
+          },
+          {
+            "authorId": "95691061",
+            "name": "J. Shao"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "40452741",
+            "name": "Moubin Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7f74b9f90a8a2f1244befaa6b9ce503a6743146c",
+        "externalIds": {
+          "MAG": "2131570213",
+          "DOI": "10.1051/m2an/2011046",
+          "CorpusId": 55705115
+        },
+        "title": "A family of discontinuous Galerkin mixed methods for nearly and perfectly incompressible elasticity",
+        "year": 2012,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://www.esaim-m2an.org/articles/m2an/pdf/2012/05/m2an110046.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1051/m2an/2011046?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1051/m2an/2011046, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0873f2e937f0980ce530b41a45f8bd72f4e7638e",
+        "externalIds": {
+          "CorpusId": 204791812
+        },
+        "title": "PROGRAM NAME : Immersed Boundary Methods in Computational Solid Mechanics A Discontinuous-Galerkin-based Extended Finite Element Method for Fracture Mechanics : Immersed Boundary Perspective and Optimal Convergence",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "42199aefbd229955d50862a67878ea1c5ea13099",
+        "externalIds": {
+          "MAG": "2111471740",
+          "DOI": "10.1002/NME.2781",
+          "CorpusId": 39844047
+        },
+        "title": "An optimally convergent discontinuous Galerkin‐based extended finite element method for fracture mechanics",
+        "year": 2010,
+        "citationCount": 40,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/NME.2781?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/NME.2781, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "66ae69384a2c997a639204cd85bbc43eb977e286",
+        "externalIds": {
+          "MAG": "1981213911",
+          "DOI": "10.1016/J.CMA.2010.03.008",
+          "CorpusId": 120853971
+        },
+        "title": "Stability and convergence proofs for a discontinuous-Galerkin-based extended finite element method for fracture mechanics",
+        "year": 2010,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.CMA.2010.03.008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.CMA.2010.03.008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "1988214",
+            "name": "A. Lew"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "41dbc2607888c25366918a113c4654825dc394be",
+        "externalIds": {
+          "MAG": "2082534204",
+          "DOI": "10.1088/0957-4484/19/03/035710",
+          "CorpusId": 24637533,
+          "PubMed": "21817595"
+        },
+        "title": "A resolution study for electrostatic force microscopy on bimetallic samples using the boundary element method",
+        "year": 2008,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0957-4484/19/03/035710?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0957-4484/19/03/035710, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2109503101",
+            "name": "Minhwan Lee"
+          },
+          {
+            "authorId": "9923306",
+            "name": "Wonyoung Lee"
+          },
+          {
+            "authorId": "144810432",
+            "name": "D. Barnett"
+          },
+          {
+            "authorId": "4909005",
+            "name": "P. Pinsky"
+          },
+          {
+            "authorId": "1928046",
+            "name": "F. Prinz"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "49b2d174b9e745cdac26013574c3bc11197b89ea",
+        "externalIds": {
+          "MAG": "2271107715",
+          "DOI": "10.1007/978-0-8176-4671-4_27",
+          "CorpusId": 102076210
+        },
+        "title": "Integral Equation Modeling of Electrostatic Interactions in Atomic Force Microscopy",
+        "year": 2008,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-0-8176-4671-4_27?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-0-8176-4671-4_27, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "144810432",
+            "name": "D. Barnett"
+          },
+          {
+            "authorId": "4909005",
+            "name": "P. Pinsky"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4d2d3b61cbf118e824f745696e1e9ed37ff4fb16",
+        "externalIds": {
+          "MAG": "2029978505",
+          "DOI": "10.1063/1.2906487",
+          "CorpusId": 122050732
+        },
+        "title": "Analytic perturbation solution to the capacitance system of a hyberboloidal tip and a rough surface",
+        "year": 2008,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://upcommons.upc.edu/bitstream/2117/14590/1/http___scitation.aip.org_getpdf_servlet_GetPDFServlet_filetype%3dpdf%26id%3dAPPLAB000092000013134105000001%26idtype%3dcvips%26doi%3d10.1063_1.pdf",
+          "status": "GREEN",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2906487?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2906487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "144810432",
+            "name": "D. Barnett"
+          },
+          {
+            "authorId": "4909005",
+            "name": "P. Pinsky"
+          }
+        ],
+        "abstract": "The capacitance system of a hyperboloidal tip and a rough surface is usually encountered in analyzing electrostatic force microscopy images. In this letter, a perturbation approach has been applied to solve for the electric potential of this system, in which the rough surface is treated as perturbation from a flat one. For the first-variation solution, the boundary value problem is represented in the prolate-spheroidal coordinate system and solved in terms of a generalized Fourier series involving conical functions. Based on this solution, the tip-surface Coulombic interaction can be computed. Sample calculations have been applied to sinusoidal surface profiles."
+      },
+      {
+        "paperId": "75823e6f825e121694368fe0ed0b43c132c28793",
+        "externalIds": {
+          "MAG": "2094152230",
+          "DOI": "10.1063/1.2885679",
+          "CorpusId": 1819980,
+          "PubMed": "18315309"
+        },
+        "title": "Simulating and interpreting Kelvin probe force microscopy images on dielectrics with boundary integral equations.",
+        "year": 2008,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "https://upcommons.upc.edu/bitstream/2117/14591/1/Shen_1.pdf",
+          "status": "GREEN",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2885679?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2885679, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "144810432",
+            "name": "D. Barnett"
+          },
+          {
+            "authorId": "4909005",
+            "name": "P. Pinsky"
+          }
+        ],
+        "abstract": "Kelvin probe force microscopy (KPFM) is designed for measuring the tip-sample contact potential differences by probing the sample surface, measuring the electrostatic interaction, and adjusting a feedback circuit. However, for the case of a dielectric (insulating) sample, the contact potential difference may be ill defined, and the KPFM probe may be sensing electrostatic interactions with a certain distribution of sample trapped charges or dipoles, leading to difficulty in interpreting the images. We have proposed a general framework based on boundary integral equations for simulating the KPFM image based on the knowledge about the sample charge distributions (forward problem) and a deconvolution algorithm solving for the trapped charges on the surface from an image (inverse problem). The forward problem is a classical potential problem, which can be efficiently solved using the boundary element method. Nevertheless, the inverse problem is ill posed due to data incompleteness. For some special cases, we have developed deconvolution algorithms based on the forward problem solution. As an example, this algorithm is applied to process the KPFM image of a gadolinia-doped ceria thin film to solve for its surface charge density, which is a more relevant quantity for samples of this kind than the contact potential difference (normally only defined for conductive samples) values contained in the raw image."
+      },
+      {
+        "paperId": "9af862267e815be3bd517683e47359f6fbfe2b51",
+        "externalIds": {
+          "MAG": "2079352323",
+          "DOI": "10.1016/J.ENGANABOUND.2007.12.003",
+          "CorpusId": 122740622
+        },
+        "title": "Modeling electrostatic force microscopy for conductive and dielectric samples using the boundary element method",
+        "year": 2008,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENGANABOUND.2007.12.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENGANABOUND.2007.12.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "144810432",
+            "name": "D. Barnett"
+          },
+          {
+            "authorId": "4909005",
+            "name": "P. Pinsky"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2f3b8a84574b74a9dc69f46d68fafbdc289f213c",
+        "externalIds": {
+          "CorpusId": 11085756
+        },
+        "title": "Modeling , Simulation and Characterization of Atomic Force Microscopy Measurements for Ionic Transport and Impedance in PEM Fuel Cells : GCEP Technical Report 2007",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "4909005",
+            "name": "P. Pinsky"
+          },
+          {
+            "authorId": "144810432",
+            "name": "D. Barnett"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2f66f392943df0ce3063f0ba2728b440277a9054",
+        "externalIds": {
+          "MAG": "2059485549",
+          "DOI": "10.1016/J.ACTAMAT.2005.09.009",
+          "CorpusId": 137284037
+        },
+        "title": "An extended invariant line analysis for fcc/bcc precipitation systems",
+        "year": 2006,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ACTAMAT.2005.09.009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ACTAMAT.2005.09.009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144551180",
+            "name": "D. Qiu"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "2107940530",
+            "name": "Wen-Zheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "522cd45fc7c49049ed7145f4f3981af9db11e9f6",
+        "externalIds": {
+          "CorpusId": 195655047
+        },
+        "title": "Molecular Simulations of Thermal Conductivity of Si / SiGe Superlattice Nanowires ( Course Project for ME 346 )",
+        "year": 2005,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "92410033",
+            "name": "A. Heyman"
+          },
+          {
+            "authorId": "21592923",
+            "name": "Ningdong Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9c06fe9171c5df9b1c860d715626e6486ccbac06",
+        "externalIds": {
+          "CorpusId": 150370913
+        },
+        "title": "Atomistic Study of Thermal Conductivity of Si / SiGe Superlattice Nanowires Proposal of ME 346 Term Project",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "92410033",
+            "name": "A. Heyman"
+          },
+          {
+            "authorId": "21592923",
+            "name": "Ningdong Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "91cfdc8d5fe93d763e1461a8d485c718a7c11918",
+        "externalIds": {
+          "MAG": "1993949420",
+          "DOI": "10.1063/1.1529085",
+          "CorpusId": 120881036
+        },
+        "title": "Dielectric behavior of three-phase percolative Ni–BaTiO3/polyvinylidene fluoride composites",
+        "year": 2002,
+        "citationCount": 357,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1529085?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1529085, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144949543",
+            "name": "Z. Dang"
+          },
+          {
+            "authorId": "92171390",
+            "name": "Yongxing Shen"
+          },
+          {
+            "authorId": "143639744",
+            "name": "C. Nan"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

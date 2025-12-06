@@ -1,0 +1,1034 @@
+{
+  "name": "Nana Liu",
+  "author_ids": [
+    "153422036"
+  ],
+  "author_data": {
+    "authorId": "153422036",
+    "name": "Nana Liu",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "5d54b97df10eeb3c2d884cb6ae471c530f7d9e34",
+        "externalIds": {
+          "ArXiv": "2304.02865",
+          "DOI": "10.1098/rspa.2023.0370",
+          "CorpusId": 257985363
+        },
+        "title": "Quantum simulation of discrete linear dynamical systems and simple iterative methods in linear algebra",
+        "year": 2023,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "https://royalsocietypublishing.org/doi/pdf/10.1098/rspa.2023.0370",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.02865, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145824259",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": "Quantum simulation is capable of simulating certain dynamical systems in continuous time—Schrödinger’s equations being the most direct and well known—more efficiently than classical simulation. Any linear dynamical system can in fact be transformed into a system of Schrödinger’s equations via a method called Schrödingerisation (Jin et al. 2022. Quantum simulation of partial differential equations via Schrödingerisation. (https://arxiv.org/abs/2212.13969) and Jin et al. 2023. Phys. Rev. A 108, 032603. (doi:10.1103/PhysRevA.108.032603)). We show how Schrödingerisation allows quantum simulation to be directly used for the simulation of continuous-time versions of general (explicit) iterative schemes or discrete linear dynamical systems. In particular, we use this new method to solve linear systems of equations and for estimating the maximum eigenvector and eigenvalue of a matrix, respectively. This method is applicable using either discrete-variable quantum systems or on hybrid continuous-variable and discrete-variable quantum systems. This framework provides an interesting alternative to solve linear algebra problems using quantum simulation."
+      },
+      {
+        "paperId": "73cc04d929353ef14d6149e59db1c0ef1e2da023",
+        "externalIds": {
+          "ArXiv": "2303.05097",
+          "DOI": "10.1103/PhysRevResearch.6.033280",
+          "CorpusId": 257427606
+        },
+        "title": "Efficient learning of continuous-variable quantum states",
+        "year": 2023,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1103/physrevresearch.6.033280",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.05097, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1409786580",
+            "name": "Yadong Wu"
+          },
+          {
+            "authorId": "2153092570",
+            "name": "Yan Zhu"
+          },
+          {
+            "authorId": "2130499",
+            "name": "G. Chiribella"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": "The characterization of continuous-variable quantum states is crucial for applications in quantum communication, sensing, simulation, and computing. However, a full characterization of multimode quantum states requires a number of experiments that grows exponentially with the number of modes. Here we propose an alternative approach where the goal is not to reconstruct the full quantum state, but rather to estimate its characteristic function at a given set of points. For multimode states with reflection symmetry, we show that the characteristic function at M points can be estimated using only O(logM) copies of the state, independently of the number of modes. When the characteristic function is known to be positive, as in the case of squeezed vacuum states, the estimation is achieved by an experimentally friendly setup using only beamsplitters and homodyne measurements.\n \n \n \n \n Published by the American Physical Society\n 2024\n \n \n"
+      },
+      {
+        "paperId": "88d741caf1caa030f5fc0aa0bb82a49592692353",
+        "externalIds": {
+          "ArXiv": "2305.02710",
+          "DBLP": "journals/jcphy/JinLLY24",
+          "DOI": "10.1016/j.jcp.2023.112707",
+          "CorpusId": 258479862
+        },
+        "title": "Quantum simulation for partial differential equations with physical boundary or interface conditions",
+        "year": 2023,
+        "citationCount": 33,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2305.02710",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.02710, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "24735495",
+            "name": "Shiju Jin"
+          },
+          {
+            "authorId": "50078830",
+            "name": "Xiantao Li"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "2117164196",
+            "name": "Yue Yu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "89bd2cb1a47bfc00d6c88135058c71d8cad7b686",
+        "externalIds": {
+          "ArXiv": "2308.00646",
+          "DOI": "10.1088/2058-9565/ad49cf",
+          "CorpusId": 260351209
+        },
+        "title": "Analog quantum simulation of partial differential equations",
+        "year": 2023,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2308.00646",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.00646, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93252174",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": "Quantum simulators were originally proposed for simulating one partial differential equation (PDE) in particular—Schrödinger’s equation. Can quantum simulators also efficiently simulate other PDEs? While most computational methods for PDEs—both classical and quantum—are digital (they must be discretised first), PDEs have continuous degrees of freedom. This suggests that an analog representation can be more natural. While digital quantum degrees of freedom are usually described by qubits, the analog or continuous quantum degrees of freedom can be captured by qumodes. Based on a method called Schrödingerisation, we show how to directly map D-dimensional linear PDEs onto a (D+1) -qumode quantum system where analog or continuous-variable (CV) Hamiltonian simulation on D + 1 qumodes can be used. This very simple methodology does not require one to discretise PDEs first, and it is not only applicable to linear PDEs but also to some nonlinear PDEs and systems of nonlinear ordinary differential equations. We show some examples using this method, including the Liouville equation, heat equation, Fokker–Planck equation, Black–Scholes equations, wave equation and Maxwell’s equations. We also devise new protocols for linear PDEs with random coefficients, important in uncertainty quantification, where it is clear how the analog or CV framework is most natural. This also raises the possibility that some PDEs may be simulated directly on analog quantum systems by using Hamiltonians natural for those quantum systems."
+      },
+      {
+        "paperId": "b127871896de656e5b54333a2fe075f37813592a",
+        "externalIds": {
+          "ArXiv": "2304.00667",
+          "DBLP": "journals/corr/abs-2304-00667",
+          "DOI": "10.48550/arXiv.2304.00667",
+          "CorpusId": 257912527
+        },
+        "title": "Quantum Simulation for Quantum Dynamics with Artificial Boundary Conditions",
+        "year": 2023,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2304.00667",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.00667, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152351442",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "50078830",
+            "name": "Xiantao Li"
+          },
+          {
+            "authorId": "2117164196",
+            "name": "Yue Yu"
+          }
+        ],
+        "abstract": "Quantum dynamics, typically expressed in the form of a time-dependent Schr\\\"odinger equation with a Hermitian Hamiltonian, is a natural application for quantum computing. However, when simulating quantum dynamics that involves the emission of electrons, it is necessary to use artificial boundary conditions (ABC) to confine the computation within a fixed domain. The introduction of ABCs alters the Hamiltonian structure of the dynamics, and existing quantum algorithms can not be directly applied since the evolution is no longer unitary. The current paper utilizes a recently introduced Schr\\\"odingerisation method (Jin et al. arXiv:2212.13969 and arXiv:2212.14703) that converts non-Hermitian dynamics to a Schr\\\"odinger form, for the artificial boundary problems. We implement this method for three types of ABCs, including the complex absorbing potential technique, perfectly matched layer methods, and Dirichlet-to-Neumann approach. We analyze the query complexity of these algorithms, and perform numerical experiments to demonstrate the validity of this approach. This helps to bridge the gap between available quantum algorithms and computational models for quantum dynamics in unbounded domains."
+      },
+      {
+        "paperId": "dd6464a686e4c8d758492846b33c8051b9391a2a",
+        "externalIds": {
+          "ArXiv": "2308.08408",
+          "DOI": "10.1051/m2an/2024046",
+          "CorpusId": 260926535
+        },
+        "title": "Quantum simulation of Maxwell's equations via Schrödingerisation",
+        "year": 2023,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.08408, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93252174",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "2112486131",
+            "name": "Chuwen Ma"
+          }
+        ],
+        "abstract": "We present  quantum algorithms for electromagnetic fields governed by Maxwell's equations. The algorithms are based on the Schrödingerisation approach, which transforms any linear PDEs and ODEs with non-unitary dynamics into a system evolving under unitary dynamics, via a warped phase transformation that maps the equation into one higher dimension. In this paper, our quantum algorithms are based on either a direct approximation of Maxwell's equations combined with Yee's algorithm, or a matrix representation in terms of Riemann-Silberstein vectors combined with a spectral approach and an upwind scheme. We implement these algorithms with physical boundary conditions, including perfect conductor and impedance boundaries. We also solve Maxwell's equations for a linear inhomogeneous medium, specifically the interface problem. Several numerical experiments are performed to demonstrate the validity of this approach. In addition, instead of qubits, the quantum algorithms can also be formulated in the continuous variable quantum framework, which allows the quantum simulation of Maxwell's equations in analog quantum simulation."
+      },
+      {
+        "paperId": "24742f73f9bf7a138721316b90f6aa0b26acb829",
+        "externalIds": {
+          "ArXiv": "2209.11220",
+          "DOI": "10.1007/s11433-024-2705-7",
+          "CorpusId": 252438988
+        },
+        "title": "Quantum algorithms for uncertainty quantification: Applications to partial differential equations",
+        "year": 2022,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2209.11220, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2388980036",
+            "name": "François Golse"
+          },
+          {
+            "authorId": "145824259",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": "Most problems in uncertainty quantification, despite their ubiquitousness in scientific computing, applied mathematics and data science, remain formidable on a classical computer. For uncertainties that arise in partial differential equations (PDEs), large numbers M ≫ 1 of samples are required to obtain accurate ensemble averages. This usually involves solving the PDE M times. In addition, to characterise the stochasticity in a PDE, the dimension L of the random input variables is high in most cases, and classical algorithms suffer from the curse-of-dimensionality. We propose new quantum algorithms for PDEs with uncertain coefficients that are more efficient in M and L in various important regimes, compared to their classical counterparts. We introduce transformations that convert the original d-dimensional equation (with uncertain coefficients) into d + L (for dissipative equations) or d + 2L (for wave type equations) dimensional equations (with certain coefficients) in which the uncertainties appear only in the initial data. These transformations also allow one to superimpose the M different initial data, so the computational cost for the quantum algorithm to obtain the ensemble average from M different samples is independent of M, while also showing potential advantage in d, L and precision ϵ in computing ensemble averaged solutions or physical observables."
+      },
+      {
+        "paperId": "26c805ffe28a023a8fd33d24c086519c69439b18",
+        "externalIds": {
+          "ArXiv": "2202.07834",
+          "DOI": "10.1016/j.bulsci.2024.103457",
+          "CorpusId": 246867040
+        },
+        "title": "Quantum algorithms for nonlinear partial differential equations",
+        "year": 2022,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.07834, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145824259",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5473d1b63640d2ae832770ed78f53a070d0333a8",
+        "externalIds": {
+          "DOI": "10.1162/99608f92.32fa682f",
+          "CorpusId": 246373331
+        },
+        "title": "Data Science on a Future Quantum Internet",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://hdsr.mitpress.mit.edu/pub/mhztdrmm/download/pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1162/99608f92.32fa682f?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1162/99608f92.32fa682f, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d0e69ce079e1661ac30b7c6d6c51aebad467529e",
+        "externalIds": {
+          "DBLP": "journals/jcphy/0003LY23",
+          "ArXiv": "2209.08478",
+          "DOI": "10.1016/j.jcp.2023.112149",
+          "CorpusId": 252368284
+        },
+        "title": "Time complexity analysis of quantum algorithms via linear representations for nonlinear ordinary and partial differential equations",
+        "year": 2022,
+        "citationCount": 60,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2209.08478",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2209.08478, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145824259",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "2117164196",
+            "name": "Yue Yu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "09d677cfd5da77d5827871db26848d4c3cdc3537",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2112-13279",
+          "CorpusId": 245502200
+        },
+        "title": "On quantum algorithms for the Schrödinger equation in the semi-classical regime",
+        "year": 2021,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "152351442",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "50078830",
+            "name": "Xiantao Li"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "887fdaabbe1ecb130022a883c81565d261a139f7",
+        "externalIds": {
+          "DBLP": "journals/quantum/JinLL22",
+          "ArXiv": "2112.13279",
+          "DOI": "10.22331/q-2022-06-17-739",
+          "CorpusId": 249396606
+        },
+        "title": "Quantum simulation in the semi-classical regime",
+        "year": 2021,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://quantum-journal.org/papers/q-2022-06-17-739/pdf/",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2112.13279, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152351442",
+            "name": "Shi Jin"
+          },
+          {
+            "authorId": "50078830",
+            "name": "Xiantao Li"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": "<jats:p>Solving the time-dependent Schrödinger equation is an important application area for quantum algorithms. We consider Schrödinger's equation in the semi-classical regime. Here the solutions exhibit strong multiple-scale behavior due to a small parameter <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi class=\"MJX-variant\">ℏ</mml:mi></mml:math>, in the sense that the dynamics of the quantum states and the induced observables can occur on different spatial and temporal scales. Such a Schrödinger equation finds many applications, including in Born-Oppenheimer molecular dynamics and Ehrenfest dynamics. This paper considers quantum analogues of pseudo-spectral (PS) methods on classical computers. Estimates on the gate counts in terms of <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi class=\"MJX-variant\">ℏ</mml:mi></mml:math> and the precision <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi>ε</mml:mi></mml:math> are obtained. It is found that the number of required qubits, <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi>m</mml:mi></mml:math>, scales only logarithmically with respect to <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi class=\"MJX-variant\">ℏ</mml:mi></mml:math>. When the solution has bounded derivatives up to order <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi>ℓ</mml:mi></mml:math>, the symmetric Trotting method has gate complexity <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mi class=\"MJX-tex-caligraphic\" mathvariant=\"script\">O</mml:mi></mml:mrow><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo maxsize=\"1.623em\" minsize=\"1.623em\">(</mml:mo></mml:mrow><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo stretchy=\"false\">(</mml:mo><mml:mi>ε</mml:mi><mml:mi class=\"MJX-variant\">ℏ</mml:mi><mml:msup><mml:mo stretchy=\"false\">)</mml:mo><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo>−</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mn>2</mml:mn></mml:mfrac></mml:mrow></mml:msup><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mi mathvariant=\"normal\">p</mml:mi><mml:mi mathvariant=\"normal\">o</mml:mi><mml:mi mathvariant=\"normal\">l</mml:mi><mml:mi mathvariant=\"normal\">y</mml:mi><mml:mi mathvariant=\"normal\">l</mml:mi><mml:mi mathvariant=\"normal\">o</mml:mi><mml:mi mathvariant=\"normal\">g</mml:mi></mml:mrow><mml:mo stretchy=\"false\">(</mml:mo><mml:msup><mml:mi>ε</mml:mi><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo>−</mml:mo><mml:mfrac><mml:mn>3</mml:mn><mml:mrow><mml:mn>2</mml:mn><mml:mi>ℓ</mml:mi></mml:mrow></mml:mfrac></mml:mrow></mml:msup><mml:msup><mml:mi class=\"MJX-variant\">ℏ</mml:mi><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo>−</mml:mo><mml:mn>1</mml:mn><mml:mo>−</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mrow><mml:mn>2</mml:mn><mml:mi>ℓ</mml:mi></mml:mrow></mml:mfrac></mml:mrow></mml:msup><mml:mo stretchy=\"false\">)</mml:mo></mml:mrow><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo maxsize=\"1.623em\" minsize=\"1.623em\">)</mml:mo></mml:mrow><mml:mo>,</mml:mo></mml:math> provided that the diagonal unitary operators in the pseudo-spectral methods can be implemented with <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mi mathvariant=\"normal\">p</mml:mi><mml:mi mathvariant=\"normal\">o</mml:mi><mml:mi mathvariant=\"normal\">l</mml:mi><mml:mi mathvariant=\"normal\">y</mml:mi></mml:mrow><mml:mo stretchy=\"false\">(</mml:mo><mml:mi>m</mml:mi><mml:mo stretchy=\"false\">)</mml:mo></mml:math> operations. When physical observables are the desired outcomes, however, the step size in the time integration can be chosen independently of <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi class=\"MJX-variant\">ℏ</mml:mi></mml:math>. The gate complexity in this case is reduced to <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mi class=\"MJX-tex-caligraphic\" mathvariant=\"script\">O</mml:mi></mml:mrow><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo maxsize=\"1.623em\" minsize=\"1.623em\">(</mml:mo></mml:mrow><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:msup><mml:mi>ε</mml:mi><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo>−</mml:mo><mml:mfrac><mml:mn>1</mml:mn><mml:mn>2</mml:mn></mml:mfrac></mml:mrow></mml:msup><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mi mathvariant=\"normal\">p</mml:mi><mml:mi mathvariant=\"normal\">o</mml:mi><mml:mi mathvariant=\"normal\">l</mml:mi><mml:mi mathvariant=\"normal\">y</mml:mi><mml:mi mathvariant=\"normal\">l</mml:mi><mml:mi mathvariant=\"normal\">o</mml:mi><mml:mi mathvariant=\"normal\">g</mml:mi></mml:mrow><mml:mo stretchy=\"false\">(</mml:mo><mml:msup><mml:mi>ε</mml:mi><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo>−</mml:mo><mml:mfrac><mml:mn>3</mml:mn><mml:mrow><mml:mn>2</mml:mn><mml:mi>ℓ</mml:mi></mml:mrow></mml:mfrac></mml:mrow></mml:msup><mml:msup><mml:mi class=\"MJX-variant\">ℏ</mml:mi><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo>−</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msup><mml:mo stretchy=\"false\">)</mml:mo></mml:mrow><mml:mrow class=\"MJX-TeXAtom-ORD\"><mml:mo maxsize=\"1.623em\" minsize=\"1.623em\">)</mml:mo></mml:mrow><mml:mo>,</mml:mo></mml:math> with <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\"><mml:mi>ℓ</mml:mi></mml:math> again indicating the smoothness of the solution.</jats:p>"
+      },
+      {
+        "paperId": "af57a4d9918d2005f4542ddcaaf106e3a12284ba",
+        "externalIds": {
+          "MAG": "3087413022",
+          "DBLP": "journals/corr/abs-2009-10064",
+          "ArXiv": "2009.10064",
+          "DOI": "10.1038/s41534-021-00410-5",
+          "CorpusId": 221819478
+        },
+        "title": "Optimal provable robustness of quantum classification via quantum hypothesis testing",
+        "year": 2020,
+        "citationCount": 38,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41534-021-00410-5.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2009.10064, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "134492858",
+            "name": "Maurice Weber"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "2155883428",
+            "name": "Bo Li"
+          },
+          {
+            "authorId": "2146064174",
+            "name": "Ce Zhang"
+          },
+          {
+            "authorId": "2017935",
+            "name": "Zhikuan Zhao"
+          }
+        ],
+        "abstract": "Quantum machine learning models have the potential to offer speedups and better predictive accuracy compared to their classical counterparts. However, these quantum algorithms, like their classical counterparts, have been shown to also be vulnerable to input perturbations, in particular for classification problems. These can arise either from noisy implementations or, as a worst-case type of noise, adversarial attacks. In order to develop defense mechanisms and to better understand the reliability of these algorithms, it is crucial to understand their robustness properties in the presence of natural noise sources or adversarial manipulation. From the observation that measurements involved in quantum classification algorithms are naturally probabilistic, we uncover and formalize a fundamental link between binary quantum hypothesis testing and provably robust quantum classification. This link leads to a tight robustness condition that puts constraints on the amount of noise a classifier can tolerate, independent of whether the noise source is natural or adversarial. Based on this result, we develop practical protocols to optimally certify robustness. Finally, since this is a robustness condition against worst-case types of noise, our result naturally extends to scenarios where the noise source is known. Thus, we also provide a framework to study the reliability of quantum classification protocols beyond the adversarial, worst-case noise scenarios."
+      },
+      {
+        "paperId": "d349d7dbf24142d0dc02f137e39e93653924a38d",
+        "externalIds": {
+          "MAG": "3112622921",
+          "CorpusId": 260515056
+        },
+        "title": "Efficient verification of continuous-variable quantum states and devices without assuming identical and independent preparation.",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1409786580",
+            "name": "Yadong Wu"
+          },
+          {
+            "authorId": "50611872",
+            "name": "Ge Bai"
+          },
+          {
+            "authorId": "2130499",
+            "name": "G. Chiribella"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d61ccba8b706cd8706652d7374aae843cd4d23f2",
+        "externalIds": {
+          "MAG": "3035252327",
+          "DOI": "10.1016/J.PHYSLETA.2020.126665",
+          "CorpusId": 225329104
+        },
+        "title": "Preface: The science behind quantum Technology",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSLETA.2020.126665?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSLETA.2020.126665, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2863772",
+            "name": "D. Angelakis"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "48522500",
+            "name": "S. Mancini"
+          },
+          {
+            "authorId": "2430517",
+            "name": "L. Memarzadeh"
+          },
+          {
+            "authorId": "144095117",
+            "name": "M. Paris"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e31d53e0985ba410b34ac02812e00f267fefffa5",
+        "externalIds": {
+          "ArXiv": "2012.03784",
+          "DOI": "10.1103/PhysRevLett.126.240503",
+          "CorpusId": 227336095,
+          "PubMed": "34213942"
+        },
+        "title": "Efficient Verification of Continuous-Variable Quantum States and Devices without Assuming Identical and Independent Operations.",
+        "year": 2020,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2012.03784",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2012.03784, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1409786580",
+            "name": "Yadong Wu"
+          },
+          {
+            "authorId": "50611872",
+            "name": "Ge Bai"
+          },
+          {
+            "authorId": "2130499",
+            "name": "G. Chiribella"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": "Continuous-variable quantum information, encoded into infinite-dimensional quantum systems, is a promising platform for the realization of many quantum information protocols, including quantum computation, quantum metrology, quantum cryptography, and quantum communication. To successfully demonstrate these protocols, an essential step is the certification of multimode continuous-variable quantum states and quantum devices. This problem is well studied under the assumption that multiple uses of the same device result in identical and independently distributed (i.i.d.) operations. However, in realistic scenarios, identical and independent state preparation and calls to the quantum devices cannot be generally guaranteed. Important instances include adversarial scenarios and instances of time-dependent and correlated noise. In this Letter, we propose the first set of reliable protocols for verifying multimode continuous-variable entangled states and devices in these non-i.i.d scenarios. Although not fully universal, these protocols are applicable to Gaussian quantum states, non-Gaussian hypergraph states, as well as amplification, attenuation, and purification of noisy coherent states."
+      },
+      {
+        "paperId": "06664139f69aabf7cee03d9d4811942fee9996cd",
+        "externalIds": {
+          "MAG": "2945561057",
+          "CorpusId": 153313535
+        },
+        "title": "A classical-quantum hybrid oracle architecture for Boolean oracle identification in the noisy intermediate-scale quantum era",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145938932",
+            "name": "Wooyeong Song"
+          },
+          {
+            "authorId": "2068755418",
+            "name": "Marcin Wie'sniak"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "40105905",
+            "name": "M. Pawłowski"
+          },
+          {
+            "authorId": "67043268",
+            "name": "Jinhyoung Lee"
+          },
+          {
+            "authorId": "47964868",
+            "name": "Jaewan Kim"
+          },
+          {
+            "authorId": "3399408",
+            "name": "Jeongho Bang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "152355615a2a371a75c8554893cf71da5df16b62",
+        "externalIds": {
+          "DBLP": "journals/qip/SongWLPLKB21",
+          "ArXiv": "1905.05751",
+          "DOI": "10.1007/s11128-021-03217-7",
+          "CorpusId": 237396159
+        },
+        "title": "Tangible reduction in learning sample complexity with large classical samples and small quantum system",
+        "year": 2019,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1905.05751",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.05751, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145938932",
+            "name": "Wooyeong Song"
+          },
+          {
+            "authorId": "1927299",
+            "name": "M. Wiesniak"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "40105905",
+            "name": "M. Pawłowski"
+          },
+          {
+            "authorId": "67043268",
+            "name": "Jinhyoung Lee"
+          },
+          {
+            "authorId": "47964868",
+            "name": "Jaewan Kim"
+          },
+          {
+            "authorId": "3399408",
+            "name": "Jeongho Bang"
+          }
+        ],
+        "abstract": "Quantum computation requires large classical datasets to be embedded into quantum states in order to exploit quantum parallelism. However, this embedding requires considerable resources in general. It would therefore be desirable to avoid it, if possible, for noisy intermediate-scale quantum (NISQ) implementation. Accordingly, we consider a classical-quantum hybrid architecture, which allows large classical input data, with a relatively small-scale quantum system. This hybrid architecture is used to implement a sampling oracle. It is shown that in the presence of noise in the hybrid oracle, the effects of internal noise can cancel each other out and thereby improve the query success rate. It is also shown that such an immunity of the hybrid oracle to noise directly and tangibly reduces the sample complexity in the framework of computational learning theory. This NISQ-compatible learning advantage is attributed to the oracle’s ability to handle large input features."
+      },
+      {
+        "paperId": "2df4a572a8d0cca203ef8c2bb4eae8cc23fe438d",
+        "externalIds": {
+          "ArXiv": "1905.04286",
+          "MAG": "2943955321",
+          "DOI": "10.1103/PHYSREVA.101.062331",
+          "CorpusId": 150373979
+        },
+        "title": "Vulnerability of quantum classification to adversarial perturbations",
+        "year": 2019,
+        "citationCount": 63,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1905.04286",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.04286, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "1756871",
+            "name": "P. Wittek"
+          }
+        ],
+        "abstract": "It is expected that the quantum advantage of certain classification problems, like quantum-enhanced machine learning algorithms, will become more pronounced as the Hilbert-space dimension grows, but care must be taken with perturbations on the system, as they lead to security breaches that can be explored by untrusted parties. Here it is shown that the amount of perturbation needed for an adversary to induce a misclassification scales inversely with the dimensionality of the space, but security can be restored if we restrict the class of states to be classified."
+      },
+      {
+        "paperId": "e1735bd265329820253095f569ac1be640dce1a9",
+        "externalIds": {
+          "MAG": "3033269971",
+          "CorpusId": 219401634
+        },
+        "title": "Tangible Reduction of Sample Complexity with Large Classical Samples and Small Quantum System.",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145938932",
+            "name": "Wooyeong Song"
+          },
+          {
+            "authorId": "2068755418",
+            "name": "Marcin Wie'sniak"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "40105905",
+            "name": "M. Pawłowski"
+          },
+          {
+            "authorId": "67043268",
+            "name": "Jinhyoung Lee"
+          },
+          {
+            "authorId": "47964868",
+            "name": "Jaewan Kim"
+          },
+          {
+            "authorId": "3399408",
+            "name": "Jeongho Bang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "950fef8778b2e66e559d114947d7b0d011864a63",
+        "externalIds": {
+          "MAG": "2896280248",
+          "ArXiv": "1806.09137",
+          "DOI": "10.1103/PhysRevA.100.062309",
+          "CorpusId": 51861076
+        },
+        "title": "Client-friendly continuous-variable blind and verifiable quantum computing",
+        "year": 2018,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1806.09137",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1806.09137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "3451784",
+            "name": "T. Demarie"
+          },
+          {
+            "authorId": "3063012",
+            "name": "Si-Hui Tan"
+          },
+          {
+            "authorId": "50392358",
+            "name": "L. Aolita"
+          },
+          {
+            "authorId": "122405819",
+            "name": "J. Fitzsimons"
+          }
+        ],
+        "abstract": "We present a verifiable and blind protocol for assisted universal quantum computing on continuous-variable (CV) platforms. This protocol is highly experimentally-friendly to the client, as it only requires Gaussian-operation capabilities from the latter. Moreover, the server is not required universal quantum-computational power either, its only function being to supply the client with copies of a single-mode non-Gaussian state. Universality is attained based on state-injection of the server's non-Gaussian supplies. The protocol is automatically blind because the non-Gaussian resource requested to the server is always the same, regardless of the specific computation. Verification, in turn, is possible thanks to an efficient non-Gaussian state fidelity test where we assume identical state preparation by the server. It is based on Gaussian measurements by the client on the injected states, which is potentially interesting on its own. The division of quantum hardware between client and server assumed here is in agreement with the experimental constraints expected in realistic schemes for CV cloud quantum computing."
+      },
+      {
+        "paperId": "4636f1baa7cb61dbcbc8185230e3c11a693899ae",
+        "externalIds": {
+          "ArXiv": "1710.07405",
+          "MAG": "2765646145",
+          "DOI": "10.1103/PhysRevA.97.042315",
+          "CorpusId": 55055029
+        },
+        "title": "Quantum machine learning for quantum anomaly detection",
+        "year": 2017,
+        "citationCount": 122,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1710.07405",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1710.07405, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "3157522",
+            "name": "P. Rebentrost"
+          }
+        ],
+        "abstract": "Anomaly detection is used for identifying data that deviate from `normal' data patterns. Its usage on classical data finds diverse applications in many important areas like fraud detection, medical diagnoses, data cleaning and surveillance. With the advent of quantum technologies, anomaly detection of quantum data, in the form of quantum states, may become an important component of quantum applications. Machine learning algorithms are playing pivotal roles in anomaly detection using classical data. Two widely-used algorithms are kernel principal component analysis and one-class support vector machine. We find corresponding quantum algorithms to detect anomalies in quantum states. We show that these two quantum algorithms can be performed using resources logarithmic in the dimensionality of quantum states. For pure quantum states, these resources can also be logarithmic in the number of quantum states used for training the machine learning algorithm. This makes these algorithms potentially applicable to big quantum data applications."
+      },
+      {
+        "paperId": "c1f46b58154a17a803feccd306fa7f50f68d6de8",
+        "externalIds": {
+          "ArXiv": "1707.04250",
+          "DOI": "10.1116/5.0139099",
+          "CorpusId": 119221018
+        },
+        "title": "Nondestructively probing the thermodynamics of quantum systems with qumodes",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1116/5.0139099",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1707.04250, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145034807",
+            "name": "T. J. Elliott"
+          },
+          {
+            "authorId": "40434809",
+            "name": "M. Gu"
+          },
+          {
+            "authorId": "145805881",
+            "name": "Jayne Thompson"
+          },
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": "Quantum systems are by their very nature fragile. The fundamental backaction on a state due to quantum measurement notwithstanding, there is also in practice often a destruction of the system itself due to the means of measurement. This becomes acutely problematic when we wish to make measurements of the same system at multiple times, or generate a large quantity of measurement statistics. One approach to circumventing this is the use of ancillary probes that couple to the system under investigation, and through their interaction, enable properties of the primary system to be imprinted onto and inferred from the ancillae. Here we highlight means by which continuous variable quantum modes (qumodes) can be employed to probe the thermodynamics of quantum systems in and out of equilibrium, including thermometry, reconstruction of the partition function, and reversible and irreversible work. We illustrate application of our results with the example of a spin-1/2 system in a transverse field."
+      },
+      {
+        "paperId": "1441451a4b1abfce7de24c960d1614c2d183bd87",
+        "externalIds": {
+          "MAG": "2561884435",
+          "ArXiv": "1612.03621",
+          "DOI": "10.1088/2058-9565/aa6fea",
+          "CorpusId": 67795452
+        },
+        "title": "Quantum-enhanced multi-parameter estimation for unitary photonic systems",
+        "year": 2016,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "https://research-information.bris.ac.uk/files/117899824/Liu_2017_Quantum_Sci._Technol._2_025008.pdf",
+          "status": "GREEN",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1612.03621, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "50066559",
+            "name": "H. Cable"
+          }
+        ],
+        "abstract": "Precise device characterisation is a fundamental requirement for a large range of applications using photonic hardware, and constitutes a multi-parameter estimation problem. Estimates based on measurements using single photons or classical light have precision which is limited by shot noise, while quantum resources can be used to achieve sub-shot-noise precision. However, there are many open questions with regard to the best quantum protocols for multi-parameter estimation, including the ultimate limits to achievable precision, as well as optimal choices for probe states and measurements. In this paper, we develop a formalism based on Fisher information to tackle these questions for setups based on linear-optical components and photon-counting measurements. A key ingredient of our analysis is a mapping for equivalent protocols defined for photonic and spin systems, which allows us to draw upon results in the literature for general finite-dimensional systems. Motivated by the protocol in Zhou, et al Optica 2, 510 (2015), we present new results for quantum-enhanced tomography of unitary processes, including a comparison of Holland-Burnett and NOON probe states."
+      },
+      {
+        "paperId": "70074ed4a174c0e9e918563c63648f2614277d64",
+        "externalIds": {
+          "MAG": "2913517363",
+          "CorpusId": 126743842
+        },
+        "title": "Power of photonic states : from computation to cosmology",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "97f3ab7571b0e960620aa825eb134548bf939029",
+        "externalIds": {
+          "MAG": "2467098475",
+          "ArXiv": "1607.01057",
+          "CorpusId": 119236473
+        },
+        "title": "Power of photonic states: from quantum computation to cosmology",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1607.01057, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          }
+        ],
+        "abstract": "This thesis is an exploration of the power of photonic resources, as viewed from several different but related perspectives. They range from quantum computation, precision parameter estimation to the thermodynamics of relativistic quantum systems, as applied to cosmology in particular. \nIn chapter 1, we propose a new quantum computational model, called the `power of one qumode', that relies mainly on a single-mode photonic squeezed state. In particular, we show the amount of squeezing can quantitatively relate the resource requirements of factoring to the problem of finding the trace of large unitary matrices, a result with consequences for understanding how powerful quantum computation really is. Furthermore, we can connect squeezing to other known resources like precision, energy, qudit dimensionality and qubit number, which is a useful stepping stone to finding the resources that enable quantum computation. \nIn chapter 2, we exploit the quantum mechanical properties of photonic states for use in precision parameter estimation of general linear optical processes, which is useful for a diverse number of applications, from characterising an unknown process in a photonic quantum computer to biological imaging. We introduce a formalism that quantifies this improvement in precision. We also provide conditions under which one can easily check for photonic states that are optimal to use in this context, which is a potentially important result for future experimental efforts. \nIn chapter 3, we explore the connection between two-mode squeezed states, commonly used in quantum optics, and relativistic quantum processes, in particular in cosmology. Using this connection, we apply recently developed tools from the thermodynamics of quantum systems perturbed far from equilibrium to address an old question of entropy production in cosmology from a surprising new angle."
+      },
+      {
+        "paperId": "01f8d16eb15fe7181bffd15b1df2b7a26e741788",
+        "externalIds": {
+          "MAG": "1954762052",
+          "CorpusId": 120097569
+        },
+        "title": "The power of one qumode",
+        "year": 2015,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "145805881",
+            "name": "Jayne Thompson"
+          },
+          {
+            "authorId": "2260031",
+            "name": "C. Weedbrook"
+          },
+          {
+            "authorId": "2057127355",
+            "name": "S. Lloyd"
+          },
+          {
+            "authorId": "3350529",
+            "name": "V. Vedral"
+          },
+          {
+            "authorId": "40434809",
+            "name": "M. Gu"
+          },
+          {
+            "authorId": "49702947",
+            "name": "K. Modi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b11433e533ef015e4af9d27676159dcad206ced2",
+        "externalIds": {
+          "ArXiv": "1510.04758",
+          "MAG": "2346499024",
+          "DOI": "10.1103/PhysRevA.93.052304",
+          "CorpusId": 53989176
+        },
+        "title": "Power of one qumode for quantum computation",
+        "year": 2015,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "https://dr.ntu.edu.sg/bitstream/10356/87797/1/Power%20of%20one%20qumode%20for%20quantum%20computation.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1510.04758, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "145805881",
+            "name": "Jayne Thompson"
+          },
+          {
+            "authorId": "2260031",
+            "name": "C. Weedbrook"
+          },
+          {
+            "authorId": "145762777",
+            "name": "S. Lloyd"
+          },
+          {
+            "authorId": "3350529",
+            "name": "V. Vedral"
+          },
+          {
+            "authorId": "40434809",
+            "name": "M. Gu"
+          },
+          {
+            "authorId": "49702947",
+            "name": "K. Modi"
+          }
+        ],
+        "abstract": "Although quantum computers are capable of solving problems like factoring exponentially faster than the best-known classical algorithms, determining the resources responsible for their computational power remains unclear. An important class of problems where quantum computers possess an advantage is phase estimation, which includes applications like factoring. We introduce a computational model based on a single squeezed state resource that can perform phase estimation, which we call the power of one qumode. This model is inspired by an interesting computational model known as deterministic quantum computing with one quantum bit (DQC1). Using the power of one qumode, we identify that the amount of squeezing is sufficient to quantify the resource requirements of different computational problems based on phase estimation. In particular, we can use the amount of squeezing to quantitatively relate the resource requirements of DQC1 and factoring. Furthermore, we can connect the squeezing to other known resources like precision, energy, qudit dimensionality, and qubit number. We show the circumstances under which they can likewise be considered good resources."
+      },
+      {
+        "paperId": "0ea02008f8f31550638b7f7fceedb7d52dc3699f",
+        "externalIds": {
+          "MAG": "1559941133",
+          "ArXiv": "1409.5283",
+          "DOI": "10.1088/0264-9381/33/3/035003",
+          "CorpusId": 88509938
+        },
+        "title": "Quantum thermodynamics for a model of an expanding Universe",
+        "year": 2014,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "https://eprints.whiterose.ac.uk/98537/1/14095283.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1409.5283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153422036",
+            "name": "Nana Liu"
+          },
+          {
+            "authorId": "145244991",
+            "name": "J. Goold"
+          },
+          {
+            "authorId": "89964470",
+            "name": "I. Fuentes"
+          },
+          {
+            "authorId": "3350529",
+            "name": "V. Vedral"
+          },
+          {
+            "authorId": "49702947",
+            "name": "K. Modi"
+          },
+          {
+            "authorId": "6408361",
+            "name": "David Edward Bruschi"
+          }
+        ],
+        "abstract": "We investigate the thermodynamical properties of quantum fields in curved spacetime. Our approach is to consider quantum fields in curved spacetime as a quantum system undergoing an out-of-equilibrium transformation. The non-equilibrium features are studied by using a formalism which has been developed to derive fluctuation relations and emergent irreversible features beyond the linear response regime. We apply these ideas to an expanding Universe scenario, therefore avoiding assumptions on the relation between entropy and quantum matter. We provide a fluctuation theorem which allows us to understand particle production due to the expansion of the Universe as an entropic increase. Our results pave the way towards a different understanding of the thermodynamics of relativistic and quantum systems in our Universe."
+      }
+    ]
+  }
+}

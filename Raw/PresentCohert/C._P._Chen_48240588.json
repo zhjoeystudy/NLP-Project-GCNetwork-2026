@@ -1,0 +1,3772 @@
+{
+  "name": "C. P. Chen",
+  "author_ids": [
+    "48240588"
+  ],
+  "author_data": {
+    "authorId": "48240588",
+    "name": "C. P. Chen",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "de371b965327356c8958de61ff49fce1bcaee0a5",
+        "externalIds": {
+          "DOI": "10.1080/00102202.2023.2212319",
+          "CorpusId": 258738151
+        },
+        "title": "Spray Flamelet Modeling of Turbulent Two-Phase Reacting Flows with Multi-Component Fuel in a Lean Direct Injection Combustor",
+        "year": 2023,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/00102202.2023.2212319?needAccess=true&role=button",
+          "status": "HYBRID",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00102202.2023.2212319?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00102202.2023.2212319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2073168293",
+            "name": "Ran Yi"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": "ABSTRACT Towards the numerical evaluation of the performance in aero-engine combustors, implementing detailed reaction kinetics into the large eddy simulation (LES) cost-effectively is highly desirable. In this work, a newly-developed spray flamelet model is combined with a four-component jet fuel surrogate model to allow integration of the detailed kinetics in the open-source CFD code. The spray flamelet approach (SFGM) can take into account the non-adiabatic effect caused by the evaporating spray and can directly reflect the preferential evaporation, as well as multiple combustion regimes present in complex spray combustion systems. The coupling of the SFGM-LES approach is assessed by comparison with the experimental data from a Lean Direct Injection (LDI) combustor, where the real aviation kerosene, Jet-A, was utilized. The SFGM-LES approach well predicts the experimental statistics in both gas and liquid phases. It is capable of capturing the rich physics and complex flame structures, including the preferential evaporation effect and the multi-regime combustion phenomenon. The present work demonstrates that the complex nature of multi-components and the multiple-combustion regimes in the two-phase combustion can be directly included in the spray flamelet approach, and thus this model can provide new insights into the turbulent spray combustion phenomena."
+      },
+      {
+        "paperId": "d349d734216038018399eb51a1dbf9d25632056c",
+        "externalIds": {
+          "DOI": "10.1080/00102202.2022.2139612",
+          "CorpusId": 253348608
+        },
+        "title": "Large Eddy Simulation of a Turbulent Dilute Ethanol Flame Using the Two-Phase Spray Flamelet Generated Manifold Approach",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00102202.2022.2139612?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00102202.2022.2139612, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2073168293",
+            "name": "Ran Yi"
+          },
+          {
+            "authorId": "2144109701",
+            "name": "Xu Zhang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": "ABSTRACT A recently developed spray Flamelet Generated Manifolds (SFGM) approach has been extended to include turbulence–chemistry interactions for studies of turbulent spray flames based on Eulerian–Lagrangian multiphase Large Eddy Simulation (LES). The Eulerian–Eulerian two-fluid formulation of the SFGM was extended to include the mixture fraction variance to construct a 4-D manifold library. The effect of heat loss due to droplet evaporation was considered in the SFGM tabulation, and the SFGM approach was evaluated using the Sydney ethanol spray flame experimental database. The two-phase interaction was investigated from complete analyses of the continuous- and dispersed-phase dynamics. Comparisons between the numerical results and the experimental data indicate that the SFGM formulated from counterflow spray flames can produce a good agreement with the gaseous flow field and the dispersed-phase statistics. By comparing the results in terms of the temperature field with other existing models, it can be inferred that the discrepancies between the flamelet-based results and the experimental data may not depend on the choice of the flamelet approach but on the modeling of the turbulence/chemistry interaction model. A Beta-function of the normalized progress variable can be an alternative to improve the temperature predictions. Moreover, using a well-designed definition of the progress variable by finding the optimal weights of several appropriate species is another possible path to improve the predictions."
+      },
+      {
+        "paperId": "03993b8218843ee3e9bb9119b75183e0160a17cf",
+        "externalIds": {
+          "MAG": "3120628355",
+          "DOI": "10.1115/GT2020-16099",
+          "CorpusId": 236890267
+        },
+        "title": "Development of a Multiphase Flamelet Generated Manifold for Spray Combustion Simulations",
+        "year": 2020,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/GT2020-16099?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/GT2020-16099, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144109701",
+            "name": "Xu Zhang"
+          },
+          {
+            "authorId": "2073168293",
+            "name": "Ran Yi"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": "\n In this study, a model flame of quasi-one-dimensional (1D) counterflow spray flame has been developed. The two-dimensional (2D) multiphase convection-diffusion-reaction equations have been simplified to one dimension using similarity reduction under the Eulerian framework. This model flame is able to directly account for nonadiabatic heat loss, preferential evaporation, as well as multiple combustion regimes present in realistic spray combustion processes. A spray flamelet library was generated based on the model flame. To retrieve data from the spray flamelet library, the enthalpy was used as an additional controlling variable to represent the interphase heat transfer, while the mixing and chemical reaction processes were mapped to the mixture fraction and the progress variable. The spray flamelet generated manifolds (SFGM) approach was validated against the results from the direct integration of finite rate chemistry as a benchmark. The SFGM approach was found to give a better performance in terms of predictions of temperature and species mass fractions."
+      },
+      {
+        "paperId": "607cc885073a86c0cf5dc837e72704ca7076efd4",
+        "externalIds": {
+          "MAG": "2921030638",
+          "DOI": "10.1021/ACS.ENERGYFUELS.8B03999",
+          "CorpusId": 108221288
+        },
+        "title": "Surrogate for Emulating Physicochemical and Kinetics Characteristics of RP-3 Aviation Fuel",
+        "year": 2019,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACS.ENERGYFUELS.8B03999?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACS.ENERGYFUELS.8B03999, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2073168293",
+            "name": "Ran Yi"
+          },
+          {
+            "authorId": "2143736269",
+            "name": "Xiang Chen"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": "The composition of a typical aviation kerosene fuel contains hundreds to thousands of hydrocarbon components. To perform numerical modeling of multiphase spray combustion, it is essential to use a surrogate fuel composed of a few chemical species that can accurately emulate real fuel’s physicochemical and kinetics properties. A previously developed methodology based on the inversed distillation approach was further extended to include matching experimental kinetics data for deciding composition of a unified surrogate fuel of the RP-3 aviation fuel. A skeletal kerosene chemical kinetic mechanism composed of 231 species and 5591 reactions was implemented for the purpose of targeting kinetics properties of the RP-3 fuel. Based on the hydrocarbon class concentrations of RP-3 fuels of aromatics, cyclo-alkanes, and normal/iso-alkanes, the proposed RP-3 surrogate, composed of toluene/trans-decalin/n-decane/iso-cetane (mole fraction: 0.150/0.189/0.591/0.070), was obtained. The accuracy of the current surrogate, n..."
+      },
+      {
+        "paperId": "4dfd36b8b626f24b3ebe9d62d5a25ed4b0c584c6",
+        "externalIds": {
+          "CorpusId": 172131336
+        },
+        "title": "Simulation of single diesel droplet evaporation and combustion process with a unified diesel surrogate",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2116722349",
+            "name": "Qiaoling Wang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8dbeb77dc94512907f186227f80e12fb07cf2290",
+        "externalIds": {
+          "MAG": "2765504374",
+          "DOI": "10.1115/FEDSM2017-69499",
+          "CorpusId": 139280489
+        },
+        "title": "Modeling of Cavitation Induced Fuel Atomization and Breakup Processes",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/FEDSM2017-69499?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/FEDSM2017-69499, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2370730386",
+            "name": "Bolin Zhao"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "55844278d12b40f80b6aaa4b0c6da423df693ed2",
+        "externalIds": {
+          "MAG": "2419405440",
+          "DOI": "10.1016/J.FUEL.2016.05.114",
+          "CorpusId": 99338609
+        },
+        "title": "A unified jet fuel surrogate for droplet evaporation and ignition",
+        "year": 2016,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FUEL.2016.05.114?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FUEL.2016.05.114, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143736269",
+            "name": "Xiang Chen"
+          },
+          {
+            "authorId": "1712181459",
+            "name": "E. Khani"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "81cb37576bd869213d5f37e52ee821e7f13562fd",
+        "externalIds": {
+          "MAG": "2559156437",
+          "DOI": "10.1080/10407782.2016.1243966",
+          "CorpusId": 126208374
+        },
+        "title": "The effects of geometric parameters on the thermal performance of a rectangular natural circulation loop containing PCM suspensions",
+        "year": 2016,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10407782.2016.1243966?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10407782.2016.1243966, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2148352758",
+            "name": "C. Ho"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "41221329",
+            "name": "Chi-Ming Lai"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "94abbaca45f544b7c2d1788d3f3f3f776af1fee9",
+        "externalIds": {
+          "MAG": "2559653945",
+          "DOI": "10.1115/ICEF2016-9307",
+          "CorpusId": 125669313
+        },
+        "title": "Pressure-Based Ignition Delay Times of Non-Premixed Turbulent Jet Flames Using Various Turbulence Models",
+        "year": 2016,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/ICEF2016-9307?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/ICEF2016-9307, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92268899",
+            "name": "O. S. Abianeh"
+          },
+          {
+            "authorId": "101045494",
+            "name": "M. Levins"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bf2a5a30937b3c042b2682f21b9525dc0f80a0ec",
+        "externalIds": {
+          "MAG": "1218241339",
+          "DOI": "10.1016/J.FUEL.2015.08.048",
+          "CorpusId": 93429490
+        },
+        "title": "Heating and evaporation of a new gasoline surrogate fuel: A discrete multicomponent modeling study",
+        "year": 2015,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FUEL.2015.08.048?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FUEL.2015.08.048, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2056040832",
+            "name": "Mengying Su"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3e34c9b2ede294df21126af88f00c65f6b8a656b",
+        "externalIds": {
+          "DOI": "10.1007/s12239-014-0113-8",
+          "CorpusId": 255559221
+        },
+        "title": "Modeling of multi-component droplet coalescence in evaporating and non-evaporating diesel fuel sprays",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12239-014-0113-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12239-014-0113-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "147753398",
+            "name": "O. Samimi Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "31941493",
+            "name": "S. Mahalingam"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7d067ad9110062689556aef4d7c988869a9de2b1",
+        "externalIds": {
+          "MAG": "2134544640",
+          "DOI": "10.1016/J.IJHEATMASSTRANSFER.2013.10.007",
+          "CorpusId": 123387850
+        },
+        "title": "Numerical modeling of multi-component fuel spray evaporation process",
+        "year": 2014,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJHEATMASSTRANSFER.2013.10.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJHEATMASSTRANSFER.2013.10.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92268899",
+            "name": "O. S. Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "31941493",
+            "name": "S. Mahalingam"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4839cca9c9b8601562d0a55fd4f55b6d3e941e6",
+        "externalIds": {
+          "MAG": "2018242100",
+          "DOI": "10.1007/S12239-014-0113-8",
+          "CorpusId": 108706649
+        },
+        "title": "Modeling of multi-component droplet coalescence in evaporating and non-evaporating diesel fuel sprays",
+        "year": 2014,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12239-014-0113-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12239-014-0113-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92268899",
+            "name": "O. S. Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "2246252014",
+            "name": "Shankar Mahalingam"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f0c70b247c4ad15fb39769f5c69fea2912f7cc59",
+        "externalIds": {
+          "MAG": "2068564422",
+          "DOI": "10.1260/1757-482X.6.2.169",
+          "CorpusId": 123041414
+        },
+        "title": "Multiscale Modeling of Macroparticle Stretching in Nanofluidic Flows",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://journals.sagepub.com/doi/pdf/10.1260/1757-482X.6.2.169",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1260/1757-482X.6.2.169?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1260/1757-482X.6.2.169, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "87816314",
+            "name": "Z. Yang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "153267879",
+            "name": "Z. J. Chen"
+          },
+          {
+            "authorId": "48984610",
+            "name": "C. Chieng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5a173c28d5ad1f1dc5cd7d041ced75f1d515098c",
+        "externalIds": {
+          "MAG": "2025838000",
+          "DOI": "10.1117/12.2025408",
+          "CorpusId": 121204939
+        },
+        "title": "Aero-optic analysis of anisotropic turbulent boundary layer by direct integration",
+        "year": 2013,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2025408?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2025408, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107341141",
+            "name": "S. Taylor"
+          },
+          {
+            "authorId": "51376534",
+            "name": "J. Price"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "15818141",
+            "name": "J. Pond"
+          },
+          {
+            "authorId": "7427733",
+            "name": "G. Sutton"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "792b86b7e56b9fa47c4f82b7a35f885d74b84a7f",
+        "externalIds": {
+          "MAG": "2317798790",
+          "DOI": "10.1515/ijcre-2012-0056",
+          "CorpusId": 100758533
+        },
+        "title": "Mass Transfer and Conservation from a Finite Source to an Infinite Media",
+        "year": 2013,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1515/ijcre-2012-0056",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1515/ijcre-2012-0056?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1515/ijcre-2012-0056, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "147753398",
+            "name": "O. Samimi Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "11180717",
+            "name": "R. Cerro"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c167de04b7f263c9e0500a67ed79403ebf649ed3",
+        "externalIds": {
+          "CorpusId": 201109049
+        },
+        "title": "Modeling of Multicomponent Droplets Collision in Dense Evaporating and Non-Evaporating Sprays",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "92268899",
+            "name": "O. S. Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "31941493",
+            "name": "S. Mahalingam"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1759b3bd52a59b6c1f395d5ea87a62f0c1a333eb",
+        "externalIds": {
+          "MAG": "2334729449",
+          "DOI": "10.1021/IE300710S",
+          "CorpusId": 100901287
+        },
+        "title": "Batch Distillation: The Forward and Inverse Problems",
+        "year": 2012,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/IE300710S?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/IE300710S, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92268899",
+            "name": "O. S. Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "11180717",
+            "name": "R. Cerro"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4f7d3b605c50e25a545d3b1d2a4a5d51f0406b50",
+        "externalIds": {
+          "MAG": "2018344885",
+          "DOI": "10.1016/J.IJHEATMASSTRANSFER.2012.07.003",
+          "CorpusId": 121509516
+        },
+        "title": "A discrete multicomponent fuel evaporation model with liquid turbulence effects",
+        "year": 2012,
+        "citationCount": 38,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJHEATMASSTRANSFER.2012.07.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJHEATMASSTRANSFER.2012.07.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92268899",
+            "name": "O. S. Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b1f2a6f619126e4f256f7d455d4cfd91a8161f6b",
+        "externalIds": {
+          "MAG": "1984521282",
+          "DOI": "10.1007/S00231-011-0897-2",
+          "CorpusId": 119823951
+        },
+        "title": "Forced convection performance of a MEPCM suspension through an iso-flux heated circular tube: an experimental study",
+        "year": 2012,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S00231-011-0897-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S00231-011-0897-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2148352758",
+            "name": "C. Ho"
+          },
+          {
+            "authorId": "117578364",
+            "name": "J. B. Huang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "144969195",
+            "name": "P. Tsai"
+          },
+          {
+            "authorId": "2146302961",
+            "name": "Y. M. Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "37d6be50dd0c69265aa9e12dbdb8aab294fa057e",
+        "externalIds": {
+          "MAG": "2071950674",
+          "DOI": "10.1115/ICEF2011-60040",
+          "CorpusId": 98781913
+        },
+        "title": "Advanced Model of Bi-Component Fuel Droplet Heating and Evaporating With Liquid Turbulence Effects at High Pressure",
+        "year": 2011,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/ICEF2011-60040?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/ICEF2011-60040, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92268899",
+            "name": "O. S. Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4da22a78275baf2d8f047ff96aa43aa9937358bf",
+        "externalIds": {
+          "MAG": "1997630638",
+          "DOI": "10.1115/AJK2011-08030",
+          "CorpusId": 109393444
+        },
+        "title": "Fluid-Structure Interaction for Flutter Predictions in Transonic and Supersonic Flows",
+        "year": 2011,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/AJK2011-08030?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/AJK2011-08030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109537124",
+            "name": "Zhi Yang"
+          },
+          {
+            "authorId": "38644618",
+            "name": "Xiang Zhao"
+          },
+          {
+            "authorId": "50201962",
+            "name": "Sijun Zhang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "560004502f6e4e49731c6ebb469f5ac3aea15796",
+        "externalIds": {
+          "MAG": "2066855188",
+          "DOI": "10.1115/AJK2011-10038",
+          "CorpusId": 98562099
+        },
+        "title": "A Turbulence Model of Bi-Component Fuel Droplet for Atomizing Sprays",
+        "year": 2011,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/AJK2011-10038?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/AJK2011-10038, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92268899",
+            "name": "O. S. Abianeh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "865adfcc518b754d4b622438546023a85a475341",
+        "externalIds": {
+          "MAG": "2078995932",
+          "DOI": "10.1007/S00231-011-0797-5",
+          "CorpusId": 122422163
+        },
+        "title": "Application of maximum entropy method for droplet size distribution prediction using instability analysis of liquid sheet",
+        "year": 2011,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S00231-011-0797-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S00231-011-0797-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1934364",
+            "name": "E. Movahednejad"
+          },
+          {
+            "authorId": "1912402",
+            "name": "F. Ommi"
+          },
+          {
+            "authorId": "48346942",
+            "name": "S. Hosseinalipour"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "92552456",
+            "name": "S. Mahdavi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "abed94cc559499a25419af10cd837a6b5896127f",
+        "externalIds": {
+          "DOI": "10.1007/s00231-011-0897-2",
+          "CorpusId": 253767452
+        },
+        "title": "Forced convection performance of a MEPCM suspension through an iso-flux heated circular tube: an experimental study",
+        "year": 2011,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00231-011-0897-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00231-011-0897-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2148352758",
+            "name": "C. Ho"
+          },
+          {
+            "authorId": "117578364",
+            "name": "J. B. Huang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "114433582",
+            "name": "P. Tsai"
+          },
+          {
+            "authorId": "2146302961",
+            "name": "Y. M. Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e89bfacc8d3d40a74b99427d561f325ec9731d6a",
+        "externalIds": {
+          "MAG": "1966350794",
+          "DOI": "10.1115/AJK2011-01018",
+          "CorpusId": 119556672
+        },
+        "title": "A Parallelized Algebraic Multi-Grid Matrix Solver",
+        "year": 2011,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/AJK2011-01018?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/AJK2011-01018, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "38644618",
+            "name": "Xiang Zhao"
+          },
+          {
+            "authorId": "2109537124",
+            "name": "Zhi Yang"
+          },
+          {
+            "authorId": "50201962",
+            "name": "Sijun Zhang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7f001eef599e997466949b1a9400737e19c821e8",
+        "externalIds": {
+          "MAG": "2146691118",
+          "DOI": "10.1260/1759-3107.1.3.181",
+          "CorpusId": 122793450
+        },
+        "title": "Experimental and Numerical Investigation of a Non-Axisymmetric Strut Based Ejector",
+        "year": 2010,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1260/1759-3107.1.3.181?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1260/1759-3107.1.3.181, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97628050",
+            "name": "M. Balasubramanyam"
+          },
+          {
+            "authorId": "94284927",
+            "name": "D. Lineberry"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "46217840",
+            "name": "D. Landrum"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c27d0b970e86d05bb7c3b43a0f7de3a0eb34aa9b",
+        "externalIds": {
+          "MAG": "2330089529",
+          "DOI": "10.1080/19942060.2010.11015319",
+          "CorpusId": 125002912
+        },
+        "title": "Numerical Design Investigation of a Hydro-Mechanical Pulsator for Rocket Motor Injector Dynamics Research",
+        "year": 2010,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/19942060.2010.11015319?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/19942060.2010.11015319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97628050",
+            "name": "M. Balasubramanyam"
+          },
+          {
+            "authorId": "35994979",
+            "name": "V. Bazarov"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1515d0fb13d5f265521830bca0e03880f6e3c842",
+        "externalIds": {
+          "MAG": "2036125458",
+          "DOI": "10.1115/FEDSM2009-78535",
+          "CorpusId": 16655776
+        },
+        "title": "Prediction of Droplet Size and Velocity Distribution in Spray Using Maximum Entropy Method",
+        "year": 2009,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/FEDSM2009-78535?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/FEDSM2009-78535, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1912402",
+            "name": "F. Ommi"
+          },
+          {
+            "authorId": "1934364",
+            "name": "E. Movahednejad"
+          },
+          {
+            "authorId": "48346942",
+            "name": "S. Hosseinalipour"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "077b4b7715350f42973470b3fbc2fda22e22f344",
+        "externalIds": {
+          "MAG": "2330857588",
+          "DOI": "10.1115/MNHT2008-52128",
+          "CorpusId": 112040507
+        },
+        "title": "Ionic Transport in Finite Length Nano-Sized Pores and Channels",
+        "year": 2008,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/MNHT2008-52128?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/MNHT2008-52128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5994982",
+            "name": "S. Hung"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "48984610",
+            "name": "C. Chieng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "691010899078ed26dbcccd1d972ac3a33fd09312",
+        "externalIds": {
+          "MAG": "2056155433",
+          "DOI": "10.1115/MNHT2008-52137",
+          "CorpusId": 97845878
+        },
+        "title": "Electroosmotic pumping using porous anodic alumina membranes",
+        "year": 2008,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/MNHT2008-52137?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/MNHT2008-52137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2207309284",
+            "name": "Yu Feng Chen"
+          },
+          {
+            "authorId": "2154745154",
+            "name": "Ming-Chia Li"
+          },
+          {
+            "authorId": "31979535",
+            "name": "Wen-Jeng Chang"
+          },
+          {
+            "authorId": "48586114",
+            "name": "Chi-Chuan Wang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "da296da20743d1895beaaca14b436c935d6917e0",
+        "externalIds": {
+          "MAG": "2172256993",
+          "DOI": "10.1115/MICRONANO2008-70027",
+          "CorpusId": 97676845
+        },
+        "title": "Multiscale Modeling of Protein Stretching in Nanofluidic Flows",
+        "year": 2008,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/MICRONANO2008-70027?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/MICRONANO2008-70027, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109537124",
+            "name": "Zhi Yang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "153267879",
+            "name": "Z. J. Chen"
+          },
+          {
+            "authorId": "48984610",
+            "name": "C. Chieng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e31a2494b24c2acb8249f65843755978ce8dbdb0",
+        "externalIds": {
+          "MAG": "2090320963",
+          "DOI": "10.1016/J.IJHEATMASSTRANSFER.2007.11.054",
+          "CorpusId": 123033738
+        },
+        "title": "Modeling liquid jet breakup in high speed cross-flow with finite-conductivity evaporation",
+        "year": 2008,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJHEATMASSTRANSFER.2007.11.054?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJHEATMASSTRANSFER.2007.11.054, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97628050",
+            "name": "M. Balasubramanyam"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2482d1cc13decdb056f4fb3e1d7dac67ee3f7518",
+        "externalIds": {
+          "MAG": "2332896352",
+          "DOI": "10.2514/6.2007-3968",
+          "CorpusId": 124968669
+        },
+        "title": "Error versus y+ for Three Turbulence Models: Incompressible Flow Over a Unit Flat Plate",
+        "year": 2007,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2007-3968?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2007-3968, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2059225446",
+            "name": "Milton E. Vaughn"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a1ed1c808495bdae5eb4f3641e47db46dd7207bf",
+        "externalIds": {
+          "MAG": "2043097164",
+          "DOI": "10.1115/1.2737481",
+          "CorpusId": 4426313
+        },
+        "title": "A New Finite-Conductivity Droplet Evaporation Model Including Liquid Turbulence Effect",
+        "year": 2007,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/20060047753/downloads/20060047753.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2737481?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2737481, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97628050",
+            "name": "M. Balasubramanyam"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "91617660",
+            "name": "H. Trinh"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d8731261f6cde94c7e62266e1d854c889a5e2978",
+        "externalIds": {
+          "MAG": "2104078608",
+          "DOI": "10.1115/MNC2007-21295",
+          "CorpusId": 111014084
+        },
+        "title": "Microfluidic System Simulation Including the Electro-Viscous Effect",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/20070013873/downloads/20070013873.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/MNC2007-21295?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/MNC2007-21295, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144951318",
+            "name": "E. Rojas"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "145387587",
+            "name": "A. Majumdar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21abddcd09121347bbc8c46d13b18c76f25cdf6a",
+        "externalIds": {
+          "MAG": "2058178316",
+          "DOI": "10.1615/ATOMIZSPR.V16.I8.40",
+          "CorpusId": 121176159
+        },
+        "title": "DEVELOPMENT OF LIQUID JET ATOMIZATION AND BREAKUP MODELS INCLUDING TURBULENCE EFFECTS",
+        "year": 2006,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1615/ATOMIZSPR.V16.I8.40?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1615/ATOMIZSPR.V16.I8.40, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91617660",
+            "name": "H. Trinh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ee675495e7bca26c9b0194be202a9b3877c8177",
+        "externalIds": {
+          "MAG": "2314395315",
+          "DOI": "10.2514/6.2006-3920",
+          "CorpusId": 101955507
+        },
+        "title": "Transient Filling of a Micro Protein Trap Chip Considering Surface Effect",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2006-3920?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2006-3920, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49875380",
+            "name": "Bart Johnson"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "35808695",
+            "name": "A. Jenkins"
+          },
+          {
+            "authorId": "49256982",
+            "name": "S. Spearing"
+          },
+          {
+            "authorId": "92457191",
+            "name": "L. Monaco"
+          },
+          {
+            "authorId": "145255661",
+            "name": "A. Steele"
+          },
+          {
+            "authorId": "88049136",
+            "name": "G. Flores"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6152d02330961360dd5c0d243580d689ffa3c8aa",
+        "externalIds": {
+          "MAG": "2131564923",
+          "DOI": "10.2514/6.2006-1338",
+          "CorpusId": 97686360
+        },
+        "title": "Evaporating Spray in Supersonic Streams Including Turbulence Effects",
+        "year": 2006,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/20070013978/downloads/20070013978.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2006-1338?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2006-1338, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97628050",
+            "name": "M. Balasubramanyam"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64fcdbe0f4db07a7d5dace77c49369789ae16b9a",
+        "externalIds": {
+          "MAG": "2164787363",
+          "DOI": "10.1088/1742-6596/34/1/102",
+          "CorpusId": 111281557
+        },
+        "title": "Design and Modelling of a Microfluidic Electro-Lysis Device with Controlling Plates",
+        "year": 2006,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://iopscience.iop.org/article/10.1088/1742-6596/34/1/102/pdf",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1742-6596/34/1/102?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1742-6596/34/1/102, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35808695",
+            "name": "A. Jenkins"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "49256982",
+            "name": "S. Spearing"
+          },
+          {
+            "authorId": "92457191",
+            "name": "L. Monaco"
+          },
+          {
+            "authorId": "145255661",
+            "name": "A. Steele"
+          },
+          {
+            "authorId": "102799416",
+            "name": "A. Flores"
+          }
+        ],
+        "abstract": "Many Lab-on-Chip applications require sample pre-treatment systems. Using electric fields to perform cell lysis in bio-MEMS systems has provided a powerful tool which can be integrated into Lab-on-a- Chip platforms. The major design considerations for electro-lysis devices include optimal geometry and placement of micro-electrodes, cell concentration, flow rates, optimal electric field (e.g. pulsed DC vs. AC), etc. To avoid electrolysis of the flowing solution at the exposed electrode surfaces, magnitudes and the applied voltages and duration of the DC pulse, or the AC frequency of the AC, have to be optimized for a given configuration. Using simulation tools for calculation of electric fields has proved very useful, for exploring alternative configurations and operating conditions for achieving electro cell-lysis. To alleviate the problem associated with low electric fields within the microfluidics channel and the high voltage demand on the contact electrode strips, two ‘‘control plates’’ are added to the microfluidics configuration. The principle of placing the two controlling plate-electrodes is based on the electric fields generated by a combined insulator/dielectric (glass/water) media. Surface charges are established at the insulator/dielectric interface. This paper discusses the effects of this interface charge on the modification of the electric field of the flowing liquid/cell solution."
+      },
+      {
+        "paperId": "6c613fd1ed5dd8bd2a770cf5024ee0d2980aeedd",
+        "externalIds": {
+          "MAG": "2046035765",
+          "DOI": "10.1615/IHTC13.P12.260",
+          "CorpusId": 53619801
+        },
+        "title": "NUMERICAL MODELLING OF TURBULENCE EFFECTS WITHIN AN EVAPORATING DROPLET IN ATOMIZING SPRAYS",
+        "year": 2006,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1615/IHTC13.P12.260?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1615/IHTC13.P12.260, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97628050",
+            "name": "M. Balasubramanyam"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "91617660",
+            "name": "H. Trinh"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "785d754fa6593a836dc4fe172c235d9f5359d326",
+        "externalIds": {
+          "CorpusId": 218773618
+        },
+        "title": "Investigations of Blended CH4/CO Premixed Jet Flames– Experimental Measurement and Numerical Validation",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2111533681",
+            "name": "C. –. Wu"
+          },
+          {
+            "authorId": "145882098",
+            "name": "Y. Chao"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "145446767",
+            "name": "Y. Lien"
+          },
+          {
+            "authorId": "144944041",
+            "name": "T. Cheng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8618937ecd23c6c6902f8748ceedaf441caf5b51",
+        "externalIds": {
+          "MAG": "2088071853",
+          "DOI": "10.1080/13647830600551917a",
+          "CorpusId": 98181868
+        },
+        "title": "Characteristics of microjet methane diffusion flames",
+        "year": 2006,
+        "citationCount": 52,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/13647830600551917a?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/13647830600551917a, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144944041",
+            "name": "T. Cheng"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "15148737",
+            "name": "C. -. Chen"
+          },
+          {
+            "authorId": "2156019202",
+            "name": "Y. Li"
+          },
+          {
+            "authorId": "2146322979",
+            "name": "C. -. Wu"
+          },
+          {
+            "authorId": "145882098",
+            "name": "Y. Chao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b075aa82c7b9ae5ba5dc4201c4cca8a92f1dd74d",
+        "externalIds": {
+          "MAG": "2317144468",
+          "DOI": "10.1061/40830(188)53",
+          "CorpusId": 112019923
+        },
+        "title": "Two Phase Flow Analysis on Filling Processes of Microfluidic/Microarray Integrated Systems",
+        "year": 2006,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1061/40830(188)53?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1061/40830(188)53, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107599412",
+            "name": "B. Johnson"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "35808695",
+            "name": "A. Jenkins"
+          },
+          {
+            "authorId": "49256982",
+            "name": "S. Spearing"
+          },
+          {
+            "authorId": "92457191",
+            "name": "L. Monaco"
+          },
+          {
+            "authorId": "145255661",
+            "name": "A. Steele"
+          },
+          {
+            "authorId": "88049136",
+            "name": "G. Flores"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e8aff048fe87ed1783b95416c7982c26148bf213",
+        "externalIds": {
+          "MAG": "2031851954",
+          "DOI": "10.1115/ICNMM2006-96123",
+          "CorpusId": 95002196
+        },
+        "title": "Transient Flow Dynamics in Optical Micro Well Involving Gas Bubbles",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/20060024732/downloads/20060024732.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/ICNMM2006-96123?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/ICNMM2006-96123, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107599412",
+            "name": "B. Johnson"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "35808695",
+            "name": "A. Jenkins"
+          },
+          {
+            "authorId": "49256982",
+            "name": "S. Spearing"
+          },
+          {
+            "authorId": "92457191",
+            "name": "L. Monaco"
+          },
+          {
+            "authorId": "145255661",
+            "name": "A. Steele"
+          },
+          {
+            "authorId": "88049136",
+            "name": "G. Flores"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "291ca38d8da6882d1994f8e9a912f39c32f1595c",
+        "externalIds": {
+          "MAG": "1974719767",
+          "DOI": "10.1115/FEDSM2005-77378",
+          "CorpusId": 55225974
+        },
+        "title": "Numerical Modeling of Flow Distribution in Microfluidics Systems",
+        "year": 2005,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/20050209895/downloads/20050209895.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/FEDSM2005-77378?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/FEDSM2005-77378, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145387587",
+            "name": "A. Majumdar"
+          },
+          {
+            "authorId": "49419414",
+            "name": "H. Cole"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "34b10c6d98776516fb2da31945d2648a69ea1c99",
+        "externalIds": {
+          "CorpusId": 209367839
+        },
+        "title": "Numerical Modeling of Flow Distribution in Micro-Fluidics Systems",
+        "year": 2005,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145387587",
+            "name": "A. Majumdar"
+          },
+          {
+            "authorId": "49419414",
+            "name": "H. Cole"
+          },
+          {
+            "authorId": "2105433805",
+            "name": "NASAlMarshall"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "47d477ab4e3d6dcbf9894662a33ed69970a05161",
+        "externalIds": {
+          "MAG": "1972123590",
+          "DOI": "10.2514/6.2005-3712",
+          "CorpusId": 120926009
+        },
+        "title": "Investigation of Compressibility Effect for Aeropropulsive Shear Flows",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/20050207583/downloads/20050207583.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2005-3712?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2005-3712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97628050",
+            "name": "M. Balasubramanyam"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "50554d054e827ea7add7a61c2de8cb2cbb684869",
+        "externalIds": {
+          "MAG": "2319720661",
+          "DOI": "10.2514/6.2005-1209",
+          "CorpusId": 124104454
+        },
+        "title": "Numerical Investigation of Cold Flow Non-Axisymmetric Ejectors",
+        "year": 2005,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2005-1209?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2005-1209, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103315642",
+            "name": "Madhanabharatam Balasubramanya"
+          },
+          {
+            "authorId": "46217840",
+            "name": "D. Landrum"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "94284927",
+            "name": "D. Lineberry"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8770a1d2984b85d3f1492457e06454b5b1b93473",
+        "externalIds": {
+          "MAG": "13605023",
+          "CorpusId": 85525658
+        },
+        "title": "Sub-Grid Modeling of Electrokinetic Effects in Micro Flows",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "910385c701aef009e94ed218984a1ed4a2736ecf",
+        "externalIds": {
+          "MAG": "2107542655",
+          "DOI": "10.1115/1.2747253",
+          "CorpusId": 39771740
+        },
+        "title": "Numerical Simulation of Liquid Jet Atomization Including Turbulence Effects",
+        "year": 2005,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/20050205850/downloads/20050205850.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2747253?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2747253, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91617660",
+            "name": "H. Trinh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "97628050",
+            "name": "M. Balasubramanyam"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9588704a58fc79bae513866ccacbff3c00459472",
+        "externalIds": {
+          "CorpusId": 195654419
+        },
+        "title": "Numerical Simulation of Liquid Jet Atomization Including Thrbulence Effects",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "91617660",
+            "name": "H. Trinh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c1aa201492499588d4f211ba2e118bcc0f141bb9",
+        "externalIds": {
+          "MAG": "2060791927",
+          "DOI": "10.2514/6.2005-154",
+          "CorpusId": 20948625
+        },
+        "title": "Modeling of Turbulence Effects on Liquid Jet Atomization and Breakup",
+        "year": 2005,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/20050092382/downloads/20050092382.pdf",
+          "status": "GREEN",
+          "license": "mit",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2005-154?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2005-154, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91617660",
+            "name": "H. Trinh"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b9b7f1eed3f0fda73d6d375eca7699ea79467fae",
+        "externalIds": {
+          "MAG": "1981529528",
+          "DOI": "10.2514/2.7647",
+          "CorpusId": 120059379
+        },
+        "title": "General Numerical Model for Liquid Jet Atomization Applications",
+        "year": 1998,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/2.7647?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/2.7647, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2127628370",
+            "name": "Yi Chen"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "115461004",
+            "name": "Ten-See Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e875b86e4d3b74651ad10f00397a5650e31d8873",
+        "externalIds": {
+          "MAG": "1992802133",
+          "DOI": "10.1080/10407789808913975",
+          "CorpusId": 119792675
+        },
+        "title": "NUMERICAL SIMULATION OF COMBUSTION WAVE PROPAGATION IN AN AIR-FUEL SPRAY MIXTURE WITH TEMPERATURE NONUNIFORMITY",
+        "year": 1998,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10407789808913975?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10407789808913975, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98814910",
+            "name": "Yoo-Yil Kim"
+          },
+          {
+            "authorId": "80278902",
+            "name": "S. Kim"
+          },
+          {
+            "authorId": "153267879",
+            "name": "Z. J. Chen"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5547c1ccf0ec34d0a7b72b562fc7224c31fa9eb2",
+        "externalIds": {
+          "MAG": "1973565692",
+          "DOI": "10.1016/0017-9310(96)00065-8",
+          "CorpusId": 119958468
+        },
+        "title": "A nonequilibrium algebraic model for turbulent density fluctuations",
+        "year": 1996,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0017-9310(96)00065-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0017-9310(96)00065-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145981166",
+            "name": "H. Wei"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fe829ab1a22f4c6234fe12f2efb8c855b85376c9",
+        "externalIds": {
+          "MAG": "2090021577",
+          "DOI": "10.1080/10407799608915090",
+          "CorpusId": 123141336
+        },
+        "title": "COMBINED EULERIAN-VOF-LAGRANGIAN METHOD FOR GENERAL GAS-LIQUID FLOW APPLICATIONS",
+        "year": 1996,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10407799608915090?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10407799608915090, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2127628370",
+            "name": "Yi Chen"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "50730668",
+            "name": "P. Liaw"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "115461004",
+            "name": "Ten-See Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ddc5cfcfaf39f723edbf58d213eec929630bfe18",
+        "externalIds": {
+          "MAG": "2006693960",
+          "DOI": "10.2514/3.51439",
+          "CorpusId": 120722841
+        },
+        "title": "Numerical Studies on Droplet Breakup Models",
+        "year": 1995,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/3.51439?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/3.51439, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "16215113",
+            "name": "Yongmo Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "115461004",
+            "name": "Ten-See Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "37665b92e166ab48532ac0c484aba8d7d8f504ad",
+        "externalIds": {
+          "MAG": "1966286402",
+          "DOI": "10.1080/10407789408955933",
+          "CorpusId": 119819270
+        },
+        "title": "Prediction of Confined Swirling Spray-Combusting Flows",
+        "year": 1994,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10407789408955933?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10407789408955933, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "115461004",
+            "name": "Ten-See Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3e298903f4c58659a8c9c0450ec716c3199519b5",
+        "externalIds": {
+          "MAG": "2091030094",
+          "DOI": "10.1002/FLD.1650191103",
+          "CorpusId": 123111704
+        },
+        "title": "Pressure-based method for combustion instability analysis",
+        "year": 1994,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/FLD.1650191103?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/FLD.1650191103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "16215113",
+            "name": "Yongmo Kim"
+          },
+          {
+            "authorId": "153267879",
+            "name": "Z. J. Chen"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "1741658",
+            "name": "J. Ziebarth"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a19a4c1de5e839c2e8bc2a97b565496c03d8eefb",
+        "externalIds": {
+          "MAG": "1540014761",
+          "DOI": "10.1007/BF02944709",
+          "CorpusId": 118511950
+        },
+        "title": "Studies on droplet-turbulence interactions",
+        "year": 1994,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF02944709?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF02944709, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2237098863",
+            "name": "Yong-Mo Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a6d377fd30b0c69402a4ef95aa46f4dc5896e5ce",
+        "externalIds": {
+          "MAG": "2048553182",
+          "DOI": "10.1080/10407789408955934",
+          "CorpusId": 120570356
+        },
+        "title": "Prediction of Fast Transient Spray-Combusting Flows",
+        "year": 1994,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10407789408955934?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10407789408955934, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "1741658",
+            "name": "J. Ziebarth"
+          },
+          {
+            "authorId": "41225235",
+            "name": "Y. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ca05c8ce2a4c15b23a2e07cdd01a082f06d17b71",
+        "externalIds": {
+          "MAG": "2008731905",
+          "DOI": "10.1016/0096-3003(94)90166-X",
+          "CorpusId": 120423790
+        },
+        "title": "Numerical studies of droplet-turbulence interactions",
+        "year": 1994,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0096-3003(94)90166-X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0096-3003(94)90166-X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "115461004",
+            "name": "Ten-See Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dbeaf30299fe3b02f3ccdaf89518c475333b147b",
+        "externalIds": {
+          "MAG": "1657674881",
+          "CorpusId": 93389616
+        },
+        "title": "A combined Eulerian-volume of fraction-Lagrangian method for atomization simulation",
+        "year": 1994,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "101087454",
+            "name": "S. Seung"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "1741658",
+            "name": "J. Ziebarth"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "079f96de8af12bcb82f24b5bba0f9d0360719fd9",
+        "externalIds": {
+          "MAG": "109110458",
+          "CorpusId": 92197874
+        },
+        "title": "A numerical procedure for analysis of finite rate reacting flows",
+        "year": 1993,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "41225235",
+            "name": "Y. Chen"
+          },
+          {
+            "authorId": "153267879",
+            "name": "Z. J. Chen"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "2107665327",
+            "name": "T. Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "13ff6ab1597092d2e8000ada78213870d46e46f0",
+        "externalIds": {
+          "MAG": "1558950010",
+          "CorpusId": 117345854
+        },
+        "title": "Turbulence modelling of flow fields in thrust chambers",
+        "year": 1993,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "49398c6e88326a9a6b3319b14c684f86fb2e92e2",
+        "externalIds": {
+          "MAG": "197100089",
+          "CorpusId": 91316907
+        },
+        "title": "Spray combustion model improvement study, 1",
+        "year": 1993,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "54f603b72baad9af50968d6b26f4e26d2a88a08b",
+        "externalIds": {
+          "MAG": "2044428282",
+          "DOI": "10.2514/6.1993-2966",
+          "CorpusId": 178859883
+        },
+        "title": "Numerical analysis of complex internal and external viscous flows with a second-order pressure-based method",
+        "year": 1993,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1993-2966?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1993-2966, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "41225235",
+            "name": "Y. Chen"
+          },
+          {
+            "authorId": "50730668",
+            "name": "P. Liaw"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "82f790245cd910a3dbc52a13e0733475eb07f877",
+        "externalIds": {
+          "MAG": "833645995",
+          "CorpusId": 94118384
+        },
+        "title": "Development of an Atomization Methodology for Spray Combustion",
+        "year": 1993,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "101087454",
+            "name": "S. Seung"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "41225235",
+            "name": "Y. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fbaa9e2823b382275b88bb066196106d62dd1840",
+        "externalIds": {
+          "MAG": "1661524067",
+          "CorpusId": 118991090
+        },
+        "title": "Development of an algebraic stress/two-layer model for calculating thrust chamber flow fields",
+        "year": 1993,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "35549133",
+            "name": "J. Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0117bc0e55763759ddf95e46f3b27fd544ef85a1",
+        "externalIds": {
+          "MAG": "2059428728",
+          "DOI": "10.2514/6.1992-3234",
+          "CorpusId": 111362346
+        },
+        "title": "Studies on fuel spray characteristics in high-pressure environment",
+        "year": 1992,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1992-3234?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1992-3234, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "2107665327",
+            "name": "T. Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "34f65f783744e7b77ac9a25b45d35b3c6b479c9a",
+        "externalIds": {
+          "MAG": "1547686009",
+          "CorpusId": 94501085
+        },
+        "title": "Study of basic physical processes in liquid rocket engines",
+        "year": 1992,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "152281977",
+            "name": "S. Wu"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "58ca41fa6369082780591972f667c6e1b63f2c7a",
+        "externalIds": {
+          "MAG": "139832478",
+          "CorpusId": 92278037
+        },
+        "title": "Characterization and modeling for dilute and dense sprays",
+        "year": 1992,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ebf613b0af9ad5d38f5649415cea1db223541e7",
+        "externalIds": {
+          "MAG": "1675240116",
+          "CorpusId": 94328187
+        },
+        "title": "Numerical modeling for dilute and dense sprays",
+        "year": 1992,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "1741658",
+            "name": "J. Ziebarth"
+          },
+          {
+            "authorId": "2107665327",
+            "name": "T. Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "62442573859de73f82d4647ac64b0aa379389af3",
+        "externalIds": {
+          "MAG": "2029817432",
+          "DOI": "10.2514/6.1992-2767",
+          "CorpusId": 121302128
+        },
+        "title": "Numerical analysis of hypersonic turbulent film cooling flows",
+        "year": 1992,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1992-2767?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1992-2767, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "41225235",
+            "name": "Y. Chen"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "145300144",
+            "name": "H. Wei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "83b10255f718dcc2794c700a918660e20d30a8b9",
+        "externalIds": {
+          "MAG": "326815947",
+          "CorpusId": 92572605
+        },
+        "title": "Combustion instability analysis for liquid propellant rocket engines",
+        "year": 1992,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "1741658",
+            "name": "J. Ziebarth"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "902cc95009af417b7821c92c72d23fc0155c7cf0",
+        "externalIds": {
+          "MAG": "2163873793",
+          "DOI": "10.1002/FLD.1650150207",
+          "CorpusId": 121963513
+        },
+        "title": "An efficient pressure‐velocity procedure for gas‐droplet two‐phase flow calculations",
+        "year": 1992,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/FLD.1650150207?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/FLD.1650150207, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "2107328676",
+            "name": "Y. Jiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "949690a856eae7b5c4a478188890a9a0c6e1126e",
+        "externalIds": {
+          "MAG": "1982203180",
+          "DOI": "10.1016/0045-7825(92)90177-L",
+          "CorpusId": 120936058
+        },
+        "title": "Numerical simulation of unsteady transonic flows using a field integral equation method",
+        "year": 1992,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0045-7825(92)90177-L?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0045-7825(92)90177-L, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "4373063",
+            "name": "M. Sheu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "af3dfcceab046aa81d2ee10f57a50d87b944df0a",
+        "externalIds": {
+          "MAG": "1988932070",
+          "DOI": "10.2514/6.1992-3763",
+          "CorpusId": 93658942
+        },
+        "title": "Prediction of high frequency combustion instability in liquid propellant rocket engines",
+        "year": 1992,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1992-3763?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1992-3763, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "1741658",
+            "name": "J. Ziebarth"
+          },
+          {
+            "authorId": "41225235",
+            "name": "Y. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ba6817dc55a2fe600325b0fed1ac066c0c93d272",
+        "externalIds": {
+          "MAG": "2057063009",
+          "DOI": "10.2514/6.1992-225",
+          "CorpusId": 96532787
+        },
+        "title": "Numerical studies of dilute and dense spray characteristics",
+        "year": 1992,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1992-225?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1992-225, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "1741658",
+            "name": "J. Ziebarth"
+          },
+          {
+            "authorId": "2107665327",
+            "name": "T. Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c742529e586460e0ca866da2b006f31839290d4e",
+        "externalIds": {
+          "MAG": "1519755079",
+          "CorpusId": 204004151
+        },
+        "title": "Development of generalized pressure velocity coupling scheme for the analysis of compressible and incompressible combusting flows",
+        "year": 1992,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "152281977",
+            "name": "S. Wu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dbf50b61c11308b8f4f6530f523062ab3288d9f7",
+        "externalIds": {
+          "MAG": "1983054556",
+          "DOI": "10.2514/6.1992-3032",
+          "CorpusId": 93898722
+        },
+        "title": "A pressure correction method for the calculation of compressible chemical reacting flows",
+        "year": 1992,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1992-3032?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1992-3032, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153267879",
+            "name": "Z. J. Chen"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "41225235",
+            "name": "Y. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ec95eb178513965102e73b65ee59b6b46b9e0a5d",
+        "externalIds": {
+          "MAG": "1678011833",
+          "CorpusId": 93382215
+        },
+        "title": "Computational fluid dynamics combustion analysis evaluation",
+        "year": 1992,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "1741658",
+            "name": "J. Ziebarth"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4cf07b4cd2ea6a229e5c36aaf78a809bcf5eca24",
+        "externalIds": {
+          "MAG": "228513978",
+          "CorpusId": 118926215
+        },
+        "title": "A computer code for multiphase all-speed transient flows in complex geometries. MAST version 1.0",
+        "year": 1991,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "2107328676",
+            "name": "Y. Jiang"
+          },
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "627183f6a6aacad447362ee384e84d642c708c75",
+        "externalIds": {
+          "MAG": "1490879831",
+          "CorpusId": 118157658
+        },
+        "title": "Application of a two-layer near wall model to fully developed and rotating channel turbulent flows",
+        "year": 1991,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "145217871",
+            "name": "K. Guo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8d7ee7627415c54b9b5e3e348802181156eca1fc",
+        "externalIds": {
+          "MAG": "2025453891",
+          "DOI": "10.2514/3.10557",
+          "CorpusId": 120919244
+        },
+        "title": "Unsteady transonic computations on porous aerofoils",
+        "year": 1991,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/3.10557?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/3.10557, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "4373063",
+            "name": "M. Sheu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e155dd07f9b88291ddc0167edc91ad752dd95270",
+        "externalIds": {
+          "MAG": "2062317991",
+          "DOI": "10.2514/3.46035",
+          "CorpusId": 122207528
+        },
+        "title": "Calculation of transonic flows by a field integral equation method",
+        "year": 1991,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/3.46035?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/3.46035, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "4373063",
+            "name": "M. Sheu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e6558ec5b3e9cfb9de1264754c37383683cb4cba",
+        "externalIds": {
+          "MAG": "1971848666",
+          "DOI": "10.2514/6.1991-2196",
+          "CorpusId": 120345255
+        },
+        "title": "Non-isotropic turbulence effects on spray combustion",
+        "year": 1991,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1991-2196?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1991-2196, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5691533",
+            "name": "Y. Kim"
+          },
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0badf3fad7f870bd7c626d057fc3141d0ae01d64",
+        "externalIds": {
+          "MAG": "2994704013",
+          "DOI": "10.1007/BF02451484",
+          "CorpusId": 121747211
+        },
+        "title": "A non-isotropic multiple-scale turbulence model",
+        "year": 1990,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF02451484?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF02451484, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "145217871",
+            "name": "K. Guo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "97c4e74eb7e0935c0b0836c383bed9fb849c9d4f",
+        "externalIds": {
+          "MAG": "1970343185",
+          "DOI": "10.2514/6.1990-2442",
+          "CorpusId": 120106699
+        },
+        "title": "Turbulence modulation effect on evaporating spray characterization",
+        "year": 1990,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1990-2442?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1990-2442, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "108624520",
+            "name": "H. Shang"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "2107328676",
+            "name": "Y. Jiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c240126fcde7454a58771c1812aefd84014d549a",
+        "externalIds": {
+          "MAG": "2060180411",
+          "DOI": "10.1016/0017-9310(90)90168-T",
+          "CorpusId": 122206556
+        },
+        "title": "Modeling of confined turbulent fluid-particle flows using Eulerian and Lagrangian schemes",
+        "year": 1990,
+        "citationCount": 98,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0017-9310(90)90168-T?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0017-9310(90)90168-T, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1443458208",
+            "name": "A. Adeniji-Fashola"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e525886a6a00fd48f7d2c4c1ff2aa6601a830e87",
+        "externalIds": {
+          "MAG": "847068810",
+          "CorpusId": 118541867
+        },
+        "title": "Development of comprehensive numerical schemes for predicting evaporating gas-droplets flow processes of a liquid-fueled combustor",
+        "year": 1990,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "25cd57b2c76a7f45b6480f46d1d0731fdc9a4151",
+        "externalIds": {
+          "MAG": "2045748548",
+          "DOI": "10.1016/0735-1933(89)90009-2",
+          "CorpusId": 122120543
+        },
+        "title": "Inlet turbulence intensity level and cross-stream distribution effects on the heat transfer in plane wall jets",
+        "year": 1989,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://ntrs.nasa.gov/api/citations/19890015205/downloads/19890015205.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0735-1933(89)90009-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0735-1933(89)90009-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1443458208",
+            "name": "A. Adeniji-Fashola"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2b2852f24ede3b86ee3c6c26aac34e19e8fb07f2",
+        "externalIds": {
+          "MAG": "2021356370",
+          "DOI": "10.1016/0307-904X(89)90083-8",
+          "CorpusId": 122127485
+        },
+        "title": "An efficient split-operator scheme for 2-D advection-diffusion simulations using finite elements and characteristics",
+        "year": 1989,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/0307-904x(89)90083-8",
+          "status": "HYBRID",
+          "license": "elsevier-specific: oa user license",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0307-904X(89)90083-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0307-904X(89)90083-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152589258",
+            "name": "Y. S. Li"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64a322c39925720f1bed7ad2f901c0cc1124983a",
+        "externalIds": {
+          "MAG": "2050505021",
+          "DOI": "10.2514/6.1989-278",
+          "CorpusId": 122129383
+        },
+        "title": "3D computational analyses for SSME internal flows",
+        "year": 1989,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1989-278?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1989-278, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "152173783",
+            "name": "C. F. Schafer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6932b36cc42b46acc689b7d3dc2aca49af1ba254",
+        "externalIds": {
+          "MAG": "2064569073",
+          "DOI": "10.2514/6.1989-1797",
+          "CorpusId": 121521630
+        },
+        "title": "Similarity solutions of jet flows using a multiple-scale turbulence model",
+        "year": 1989,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1989-1797?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1989-1797, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "145217871",
+            "name": "K. Guo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fa08dd4bb17b2403ca4e9a66f5c05f4b3becb8c7",
+        "externalIds": {
+          "MAG": "1656806343",
+          "CorpusId": 117719497
+        },
+        "title": "Scaling and modeling of turbulent suspension flows",
+        "year": 1989,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3b08798d068e5f5f2061eb85f03cd069f749a876",
+        "externalIds": {
+          "MAG": "122719490",
+          "CorpusId": 115463688
+        },
+        "title": "Turbulence modeling of gas-solid suspension flows",
+        "year": 1988,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "68d813a3284a40d93c3f8f70f692c838bc15c6bd",
+        "externalIds": {
+          "MAG": "1966824203",
+          "DOI": "10.2514/6.1987-1347",
+          "CorpusId": 120262160
+        },
+        "title": "Comprehensive modeling of turbulent particulate flows using Eulerian and Lagrangian schemes",
+        "year": 1987,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1987-1347?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1987-1347, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1443458208",
+            "name": "A. Adeniji-Fashola"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "55e0269b419870b49e3d848289eb3612723ee894",
+        "externalIds": {
+          "MAG": "2132266718",
+          "DOI": "10.1002/AIC.690320121",
+          "CorpusId": 98538194
+        },
+        "title": "Turbulence closure modeling of the dilute gas‐particle axisymmetric jet",
+        "year": 1986,
+        "citationCount": 61,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/AIC.690320121?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/AIC.690320121, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "47189547",
+            "name": "P. Wood"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5dbc43c8f70309b6cdfd8f9f419526ba0b017dc1",
+        "externalIds": {
+          "MAG": "1997251833",
+          "DOI": "10.2514/6.1986-219",
+          "CorpusId": 120118504
+        },
+        "title": "Calculation of confined gas-particle two-phase turbulent flows",
+        "year": 1986,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1986-219?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1986-219, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ab787eb0f2cd7c8ca0c920d0a8e40deadebbe1df",
+        "externalIds": {
+          "MAG": "1988681942",
+          "DOI": "10.2514/6.1986-1450",
+          "CorpusId": 120977521
+        },
+        "title": "Particle dispersion in confined turbulent swirling flows",
+        "year": 1986,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1986-1450?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1986-1450, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bfed341f45559f84081f2921f16aa98280e27be5",
+        "externalIds": {
+          "MAG": "2014321831",
+          "DOI": "10.2514/3.9512",
+          "CorpusId": 121469213
+        },
+        "title": "Multiple-scale turbulence model in confined swirling jet predictions",
+        "year": 1986,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/3.9512?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/3.9512, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c40f735348ec447a4148a4423f21d2d826b73c0f",
+        "externalIds": {
+          "MAG": "2058992912",
+          "DOI": "10.1080/10407788608913468",
+          "CorpusId": 122323060
+        },
+        "title": "a Calculation Scheme for Computing Turbulent Shear Flows in the Developing Region Using Closure Models",
+        "year": 1986,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10407788608913468?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10407788608913468, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47189547",
+            "name": "P. Wood"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d0b79b478b1a5bd7240fc02b732a8b29234aebe9",
+        "externalIds": {
+          "MAG": "197808014",
+          "CorpusId": 118654392
+        },
+        "title": "Numerical analysis of confined recirculating gas-solid turbulent flows",
+        "year": 1986,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "daa9e8ea14aca58d3e89f1e9047c918ffb7b45c6",
+        "externalIds": {
+          "MAG": "2057401512",
+          "DOI": "10.1002/CNM.1630020402",
+          "CorpusId": 121898573
+        },
+        "title": "Calculation of confined swirling jets",
+        "year": 1986,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/CNM.1630020402?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/CNM.1630020402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "68f12904bb14ebcf71b018594d1327fb2a17d43a",
+        "externalIds": {
+          "MAG": "1678213136",
+          "CorpusId": 119637467
+        },
+        "title": "Multiple-scale turbulence closure modeling of confined recirculating flows",
+        "year": 1985,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f0ac3c08f27538b1b3c652852c6dd2870664621",
+        "externalIds": {
+          "MAG": "2119068879",
+          "DOI": "10.1002/CJCE.5450630201",
+          "CorpusId": 123074625
+        },
+        "title": "Turbulence model predictions of the radial jet — A comparison of κ‐ϵ models",
+        "year": 1985,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/CJCE.5450630201?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/CJCE.5450630201, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47189547",
+            "name": "P. Wood"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ddaf58fcde38d960d1e1cfd4111378b74b204823",
+        "externalIds": {
+          "MAG": "1986637020",
+          "DOI": "10.1002/CJCE.5450630301",
+          "CorpusId": 93354222
+        },
+        "title": "A turbulence closure model for dilute gas‐particle flows",
+        "year": 1985,
+        "citationCount": 159,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/CJCE.5450630301?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/CJCE.5450630301, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "47189547",
+            "name": "P. Wood"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "df5e8632969863c303c185a5d964be7ed218888b",
+        "externalIds": {
+          "MAG": "1505823186",
+          "CorpusId": 118411319
+        },
+        "title": "Studies on effects of boundary conditions in confined turbulent flow predictions",
+        "year": 1985,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "49165326",
+            "name": "M. Nallasamy"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed030ab1768837d9ad8981ffb1f1ada0efbe1c45",
+        "externalIds": {
+          "MAG": "1663713899",
+          "CorpusId": 118307142
+        },
+        "title": "Confined swirling jet predictions using a multiple-scale turbulence model",
+        "year": 1985,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "198fa2353bd18b51fc6af2f6c0d54eb22af7e950",
+        "externalIds": {
+          "MAG": "2022680127",
+          "DOI": "10.1080/00986448408940164",
+          "CorpusId": 120792044
+        },
+        "title": "TURBULENCE CLOSURE MODELING OF TWO-PHASE FLOWS",
+        "year": 1984,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00986448408940164?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00986448408940164, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "47189547",
+            "name": "P. Wood"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e0eba5aacbf46ee05b611022eb3ddfdf3ada23d9",
+        "externalIds": {
+          "MAG": "2037088400",
+          "DOI": "10.1080/00986448108910899",
+          "CorpusId": 95013523
+        },
+        "title": "THE EFFECT OF A FINITE PROPAGATION VELOCITY ON TURBULENT MASS TRANSFER NEAR A RIGID INTERFACE",
+        "year": 1981,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00986448108910899?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00986448108910899, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "115601274",
+            "name": "H. T. Yao"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "92748767",
+            "name": "R. Snellenberger"
+          },
+          {
+            "authorId": "47189547",
+            "name": "P. Wood"
+          },
+          {
+            "authorId": "48902672",
+            "name": "C. Petty"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "20c1cfa66d9fefcdfe9c41150b24df55382ea4b6",
+        "externalIds": {
+          "MAG": "1638810535",
+          "CorpusId": 117674288
+        },
+        "title": "Generation Rate of Turbulent Patches in the Laminar Boundary Layer of a Submersible.",
+        "year": 1979,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "102470762",
+            "name": "Y. Goland"
+          },
+          {
+            "authorId": "93563622",
+            "name": "E. Reshotko"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9a0dab6c3cd65d57c0df818cbb7cc26c3b4d7e57",
+        "externalIds": {
+          "MAG": "2027588687",
+          "DOI": "10.2514/3.61280",
+          "CorpusId": 120570132
+        },
+        "title": "Shock-Wave Oscillations in a Transonic Diffuser Flow",
+        "year": 1979,
+        "citationCount": 86,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/3.61280?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/3.61280, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "92539074",
+            "name": "M. Sajben"
+          },
+          {
+            "authorId": "92784078",
+            "name": "J. Kroutil"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b599e2fcd2de09ae4ee3d0b10306dc7d622cb4e3",
+        "externalIds": {
+          "MAG": "2084551199",
+          "DOI": "10.2514/3.58837",
+          "CorpusId": 111270533
+        },
+        "title": "A New Passive Boundary-Layer Control Device",
+        "year": 1977,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/3.58837?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/3.58837, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92539074",
+            "name": "M. Sajben"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "92784078",
+            "name": "J. Kroutil"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c2bccf92cee3290aa6ef4dfd3672089de7d59d81",
+        "externalIds": {
+          "MAG": "2330899587",
+          "DOI": "10.2514/6.1977-875",
+          "CorpusId": 123826937
+        },
+        "title": "A high-speed schlieren investigation of diffuser flows with dynamic distortion",
+        "year": 1977,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1977-875?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1977-875, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92539074",
+            "name": "M. Sajben"
+          },
+          {
+            "authorId": "92784078",
+            "name": "J. Kroutil"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8161c8218d3fa57baf3f6a251bda7a618a2bba75",
+        "externalIds": {
+          "MAG": "2998451194",
+          "DOI": "10.2514/6.1976-700",
+          "CorpusId": 222369065
+        },
+        "title": "A new, passive boundary layer control device",
+        "year": 1976,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1976-700?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1976-700, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92539074",
+            "name": "M. Sajben"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "92784078",
+            "name": "J. Kroutil"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f430a925f52f412e39b2604bcd5871808326f2c4",
+        "externalIds": {
+          "MAG": "1633378011",
+          "DOI": "10.2514/3.7246",
+          "CorpusId": 116982107
+        },
+        "title": "Comparison of conventional and force-based distortion index measurements",
+        "year": 1976,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/3.7246?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/3.7246, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92539074",
+            "name": "M. Sajben"
+          },
+          {
+            "authorId": "48240588",
+            "name": "C. P. Chen"
+          },
+          {
+            "authorId": "92784078",
+            "name": "J. Kroutil"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

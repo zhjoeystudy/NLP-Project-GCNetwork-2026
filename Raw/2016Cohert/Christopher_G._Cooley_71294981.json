@@ -1,0 +1,1354 @@
+{
+  "name": "Christopher G. Cooley",
+  "author_ids": [
+    "71294981"
+  ],
+  "author_data": {
+    "authorId": "71294981",
+    "name": "C. Cooley",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "64f4779e8ee9c2c524c2e1523bf9deb5db3f6415",
+        "externalIds": {
+          "DOI": "10.4271/2023-01-0458",
+          "CorpusId": 258045106
+        },
+        "title": "Tooth Mesh Characterization of Spur Gear Pairs with Surface Pitting Damage",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2023-01-0458?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2023-01-0458, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2214017087",
+            "name": "Suhas Gupta Thunuguntla"
+          },
+          {
+            "authorId": "49669657",
+            "name": "A. Hood"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": "A finite element/contact mechanics (FE/CM) method is used to determine the tooth contact forces, static transmission error, and tooth pair stiffnesses for spur gear pairs that have pitting damage. The pitting damage prevents portions of the tooth surface from carrying load, which results in meaningfully different contact pressure distribution on the gear teeth and deformations at the mesh. Pits of elliptical shape are investigated. Parametric analyses are used to investigate the effect of pit width (along the tooth face) and height (along the tooth profile) on the gear tooth mesh interface. Pitting damage increases static transmission error and decreases tooth pair stiffness. Tooth contact forces differ only in the portions of the mesh cycle when multiple pairs of teeth are in contact and share the transmitted load. Pitting damage does not change the loads when only a single pair of teeth are in contact. The duration of the mesh cycle where the static transmission error and tooth pair stiffnesses deviate from those for healthy teeth also increases with increasing damage area. Pitting damage originating at the pitch generally results in significant static transmission error and tooth pair stiffness variations from healthy when only a single pair of teeth are in contact. When the damage originates elsewhere on the tooth, large differences in these results occur in regions of the mesh cycle when multiple pairs of teeth carry the load. Accurate gear tooth contact analyses require more refined contact grids to accurately capture the steep contact pressure gradients near damage. The static transmission errors, mesh stiffnesses, and tooth contact forces determined in this work could be used to determine the damage-induced dynamic response from analytical gear models."
+      },
+      {
+        "paperId": "d1ac7933250c3b34516c4495a6a5223d2f7bf317",
+        "externalIds": {
+          "DOI": "10.1016/j.ijmecsci.2023.108205",
+          "CorpusId": 256798784
+        },
+        "title": "Nonlinear vibration of dielectric elastomer membranes with axial inertia effects",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijmecsci.2023.108205?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijmecsci.2023.108205, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "100568593",
+            "name": "R. Lowe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3692eb97c3026f2c10a3b0a0efcf3d091697668a",
+        "externalIds": {
+          "DOI": "10.1016/j.mechrescom.2022.103928",
+          "CorpusId": 249799333
+        },
+        "title": "Unusual nonlinear frequency response in circular dielectric elastomer membranes excited by fluctuating through-thickness voltages",
+        "year": 2022,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.mechrescom.2022.103928?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.mechrescom.2022.103928, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "100568593",
+            "name": "R. Lowe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3d24f7d2633725570a987daed4c8844d6d675be9",
+        "externalIds": {
+          "DOI": "10.1016/j.euromechsol.2022.104660",
+          "CorpusId": 249025366
+        },
+        "title": "In-plane nonlinear vibration of circular dielectric elastomer membranes with extreme stretchability",
+        "year": 2022,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.euromechsol.2022.104660?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.euromechsol.2022.104660, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "100568593",
+            "name": "R. Lowe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "94cb63cea006306ec385bb29c278a88a0c26ad5c",
+        "externalIds": {
+          "DOI": "10.4271/2022-01-0642",
+          "CorpusId": 247810610
+        },
+        "title": "Damage-Induced Dynamic Tooth Contact Forces in Spur Gears with Root Cracks",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2022-01-0642?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2022-01-0642, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "2119050361",
+            "name": "Yaosen Wang"
+          },
+          {
+            "authorId": "49669657",
+            "name": "A. Hood"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "43372db216a9e7d5567befa6dc0ee8b3bf8fc9f3",
+        "externalIds": {
+          "MAG": "3118277563",
+          "DOI": "10.4271/2021-01-0699",
+          "CorpusId": 232921282
+        },
+        "title": "Tooth Mesh Modeling of Spur Gears with Tooth Root Crack Damage Using a Finite Element/Contact Mechanics Approach",
+        "year": 2021,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2021-01-0699?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2021-01-0699, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "49669657",
+            "name": "A. Hood"
+          },
+          {
+            "authorId": "2119050361",
+            "name": "Yaosen Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6c31a7cb37b10323c3c5ac7e6be4f92b9e0178b2",
+        "externalIds": {
+          "DOI": "10.1115/imece2021-71197",
+          "CorpusId": 246358902
+        },
+        "title": "Soft Piezoelectric Composites: Synthesis, Electro-Elastic Property Characterization, and Non-Linear Constitutive Modeling",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2021-71197?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2021-71197, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "100568593",
+            "name": "R. Lowe"
+          },
+          {
+            "authorId": "2151444343",
+            "name": "Joseph Beckett"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "11797514",
+            "name": "Z. Bai"
+          },
+          {
+            "authorId": "12454340",
+            "name": "P. Kladitis"
+          }
+        ],
+        "abstract": "\n Soft piezoelectric composites (SPCs) show great promise as next-generation energy harvesting materials, with the potential to outperform piezoelectric polymers with limited elastic stretchability (e.g., PVDF) and traditional brittle piezoelectric ceramics (e.g., PZT). Presently, however, SPCs remain an emerging class of materials, with relatively few comprehensive investigations holistically exploring their synthesis, electro-mechanical property characterization, large-strain constitutive modeling, and non-linear mechanics and dynamics. In this paper, we take first steps toward addressing this compelling research opportunity. A three-component SPC is synthesized, consisting of an ultra-stretchable Ecoflex silicone rubber matrix, micron-sized PMN-PT piezoelectric particles, and CNTs that serve as inter-particle conductive “bridges.” Mechanical, electrical, and coupled electro-mechanical properties are quantified. A thermodynamically consistent, fully non-linear, finite-strain constitutive model is presented, based on a gentle adaptation of an existing transversely isotropic non-linear electro-elastic constitutive framework. Use of the particle orientation vector as an independent variable leads to two-way coupling between mechanics and electricity not present in the isotropic counterpart of this constitutive model. A prototype free energy function with the electric field as the independent variable is proposed that captures the essential physics. This free energy leads to a compact set of non-linear, finite-strain constitutive equations whose mathematical forms have direct analogue to the linear, small-strain theory of piezoelectricity."
+      },
+      {
+        "paperId": "9c210b3092c62a42dfaf0224adf3f912140f35db",
+        "externalIds": {
+          "MAG": "3208335352",
+          "DOI": "10.1115/SMASIS2021-68371",
+          "CorpusId": 244966365
+        },
+        "title": "Dynamic Stiffness of Dielectric Elastomer Isolators",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/SMASIS2021-68371?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/SMASIS2021-68371, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "100568593",
+            "name": "R. Lowe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d34df3ebddacdb7752a91d49f48e2834beedaaec",
+        "externalIds": {
+          "DOI": "10.1115/detc2021-71896",
+          "CorpusId": 244395758
+        },
+        "title": "Finite Element/Contact Mechanics Analysis of Spur Gear Pairs With Tooth Root Cracks",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/detc2021-71896?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/detc2021-71896, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2119050361",
+            "name": "Yaosen Wang"
+          },
+          {
+            "authorId": "49669657",
+            "name": "A. Hood"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": "\n This study analyzes the nonlinear static and dynamic response in spur gear pairs with tooth root crack damage. A finite element/contact mechanics (FE/CM) model is used that accurately captures the elastic deformations on the gear teeth due to kinematic motion, tooth and rim deformations, vibration, and localized increases in compliance due to a tooth root crack. The damage is modeled by releasing the connectivity of the finite element mesh at select nodes near a tooth crack. The sensitivity of the calculated static transmission errors and tooth mesh stiffnesses is determined for varying crack initial locations, final locations, and the path from the initial to final location. Gear tooth mesh stiffness is calculated for a wide range of tooth root crack lengths, including large cracks that extend through nearly all of the tooth. Mesh stiffnesses are meaningfully reduced due to tooth root crack damage. The dynamic response is calculated for cracks of varying length. Larger cracks result in increased peak dynamic transmission errors. For small tooth root cracks the spectrum of dynamic transmission error contains components near the natural frequency of the gear pair. The spectrum of dynamic transmission error has broadband frequency response for large tooth root cracks that extend further than one-half of the tooth’s thickness."
+      },
+      {
+        "paperId": "206bf187cd632a5f8d1dfa99fc342cf9dea7ba10",
+        "externalIds": {
+          "MAG": "3095499392",
+          "DOI": "10.1115/smasis2020-2326",
+          "CorpusId": 229016921
+        },
+        "title": "Non-Linear Vibration of Thick Dielectric Membrane Disks With Radial Loads",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/smasis2020-2326?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/smasis2020-2326, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "100568593",
+            "name": "R. Lowe"
+          }
+        ],
+        "abstract": "\n This study analyzes the large-amplitude, non-linear vibration of dielectric elastomer membrane disks with applied voltages through their thickness and mechanical loads applied radially around their outer circumferential surface. The material is modeled as an isotropic ideal dielectric, with the large-stretch mechanical stiffening captured using the Gent hyperelastic constitutive model. The fully non-linear equation of motion for the coupled electromechanical system is derived using Hamilton’s principle. The disk comes to a steady equilibrium where the compressive stresses due to the applied voltage balance the tensile stresses from the applied radial loads. The equilibria are calculated numerically for a wide range of radial loads, applied voltages, and limiting stretches. It is possible for the disk to have two stable steady equilibria at given radial load and applied voltage, which gives rise to an instability where extreme stretches occur for infinitesimal changes in applied voltage. The equation of motion is determined for small vibrations of the system about equilibrium. Unlike for thin membrane disks, the vibrating mass of thick membrane disks depends on the steady equilibrium stretch. The natural frequency for membrane disks meaningfully decreases with increasing thickness due to the inertia associated with dynamic changes in the membrane thickness. The amount of axial inertia depends on the ratio of the nominal disk thickness to its radius and the steady equilibrium stretch. Large amplitude vibrations are numerically investigated for a wide range of system parameters. The frequency response characteristics of circular membranes due to sinusoidal voltage fluctuations are analyzed about small and large equilibrium stretches. Whereas axial inertia meaningfully alters the frequency response about small equilibrium stretches, it has negligible effects on the frequency response about large equilibrium stretches."
+      },
+      {
+        "paperId": "8245cafa209ea49b67bd0faa0f1c2c1c64292f2b",
+        "externalIds": {
+          "MAG": "3130738313",
+          "DOI": "10.1115/IMECE2020-24275",
+          "CorpusId": 234531173
+        },
+        "title": "Nonlinear Dynamics of a Dielectric Elastomer Membrane Under Compressive Loading",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IMECE2020-24275?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IMECE2020-24275, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "100568593",
+            "name": "R. Lowe"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": "\n This paper investigates the nonlinear dynamics of square dielectric elastomer membranes under time-dependent, through-thickness compressive loading. The dielectric elastomer is modeled as an isotropic ideal dielectric, with mechanical stiffening at large strains captured using the Gent hyperelastic constitutive model. The equation of motion for the in-plane membrane stretch is derived using Hamilton’s principle. The static response of the membrane is first investigated, with equilibrium stretches calculated numerically for a wide range of compressive pre-loads and applied voltages. Snap-through instabilities are observed, with the critical snap-through voltage decreasing with increasing compressive pre-load. The dynamic response of the membrane is then investigated under forced harmonic excitation. Frequency response plots characterizing the steady-state vibration reveal primary, subharmonic, and superharmonic resonances. Near these resonances, two stable vibration states are possible, corresponding to upper and lower branches in the frequency response. Significant and practically meaningful differences in the dynamic response are observed when the system vibrates at a fixed frequency about the upper and lower branches, a feature not discussed in previous research."
+      },
+      {
+        "paperId": "fed28354ee34d36c94c8f214b377a255ee98ed3e",
+        "externalIds": {
+          "MAG": "3003918372",
+          "DOI": "10.4271/2020-01-1236",
+          "CorpusId": 214577858
+        },
+        "title": "A Multi-Resonant Speed Piezoelectric Beam Device for Harvesting Energy from Vehicle Wheels",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2020-01-1236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2020-01-1236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1431e5fef2bd07cb83c7acfc43737c40f387c841",
+        "externalIds": {
+          "MAG": "2992534945",
+          "DOI": "10.1115/smasis2019-5629",
+          "CorpusId": 213868693
+        },
+        "title": "Energy Harvesting From the Vibration and Rotation of Host Systems Using Piezoelectric Devices",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/smasis2019-5629?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/smasis2019-5629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": "\n This work analyzes the energy harvested by a piezoelectric vibration energy harvester that is attached to a rotating host system, like an automotive tire, that has superposed translational vibration. The device experiences once-per-revolution dynamic excitation from rotation and, because the host system translates, additional speed-dependent excitation from input vibration. The device consists of a piezoelectric beam with a proof mass that displaces tangentially in operation so that large, troublesome centripetal accelerations can be avoided. The dynamic response and power harvested are determined in closed-form. The speed-dependent properties of the response components are determined. With excitation from rotation and vibration, the device harvests substantially more power than if the system were excited by either rotation or vibration alone. Numerical results are shown for an example device over a wide range of rotation speeds. The device can harvest 185 mW of power at its maximum when the rotation speed is near 1,000 rpm. The device provides more than 30 mW of power for speeds between 817 rpm and 1,195 rpm. Harvesting energy from vibration naturally leads to wider speed bandwidths where large amounts of power are available."
+      },
+      {
+        "paperId": "344399fc93e997aa1ad7c761cde4542549650534",
+        "externalIds": {
+          "MAG": "2914725716",
+          "DOI": "10.1177/1077546319825675",
+          "CorpusId": 127540422
+        },
+        "title": "A Newtonian mechanics formulation for the vibration of translating and rotating elastic continua",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1077546319825675?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1077546319825675, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "100568593",
+            "name": "R. Lowe"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": "In this paper, we present a Newtonian mechanics formulation for modeling the vibration of a convecting elastic continuum, i.e., a system characterized by mean kinematic translation or rotation with small superposed vibrations. The proposed Newtonian approach complements customary energy-based techniques and serves as a convenient means to validate and physically interpret their results. We develop the equations of motion and matching conditions in a continuum mechanics setting with respect to a stationary inertial reference frame. Interaction of the convecting continuum with discrete space-fixed elements (e.g., springs and dampers) is enabled, without introducing time-dependent coefficients, through the use of Eulerian kinematics and kinetics. Kinematic discontinuities inherent in these interactions are accommodated by employing a global (or integral) form of balance of linear momentum applied to a space-fixed control volume. A generalized form of Navier's equation of elastic wave propagation is derived, with unsteady, Coriolis, centripetal, and convective contributions to the inertia. The resulting formulation is applied to a broad class of translating and rotating systems – including spinning rings, axially moving strings and beams, and general three-dimensional elastic structures – and shown to successfully reconcile with existing energy-based derivations in the literature."
+      },
+      {
+        "paperId": "23ebd5065e80c31f75464e1c2e9dd9303e5915e9",
+        "externalIds": {
+          "MAG": "2764302977",
+          "DOI": "10.1115/1.4038106",
+          "CorpusId": 126094565
+        },
+        "title": "Energy Harvesting From the Vibrations of Rotating Systems",
+        "year": 2018,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4038106?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4038106, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "2700634",
+            "name": "T. Chai"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4a61f86d4e026ca3a8acaef880adc32521260162",
+        "externalIds": {
+          "MAG": "2758413520",
+          "DOI": "10.1016/J.EUROMECHSOL.2017.09.003",
+          "CorpusId": 125918635
+        },
+        "title": "Eigenvalue sensitivity and veering in gyroscopic systems with application to high-speed planetary gears",
+        "year": 2018,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EUROMECHSOL.2017.09.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EUROMECHSOL.2017.09.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "58dcda32d44c59fd67ed125e8d34f514b42c544b",
+        "externalIds": {
+          "MAG": "2795125240",
+          "DOI": "10.1016/J.YMSSP.2018.03.017",
+          "CorpusId": 125507624
+        },
+        "title": "Comparison of viscous and structural damping models for piezoelectric vibration energy harvesters",
+        "year": 2018,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.YMSSP.2018.03.017?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.YMSSP.2018.03.017, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "49624496",
+            "name": "T. Tran"
+          },
+          {
+            "authorId": "2700634",
+            "name": "T. Chai"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "92095dce2d83d61b335f9f6d43a4ac259001fd36",
+        "externalIds": {
+          "MAG": "2810614381",
+          "DOI": "10.4050/f-0074-2018-12856",
+          "CorpusId": 125149639
+        },
+        "title": "Dynamic Analysis of Rotorcraft Planetary Gears Using a Finite Element/Contact Mechanics Model",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4050/f-0074-2018-12856?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4050/f-0074-2018-12856, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "49669657",
+            "name": "A. Hood"
+          }
+        ],
+        "abstract": "\n This study investigates the vibration of the OH-58A and OH-58C planetary gear stages at operating conditions using a finite element/contact mechanics model. These two planetary gears have identical sun, planet, and ring gears. They differ in the number of planets, the planet spacing, and the mesh phasing, which results in substantial differences in their vibration characteristics. The elastic vibrations at fixed points on the ring outer diameter of both planetary gears have spectra with frequency content in clusters near each harmonic of mesh frequency. The OH-58A planetary gear, which has equally-spaced planets and in-phase meshes, has the same frequency components near each harmonic of mesh frequency. They include response at mesh frequency harmonics and upper and lower sidebands at multiples of the planet pass frequency. The OH-58C planetary gear has different frequency content than the OH-58A because it has diametrically-opposed planet spacing and gear meshes that are out-of-phase. The frequency content near odd harmonics of mesh frequency differs from that near even harmonics. There is no response at odd harmonics of mesh frequency, and upper and lower sideband frequencies are prominent. Response occurs at even harmonics of mesh frequency. Upper and lower sideband frequencies occur at multiples of twice the carrier frequency. The amplitudes of the sideband frequencies are sensitive to the system's input torque.\n"
+      },
+      {
+        "paperId": "95c179e65c9717a3ad59e27d8ce9ffde35e5cb6c",
+        "externalIds": {
+          "MAG": "2778493145",
+          "DOI": "10.1016/J.JSV.2017.11.028",
+          "CorpusId": 125653655
+        },
+        "title": "Vibration properties of a rotating piezoelectric energy harvesting device that experiences gyroscopic effects",
+        "year": 2018,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JSV.2017.11.028?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JSV.2017.11.028, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103477095",
+            "name": "Haohui Lu"
+          },
+          {
+            "authorId": "2700634",
+            "name": "T. Chai"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a69e08e4d89d5c8c059ce5f6f5548bce3b9e55e0",
+        "externalIds": {
+          "MAG": "2810697511",
+          "DOI": "10.1115/1.4040674",
+          "CorpusId": 125100261
+        },
+        "title": "An Efficient Hybrid Analytical-Computational Method for Nonlinear Vibration of Spur Gear Pairs",
+        "year": 2018,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4040674?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4040674, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "123259866",
+            "name": "X. Dai"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": "This work develops a hybrid analytical-computational (HAC) method for nonlinear dynamic response in spur gear pairs. The formulation adopts a contact model developed in (Eritenel, T., and Parker, R. G., 2013, “Nonlinear Vibration of Gears With Tooth Surface Modifications,” ASME J. Vib. Acoust., 135(5), p. 051005) where the dynamic force at the mating gear teeth is determined from precalculated static results based on the instantaneous mesh deflection and position in the mesh cycle. The HAC method merges this calculation of the contact force based on an underlying finite element static analysis into a numerical integration of an analytical vibration model. The gear translational and rotational vibrations are calculated from a lumped-parameter analytical model where the crucial dynamic mesh force is calculated using a force-deflection function (FDF) that is generated from a series of static finite element analyses performed before the dynamic calculations. Incomplete tooth contact and partial contact loss are captured by the static finite element analyses and included in the FDF, as are tooth modifications. In contrast to typical lumped-parameter models elastic deformations of the gear teeth, including the tooth root strains and contact stresses, are calculated. Accelerating gears and transient situations can be analyzed. Comparisons with finite element calculations and available experiments validate the HAC model in predicting the dynamic response of spur gear pairs, including for resonant gear speeds when high amplitude vibrations are excited and contact loss occurs. The HAC model is five orders of magnitude faster than the underlying finite element code with almost no loss of accuracy."
+      },
+      {
+        "paperId": "3b525aa56b2dd7d7661a2e9d52f3a43457cf609d",
+        "externalIds": {
+          "MAG": "2608213691",
+          "DOI": "10.1016/J.JSV.2017.03.043",
+          "CorpusId": 126371294
+        },
+        "title": "Parametric instability of spinning elastic rings excited by fluctuating space-fixed stiffnesses",
+        "year": 2017,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JSV.2017.03.043?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JSV.2017.03.043, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98694876",
+            "name": "Chung-Han Liu"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a23e6fb02b01a306fd8a48e36a181cb7025c5612",
+        "externalIds": {
+          "MAG": "2766209319",
+          "DOI": "10.1115/DETC2017-67984",
+          "CorpusId": 116020326
+        },
+        "title": "Analysis of the Housing Vibration of a Rotorcraft Planetary Gear Using a Finite Element/Contact Mechanics Model",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2017-67984?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2017-67984, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "49669657",
+            "name": "A. Hood"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ec7f784df71935bf968d4dce493c2a72d42664e4",
+        "externalIds": {
+          "MAG": "2593612592",
+          "DOI": "10.1016/J.YMSSP.2017.02.038",
+          "CorpusId": 113466985
+        },
+        "title": "Vibration properties of and power harvested by a system of electromagnetic vibration energy harvesters that have electrical dynamics",
+        "year": 2017,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "https://opensiuc.lib.siu.edu/cgi/viewcontent.cgi?article=1018&context=meep_articles",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.YMSSP.2017.02.038?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.YMSSP.2017.02.038, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "31957d6f44050bc3f71b2c05435f038169d304fe",
+        "externalIds": {
+          "MAG": "2560083905",
+          "DOI": "10.1115/DETC2016-59761",
+          "CorpusId": 125767138
+        },
+        "title": "Vibration of High-Speed Compliant Gear Pairs",
+        "year": 2016,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2016-59761?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2016-59761, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "63dd95f275ef9aaafed9badaaa7afca568dc72a7",
+        "externalIds": {
+          "MAG": "2556974873",
+          "DOI": "10.1201/9781315386829-92",
+          "CorpusId": 113929848
+        },
+        "title": "Modeling and analysis of high-speed, compliant, aerospace gear vibration",
+        "year": 2016,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781315386829-92?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781315386829-92, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6a384d7b3dedb32fa2b485e771f9a395a7357963",
+        "externalIds": {
+          "MAG": "2978044262",
+          "DOI": "10.1201/9781315386829-25",
+          "CorpusId": 126053245
+        },
+        "title": "Techniques for the calculation of gear pair mesh stiffness",
+        "year": 2016,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781315386829-25?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781315386829-25, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "98694876",
+            "name": "Chung-Han Liu"
+          },
+          {
+            "authorId": "123259866",
+            "name": "X. Dai"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d02f0ec4c94f62334d5771e9360168956434b71b",
+        "externalIds": {
+          "MAG": "2551091631",
+          "DOI": "10.1201/9781315386829-37",
+          "CorpusId": 114545484
+        },
+        "title": "Impact of rolling element bearing models on static behavior of planetary gears",
+        "year": 2016,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781315386829-37?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781315386829-37, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "72500842",
+            "name": "Yue Wu"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ee7438289bf2983abacaab842487b7dd98d17976",
+        "externalIds": {
+          "MAG": "2514530433",
+          "DOI": "10.1016/J.MECHMACHTHEORY.2016.07.021",
+          "CorpusId": 125152692
+        },
+        "title": "Gear tooth mesh stiffness: A comparison of calculation approaches",
+        "year": 2016,
+        "citationCount": 150,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MECHMACHTHEORY.2016.07.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MECHMACHTHEORY.2016.07.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "98694876",
+            "name": "Chung-Han Liu"
+          },
+          {
+            "authorId": "123259866",
+            "name": "X. Dai"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fe98a06cc1c5115f8a118a4d8f470e54c772527c",
+        "externalIds": {
+          "MAG": "2315799680",
+          "DOI": "10.1016/J.MECHMACHTHEORY.2016.03.010",
+          "CorpusId": 123984895
+        },
+        "title": "Dynamic tooth root strains and experimental correlations in spur gear pairs",
+        "year": 2016,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MECHMACHTHEORY.2016.03.010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MECHMACHTHEORY.2016.03.010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "123259866",
+            "name": "X. Dai"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2c8d0aa9e89700283c26f8d4622938877036028a",
+        "externalIds": {
+          "MAG": "2739744940",
+          "CorpusId": 125696442
+        },
+        "title": "A CRITICAL ANALYSIS OF THE INEXTENSIBILITY CONSTRAINT IN THE VIBRATION OF ROTATING ELASTIC RINGS COUPLED TO SPACE-FIXED STIFFNESSES",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4eb4c48fbd2e037dc94e26787972ecb21bdc6746",
+        "externalIds": {
+          "MAG": "759604121",
+          "DOI": "10.1016/J.EUROMECHSOL.2015.06.012",
+          "CorpusId": 117416229
+        },
+        "title": "Limitations of an inextensible model for the vibration of high-speed rotating elastic rings with attached space-fixed discrete stiffnesses",
+        "year": 2015,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EUROMECHSOL.2015.06.012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EUROMECHSOL.2015.06.012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b8a4a97dea15e2f9b0058d6bbdd998473bca8e4b",
+        "externalIds": {
+          "MAG": "2294363331",
+          "DOI": "10.1115/DETC2015-47517",
+          "CorpusId": 113226658
+        },
+        "title": "Prediction and Experimental Correlation of Tooth Root Strains in Spur Gear Pairs",
+        "year": 2015,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2015-47517?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2015-47517, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "123259866",
+            "name": "X. Dai"
+          },
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1c42385cd61e184b64c764e9e296c7cd839c4cbe",
+        "externalIds": {
+          "MAG": "1977637286",
+          "DOI": "10.1016/J.JSV.2014.01.005",
+          "CorpusId": 120613768
+        },
+        "title": "Vibration of high-speed rotating rings coupled to space-fixed stiffnesses",
+        "year": 2014,
+        "citationCount": 60,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JSV.2014.01.005?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JSV.2014.01.005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "93dd4387b413cfe63a107ff04fc5c96058003952",
+        "externalIds": {
+          "MAG": "2001216886",
+          "DOI": "10.1115/1.4025791",
+          "CorpusId": 120289407
+        },
+        "title": "Vibration of Spinning Cantilever Beams With an Attached Rigid Body Undergoing Bending-Bending-Torsional-Axial Motions",
+        "year": 2014,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4025791?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4025791, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "959ed6b2baafa30b8f87bbf069f2915312a26b2a",
+        "externalIds": {
+          "MAG": "1972833467",
+          "DOI": "10.1115/1.4027812",
+          "CorpusId": 120119956
+        },
+        "title": "A Review of Planetary and Epicyclic Gear Dynamics and Vibrations Research",
+        "year": 2014,
+        "citationCount": 135,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4027812?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4027812, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "22f138628b3b1243dc2a4e810eae5feaedf65344",
+        "externalIds": {
+          "MAG": "2068878220",
+          "DOI": "10.1115/DETC2013-13419",
+          "CorpusId": 110390971
+        },
+        "title": "Interesting Eigenvalue Behavior in High-Speed Planetary Gears With Gyroscopic Effects",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2013-13419?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2013-13419, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3d0d32d88732714bc1c093351fec92955991b5ac",
+        "externalIds": {
+          "MAG": "2029397100",
+          "DOI": "10.1016/J.IJMECSCI.2013.01.025",
+          "CorpusId": 135755042
+        },
+        "title": "Mechanical stability of high-speed planetary gears",
+        "year": 2013,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJMECSCI.2013.01.025?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJMECSCI.2013.01.025, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "453ff736715bd69b4109bd461549ec09eed95e5d",
+        "externalIds": {
+          "MAG": "2038955472",
+          "DOI": "10.1016/J.JSV.2012.09.043",
+          "CorpusId": 121638237
+        },
+        "title": "Unusual gyroscopic system eigenvalue behavior in high-speed planetary gears",
+        "year": 2013,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JSV.2012.09.043?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JSV.2012.09.043, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b872b3a6ed451281589db78f54026fade612ccec",
+        "externalIds": {
+          "MAG": "1990902964",
+          "DOI": "10.1016/J.YMSSP.2013.04.009",
+          "CorpusId": 120172934
+        },
+        "title": "The geometry and frequency content of planetary gear single-mode vibration",
+        "year": 2013,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.YMSSP.2013.04.009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.YMSSP.2013.04.009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d17aa47dff13db4f283fe168269e3fbbd4e5a6a6",
+        "externalIds": {
+          "MAG": "2069707349",
+          "DOI": "10.1115/DETC2013-13410",
+          "CorpusId": 123028646
+        },
+        "title": "Vibration of Spinning Cantilever Beams Undergoing Coupled Bending and Torsional Motion",
+        "year": 2013,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2013-13410?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2013-13410, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5667c983e4d1894273f0d04a4cd214295ff3e7c7",
+        "externalIds": {
+          "MAG": "28548765",
+          "CorpusId": 107310374
+        },
+        "title": "High-Speed Dynamics and Vibration of Planetary Gears, Vibration of Spinning Cantilevered Beams, and An Efficient Computational Method for Gear Dynamics",
+        "year": 2012,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "61f9014b4b45c5181974a544d67b386f77b2b36a",
+        "externalIds": {
+          "MAG": "2086605799",
+          "DOI": "10.1115/1.4006646",
+          "CorpusId": 122308797
+        },
+        "title": "Vibration Properties of High-Speed Planetary Gears With Gyroscopic Effects",
+        "year": 2012,
+        "citationCount": 65,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4006646?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4006646, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "96dbc9f7c0b358248a7e39e5616446fe891642da",
+        "externalIds": {
+          "MAG": "2078311817",
+          "DOI": "10.1115/DETC2012-70935",
+          "CorpusId": 110138578
+        },
+        "title": "Critical Speeds, Divergence, and Flutter Instability in High-Speed Planetary Gears",
+        "year": 2012,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2012-70935?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2012-70935, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b451436f6f8ab70cb5181e10f230ec74fa997adc",
+        "externalIds": {
+          "MAG": "1990142032",
+          "DOI": "10.1115/DETC2011-48506",
+          "CorpusId": 109155659
+        },
+        "title": "Vibration Structure of Gyroscopic Planetary Gears",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2011-48506?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2011-48506, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fb9b752eaacd699d02a2d381a90f77b0ef450186",
+        "externalIds": {
+          "MAG": "1990753979",
+          "DOI": "10.1115/DETC2009-87525",
+          "CorpusId": 110709368
+        },
+        "title": "A Frequency Domain Finite Element Approach for Three-Dimensional Gear Dynamics",
+        "year": 2011,
+        "citationCount": 38,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2009-87525?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2009-87525, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          },
+          {
+            "authorId": "97325007",
+            "name": "S. Vijayakar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e0894532fcea7973638bc9f12598a9539fbf4e95",
+        "externalIds": {
+          "MAG": "2020724989",
+          "DOI": "10.1088/1757-899X/10/1/012150",
+          "CorpusId": 109217006
+        },
+        "title": "An efficient finite element solution for gear dynamics",
+        "year": 2010,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "http://iopscience.iop.org/article/10.1088/1757-899X/10/1/012150/pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1757-899X/10/1/012150?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1757-899X/10/1/012150, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "71294981",
+            "name": "C. Cooley"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          },
+          {
+            "authorId": "97325007",
+            "name": "S. Vijayakar"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

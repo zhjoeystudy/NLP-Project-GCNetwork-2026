@@ -1,0 +1,2554 @@
+{
+  "name": "Peisen Huang",
+  "author_ids": [
+    "145873747"
+  ],
+  "author_data": {
+    "authorId": "145873747",
+    "name": "Peisen Huang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "11826b1a31fe34493b633956ecf6f2cabf1a174c",
+        "externalIds": {
+          "DBLP": "journals/tim/ChengH23",
+          "DOI": "10.1109/TIM.2022.3227554",
+          "CorpusId": 254488153
+        },
+        "title": "Camera Calibration Based on Phase Estimation",
+        "year": 2023,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TIM.2022.3227554?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TIM.2022.3227554, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2055428833",
+            "name": "Qinrui Cheng"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": "We propose a novel camera calibration method based on phase estimation of a periodic grid pattern that is more accurate and robust to image blur, noise, and uneven illumination. Instead of intensity-based geometric feature detection from the calibration image, we extract the phase information to acquire 3-D-to-2-D point correspondence. The calibration procedure includes three steps: 1) estimate the tilt angles of input images based on a pyramid geometry model and remap the images to a canonical fronto-parallel plane to correct perspective distortion; 2) use a highly accurate phase estimation method to localize control points; and 3) apply an iterative refinement method to compute the camera parameters until convergence. Using the perspective correction and phase estimation method together help increase the accuracy of control point localization and consequently of camera calibration. Synthetic as well as real images from high accuracy patterns etched on ceramic plates and low accuracy patterns printed on article show that the proposed method outperforms the most widely-used methods, in terms of accuracy and robustness."
+      },
+      {
+        "paperId": "a4e77b3580671d8fc8a3309035fcb4db711bc89e",
+        "externalIds": {
+          "DOI": "10.1364/oe.453670",
+          "CorpusId": 246782264,
+          "PubMed": "35299576"
+        },
+        "title": "Systematic error analysis and parameter design of a vision-based phase estimation method for ultra-precision positioning.",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.453670",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/oe.453670?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/oe.453670, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2055428833",
+            "name": "Qinrui Cheng"
+          },
+          {
+            "authorId": "2118718671",
+            "name": "Ting Xu"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": "Ultra-precision position measurement is increasingly important in advanced manufacturing such as the semiconductor industry and fiber optics or photonics. A vision-based phase estimation method we proposed previously performs position measurement by imaging a 2D periodic pattern. In this paper, systematic errors of this method are analyzed and derived mathematically, which are classified into two types: spectrum leakage error caused by image truncation and window function modulation, and sub-pixel error resulting from discrete Fourier transform (DFT) intensity interpolation. Key design parameters are concluded including pattern period T, camera pixel size t and resolution N, as well as the type of window function used. Numerical simulations are conducted to investigate the relationship between the phase errors and design parameters. Then an error reduction method is proposed. Finally, the improved performance of parameter optimization is validated by a comparative experiment. Experimental results show the measurement errors of the prototype are within ∼2 nm in X or Y axis, and ∼1 µrad in axis, which reaches the sub-pixel accuracy better than 10-3pixel."
+      },
+      {
+        "paperId": "9839a21a5a632aad762f4450bc259203309d786f",
+        "externalIds": {
+          "MAG": "1544483872",
+          "CorpusId": 117927549
+        },
+        "title": "Two- and Three-Dimensional Methods for Inspection and Metrology V",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen S. Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dde1c85308bee70d32f258be17e639322f5182ba",
+        "externalIds": {
+          "MAG": "88263442",
+          "CorpusId": 134216986
+        },
+        "title": "Optical Inspection and Metrology for Non-Optics Industries",
+        "year": 2017,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48732633",
+            "name": "T. Yoshizawa"
+          },
+          {
+            "authorId": "49675510",
+            "name": "K. Harding"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "73da9dbede21acd10c611a55adaaa77f033a39bc",
+        "externalIds": {
+          "MAG": "2550699619",
+          "DOI": "10.1088/0957-0233/27/12/125018",
+          "CorpusId": 125486917
+        },
+        "title": "A vision-based method for planar position measurement",
+        "year": 2016,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0957-0233/27/12/125018?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0957-0233/27/12/125018, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30638453",
+            "name": "Zongyi Chen"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "89850243ad6cfbfbebe282d5d9c117cf640b95a5",
+        "externalIds": {
+          "CorpusId": 197411079
+        },
+        "title": "Large-stroke piezo-actuated planar motor for nanopositioning applications",
+        "year": 2015,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2144162290",
+            "name": "Junbin Zhang"
+          },
+          {
+            "authorId": "12944760",
+            "name": "Yanran Ding"
+          },
+          {
+            "authorId": "1779003843",
+            "name": "Junjie Shen"
+          },
+          {
+            "authorId": "2041792958",
+            "name": "Hui Zou"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3c0c325a053d1e52cf37eeec9926ee47c6f87f19",
+        "externalIds": {
+          "MAG": "2323278399",
+          "DOI": "10.1117/12.2045991",
+          "CorpusId": 124414505
+        },
+        "title": "Front Matter: Volume 8839",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/8839/883901/Front-Matter-Volume-8839/10.1117/12.2045991.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2045991?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2045991, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49675510",
+            "name": "K. Harding"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48732633",
+            "name": "T. Yoshizawa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e108b90654da627ccbbb1abf03d29a6884916081",
+        "externalIds": {
+          "MAG": "2335675506",
+          "DOI": "10.1117/12.2017914",
+          "CorpusId": 183074724
+        },
+        "title": "Front Matter: Volume 8563",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/8563/856301/Front-Matter-Volume-8563/10.1117/12.2017914.pdf",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2017914?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2017914, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49675510",
+            "name": "K. Harding"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48732633",
+            "name": "T. Yoshizawa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4e24c9ff37b323afbc89ff7859340ba6ba44565f",
+        "externalIds": {
+          "MAG": "1971531306",
+          "DBLP": "journals/isrob/ZhangNGH11",
+          "DOI": "10.1007/s11370-010-0082-3",
+          "CorpusId": 44098380
+        },
+        "title": "A novel 3D sensory system for robot-assisted mapping of cluttered urban search and rescue environments",
+        "year": 2011,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11370-010-0082-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11370-010-0082-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1682342",
+            "name": "Zhe Zhang"
+          },
+          {
+            "authorId": "2497882",
+            "name": "G. Nejat"
+          },
+          {
+            "authorId": "7330375",
+            "name": "Hong Guo"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7c325c79ac19b8913209502906f39fc9659c06cd",
+        "externalIds": {
+          "MAG": "1975088555",
+          "DOI": "10.1117/12.895340",
+          "CorpusId": 119958674
+        },
+        "title": "On improving the resolution and accuracy of a compact 3D shape measurement system",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.895340?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.895340, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149257391",
+            "name": "Jian Gao"
+          },
+          {
+            "authorId": "9083187",
+            "name": "Kairen Deng"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c058087ebdeb4dc609d9ec4878cfa3d047018ffa",
+        "externalIds": {
+          "MAG": "2060066832",
+          "DOI": "10.1117/12.895345",
+          "CorpusId": 121428501
+        },
+        "title": "Surface profile measurement using a modified stereo microscope",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.895345?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.895345, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149257391",
+            "name": "Jian Gao"
+          },
+          {
+            "authorId": "123083938",
+            "name": "X. Qiang"
+          },
+          {
+            "authorId": "1899331677",
+            "name": "Di Wu"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6f89b099562027e8ce3e486ca0b66cc53298e2e5",
+        "externalIds": {
+          "MAG": "2055168690",
+          "DOI": "10.1109/CISP.2010.5646968",
+          "CorpusId": 18654118
+        },
+        "title": "Real-time mouth tracking and 3D reconstruction",
+        "year": 2010,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CISP.2010.5646968?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CISP.2010.5646968, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112427138",
+            "name": "Jie Cheng"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "85727f2a527649a6f39c464c227eb5401f8fbcf1",
+        "externalIds": {
+          "MAG": "3146912577",
+          "DOI": "10.1117/1.3339899",
+          "CorpusId": 123211633
+        },
+        "title": "Face recognition based on fringe pattern analysis",
+        "year": 2010,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.3339899?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.3339899, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7330375",
+            "name": "Hong Guo"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "892a300b8c765a09b7a0b3464e06aeb33ffde97e",
+        "externalIds": {
+          "MAG": "2524159752",
+          "CorpusId": 133057323
+        },
+        "title": "Three-dimensional shape measurement based on the phase shifting and stereovision methods",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2110981878",
+            "name": "Xu Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f6bf33ab974e47d5b0fc9d736fe38fc3c25fdc3",
+        "externalIds": {
+          "MAG": "2312922082",
+          "DOI": "10.1117/12.886292",
+          "CorpusId": 130423359
+        },
+        "title": "Front Matter: Volume 7855",
+        "year": 2010,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/7855/785501/Front-Matter-Volume-7855/10.1117/12.886292.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.886292?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.886292, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49675510",
+            "name": "K. Harding"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48732633",
+            "name": "T. Yoshizawa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bab9d37f1e1e4311365cb6a72e4fbe90c4d4503f",
+        "externalIds": {
+          "MAG": "7782028",
+          "CorpusId": 107582009
+        },
+        "title": "Optical Metrology and Inspection for Industrial Applications",
+        "year": 2010,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "49675510",
+            "name": "K. Harding"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48732633",
+            "name": "T. Yoshizawa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "036bde4fd1e05a1a555af8ed8b76ad5ef5936496",
+        "externalIds": {
+          "MAG": "2014387743",
+          "DOI": "10.1117/1.3122370",
+          "CorpusId": 122292080
+        },
+        "title": "Absolute phase technique for the Fourier transform method",
+        "year": 2009,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.3122370?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.3122370, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7330375",
+            "name": "Hong Guo"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5b61d94fc4785b9b65db1e7613a11eb13d8c057c",
+        "externalIds": {
+          "MAG": "2022149784",
+          "DOI": "10.1117/12.829284",
+          "CorpusId": 121536849
+        },
+        "title": "A portable 3D shape measurement system based on the combined stereovision and phase shifting method",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.829284?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.829284, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110981878",
+            "name": "Xu Han"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2075351140",
+            "name": "Zhicheng Deng"
+          },
+          {
+            "authorId": "40116197",
+            "name": "Leon Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "66552c2f6de80d78f5737c1ef3603df833829bb0",
+        "externalIds": {
+          "MAG": "2040673581",
+          "DOI": "10.1117/12.827952",
+          "CorpusId": 121507788
+        },
+        "title": "Quality-guided phase unwrapping for the modified Fourier transform method",
+        "year": 2009,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.827952?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.827952, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7330375",
+            "name": "Hong Guo"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d8bd160ca6b5178b1fc7b34a2e32f119e3d83af1",
+        "externalIds": {
+          "MAG": "2011779032",
+          "DOI": "10.1117/12.828223",
+          "CorpusId": 129373388
+        },
+        "title": "Combined stereovision and phase shifting method: a new approach for 3D shape measurement",
+        "year": 2009,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.828223?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.828223, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110981878",
+            "name": "Xu Han"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eea316ec5e90a10f56b022d72973ef83d3881c02",
+        "externalIds": {
+          "DOI": "10.1117/12.828228",
+          "CorpusId": 173179265
+        },
+        "title": "Combined stereovision and phase shifting method: use of a color-coded visibility-modulated fringe pattern",
+        "year": 2009,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.828228?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.828228, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110981878",
+            "name": "Xu Han"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2075351140",
+            "name": "Zhicheng Deng"
+          },
+          {
+            "authorId": "40116197",
+            "name": "Leon Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "faeebfd5aab60eb0ef3002b76b91723df529a9ea",
+        "externalIds": {
+          "MAG": "2324354378",
+          "DOI": "10.1117/12.837052",
+          "CorpusId": 124319833
+        },
+        "title": "Front Matter: Volume 7432",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/7432/743201/Front-Matter-Volume-7432/10.1117/12.837052.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.837052?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.837052, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48732633",
+            "name": "T. Yoshizawa"
+          },
+          {
+            "authorId": "49675510",
+            "name": "K. Harding"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fe15edb534bc011adf799b21609f0662f2765943",
+        "externalIds": {
+          "MAG": "2111446490",
+          "DOI": "10.1117/12.828227",
+          "CorpusId": 123093073
+        },
+        "title": "Combined stereovision and phase shifting method: use of a visibility-modulated fringe pattern",
+        "year": 2009,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.828227?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.828227, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110981878",
+            "name": "Xu Han"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "381cd90517c723a5ec37f1be39ff2ba24c5c63c9",
+        "externalIds": {
+          "MAG": "1544483872",
+          "CorpusId": 221007973
+        },
+        "title": "Two- and Three-Dimensional Methods for Inspection and Metrology VI",
+        "year": 2008,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48732633",
+            "name": "T. Yoshizawa"
+          },
+          {
+            "authorId": "49675510",
+            "name": "K. Harding"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "81c15b8c55981ec3194af45009307b2af5d504e1",
+        "externalIds": {
+          "MAG": "2210300577",
+          "DOI": "10.1117/12.798175",
+          "CorpusId": 117250637
+        },
+        "title": "Phase-shifting shadow moiré using the Carré algorithm",
+        "year": 2008,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.798175?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.798175, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "7330375",
+            "name": "Hong Guo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "84c8578b7de77b820ed279fb4a03003c82902ce4",
+        "externalIds": {
+          "MAG": "1996634174",
+          "DBLP": "journals/ijcv/WangGZWGSH08",
+          "DOI": "10.1007/s11263-007-0063-y",
+          "CorpusId": 2947494
+        },
+        "title": "High Resolution Tracking of Non-Rigid Motion of Densely Sampled 3D Data Using Harmonic Maps",
+        "year": 2008,
+        "citationCount": 79,
+        "openAccessPdf": {
+          "url": "http://cs.sunysb.edu/~gu/publications/pdf/2007/ijcv.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11263-007-0063-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11263-007-0063-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155653113",
+            "name": "Yang Wang"
+          },
+          {
+            "authorId": "49744086",
+            "name": "Mohit Gupta"
+          },
+          {
+            "authorId": "2108963655",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "2144191159",
+            "name": "Sen Wang"
+          },
+          {
+            "authorId": "2282386693",
+            "name": "X. Gu"
+          },
+          {
+            "authorId": "145654220",
+            "name": "D. Samaras"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ef140794202bc4222e09da1761d9319b024a2a9b",
+        "externalIds": {
+          "MAG": "2322011172",
+          "DOI": "10.1117/12.806362",
+          "CorpusId": 123719790
+        },
+        "title": "Front Matter: Volume 7066",
+        "year": 2008,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/7066/706601/Front-Matter-Volume-7066/10.1117/12.806362.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.806362?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.806362, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48732633",
+            "name": "T. Yoshizawa"
+          },
+          {
+            "authorId": "49675510",
+            "name": "K. Harding"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f5c5403c2c9d4d4fc51f4e65ce5717094fe5923e",
+        "externalIds": {
+          "MAG": "2039542802",
+          "DOI": "10.1117/12.798170",
+          "CorpusId": 120705259
+        },
+        "title": "3-D shape measurement by use of a modified Fourier transform method",
+        "year": 2008,
+        "citationCount": 58,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.798170?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.798170, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7330375",
+            "name": "Hong Guo"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1cdd62a3444fecbc61fa210402b60206a96c5b60",
+        "externalIds": {
+          "MAG": "2317173006",
+          "DOI": "10.1117/12.781776",
+          "CorpusId": 113023158
+        },
+        "title": "Front Matter: Volume 6762",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6762/676201/Front-Matter-Volume-6762/10.1117/12.781776.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.781776?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.781776, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "65d55d4699e747600d99fb0b26b1a3aa3b677dc9",
+        "externalIds": {
+          "MAG": "2013670364",
+          "DOI": "10.1117/12.747627",
+          "CorpusId": 128820402
+        },
+        "title": "Absolute phase retrieval for 3D shape measurement by Fourier transform method",
+        "year": 2007,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.747627?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.747627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7330375",
+            "name": "Hong Guo"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f736e03bd345fe5b12064476ca77c35a1142b120",
+        "externalIds": {
+          "MAG": "2077402671",
+          "DOI": "10.1364/FIO.2007.FTUP3",
+          "CorpusId": 62581960
+        },
+        "title": "A Fast Three-Step Phase Shifting Algorithm for Real-Time Three-Dimensional Shape Measurement",
+        "year": 2007,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2007.FTUP3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2007.FTUP3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "066e6565ab5832a50915093b096d8701c5544f53",
+        "externalIds": {
+          "DBLP": "conf/sma/GuZHZYM06",
+          "DOI": "10.1145/1128888.1128906",
+          "CorpusId": 249961700
+        },
+        "title": "Holoimages",
+        "year": 2006,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1128888.1128906?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1128888.1128906, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2118712785",
+            "name": "Xianfeng Gu"
+          },
+          {
+            "authorId": "2108963655",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2146645222",
+            "name": "Liangjun Zhang"
+          },
+          {
+            "authorId": "2055663007",
+            "name": "Shing-Tung Yau"
+          },
+          {
+            "authorId": "2404014",
+            "name": "Ralph Robert Martin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0d4cbe57df7b4491a60e3e6a0e0cc9f4d4750d48",
+        "externalIds": {
+          "MAG": "2046169528",
+          "DOI": "10.1117/12.692631",
+          "CorpusId": 121834264
+        },
+        "title": "On improving the accuracy of structured light systems",
+        "year": 2006,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.692631?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.692631, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2110981878",
+            "name": "Xu Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "295f76bd15e1dd07fc969a89aa8bc58d3a84e271",
+        "externalIds": {
+          "MAG": "2032219789",
+          "DOI": "10.1117/1.2151160",
+          "CorpusId": 120818595
+        },
+        "title": "Color phase-shifting technique for three-dimensional shape measurement",
+        "year": 2006,
+        "citationCount": 146,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.2151160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.2151160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47594971",
+            "name": "Jiahui Pan"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d58a86b7f353455c324449b1ea47cb315aa5578a",
+        "externalIds": {
+          "MAG": "2001588151",
+          "DOI": "10.1117/1.2336196",
+          "CorpusId": 8620059
+        },
+        "title": "Novel method for structured light system calibration",
+        "year": 2006,
+        "citationCount": 768,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.2336196?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.2336196, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e1d05422cb5c7c363b495873326f046fb21b7ee8",
+        "externalIds": {
+          "MAG": "2145549685",
+          "DOI": "10.1364/AO.45.005086",
+          "CorpusId": 122733683
+        },
+        "title": "Fast three-step phase-shifting algorithm",
+        "year": 2006,
+        "citationCount": 176,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/AO.45.005086?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/AO.45.005086, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ef3b377d5847d5ced99289739bcaa848f5aa0ee9",
+        "externalIds": {
+          "MAG": "2002896099",
+          "DOI": "10.1117/1.2402128",
+          "CorpusId": 62709514
+        },
+        "title": "High-resolution, real-time three-dimensional shape measurement",
+        "year": 2006,
+        "citationCount": 366,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.2402128?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.2402128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2d35a07c4fa03d78d5b622ab703ea44850de8d39",
+        "externalIds": {
+          "DBLP": "conf/cgi/00020WS0H05",
+          "MAG": "2181280149",
+          "DOI": "10.1109/CGI.2005.1500355",
+          "CorpusId": 7636480
+        },
+        "title": "Image-driven re-targeting and relighting of facial expressions",
+        "year": 2005,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CGI.2005.1500355?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CGI.2005.1500355, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152831079",
+            "name": "Lei Zhang"
+          },
+          {
+            "authorId": "8642653",
+            "name": "Yang Wang"
+          },
+          {
+            "authorId": "2144191159",
+            "name": "Sen Wang"
+          },
+          {
+            "authorId": "145654220",
+            "name": "D. Samaras"
+          },
+          {
+            "authorId": "2108963655",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2dca9d7dcf4730953a72c000591dd3ca33a63d2e",
+        "externalIds": {
+          "MAG": "1993207414",
+          "DOI": "10.1117/12.631256",
+          "CorpusId": 9382347
+        },
+        "title": "Phase error compensation for a 3-D shape measurement system based on the phase-shifting method",
+        "year": 2005,
+        "citationCount": 162,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.631256?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.631256, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "57510ef78d1df22bab8416427e04a50a29ba49d3",
+        "externalIds": {
+          "MAG": "1972301622",
+          "DOI": "10.1117/12.631766",
+          "CorpusId": 55831044
+        },
+        "title": "3-D optical measurement using phase shifting based methods",
+        "year": 2005,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.631766?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.631766, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "612b6f23ca7c4e2dcbcba4fa5ce56017f94c5649",
+        "externalIds": {
+          "MAG": "2578522254",
+          "DOI": "10.1117/12.631259",
+          "CorpusId": 29882452,
+          "PubMed": "16826247"
+        },
+        "title": "A fast three-step phase-shifting algorithm",
+        "year": 2005,
+        "citationCount": 121,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.631259?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.631259, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "aa5980aa2fecab2a42d5b027b15f580a886c5812",
+        "externalIds": {
+          "MAG": "2019514621",
+          "DOI": "10.1117/1.1840973",
+          "CorpusId": 121853388
+        },
+        "title": "Color-coded binary fringe projection technique for 3-D shape measurement",
+        "year": 2005,
+        "citationCount": 108,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.1840973?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.1840973, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47594971",
+            "name": "Jiahui Pan"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bba436be880d609ded7023e240836c98469cecc3",
+        "externalIds": {
+          "MAG": "2124844449",
+          "DOI": "10.1177/0361198105194000111",
+          "CorpusId": 110067249
+        },
+        "title": "Wavelet-Based Pavement Distress Classification",
+        "year": 2005,
+        "citationCount": 61,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/0361198105194000111?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/0361198105194000111, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108782415",
+            "name": "Jian Zhou"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed21dd860877ed70caff5ea0a67f61d6e763f949",
+        "externalIds": {
+          "MAG": "1610859888",
+          "DOI": "10.1117/12.612926",
+          "CorpusId": 117875366
+        },
+        "title": "Wavelet-based pavement image compression and noise reduction",
+        "year": 2005,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.612926?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.612926, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108782415",
+            "name": "Jian Zhou"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fed75cea4846007c77562b3cc43d8bbab4f0f995",
+        "externalIds": {
+          "DBLP": "conf/iccv/WangGZWGSH05",
+          "MAG": "2148546774",
+          "DOI": "10.1109/ICCV.2005.113",
+          "CorpusId": 1235699
+        },
+        "title": "High resolution tracking of non-rigid 3D motion of densely sampled data using harmonic maps",
+        "year": 2005,
+        "citationCount": 78,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCV.2005.113?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCV.2005.113, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8642653",
+            "name": "Yang Wang"
+          },
+          {
+            "authorId": "49744086",
+            "name": "Mohit Gupta"
+          },
+          {
+            "authorId": "2108963655",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "2144191159",
+            "name": "Sen Wang"
+          },
+          {
+            "authorId": "2282386693",
+            "name": "X. Gu"
+          },
+          {
+            "authorId": "145654220",
+            "name": "D. Samaras"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ff4a1af6689d1176faf51c43e21de3fc46e99d16",
+        "externalIds": {
+          "MAG": "1963822831",
+          "DOI": "10.1117/1.2147311",
+          "CorpusId": 16609035
+        },
+        "title": "Trapezoidal phase-shifting method for three-dimensional shape measurement",
+        "year": 2005,
+        "citationCount": 87,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.2147311?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.2147311, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "083e673e73ab3a97fedcaccb26df8846860385fe",
+        "externalIds": {
+          "MAG": "2086680278",
+          "DOI": "10.1117/12.573352",
+          "CorpusId": 110071730
+        },
+        "title": "Trapezoidal phase-shifting method for 3D shape measurement",
+        "year": 2004,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.573352?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.573352, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1dff4efd0d5839194f69cf39dfd6d3a211371790",
+        "externalIds": {
+          "MAG": "1988457341",
+          "DBLP": "journals/cgf/WangHLZLSMEH04",
+          "DOI": "10.1111/j.1467-8659.2004.00800.x",
+          "CorpusId": 1211237
+        },
+        "title": "High Resolution Acquisition, Learning and Transfer of Dynamic 3‐D Facial Expressions",
+        "year": 2004,
+        "citationCount": 167,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/j.1467-8659.2004.00800.x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/j.1467-8659.2004.00800.x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8642653",
+            "name": "Yang Wang"
+          },
+          {
+            "authorId": "143713756",
+            "name": "Xiaolei Huang"
+          },
+          {
+            "authorId": "2279830353",
+            "name": "Chan-Su Lee"
+          },
+          {
+            "authorId": "2108963655",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "34131475",
+            "name": "Zhiguo Li"
+          },
+          {
+            "authorId": "145654220",
+            "name": "D. Samaras"
+          },
+          {
+            "authorId": "1711560",
+            "name": "Dimitris N. Metaxas"
+          },
+          {
+            "authorId": "145159523",
+            "name": "A. Elgammal"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "739c84869b76d635949d5e9f3b01eca4af4bcd3a",
+        "externalIds": {
+          "CorpusId": 26852077
+        },
+        "title": "COLOR N-ARY GRAY CODE FOR 3-D SHAPE MEASUREMENT",
+        "year": 2004,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "47594971",
+            "name": "Jiahui Pan"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2108963250",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "89ffc3ff4c573b122ade05e6d3e62e579c61e4bd",
+        "externalIds": {
+          "MAG": "2025561866",
+          "DOI": "10.1117/12.527760",
+          "CorpusId": 108721934
+        },
+        "title": "Color-encoded digital fringe projection technique for high-speed 3D shape measurement: color coupling and imbalance compensation",
+        "year": 2004,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.527760?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.527760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47594971",
+            "name": "Jiahui Pan"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a218def8d229ebb88064ab2d01069d56561cdf05",
+        "externalIds": {
+          "DBLP": "conf/cvpr/ZhangH04",
+          "MAG": "2155470730",
+          "DOI": "10.1109/CVPR.2004.360",
+          "CorpusId": 15777854
+        },
+        "title": "High-Resolution, Real-time 3D Shape Acquisition",
+        "year": 2004,
+        "citationCount": 169,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CVPR.2004.360?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CVPR.2004.360, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108963655",
+            "name": "Song Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4a71db781387e69e942388afa3346ee5de43d122",
+        "externalIds": {
+          "DOI": "10.1117/12.509670",
+          "CorpusId": 173177778
+        },
+        "title": "Wavelet-aided pavement distress image processing",
+        "year": 2003,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.509670?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.509670, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108782415",
+            "name": "Jian Zhou"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "57b069c8ded5096ffa4645ca6e58848898e87d86",
+        "externalIds": {
+          "MAG": "2098481371",
+          "DOI": "10.1117/1.1525272",
+          "CorpusId": 123274300
+        },
+        "title": "High-speed 3-D shape measurement based on digital fringe projection",
+        "year": 2003,
+        "citationCount": 369,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.1525272?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.1525272, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48934951",
+            "name": "Chengping Zhang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6e241d0cf9b574d1f01df39a4d05dbd9376f2e2f",
+        "externalIds": {
+          "MAG": "2099713545",
+          "DOI": "10.1117/1.1531977",
+          "CorpusId": 122975128
+        },
+        "title": "Calibration of a three-dimensional shape measurement system",
+        "year": 2003,
+        "citationCount": 134,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.1531977?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.1531977, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "96716314",
+            "name": "Qingying Hu"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "50399684",
+            "name": "Qionglin Fu"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8c48d7446b5831906566b55daaf7d80a790fb625",
+        "externalIds": {
+          "MAG": "2028143024",
+          "DOI": "10.1117/12.509670",
+          "CorpusId": 109785665
+        },
+        "title": "Wavelet-based pavement distress detection and evaluation",
+        "year": 2003,
+        "citationCount": 237,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.509670?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.509670, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108782415",
+            "name": "Jian Zhou"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b92498de8a03b88ca9c0e5e7e7c8bf34d004865d",
+        "externalIds": {
+          "MAG": "2000290695",
+          "DOI": "10.1117/1.1531636",
+          "CorpusId": 120038939
+        },
+        "title": "Error compensation for a three-dimensional shape measurement system",
+        "year": 2003,
+        "citationCount": 61,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.1531636?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.1531636, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "96716314",
+            "name": "Qingying Hu"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d715a16a8e9bd992f6a55dbc76446c83a0a0d5db",
+        "externalIds": {
+          "MAG": "2466179304",
+          "CorpusId": 123875947
+        },
+        "title": "THREE DIMENSIONAL DEFORMATION OF THE EPICARDIUM OF THE ISOLATED RABBIT HEART",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          },
+          {
+            "authorId": "5195340",
+            "name": "E. Azeloglu"
+          },
+          {
+            "authorId": "2070523189",
+            "name": "S. Robinson"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "3681408",
+            "name": "I. Krukenkamp"
+          },
+          {
+            "authorId": "6131192",
+            "name": "G. Gaudette"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8fef0b1b4ebca5b45b3000eb61135192ca8c2a79",
+        "externalIds": {
+          "MAG": "1999307361",
+          "DOI": "10.1016/S0141-6359(02)00121-6",
+          "CorpusId": 135519742
+        },
+        "title": "A compact and sensitive two-dimensional angle probe for flatness measurement of large silicon wafers",
+        "year": 2002,
+        "citationCount": 84,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0141-6359(02)00121-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0141-6359(02)00121-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2377425856",
+            "name": "Wei Gao"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "51015445",
+            "name": "Tomohiko Yamada"
+          },
+          {
+            "authorId": "94544663",
+            "name": "S. Kiyono"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c35f7303ce0d5c35dab1b00d252a3c95f85c42ec",
+        "externalIds": {
+          "MAG": "2063665606",
+          "DOI": "10.1364/AO.41.005896",
+          "CorpusId": 41568697,
+          "PubMed": "12371547"
+        },
+        "title": "Microscopic phase-shifting profilometry based on digital micromirror device technology.",
+        "year": 2002,
+        "citationCount": 91,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/AO.41.005896?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/AO.41.005896, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48934951",
+            "name": "Chengping Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d8545f4802d8e4b1ff90de32ebea62217db2a8ae",
+        "externalIds": {
+          "MAG": "1528478826",
+          "DOI": "10.1364/AO.41.004503",
+          "CorpusId": 36289088,
+          "PubMed": "12153078"
+        },
+        "title": "Double three-step phase-shifting algorithm.",
+        "year": 2002,
+        "citationCount": 143,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/AO.41.004503?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/AO.41.004503, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "96716314",
+            "name": "Qingying Hu"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "000ca49b82507630e490e64683ea9829470e4242",
+        "externalIds": {
+          "MAG": "2036880062",
+          "DOI": "10.1117/12.417186",
+          "CorpusId": 129913387
+        },
+        "title": "High-speed phase-shifting profilometry",
+        "year": 2001,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.417186?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.417186, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48934951",
+            "name": "Chengping Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ad47e6cca670ab9aa8fa6d66a6792ca8fca74ee",
+        "externalIds": {
+          "MAG": "2085622925",
+          "DOI": "10.1117/1.1383993",
+          "CorpusId": 122403906
+        },
+        "title": "Autofocusing control for a DIVX burst-cutting-area recording system",
+        "year": 2001,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.1383993?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.1383993, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48934951",
+            "name": "Chengping Zhang"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2068398702",
+            "name": "D. Donskoy"
+          },
+          {
+            "authorId": "144651596",
+            "name": "Yu-Feng Yin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7c2c373fea837b3ac8e35c25ddd13f353e530fd2",
+        "externalIds": {
+          "CorpusId": 210706869
+        },
+        "title": "IN-SITU SELF-CALIBRATION OF TWO-DIMENSIONAL ANGLE PROBE FOR PROFILE MEASUREMENT OF LARGE SILICON WAFERS",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2377425856",
+            "name": "Wei Gao"
+          },
+          {
+            "authorId": "51015445",
+            "name": "Tomohiko Yamada"
+          },
+          {
+            "authorId": "94544663",
+            "name": "S. Kiyono"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5f26e8d8cd4cf808162af7baa009a750a7491c5d",
+        "externalIds": {
+          "MAG": "2046198341",
+          "DOI": "10.1117/12.403861",
+          "CorpusId": 140660353
+        },
+        "title": "Digital fringe projection technique for high-speed 3D shape measurement",
+        "year": 2000,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.403861?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.403861, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "48934951",
+            "name": "Chengping Zhang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1f4f734773c958ae2cbd6926f88edc5029f4c2d3",
+        "externalIds": {
+          "MAG": "2061634430",
+          "DOI": "10.1016/S0143-8166(99)00019-6",
+          "CorpusId": 120883679
+        },
+        "title": "Quantitative evaluation of corrosion by a digital fringe projection technique",
+        "year": 1999,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0143-8166(99)00019-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0143-8166(99)00019-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2463860",
+            "name": "F. Jin"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "249f8f5d03503a69dabb054466db253f8faf45c0",
+        "externalIds": {
+          "MAG": "2069109270",
+          "DOI": "10.1117/1.602151",
+          "CorpusId": 62769136
+        },
+        "title": "Color-encoded digital fringe projection technique for high-speed three-dimensional surface contouring",
+        "year": 1999,
+        "citationCount": 324,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.602151?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.602151, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "96716314",
+            "name": "Qingying Hu"
+          },
+          {
+            "authorId": "2463860",
+            "name": "F. Jin"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "740bff1899e4334191ce8ce363ce0869ba4ce0bb",
+        "externalIds": {
+          "MAG": "1981299269",
+          "DOI": "10.1117/1.602279",
+          "CorpusId": 119655677
+        },
+        "title": "Design of an optical probe for surface profile measurement",
+        "year": 1999,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.602279?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.602279, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2373930354",
+            "name": "Xiaorong R. Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bca6132aa2e129b310509b7691770193b9967545",
+        "externalIds": {
+          "MAG": "2024499807",
+          "DOI": "10.1117/12.365733",
+          "CorpusId": 140618389
+        },
+        "title": "Recent advances in fringe projection technique for 3D shape measurement",
+        "year": 1999,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.365733?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.365733, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bff0f354e67fde47d08e63c902d57ec486e7f929",
+        "externalIds": {
+          "DOI": "10.1115/imece1999-0103",
+          "CorpusId": 245300963
+        },
+        "title": "Optical Sensor for Precision Small-Angle Measurement",
+        "year": 1999,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece1999-0103?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece1999-0103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2153658112",
+            "name": "A. Zhang"
+          }
+        ],
+        "abstract": "\n A novel optical sensor for precision small-angle measurement is proposed. It is based on the total internal reflection effect of a light beam at a glass prism. Angular displacement of the light beam is measured by detecting the intensity change of the reflected beam as a result of the relative phase shift between the s- and p-polarized beams. A differential method is developed in which the light beam is equally split into two, each reflected at a prism and detected by a photodiode. The output is the difference of the two detected intensities divided by their sum. It was found that this differential method significantly improves the linearity of sensor output. Both theoretical and experimental results are presented."
+      },
+      {
+        "paperId": "db40656608a29699ceb5775f7eae4dafc8ce13ee",
+        "externalIds": {
+          "MAG": "2004895099",
+          "DOI": "10.1117/12.370256",
+          "CorpusId": 119380667
+        },
+        "title": "Calibration of a 3D surface contouring and ranging system",
+        "year": 1999,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.370256?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.370256, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "96716314",
+            "name": "Qingying Hu"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "50399684",
+            "name": "Qionglin Fu"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bd03bdc7335e1eef9cdb1f4f05365b7f757f01d0",
+        "externalIds": {
+          "MAG": "2056285772",
+          "DOI": "10.1117/12.323359",
+          "CorpusId": 129524330
+        },
+        "title": "Color-encoded fringe projection and phase shifting for 3D surface contouring",
+        "year": 1998,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.323359?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.323359, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "96716314",
+            "name": "Qingying Hu"
+          },
+          {
+            "authorId": "2463860",
+            "name": "F. Jin"
+          },
+          {
+            "authorId": "98291156",
+            "name": "F. Chiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "04ec7726e662ffd933ed3d46c4861d9e3dbdbe1e",
+        "externalIds": {
+          "MAG": "2317414313",
+          "DOI": "10.2493/JJSPE.60.114",
+          "CorpusId": 139012580
+        },
+        "title": "Critical Angle Type Optical Stylus with Optical Skid (2nd Report)",
+        "year": 1994,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://www.jstage.jst.go.jp/article/jjspe1986/60/1/60_1_114/_pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2493/JJSPE.60.114?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2493/JJSPE.60.114, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "94544663",
+            "name": "S. Kiyono"
+          },
+          {
+            "authorId": "114862529",
+            "name": "Mitsum Yamatani"
+          },
+          {
+            "authorId": "98160232",
+            "name": "A. Ohe"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2111604243",
+            "name": "Hirofumi Suzuki"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3e692721fc5ed49e616afb5932e45d49c82eb21e",
+        "externalIds": {
+          "MAG": "2591165750",
+          "CorpusId": 114431038
+        },
+        "title": "Laser optical measurement systems and their application to the on-line error compensation of coordinate measuring machines.",
+        "year": 1993,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6fbefbb8649a56151a7de39a456c9801f27c253b",
+        "externalIds": {
+          "MAG": "2334008022",
+          "DOI": "10.1299/KIKAIC.57.3710",
+          "CorpusId": 112036094
+        },
+        "title": "Smoothing Characteristics of Optical Stylus.",
+        "year": 1991,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://www.jstage.jst.go.jp/article/kikaic1979/57/543/57_543_3710/_pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1299/KIKAIC.57.3710?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1299/KIKAIC.57.3710, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "94544663",
+            "name": "S. Kiyono"
+          },
+          {
+            "authorId": "98160232",
+            "name": "A. Ohe"
+          },
+          {
+            "authorId": "2096993914",
+            "name": "Osamu Kamata"
+          },
+          {
+            "authorId": "49559722",
+            "name": "E. Satoh"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f804469c6680e61964a76b9ab145bd831bebe1c",
+        "externalIds": {
+          "MAG": "2331318173",
+          "DOI": "10.2493/jjspe.57.1443",
+          "CorpusId": 112137813
+        },
+        "title": "Optical Stylus with Servomechanism for Focussing Merits of Null Method.",
+        "year": 1991,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.2493/jjspe.57.1443",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2493/jjspe.57.1443?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2493/jjspe.57.1443, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "94544663",
+            "name": "S. Kiyono"
+          },
+          {
+            "authorId": "12871965",
+            "name": "O. Kamada"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "51bbc11211b49a1be3213d1d3a9c5b97b7c890a7",
+        "externalIds": {
+          "MAG": "2321448379",
+          "DOI": "10.2493/JJSPE.55.1409",
+          "CorpusId": 138474551
+        },
+        "title": "Optical skid method for surface roughness measurement. Principle and basic performance of a developed sensor.",
+        "year": 1989,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.2493/jjspe.55.1409",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2493/JJSPE.55.1409?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2493/JJSPE.55.1409, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "94544663",
+            "name": "S. Kiyono"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "2111604243",
+            "name": "Hirofumi Suzuki"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9f4fc240c4881cda43022efdc9170bb696315368",
+        "externalIds": {
+          "CorpusId": 43338099
+        },
+        "title": "Development of 2 D Angle Probe for Flatness Metrology of Large Silicon Wafer",
+        "year": null,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2377425856",
+            "name": "Wei Gao"
+          },
+          {
+            "authorId": "84055783",
+            "name": "E. T. Kanai"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          },
+          {
+            "authorId": "94544663",
+            "name": "S. Kiyono"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d158151e1387a3452178e45353f58fda37f8e904",
+        "externalIds": {
+          "CorpusId": 17600881
+        },
+        "title": "Eurographics/ Acm Siggraph Symposium on Computer Animation (2006) Subtle Facial Expression Synthesis Using Motion Manifold Embedding and Nonlinear Decomposable Generative Models",
+        "year": null,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2279830353",
+            "name": "Chan-Su Lee"
+          },
+          {
+            "authorId": "8642653",
+            "name": "Yang Wang"
+          },
+          {
+            "authorId": "34131475",
+            "name": "Zhiguo Li"
+          },
+          {
+            "authorId": "3197309",
+            "name": "Atul Kanaujia"
+          },
+          {
+            "authorId": "145159523",
+            "name": "A. Elgammal"
+          },
+          {
+            "authorId": "145654220",
+            "name": "D. Samaras"
+          },
+          {
+            "authorId": "48351473",
+            "name": "Dimitris N. Metaxas"
+          },
+          {
+            "authorId": "2118711634",
+            "name": "Xiang Gu"
+          },
+          {
+            "authorId": "145873747",
+            "name": "Peisen Huang"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,4309 @@
+{
+  "name": "Huai Sun",
+  "author_ids": [
+    "144571028"
+  ],
+  "author_data": {
+    "authorId": "144571028",
+    "name": "Huai Sun",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "3aa4bb10fb1ea8053b4e6e15ab38a9e848f47a1f",
+        "externalIds": {
+          "DOI": "10.1021/acs.jpca.3c00095",
+          "CorpusId": 257429457,
+          "PubMed": "36893434"
+        },
+        "title": "Potential Energy Surfaces Sampled in Cremer-Pople Coordinates and Represented by Common Force Field Functionals for Small Cyclic Molecules.",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jpca.3c00095?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jpca.3c00095, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2120524513",
+            "name": "Evangelia Charvati"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": "The complex conformations of the cyclic moieties impact the physical and chemical properties of molecules. In this work, we chose 22 molecules of four-, five-, and six-membered rings and performed a thorough conformational sampling using Cremer-Pople coordinates. With consideration of symmetries, we obtained a total of 1504 conformational structures for four-membered, 5576 for five-membered, and 13509 for six-membered rings. All well-known and many less well-known conformers for each molecule were identified. We represented the potential energy surfaces (PESs) by fitting the data to common analytical force field (FF) functional forms. We found that the general features of PESs can be described by the essential FF functional forms; however, the accuracy of representation can be improved remarkably by including the torsion-bond and torsion-angle coupling terms. The best fit yields R-squared (R2) values close to 1.0 and mean absolute errors in energy less than 0.3 kcal/mol."
+      },
+      {
+        "paperId": "3a272c4fc27bd65eca50f2f25350dfdccb16a9fa",
+        "externalIds": {
+          "DOI": "10.1080/08927022.2022.2123947",
+          "CorpusId": 252553430
+        },
+        "title": "A comprehensive theoretical investigation on the thiophene hydrodesulphurisation mechanism over sulphided Co–Mo catalysts supported by ZSM-5, FAU, Beta and MCM-22 zeolites",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/08927022.2022.2123947?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/08927022.2022.2123947, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1400323115",
+            "name": "Ji-Tong Yin"
+          },
+          {
+            "authorId": "2809127",
+            "name": "Deping Xia"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2117891828",
+            "name": "Suyang Li"
+          },
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "2125785282",
+            "name": "Sheng Han"
+          },
+          {
+            "authorId": "2146263412",
+            "name": "Qianggen Li"
+          }
+        ],
+        "abstract": "ABSTRACT We have theoretically studied the hydrodesulphurisation (HDS) mechanism of thiophene and its hydrogenated derivatives over sulphided Co–Mo catalysts supported by four zeolites (ZSM-5, FAU, Beta, MCM-22) by a two-layer ONIOM (our Own N-layered Integrated molecular Orbital and molecular Mechanics) method. Due to low energy barriers, the thiophene can be hydrogenated to 2,3-dihydrothiophene (2,3-DHT), 2,5-dihydrothiophene (2,5-DHT) and tetrahydrothiophene (THT). Direct desulphurisation (DDS) and hydrogenolysis desulphurisation (HYD) pathways were investigated in detail. The calculated results show that in DDS mechanism of thiophene, the rate-determining step is the C–S bond cleavage. In HYD mechanisms of 2,5-DHT, 2,3-DHT and THT, the rate-determining step is hydrogen transfer on ZSM-5, FAU and Beta zeolites except MCM-22 zeolite. The HYD of 2,3-DHT and THT should occur by the stepwise pathway. But for the 2,5-DHT, the concerted pathway is probably more favourable than the stepwise pathway. The reduced density gradient (RDG), differential charge density (DCD), and local orbital locator (LOL) maps show that for all transition states (TSs), there are complicated van der Waals (VDW) and electrostatic interactions between the organic fragment and the catalytic centre."
+      },
+      {
+        "paperId": "83ca138ac79a12d213412a95e1867cdb6c1ab643",
+        "externalIds": {
+          "DOI": "10.1007/s00214-022-02911-8",
+          "CorpusId": 252204227
+        },
+        "title": "Theoretical investigation of the mechanism of ethanol to propene catalyzed by phosphorus-modified FAU zeolite",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00214-022-02911-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00214-022-02911-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2184686481",
+            "name": "Qiaoxian Tong"
+          },
+          {
+            "authorId": "2184686689",
+            "name": "Mengya Xia"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "2125785282",
+            "name": "Sheng Han"
+          },
+          {
+            "authorId": "2146263412",
+            "name": "Qianggen Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "20975dc33a91fc3f4ab4bb312f9924e88444e7ec",
+        "externalIds": {
+          "MAG": "3140647926",
+          "DOI": "10.1007/978-981-33-6639-8_7",
+          "CorpusId": 234179024
+        },
+        "title": "Coarse-Grained Force Fields Built on Atomistic Force Fields",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-981-33-6639-8_7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-981-33-6639-8_7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2116978511",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "2111473892",
+            "name": "Zhao Jin"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "2090637130",
+            "name": "Gong Zheng"
+          },
+          {
+            "authorId": "2143568628",
+            "name": "Hao Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "74e2fa6bf8fda6eba2740046d8bc28098d1dc3c1",
+        "externalIds": {
+          "MAG": "3134089088",
+          "DOI": "10.1016/J.MCAT.2021.111466",
+          "CorpusId": 233858774
+        },
+        "title": "Effects of alumina phases on the structure and performance of VOx/Al2O3 catalysts in non-oxidative propane dehydrogenation",
+        "year": 2021,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MCAT.2021.111466?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MCAT.2021.111466, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143689065",
+            "name": "Yu-Ling Shan"
+          },
+          {
+            "authorId": "49260977",
+            "name": "Wenpeng Zhao"
+          },
+          {
+            "authorId": "2110772957",
+            "name": "Shi-Lei Zhao"
+          },
+          {
+            "authorId": "2118418672",
+            "name": "Xiu Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2116672487",
+            "name": "Wenxin Yu"
+          },
+          {
+            "authorId": "2110857369",
+            "name": "Junwei Ding"
+          },
+          {
+            "authorId": "143919251",
+            "name": "Xiang Feng"
+          },
+          {
+            "authorId": "144016596",
+            "name": "De Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b2512253fddf864e3b5a8bca4cd6ea7bd6638ef6",
+        "externalIds": {
+          "MAG": "3169607129",
+          "DOI": "10.1007/s11837-021-04732-9",
+          "CorpusId": 236222113
+        },
+        "title": "A New Parameterization of an All-Atom Force Field for Cellulose",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11837-021-04732-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11837-021-04732-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2120524513",
+            "name": "Evangelia Charvati"
+          },
+          {
+            "authorId": "35607411",
+            "name": "Lingci Zhao"
+          },
+          {
+            "authorId": "2116978511",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2f918988b36bbaa7ec7b5507a0cabceb385ed984",
+        "externalIds": {
+          "MAG": "2969958076",
+          "DOI": "10.1103/PHYSREVE.100.022703",
+          "CorpusId": 202154665,
+          "PubMed": "31574769"
+        },
+        "title": "Manipulation of cholesteric liquid crystal phase behavior and molecular assembly by molecular chirality.",
+        "year": 2019,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVE.100.022703?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVE.100.022703, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": "Molecular simulation is used to study the effect of molecular chirality on liquid crystalline phase transition and molecular assembly behavior. Based on a flexible chain (FCh) model with helical arrangement of side beads, the phase behavior of FCh models with various molecular chiralities are studied as functions of pressure (or density). By modifying the molecular chirality of FCh, we can manipulate the relative stability of the nematic and cholesteric phases continuously; and we found that increasing molecular chirality may destabilize cholesteric order due to the effective reduction of chiral interactions. A semismectic phase is identified in the high-density region, in which the two-dimensional fluid layers overlap due to shift alignment formed by FCh particles. The global phase diagram of the FCh model is constructed and the potential energy surface is calculated to elucidate the formation of cholesteric phase in terms of two-body interactions."
+      },
+      {
+        "paperId": "3356dc92e77b60615cacf89f9668e1f1803cfeaf",
+        "externalIds": {
+          "MAG": "2940328394",
+          "DOI": "10.1021/ACS.JCED.9B00050",
+          "CorpusId": 146049279
+        },
+        "title": "Extension of TEAM Force-Field Database to Ionic Liquids",
+        "year": 2019,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACS.JCED.9B00050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACS.JCED.9B00050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2048115242",
+            "name": "Zheng Gong"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": "The TEAM force-field database is extended to cover room-temperature ionic liquids (IL). The training set for parametrization includes 11 cations in five classes, imidazolium, pyridinium, pyrrolidin..."
+      },
+      {
+        "paperId": "64e3dbf0bc78ed7e768fe268b0525e5e6e893ace",
+        "externalIds": {
+          "MAG": "2952477168",
+          "DOI": "10.1016/J.FLUID.2019.06.008",
+          "CorpusId": 197189203
+        },
+        "title": "Pressure-viscosity relation of 2,2,4-trimethylhexane predicted using all-atom TEAM force field",
+        "year": 2019,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2019.06.008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2019.06.008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2048115242",
+            "name": "Zheng Gong"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "790f4d51bf7f79023f9a0e20c192b10896cb1d19",
+        "externalIds": {
+          "MAG": "2785600695",
+          "DOI": "10.3866/PKU.WHXB201712282",
+          "CorpusId": 103999242
+        },
+        "title": "Novel Ruthenium Catalysts for the Hydrogenation of Carbon Dioxide: Theoretical Prediction",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "http://www.whxb.pku.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=30136",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3866/PKU.WHXB201712282?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3866/PKU.WHXB201712282, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dd844e736a949b10331b5038c054a0abc102d3d0",
+        "externalIds": {
+          "MAG": "2916789848",
+          "DBLP": "journals/jcc/WuSWD19",
+          "DOI": "10.1002/jcc.25809",
+          "CorpusId": 73509822,
+          "PubMed": "30802325"
+        },
+        "title": "Extracting the mechanisms and kinetic models of complex reactions from atomistic simulation data",
+        "year": 2019,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/jcc.25809?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/jcc.25809, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "66599917",
+            "name": "Yanze Wu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "7519595",
+            "name": "Joshua D. Deetz"
+          }
+        ],
+        "abstract": "Determining reaction mechanisms and kinetic models, which can be used for chemical reaction engineering and design, from atomistic simulation is highly challenging. In this study, we develop a novel methodology to solve this problem. Our approach has three components: (1) a procedure for precisely identifying chemical species and elementary reactions and statistically calculating the reaction rate constants; (2) a reduction method to simplify the complex reaction network into a skeletal network which can be used directly for kinetic modeling; and (3) a deterministic method for validating the derived full and skeletal kinetic models. The methodology is demonstrated by analyzing simulation data of hydrogen combustion. The full reaction network comprises 69 species and 256 reactions, which is reduced into a skeletal network of 9 species and 30 reactions. The kinetic models of both the full and skeletal networks represent the simulation data well. In addition, the essential elementary reactions and their rate constants agree favorably with those obtained experimentally. © 2019 Wiley Periodicals, Inc."
+      },
+      {
+        "paperId": "073f6bd5f331f86375c912210b756c5322169583",
+        "externalIds": {
+          "MAG": "2906009521",
+          "DOI": "10.1021/ACS.MACROMOL.8B01802",
+          "CorpusId": 104347914
+        },
+        "title": "A Transferrable Coarse-Grained Force Field for Simulations of Polyethers and Polyether Blends",
+        "year": 2018,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACS.MACROMOL.8B01802?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACS.MACROMOL.8B01802, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143568628",
+            "name": "Hao Huang"
+          },
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "48765583",
+            "name": "H. Xiong"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": "We developed a transferable coarse-grained (CG) force field to cover polyethers and polyether blends in this work. On the basis of the perturbation theory of liquids and high-temperature expansion, we examined the theoretical foundation of using a temperature-dependent function to represent the nonbonded interactions. Using a mapping rule that balances molecular representation with the degree of coarse-graining, we defined seven CG beads that represent common polyethers. A hybrid parametrization workflow combining bottom-up and top-down approaches was applied to derive the force field parameters. The large ratio between the number of training data and the number of adjustable parameters enables the resulting force field to accurately predict many polymer properties, including cohesive energies, structural parameters, glass-transition temperatures, and surface tensions. In addition, the force field is capable of simulating polyether blends using modified Lorentz–Berthelot combination rules. As a preliminar..."
+      },
+      {
+        "paperId": "1a20e4274fbabc8041b70f182862f53e2937113e",
+        "externalIds": {
+          "MAG": "2768455818",
+          "DOI": "10.1039/c7sm02077e",
+          "CorpusId": 21414384,
+          "PubMed": "29211101"
+        },
+        "title": "Cholesteric ordering predicted using a coarse-grained polymeric model with helical interactions.",
+        "year": 2018,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1039/c7sm02077e",
+          "status": "HYBRID",
+          "license": "publisher-specific, author manuscript: http://rsc.li/journals-terms-of-use",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c7sm02077e?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c7sm02077e, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "29a477c40ed71fcf529e63465239c6e3397a7405",
+        "externalIds": {
+          "MAG": "2796518937",
+          "DOI": "10.1021/ACS.JPCC.8B02946",
+          "CorpusId": 103590857
+        },
+        "title": "Bolaform Molecules Directing Intergrown Zeolites",
+        "year": 2018,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACS.JPCC.8B02946?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACS.JPCC.8B02946, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112828141",
+            "name": "Xiaoli Jia"
+          },
+          {
+            "authorId": "46868148",
+            "name": "Yunjuan Zhang"
+          },
+          {
+            "authorId": "2048115242",
+            "name": "Zheng Gong"
+          },
+          {
+            "authorId": "2153209640",
+            "name": "Bowen Wang"
+          },
+          {
+            "authorId": "2827858",
+            "name": "Zhiguo Zhu"
+          },
+          {
+            "authorId": "47911307",
+            "name": "Jin-gang Jiang"
+          },
+          {
+            "authorId": null,
+            "name": "Hao Xu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "145323846",
+            "name": "Lu Han"
+          },
+          {
+            "authorId": "143904493",
+            "name": "Peng Wu"
+          },
+          {
+            "authorId": "144302160",
+            "name": "S. Che"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "602c47bffd7687d197f27e669b2394ee700faf3a",
+        "externalIds": {
+          "MAG": "2803586974",
+          "DOI": "10.1021/acs.jctc.8b00104",
+          "CorpusId": 44123230,
+          "PubMed": "29800527"
+        },
+        "title": "Temperature Transferability of Force Field Parameters for Dispersion Interactions.",
+        "year": 2018,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jctc.8b00104?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jctc.8b00104, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2048115242",
+            "name": "Zheng Gong"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2457143",
+            "name": "B. Eichinger"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "73c048dabfedd0020e3e14eb8b9bbfe9342cd091",
+        "externalIds": {
+          "MAG": "2797710510",
+          "DOI": "10.3866/PKU.WHXB201803161",
+          "CorpusId": 104290195
+        },
+        "title": "On the Simulation of Complex Reactions Using Replica Exchange Molecular Dynamics (REMD)",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.3866/pku.whxb201803161",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.3866/PKU.WHXB201803161?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3866/PKU.WHXB201803161, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46333138",
+            "name": "Liang Xin"
+          },
+          {
+            "authorId": "1997149522",
+            "name": "sup 上海交通大学化学化工学院，上海"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2044436203",
+            "name": "sup 上海交通大学材料基因组联合研究中心，上海"
+          },
+          {
+            "authorId": "1753582149",
+            "name": "sup 吉林大学无机合成与制备化学国家重点实验室，长春"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "862b5cb4ed44f45a52f2884949ebf0a3a3da1634",
+        "externalIds": {
+          "MAG": "2901490304",
+          "DOI": "10.1021/ACS.CHEMMATER.8B03463",
+          "CorpusId": 104930786
+        },
+        "title": "Thiophene Derivative as a High Electrochemical Active Anode Material for Sodium-Ion Batteries: The Effect of Backbone Sulfur",
+        "year": 2018,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACS.CHEMMATER.8B03463?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACS.CHEMMATER.8B03463, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46658056",
+            "name": "Chao Ma"
+          },
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "50327459",
+            "name": "Zhaohui Jin"
+          },
+          {
+            "authorId": "2380416152",
+            "name": "Xinyao Zhao"
+          },
+          {
+            "authorId": "11323066",
+            "name": "Yu-Si Liu"
+          },
+          {
+            "authorId": "6296617",
+            "name": "Yuanjuan Bai"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "50395189",
+            "name": "Kaixue Wang"
+          },
+          {
+            "authorId": "49252510",
+            "name": "Jie‐Sheng Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "af166fad2cd1e28ac4d8f129924e4e7a4eeaeba8",
+        "externalIds": {
+          "MAG": "2895957035",
+          "DOI": "10.1002/chem.201804193",
+          "CorpusId": 53011841,
+          "PubMed": "30338574"
+        },
+        "title": "Hierarchical MFI Zeolites with a Single-Crystalline Sponge-Like Mesostructure.",
+        "year": 2018,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/chem.201804193?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/chem.201804193, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46868148",
+            "name": "Yunjuan Zhang"
+          },
+          {
+            "authorId": "2142126092",
+            "name": "Peng Luo"
+          },
+          {
+            "authorId": null,
+            "name": "Hao Xu"
+          },
+          {
+            "authorId": "145323846",
+            "name": "Lu Han"
+          },
+          {
+            "authorId": "143904493",
+            "name": "Peng Wu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "144302160",
+            "name": "S. Che"
+          }
+        ],
+        "abstract": "Single-crystalline sponge-like MFI mesoporous zeolites (SSMZs) have been synthesized by using bolaform surfactants with an axial chiral binaphthyl core in the hydrophobic tail and triquaternary ammonium head groups, as bifunctional organic structure-directing agents (OSDAs). By changing the length of alkyl chain between a triquaternary ammonium head group and a binaphthyl group from 4 to 10 carbons, SSMZs with high specific surface area (382-434 m2  g-1 ), abundant micropore-mesopore connectivity, and uniform mesopore diameter (4-10 nm) were obtained. OSDAs with an alkyl chain length of 11 and 12 carbons led to the formation of nanorod-constructed mesoporous MFI zeolites. A geometrical matching between the cylindrical arrangement of the binaphthyl groups and the zeolitic framework is speculated to be the key factor for the formation of mesoporous zeolites. The SSMZ zeolites, with abundant mesopores beneficial for the diffusion of reactants, exhibited significantly higher catalytic efficiencies than those of the conventional ZSM-5 with a microcrystal morphology (≈1.5 μm)."
+      },
+      {
+        "paperId": "b6683e3886215a8cea0512433641c54b868b8f3f",
+        "externalIds": {
+          "MAG": "2781860095",
+          "DOI": "10.1149/2.0321802JES",
+          "CorpusId": 104273536
+        },
+        "title": "Exploring the Liquid Structure and Ion Formation in Magnesium Borohydride Electrolyte Using Density Functional Theory",
+        "year": 2018,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "http://jes.ecsdl.org/content/165/2/A61.full.pdf",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1149/2.0321802JES?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1149/2.0321802JES, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7519595",
+            "name": "Joshua D. Deetz"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "2151570539",
+            "name": "Qi Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": "Rechargeable magnesium batteries have attracted much interest due their high volumetric capacity, potential for safe operation, and the natural abundance of magnesium. However, the development of magnesium batteries for practical applications has been obstructed by the lack of understanding of the liquid structure of electrolytes. Herein, we use quantum density functional theory coupled with a continuum solvation model to investigate the structure of Mg(BH 4 ) 2 in two ethereal solvents: tetrahydrofuran (THF), andmonoglyme(G1).ThemostenergeticallyfavorableclustersofMg(BH 4 ) 2 ,MgBH 4 + ,andMg 2 + ,withassociatedsolventmolecule ligands, are determined. The free energy required to generate monovalent ions in the electrolyte is positive and the formation of divalent complexes is prohibitive. Singly and doubly charged complexes are more stable in G1 than THF, which is consistent with experimental ﬁndings. From the standpoint of free energy, clusters containing multiple magnesium atoms are not favored. Theoretical 25 Mg-NMR, 11 B-NMR spectra, and infrared vibrational modes of borohydride were calculated for each cluster. The relationships between cluster charge and the signals of each spectrum are determined. These analytical descriptors could be useful to characterize the degree of ion dissociation in the electrolyte."
+      },
+      {
+        "paperId": "cbc1fe6de65a16c3117dc7c930c57b0cd17b13e1",
+        "externalIds": {
+          "DBLP": "journals/jcisd/GongWWS18",
+          "MAG": "2889880422",
+          "DOI": "10.1021/acs.jcim.8b00407",
+          "CorpusId": 52190077,
+          "PubMed": "30205676"
+        },
+        "title": "Predicting Thermodynamic Properties of Alkanes by High-Throughput Force Field Simulation and Machine Learning",
+        "year": 2018,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "https://figshare.com/articles/journal_contribution/Predicting_Thermodynamic_Properties_of_Alkanes_by_High-Throughput_Force_Field_Simulation_and_Machine_Learning/7135796/1/files/13125761.pdf",
+          "status": "BRONZE",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jcim.8b00407?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jcim.8b00407, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2048115242",
+            "name": "Zheng Gong"
+          },
+          {
+            "authorId": "66599917",
+            "name": "Yanze Wu"
+          },
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": "Knowledge of the thermodynamic properties of molecules is essential for chemical process design and the development of new materials. Experimental measurements are often expensive and not environmentally friendly. In the past, studies using molecular simulations have focused on a specific class of molecules, owing to the lack of a consistent force field and simulation protocol. To solve this problem, we have developed a high-throughput force field simulation (HT-FFS) procedure by combining a recently developed general force field with a validated simulation protocol to calculate thermodynamic properties for large number of molecules. This procedure is applied to calculate liquid densities, heats of vaporization, heat capacities, vapor-liquid equilibrium curves, critical temperatures, critical densities and surface tensions for a wide range of alkanes. The predictions agree well with available experimental data in terms of accuracy and precision, demonstrating that HT-FFS is a valid approach to supplementing experimental measurements. Furthermore, the large amount of data generated by HT-FFS lays a foundation for machine learning. We have developed an artificial neural network that demonstrates the feasibility of expanding predictions beyond simulation using a machine learning model."
+      },
+      {
+        "paperId": "d736bb1230ceab0aa374e5373e39d59c5f2ea9f7",
+        "externalIds": {
+          "MAG": "2885185898",
+          "DOI": "10.1149/2.0171811JES",
+          "CorpusId": 106016239
+        },
+        "title": "Exploring the Synergy of LiBH4/NaBH4Additives with Mg(BH4)2Electrolyte Using Density Functional Theory",
+        "year": 2018,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "http://jes.ecsdl.org/content/165/11/A2451.full.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1149/2.0171811JES?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1149/2.0171811JES, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7519595",
+            "name": "Joshua D. Deetz"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d76d7217a4332e1fff41d863fcbe6e7576a4f271",
+        "externalIds": {
+          "MAG": "2898250724",
+          "DOI": "10.1002/chem.201804841",
+          "CorpusId": 53024280,
+          "PubMed": "30353580"
+        },
+        "title": "Single-Crystalline MFI Zeolite with Sheet-Like Mesopores Layered along the a Axis.",
+        "year": 2018,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/chem.201804841?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/chem.201804841, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46868148",
+            "name": "Yunjuan Zhang"
+          },
+          {
+            "authorId": "2116517383",
+            "name": "Xuefeng Shen"
+          },
+          {
+            "authorId": "2048115242",
+            "name": "Zheng Gong"
+          },
+          {
+            "authorId": "145323846",
+            "name": "Lu Han"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "144302160",
+            "name": "S. Che"
+          }
+        ],
+        "abstract": "Designing a templating strategy for directing mesopore growth along different crystallographic directions is essential for fabricating two- or three-dimensional single-crystalline mesoporous zeolites. However, so far, mesopores formed in MFI zeolites by soft templates have mostly been generated by disrupting growth along the b axis; generating mesopores by disrupting growth along the a axis is rare. Herein, a single-crystalline mesoporous MFI zeolite (SCMMZ) with sheet-like mesopores layered along the a and b axes was synthesized using a triply branched surfactant with diquaternary ammonium groups connected to 1,3,5-triphenylbenzene by a six- and eight-carbon alkyl chain (TPB-6 and 8). The sheet-like mesopores were embedded in the MFI framework and were retained even after calcination. Molecular mechanics calculations provided evidence of low binding energy configurations of the surfactant that directed the growth of straight and zigzag channels along the b and a axes, respectively. The formation of nanosheets was attributed to the geometric matching of the arrangement of the aromatic groups to the zeolite framework."
+      },
+      {
+        "paperId": "027e4c8580223f6676bae2ddfbd2655f3e2f3f05",
+        "externalIds": {
+          "MAG": "2741048957",
+          "DOI": "10.1021/acsami.7b05418",
+          "CorpusId": 206453941,
+          "PubMed": "28767213"
+        },
+        "title": "Synergistically Enhanced Electrochemical Performance of Ni3S4-PtX (X = Fe, Ni) Heteronanorods as Heterogeneous Catalysts in Dye-Sensitized Solar Cells.",
+        "year": 2017,
+        "citationCount": 36,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.7b05418?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.7b05418, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "13908998",
+            "name": "Shoushuang Huang"
+          },
+          {
+            "authorId": "15005795",
+            "name": "Dui Ma"
+          },
+          {
+            "authorId": "11918624",
+            "name": "Zhangjun Hu"
+          },
+          {
+            "authorId": "2482945",
+            "name": "Qingquan He"
+          },
+          {
+            "authorId": "50016782",
+            "name": "J. Zai"
+          },
+          {
+            "authorId": "145692398",
+            "name": "Dayong Chen"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "150356110",
+            "name": "Zhiwen Chen"
+          },
+          {
+            "authorId": "38955517",
+            "name": "Q. Qiao"
+          },
+          {
+            "authorId": "49228122",
+            "name": "Minghong Wu"
+          },
+          {
+            "authorId": "49258655",
+            "name": "Xuefeng Qian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "09a2fc19f648170c8c8659b6793f355d01715017",
+        "externalIds": {
+          "MAG": "2696095646",
+          "DOI": "10.1007/s00894-017-3364-2",
+          "CorpusId": 4074056,
+          "PubMed": "28643001"
+        },
+        "title": "Prediction of self-assemblies of sodium dodecyl sulfate and fragrance additives using coarse-grained force fields",
+        "year": 2017,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00894-017-3364-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00894-017-3364-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2067957",
+            "name": "Chunwei Yang"
+          },
+          {
+            "authorId": "2111639972",
+            "name": "Zhe Shen"
+          },
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "11048345",
+            "name": "Haiqiu Tang"
+          },
+          {
+            "authorId": "2145032836",
+            "name": "Lifeng Zhao"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "189c3e0cfb9ee28f0eeffc987e225ccd8761d418",
+        "externalIds": {
+          "MAG": "2520376647",
+          "DOI": "10.1016/j.jhazmat.2016.09.034",
+          "CorpusId": 12160531,
+          "PubMed": "27669388"
+        },
+        "title": "Rose-like I-doped Bi2O2CO3 microspheres with enhanced visible light response: DFT calculation, synthesis and photocatalytic performance.",
+        "year": 2017,
+        "citationCount": 85,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jhazmat.2016.09.034?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jhazmat.2016.09.034, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50016782",
+            "name": "J. Zai"
+          },
+          {
+            "authorId": "2061270157",
+            "name": "F. Cao"
+          },
+          {
+            "authorId": "2054860443",
+            "name": "Na Liang"
+          },
+          {
+            "authorId": "2049424271",
+            "name": "Ke Yu"
+          },
+          {
+            "authorId": "2152948273",
+            "name": "Yuan Tian"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "49258655",
+            "name": "Xuefeng Qian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "27236392592075f75578c0bca1e36a3810ea6092",
+        "externalIds": {
+          "DBLP": "journals/jcisd/GongS17",
+          "MAG": "2724297784",
+          "DOI": "10.1021/acs.jcim.7b00206",
+          "CorpusId": 206610098,
+          "PubMed": "28657310"
+        },
+        "title": "A Coarse-Grained Force Field Parameterized for MgCl2 and CaCl2 Aqueous Solutions",
+        "year": 2017,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1021/acs.jcim.7b00206.s001",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jcim.7b00206?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jcim.7b00206, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2048115242",
+            "name": "Zheng Gong"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2f2b6240c9eb6007424649be92e257a8e984c7d9",
+        "externalIds": {
+          "DBLP": "journals/jcisd/CaoDS17",
+          "MAG": "2562653733",
+          "DOI": "10.1021/acs.jcim.6b00685",
+          "CorpusId": 3584545,
+          "PubMed": "28029243"
+        },
+        "title": "Free Energy-Based Coarse-Grained Force Field for Binary Mixtures of Hydrocarbons, Nitrogen, Oxygen, and Carbon Dioxide",
+        "year": 2017,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jcim.6b00685?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jcim.6b00685, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "7519595",
+            "name": "Joshua D. Deetz"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5caa9eadfef4d0c839c7c0e1bdb3cbaf7aa9c12c",
+        "externalIds": {
+          "MAG": "2626094209",
+          "DOI": "10.1080/08927022.2017.1328597",
+          "CorpusId": 104176883
+        },
+        "title": "All-atom and coarse-grained force fields for polydimethylsiloxane",
+        "year": 2017,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/08927022.2017.1328597?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/08927022.2017.1328597, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143568628",
+            "name": "Hao Huang"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9011dd104cd01564727a7e508ad92cfb2fe62570",
+        "externalIds": {
+          "MAG": "2744278948",
+          "DOI": "10.1080/08927022.2017.1361194",
+          "CorpusId": 102590789
+        },
+        "title": "4th International Conference on Molecular Simulation 2016",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/08927022.2017.1361194?needAccess=true",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/08927022.2017.1361194?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/08927022.2017.1361194, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a3f885e7b802ee253d981ef94b318b6cc93eae5a",
+        "externalIds": {
+          "MAG": "2748557473",
+          "DOI": "10.1016/J.FLUID.2017.08.021",
+          "CorpusId": 104142383
+        },
+        "title": "A high-throughput computing procedure for predicting vapor-liquid equilibria of binary mixtures – Using carbon dioxide and n-alkanes as examples",
+        "year": 2017,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2017.08.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2017.08.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "2048115242",
+            "name": "Zheng Gong"
+          },
+          {
+            "authorId": "66599917",
+            "name": "Yanze Wu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b2247f20d22073752d8d8ff8c43c997115121a2f",
+        "externalIds": {
+          "MAG": "2582276125",
+          "DOI": "10.1080/08927022.2016.1269258",
+          "CorpusId": 100318554
+        },
+        "title": "On accuracy of predicting densities and solubility parameters of polymers using atomistic simulations",
+        "year": 2017,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/08927022.2016.1269258?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/08927022.2016.1269258, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30818110",
+            "name": "Liang Wu"
+          },
+          {
+            "authorId": "2118172291",
+            "name": "Longhua Chen"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e733da15d8c2e34628100492c2790216619e716b",
+        "externalIds": {
+          "MAG": "2612787139",
+          "DOI": "10.1080/08927022.2017.1321760",
+          "CorpusId": 100396257
+        },
+        "title": "On the prediction of transport properties of ionic liquid using 1-n-butylmethylpyridinium tetrafluoroborate as an example",
+        "year": 2017,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/08927022.2017.1321760?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/08927022.2017.1321760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115890165",
+            "name": "Jie Ma"
+          },
+          {
+            "authorId": "2157056042",
+            "name": "Zhendian Zhang"
+          },
+          {
+            "authorId": "2068337994",
+            "name": "Yan Xiang"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "89dc7f9fb4d12dab9dbdad93aa9a71d2ca72fd42",
+        "externalIds": {
+          "MAG": "2300061772",
+          "DOI": "10.1007/s00894-016-2909-0",
+          "CorpusId": 9406234,
+          "PubMed": "26815034"
+        },
+        "title": "COMPASS II: extended coverage for polymer and drug-like molecule databases",
+        "year": 2016,
+        "citationCount": 820,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00894-016-2909-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00894-016-2909-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "50327459",
+            "name": "Zhaohui Jin"
+          },
+          {
+            "authorId": "2067957",
+            "name": "Chunwei Yang"
+          },
+          {
+            "authorId": "39185537",
+            "name": "Reinier L. C. Akkermans"
+          },
+          {
+            "authorId": "35033810",
+            "name": "S. Robertson"
+          },
+          {
+            "authorId": "93222720",
+            "name": "N. A. Spenley"
+          },
+          {
+            "authorId": "2110205851",
+            "name": "Simon Miller"
+          },
+          {
+            "authorId": "2070801765",
+            "name": "Stephen M Todd"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b3bb73abb113022c74568f5049b5899ee0d9b6df",
+        "externalIds": {
+          "MAG": "2555362340",
+          "DOI": "10.1177/0263617415619532",
+          "CorpusId": 100472882
+        },
+        "title": "Predicting the adsorption of n-perfluorohexane (n-C6F14) on BAM-P109 activated carbon using an ab initio force field",
+        "year": 2016,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1177/0263617415619532",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/0263617415619532?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/0263617415619532, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "3381616",
+            "name": "Zhifeng Jing"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": "The adsorption isotherm of n-perfluorohexane on BAM-P109 activated carbon was predicted using an ab initio force field and a slit-like pore model representing the activated carbon. The force field parameters were derived from data calculated using quantum mechanics density functional theory with dispersion energy correction, and the total adsorption amount was calculated as the sum of the adsorption amounts of microscopic and mesoscopic pores. It was found that the Grand Canonical Monte Carlo method can efficiently calculate adsorption on microscopic pores but not on mesoscopic pores. Thus, we divided the mesoscopic pores into surface and free-volume regions and calculated the density and thickness of the adsorbed layers and the density of the vapor phase using canonical ensemble simulations. Using this protocol, we can calculate the adsorption isotherms in good agreement with the experimental data."
+      },
+      {
+        "paperId": "c389a42209866dc7831ed3cc3b2bb3bd0336760c",
+        "externalIds": {
+          "MAG": "2341083278",
+          "DOI": "10.1021/acs.jpca.6b01058",
+          "CorpusId": 867754,
+          "PubMed": "27088261"
+        },
+        "title": "Reaction Mechanisms of the Initial Oligomerization of Aluminophosphate.",
+        "year": 2016,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jpca.6b01058?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jpca.6b01058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145271000",
+            "name": "Yan Xiang"
+          },
+          {
+            "authorId": "46333138",
+            "name": "Liang Xin"
+          },
+          {
+            "authorId": "7519595",
+            "name": "Joshua D. Deetz"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d12a71a59471811ce7647d8a27813b1394207597",
+        "externalIds": {
+          "MAG": "2114926916",
+          "DBLP": "journals/jcc/JinYCLJCSXTS16",
+          "DOI": "10.1002/jcc.24244",
+          "CorpusId": 32677242,
+          "PubMed": "26537332"
+        },
+        "title": "Hierarchical atom type definitions and extensible all‐atom force fields",
+        "year": 2016,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/jcc.24244?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/jcc.24244, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50327459",
+            "name": "Zhaohui Jin"
+          },
+          {
+            "authorId": "2067957",
+            "name": "Chunwei Yang"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "2146312901",
+            "name": "Feng Li"
+          },
+          {
+            "authorId": "3381616",
+            "name": "Zhifeng Jing"
+          },
+          {
+            "authorId": "2118172291",
+            "name": "Longhua Chen"
+          },
+          {
+            "authorId": "2111639972",
+            "name": "Zhe Shen"
+          },
+          {
+            "authorId": "46333138",
+            "name": "Liang Xin"
+          },
+          {
+            "authorId": "3367511",
+            "name": "Sijia Tong"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "351f5befbf462d520e58a549dbb97f5ba12fadd8",
+        "externalIds": {
+          "MAG": "1912527119",
+          "DOI": "10.1039/c5cp03063c",
+          "CorpusId": 37465799,
+          "PubMed": "26365615"
+        },
+        "title": "Replica exchange reactive molecular dynamics simulations of initial reactions in zeolite synthesis.",
+        "year": 2015,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c5cp03063c?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c5cp03063c, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3381616",
+            "name": "Zhifeng Jing"
+          },
+          {
+            "authorId": "46333138",
+            "name": "Liang Xin"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "94d9a0abdc9b41ff48cf4a2ba0b11a8c1977712d",
+        "externalIds": {
+          "MAG": "2399869433",
+          "DOI": "10.1021/acs.jpcb.5b10239",
+          "CorpusId": 32011043,
+          "PubMed": "26618714"
+        },
+        "title": "Prediction of Surface and Bulk Partition of Nonionic Surfactants Using Free Energy Calculations.",
+        "year": 2015,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jpcb.5b10239?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jpcb.5b10239, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111639972",
+            "name": "Zhe Shen"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c241761ee7ce53b3dc9313b427927145e3192a30",
+        "externalIds": {
+          "MAG": "2470526395",
+          "DOI": "10.1021/acs.jctc.5b00236",
+          "CorpusId": 206610869,
+          "PubMed": "26575539"
+        },
+        "title": "A comment on the reweighting method for accelerated molecular dynamics simulations.",
+        "year": 2015,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jctc.5b00236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jctc.5b00236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3381616",
+            "name": "Zhifeng Jing"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d41cb016f078f90f92e414c14626400d339ae43e",
+        "externalIds": {
+          "MAG": "2262016486",
+          "DOI": "10.1021/acs.jctc.5b00573",
+          "CorpusId": 206611265,
+          "PubMed": "26574265"
+        },
+        "title": "Transferability and nonbond functional form of coarse grained force field - tested on linear alkanes.",
+        "year": 2015,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jctc.5b00573?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jctc.5b00573, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fa460172b2f24b1e9a7fba3a8baadbb032e88dbf",
+        "externalIds": {
+          "PubMedCentral": "4597409",
+          "MAG": "2416941966",
+          "DOI": "10.1038/srep14940",
+          "CorpusId": 36386474,
+          "PubMed": "26447528"
+        },
+        "title": "Origin of the structure-directing effect resulting in identical topological open-framework materials",
+        "year": 2015,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/srep14940.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4597409, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46333138",
+            "name": "Liang Xin"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "6145625",
+            "name": "Da Xu"
+          },
+          {
+            "authorId": "6913482",
+            "name": "Wenfu Yan"
+          }
+        ],
+        "abstract": "In the synthesis of zeolites and related crystalline materials with open-frameworks, a single structure is obtained in the presence of many different templates, known as the “one-structure/multiple-templates” phenomenon. However, the reasons behind this phenomenon have yet to be elucidated. By analyzing the possible starting point of crystallization in several “one-structure/multiple-templates” systems and applying the molecular dynamics simulation to such systems, we found that the template-framework binding free energy level or charge transfer (exchange) degree was the key to the structure-directing effect of a template. This discovery explains why the structure-directing effect of a template can be affected by many variables, such as the nature of the source materials, molar composition of the initial reaction mixture (recipe), mineralizers, type of solvent and heating temperature. In the synthesis of zeolites and related crystalline materials with open-frameworks, the template or organic additive played a topological structure-directing role instead of a structure-directing role."
+      },
+      {
+        "paperId": "47c4b9ca81e0717d3c2e3c2d293122c8d711fd94",
+        "externalIds": {
+          "MAG": "2020701892",
+          "DOI": "10.1002/ADSC.201400415",
+          "CorpusId": 95593863
+        },
+        "title": "Chiral Bicyclic Imidazole Nucleophilic Catalysts: Design, Synthesis, and Application to the Kinetic Resolution of Arylalkylcarbinols",
+        "year": 2014,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/ADSC.201400415?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/ADSC.201400415, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109181370",
+            "name": "Zhenfeng Zhang"
+          },
+          {
+            "authorId": "2109018857",
+            "name": "Mo Wang"
+          },
+          {
+            "authorId": "145869193",
+            "name": "F. Xie"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "47179911",
+            "name": "Wanbin Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4d067b7a92d4b2da0fb57ce7cc04782dedfa2673",
+        "externalIds": {
+          "MAG": "1980008225",
+          "DOI": "10.1016/J.FLUID.2013.09.038",
+          "CorpusId": 93228832
+        },
+        "title": "Predicting adsorption of n-perfluorohexane (n-C6F14) on BCR-704 zeolite using the first principle force field method",
+        "year": 2014,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2013.09.038?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2013.09.038, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144734425",
+            "name": "Lin Wang"
+          },
+          {
+            "authorId": "2118172291",
+            "name": "Longhua Chen"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "59071566f86c15acedc5f2a3df0a37363d3aa29e",
+        "externalIds": {
+          "MAG": "2077050329",
+          "DOI": "10.1007/s00214-014-1567-5",
+          "CorpusId": 98836968
+        },
+        "title": "Thermal decomposition of FOX-7 studied by ab initio molecular dynamics simulations",
+        "year": 2014,
+        "citationCount": 54,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00214-014-1567-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00214-014-1567-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49421824",
+            "name": "Yang Liu"
+          },
+          {
+            "authorId": "2146312901",
+            "name": "Feng Li"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6781745fb5f95bce7e6a466467f2e5050e56e603",
+        "externalIds": {
+          "MAG": "2075890263",
+          "DOI": "10.1007/s00894-014-2146-3",
+          "CorpusId": 2675598,
+          "PubMed": "24562858"
+        },
+        "title": "An all-atom force field developed for Zn4O(RCO2)6 metal organic frameworks",
+        "year": 2014,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00894-014-2146-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00894-014-2146-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "73b41eba43cbedbe5a24d0e9d1dd7b77ad1bb555",
+        "externalIds": {
+          "MAG": "2127694655",
+          "DOI": "10.1039/C3RA47817C",
+          "CorpusId": 96946231
+        },
+        "title": "Micelle and vesicle formation from supramolecular complexes based on proton-transfer hydrogen bonding",
+        "year": 2014,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C3RA47817C?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C3RA47817C, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "94042664",
+            "name": "Congcong Shan"
+          },
+          {
+            "authorId": "47932915",
+            "name": "Xiaobin Huang"
+          },
+          {
+            "authorId": "145067244",
+            "name": "Hao Wei"
+          },
+          {
+            "authorId": "2149191430",
+            "name": "Wei Wei"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "1754827",
+            "name": "Xiaozhen Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "856b5cdd3e8296b6be73f9fd0f778f3a808bad33",
+        "externalIds": {
+          "MAG": "2315576696",
+          "DOI": "10.1021/jp506768b",
+          "CorpusId": 34483882,
+          "PubMed": "25158083"
+        },
+        "title": "Surface-bulk partition of surfactants predicted by molecular dynamics simulations.",
+        "year": 2014,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jp506768b?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jp506768b, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2067957",
+            "name": "Chunwei Yang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f2886d6af6f39db25ab3aee3474018485effd18",
+        "externalIds": {
+          "MAG": "2067274917",
+          "DOI": "10.1038/ncomms5262",
+          "CorpusId": 205327268,
+          "PubMed": "24957696"
+        },
+        "title": "π–π interaction of aromatic groups in amphiphilic molecules directing for single-crystalline mesostructured zeolite nanosheets",
+        "year": 2014,
+        "citationCount": 225,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/ncomms5262.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/ncomms5262?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/ncomms5262, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144989508",
+            "name": "Dongdong Xu"
+          },
+          {
+            "authorId": "5567283",
+            "name": "Yanhang Ma"
+          },
+          {
+            "authorId": "3381616",
+            "name": "Zhifeng Jing"
+          },
+          {
+            "authorId": "145323846",
+            "name": "Lu Han"
+          },
+          {
+            "authorId": "2111282340",
+            "name": "Bhupendra Kumar Singh"
+          },
+          {
+            "authorId": "2108993667",
+            "name": "Ji Feng"
+          },
+          {
+            "authorId": "2116517383",
+            "name": "Xuefeng Shen"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "145780015",
+            "name": "P. Oleynikov"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2580889",
+            "name": "O. Terasaki"
+          },
+          {
+            "authorId": "144302160",
+            "name": "S. Che"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "94ee1a0466b6d8697c3b2531508e780e0bf6ccb1",
+        "externalIds": {
+          "MAG": "2281991166",
+          "CorpusId": 101634373
+        },
+        "title": "A Molecular Dynamics Study of Single-Walled Carbon Nanotubes (SWCNTs) Dispersed in Bile Salt Surfactants",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "5724788",
+            "name": "F. Phelan"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a42dccc8e3c25f894ca053a8f1433bf2e4740eda",
+        "externalIds": {
+          "MAG": "2315285939",
+          "DOI": "10.1021/JA507045Z",
+          "CorpusId": 23057155
+        },
+        "title": "Correction to Adaptive Accelerated ReaxFF Reactive Dynamics with Validation from Simulating Hydrogen Combustion",
+        "year": 2014,
+        "citationCount": 50,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JA507045Z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JA507045Z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48317997",
+            "name": "T. Cheng"
+          },
+          {
+            "authorId": "1402320432",
+            "name": "A. Jaramillo-Botero"
+          },
+          {
+            "authorId": "145066604",
+            "name": "W. Goddard"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bfd807412ffcbc90451590507caf9d5762a7321c",
+        "externalIds": {
+          "MAG": "2316898251",
+          "DOI": "10.1021/CM502027J",
+          "CorpusId": 100927226
+        },
+        "title": "Surfactants with Aromatic-Group Tail and Single Quaternary Ammonium Head for Directing Single-Crystalline Mesostructured Zeolite Nanosheets",
+        "year": 2014,
+        "citationCount": 55,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/CM502027J?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/CM502027J, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144989508",
+            "name": "Dongdong Xu"
+          },
+          {
+            "authorId": "3381616",
+            "name": "Zhifeng Jing"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "144302160",
+            "name": "S. Che"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c6117550ab566e8d908e4d9b1dda77cc2c0da558",
+        "externalIds": {
+          "MAG": "2169831872",
+          "DOI": "10.1039/C4RA03768E",
+          "CorpusId": 97050418
+        },
+        "title": "Kinetic effects in predicting adsorption using the GCMC method – using CO2 adsorption on ZIFs as an example",
+        "year": 2014,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C4RA03768E?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C4RA03768E, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "2144734425",
+            "name": "Lin Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1a4c35537deaa1440cf137312974ebbc6b01b070",
+        "externalIds": {
+          "MAG": "2324964464",
+          "DOI": "10.1021/la402255m",
+          "CorpusId": 11305329,
+          "PubMed": "23944752"
+        },
+        "title": "Stability of Newton black films under mechanical stretch--a molecular dynamics study.",
+        "year": 2013,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/la402255m?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/la402255m, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111639972",
+            "name": "Zhe Shen"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2111037684",
+            "name": "Xiaoyan Liu"
+          },
+          {
+            "authorId": "2109178398",
+            "name": "Wenting Liu"
+          },
+          {
+            "authorId": "40435606",
+            "name": "M. Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3daf917f0a5ed0930c88c805a0cb5720d414078b",
+        "externalIds": {
+          "MAG": "2041089081",
+          "DOI": "10.1002/QUA.24444",
+          "CorpusId": 96172515
+        },
+        "title": "Ab initio study of the π–π interactions between CO2 and benzene, pyridine, and pyrrole",
+        "year": 2013,
+        "citationCount": 76,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/QUA.24444?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/QUA.24444, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2118172291",
+            "name": "Longhua Chen"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6bcf226508dd62690e23892b2a3f5b81623c0bb9",
+        "externalIds": {
+          "MAG": "2316670666",
+          "DOI": "10.1021/JP403326N",
+          "CorpusId": 100903345
+        },
+        "title": "Prediction of Na+/NH4+ Exchange in Faujasite Zeolite by Molecular Dynamics Simulation and Thermodynamic Integration Method",
+        "year": 2013,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP403326N?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP403326N, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144734425",
+            "name": "Lin Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75c76c2982a8892abc06751beed375e4f86ab9b1",
+        "externalIds": {
+          "MAG": "2355583818",
+          "DOI": "10.1360/032013-169",
+          "CorpusId": 102272708
+        },
+        "title": "Formation of microemulsion particles with surfactant——A coarse-grained molecular dynamics simulation study",
+        "year": 2013,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1360/032013-169?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1360/032013-169, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3367511",
+            "name": "Sijia Tong"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "46333138",
+            "name": "Liang Xin"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75fba1c5fdcad6e56e57510f46ea51858e1a7bc6",
+        "externalIds": {
+          "MAG": "2093044925",
+          "DOI": "10.1016/J.MICROMESO.2013.03.045",
+          "CorpusId": 98282721
+        },
+        "title": "Molecular engineering of microporous crystals: (VII) The molar ratio dependence of the structure-directing ability of piperazine in the crystallization of four aluminophosphates with open-frameworks",
+        "year": 2013,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MICROMESO.2013.03.045?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MICROMESO.2013.03.045, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49143996",
+            "name": "X. Tong"
+          },
+          {
+            "authorId": "49394897",
+            "name": "Jun Xu"
+          },
+          {
+            "authorId": "2116326438",
+            "name": "Xu Li"
+          },
+          {
+            "authorId": "50023917",
+            "name": "Yi Li"
+          },
+          {
+            "authorId": "6913482",
+            "name": "Wenfu Yan"
+          },
+          {
+            "authorId": "144518791",
+            "name": "Jihong Yu"
+          },
+          {
+            "authorId": "2127144",
+            "name": "F. Deng"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "6145625",
+            "name": "Da Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "de9446d1456274792cd66a76324f11259aea6c82",
+        "externalIds": {
+          "MAG": "1979261622",
+          "DOI": "10.1007/s00894-012-1738-z",
+          "CorpusId": 207039240,
+          "PubMed": "23288095"
+        },
+        "title": "Interactions of hydrogen molecules with complexes of lithium cation and aromatic nitrogen-containing heterocyclic anions",
+        "year": 2013,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00894-012-1738-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00894-012-1738-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1745c37783f6664d74866dceeb836ca9656ed582",
+        "externalIds": {
+          "MAG": "2122526134",
+          "DOI": "10.1039/C2RA20398G",
+          "CorpusId": 96708177
+        },
+        "title": "Theoretical study on the possibility of using silicon carbide nanotubes as dehydrogenation catalysts for ammonia –borane",
+        "year": 2012,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C2RA20398G?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C2RA20398G, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "224d0855708953988e8dc9bec755311458da2ac8",
+        "externalIds": {
+          "MAG": "2035620069",
+          "DOI": "10.1007/s00894-012-1482-4",
+          "CorpusId": 13294969,
+          "PubMed": "22699704"
+        },
+        "title": "Thermal conductivity of silicon and carbon hybrid monolayers: a molecular dynamics study",
+        "year": 2012,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00894-012-1482-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00894-012-1482-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144734425",
+            "name": "Lin Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2a573d82a21cf08276a504b29dec8083ad0ddfa9",
+        "externalIds": {
+          "MAG": "1988125259",
+          "DOI": "10.1016/J.MICROMESO.2012.07.021",
+          "CorpusId": 93832487
+        },
+        "title": "Molecular engineering of microporous crystals: (VI) Structure-directing effect in the crystallization process of layered aluminophosphates",
+        "year": 2012,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MICROMESO.2012.07.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MICROMESO.2012.07.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49143996",
+            "name": "X. Tong"
+          },
+          {
+            "authorId": "49394897",
+            "name": "Jun Xu"
+          },
+          {
+            "authorId": "46333138",
+            "name": "Liang Xin"
+          },
+          {
+            "authorId": "46333138",
+            "name": "Liang Xin"
+          },
+          {
+            "authorId": "2148764509",
+            "name": "Pai Huang"
+          },
+          {
+            "authorId": "46386141",
+            "name": "Huiying Lu"
+          },
+          {
+            "authorId": "2144446975",
+            "name": "Chao Wang"
+          },
+          {
+            "authorId": "6913482",
+            "name": "Wenfu Yan"
+          },
+          {
+            "authorId": "144518791",
+            "name": "Jihong Yu"
+          },
+          {
+            "authorId": "2127144",
+            "name": "F. Deng"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "6145625",
+            "name": "Da Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2d9d21e6ec9fa8f47c1bdc7fabf6a863aafe0a4a",
+        "externalIds": {
+          "MAG": "2006674840",
+          "DOI": "10.1016/J.JSSC.2012.04.011",
+          "CorpusId": 95793158
+        },
+        "title": "Formation of Mg2Ni with enhanced kinetics: Using MgH2 instead of Mg as a starting material",
+        "year": 2012,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JSSC.2012.04.011?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JSSC.2012.04.011, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145933239",
+            "name": "Bin Zhao"
+          },
+          {
+            "authorId": "143816773",
+            "name": "Fang Fang"
+          },
+          {
+            "authorId": "24005588",
+            "name": "Dalin Sun"
+          },
+          {
+            "authorId": "3454343",
+            "name": "Qingan Zhang"
+          },
+          {
+            "authorId": "3530686",
+            "name": "Shiqiang Wei"
+          },
+          {
+            "authorId": "2201271",
+            "name": "Fenglei Cao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "50552340",
+            "name": "L. Ouyang"
+          },
+          {
+            "authorId": "51473306",
+            "name": "Min Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "801f433941b9a8d62bc805cc313e9b5dd32c47f9",
+        "externalIds": {
+          "MAG": "2064018264",
+          "DOI": "10.1016/J.FLUID.2011.10.013",
+          "CorpusId": 98053805
+        },
+        "title": "Prediction of the mutual solubility of water and dipropylene glycol dimethyl ether using molecular dynamics simulation",
+        "year": 2012,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2011.10.013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2011.10.013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48317997",
+            "name": "T. Cheng"
+          },
+          {
+            "authorId": "2146312901",
+            "name": "Feng Li"
+          },
+          {
+            "authorId": "47708863",
+            "name": "J. Dai"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a4053318e893cf03ec8297fd884db2fdf571a77",
+        "externalIds": {
+          "MAG": "2333703888",
+          "DOI": "10.1021/JP3020595",
+          "CorpusId": 101292817
+        },
+        "title": "Adsorption of Ethanol Vapor on Mica Surface under Different Relative Humidities: A Molecular Simulation Study",
+        "year": 2012,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP3020595?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP3020595, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48317997",
+            "name": "T. Cheng"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ac103be888dfd4e84d3f568996a4cf359aef32b1",
+        "externalIds": {
+          "MAG": "2035465427",
+          "DOI": "10.1016/J.MICROMESO.2011.11.034",
+          "CorpusId": 95519596
+        },
+        "title": "Molecular engineering of microporous crystals: (IV) Crystallization process of microporous aluminophosphate AlPO4-11",
+        "year": 2012,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MICROMESO.2011.11.034?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MICROMESO.2011.11.034, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48317997",
+            "name": "T. Cheng"
+          },
+          {
+            "authorId": "49394897",
+            "name": "Jun Xu"
+          },
+          {
+            "authorId": "2116326438",
+            "name": "Xu Li"
+          },
+          {
+            "authorId": "50023917",
+            "name": "Yi Li"
+          },
+          {
+            "authorId": "2119454741",
+            "name": "Bin Zhang"
+          },
+          {
+            "authorId": "6913482",
+            "name": "Wenfu Yan"
+          },
+          {
+            "authorId": "144518791",
+            "name": "Jihong Yu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2127144",
+            "name": "F. Deng"
+          },
+          {
+            "authorId": "6145625",
+            "name": "Da Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e14ef177e00ab94c37e883f6a3d49279a2065b3b",
+        "externalIds": {
+          "MAG": "2069364570",
+          "DOI": "10.1021/jp210135j",
+          "CorpusId": 201346,
+          "PubMed": "22413941"
+        },
+        "title": "Development of a ReaxFF reactive force field for ettringite and study of its mechanical failure modes from reactive dynamics simulations.",
+        "year": 2012,
+        "citationCount": 98,
+        "openAccessPdf": {
+          "url": "https://authors.library.caltech.edu/records/mjebr-d1866/files/Galley_proof.pdf?download=1",
+          "status": "GREEN",
+          "license": "mit",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jp210135j?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jp210135j, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92001301",
+            "name": "Lianchi Liu"
+          },
+          {
+            "authorId": "1402320432",
+            "name": "A. Jaramillo-Botero"
+          },
+          {
+            "authorId": "145066604",
+            "name": "W. Goddard"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ec19b948b1b201789fbdbb1b1bc54292b3485a88",
+        "externalIds": {
+          "MAG": "2335648605",
+          "DOI": "10.1021/JP300221J",
+          "CorpusId": 102166972
+        },
+        "title": "Molecular Dynamics Simulations of Methanol to Olefin Reactions in HZSM-5 Zeolite Using a ReaxFF Force Field",
+        "year": 2012,
+        "citationCount": 53,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP300221J?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP300221J, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49588867",
+            "name": "C. Bai"
+          },
+          {
+            "authorId": "92001301",
+            "name": "Lianchi Liu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f3fba78b28ec34d05ff721f977232772e67a7ab2",
+        "externalIds": {
+          "MAG": "2047965808",
+          "DOI": "10.1039/C2AY25454A",
+          "CorpusId": 97685361
+        },
+        "title": "Hierarchical Fe-ZSM-5 zeolite monolithic column for enhanced phosphorylated protein immobilization and identification",
+        "year": 2012,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C2AY25454A?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C2AY25454A, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47527975",
+            "name": "Wenzhong Zhang"
+          },
+          {
+            "authorId": "12994158",
+            "name": "Deju Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2109801454",
+            "name": "Jun Yao"
+          },
+          {
+            "authorId": "9155519",
+            "name": "Fang Xu"
+          },
+          {
+            "authorId": "114492458",
+            "name": "Pengyuan Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3b1c0d4eaa8cd85e01ec8f58d5eb52a2cb696d0e",
+        "externalIds": {
+          "MAG": "1986264304",
+          "DOI": "10.1039/C0FD90025G",
+          "CorpusId": 20948358,
+          "PubMed": "22455067"
+        },
+        "title": "Incorporating magnesium and calcium cations in porous organic frameworks for high-capacity hydrogen storage.",
+        "year": 2011,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C0FD90025G?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C0FD90025G, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144734425",
+            "name": "Lin Wang"
+          },
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "439acfa83d97353a2b0360b84f4308f6fd3a2e56",
+        "externalIds": {
+          "MAG": "2101632177",
+          "DBLP": "journals/jcc/LiuS11",
+          "DOI": "10.1002/jcc.21709",
+          "CorpusId": 23510272,
+          "PubMed": "21425285"
+        },
+        "title": "Electronic ground states and vibrational frequency shifts of diatomic ligands in heme adducts",
+        "year": 2011,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/jcc.21709?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/jcc.21709, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152797939",
+            "name": "Yang Liu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "86cfe616c0c06db785a31edd455288b963d5aea9",
+        "externalIds": {
+          "MAG": "1993601154",
+          "DOI": "10.1021/jp110435p",
+          "CorpusId": 19718943,
+          "PubMed": "21510658"
+        },
+        "title": "Mechanism and kinetics for the initial steps of pyrolysis and combustion of 1,6-dicyclopropane-2,4-hexyne from ReaxFF reactive dynamics.",
+        "year": 2011,
+        "citationCount": 114,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jp110435p?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jp110435p, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92001301",
+            "name": "Lianchi Liu"
+          },
+          {
+            "authorId": "49588867",
+            "name": "C. Bai"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "30144052",
+            "name": "W. Goddard"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9a5afdb8d7cac1223e7a416d181b9fdb78fe3a88",
+        "externalIds": {
+          "MAG": "2048726254",
+          "DOI": "10.1021/jp201599t",
+          "CorpusId": 9964018,
+          "PubMed": "21888351"
+        },
+        "title": "ReaxFF-lg: correction of the ReaxFF reactive force field for London dispersion, with applications to the equations of state for energetic materials.",
+        "year": 2011,
+        "citationCount": 488,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jp201599t?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jp201599t, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92001301",
+            "name": "Lianchi Liu"
+          },
+          {
+            "authorId": "2153628843",
+            "name": "Yi Liu"
+          },
+          {
+            "authorId": "47996917",
+            "name": "S. Zybin"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "30144052",
+            "name": "W. Goddard"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cb73a91436ee8a3ce167b273316ade62103947cc",
+        "externalIds": {
+          "MAG": "2083719664",
+          "DOI": "10.1016/J.FLUID.2010.11.024",
+          "CorpusId": 97896759
+        },
+        "title": "Prediction of thermodynamic, transport and vapor–liquid equilibrium properties of binary mixtures of ethylene glycol and water",
+        "year": 2011,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2010.11.024?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2010.11.024, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47708863",
+            "name": "J. Dai"
+          },
+          {
+            "authorId": "2151979044",
+            "name": "Ling Wang"
+          },
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "2144734425",
+            "name": "Lin Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f0612c106fadb824d66d21a5507e574494a44c18",
+        "externalIds": {
+          "MAG": "2171118794",
+          "DOI": "10.1039/C1CE05999H",
+          "CorpusId": 98496939
+        },
+        "title": "Synthesis of ternary PbxSn1−xS nanocrystals with tunable band gap",
+        "year": 2011,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C1CE05999H?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C1CE05999H, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145067244",
+            "name": "Hao Wei"
+          },
+          {
+            "authorId": "3385464",
+            "name": "Yanjie Su"
+          },
+          {
+            "authorId": "2118433620",
+            "name": "Shangzhi Chen"
+          },
+          {
+            "authorId": "46394091",
+            "name": "Yang Lin"
+          },
+          {
+            "authorId": "32727525",
+            "name": "Zhi Yang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "100996631",
+            "name": "Yafei Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0d42975b03e643fbfe3bb17484109bf30dec5f3b",
+        "externalIds": {
+          "MAG": "2313696784",
+          "DOI": "10.1021/jp107002x",
+          "CorpusId": 37467081,
+          "PubMed": "20939580"
+        },
+        "title": "Classic force field for predicting surface tension and interfacial properties of sodium dodecyl sulfate.",
+        "year": 2010,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jp107002x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jp107002x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48317997",
+            "name": "T. Cheng"
+          },
+          {
+            "authorId": "2152521025",
+            "name": "Qing Chen"
+          },
+          {
+            "authorId": "2146312901",
+            "name": "Feng Li"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "36f10c442b79df16d96924d0c092b476e0beb48b",
+        "externalIds": {
+          "MAG": "2012022851",
+          "DOI": "10.1021/JP910617M",
+          "CorpusId": 95973198
+        },
+        "title": "A Two-Layer ONIOM Study on Initial Reactions of Catalytic Cracking of 1-Butene To Produce Propene and Ethene over HZSM-5 and HFAU Zeolites",
+        "year": 2010,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP910617M?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP910617M, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "2143851751",
+            "name": "Jing Yang"
+          },
+          {
+            "authorId": "2145032836",
+            "name": "Lifeng Zhao"
+          },
+          {
+            "authorId": "47708863",
+            "name": "J. Dai"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4540b576260d952cb78c1618f0560620fc6991c0",
+        "externalIds": {
+          "MAG": "2024070663",
+          "DOI": "10.1016/J.FLUID.2009.11.028",
+          "CorpusId": 96189889
+        },
+        "title": "Enthalpies of mixing predicted using molecular dynamics simulations and OPLS force field",
+        "year": 2010,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2009.11.028?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2009.11.028, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47708863",
+            "name": "J. Dai"
+          },
+          {
+            "authorId": "2141683477",
+            "name": "Xiaofeng Li"
+          },
+          {
+            "authorId": "2145032836",
+            "name": "Lifeng Zhao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "461a4f3f651535b0a2ff2e5bc670a4a281b1df6b",
+        "externalIds": {
+          "MAG": "2144653427",
+          "DOI": "10.1039/c0cp00827c",
+          "CorpusId": 3440484,
+          "PubMed": "20931118"
+        },
+        "title": "Predicting water uptake in poly(perfluorosulfonic acids) using force field simulation methods.",
+        "year": 2010,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c0cp00827c?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c0cp00827c, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2141683477",
+            "name": "Xiaofeng Li"
+          },
+          {
+            "authorId": "2146312901",
+            "name": "Feng Li"
+          },
+          {
+            "authorId": "2118757411",
+            "name": "Yue Shi"
+          },
+          {
+            "authorId": "2152521025",
+            "name": "Qing Chen"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f5fc0ef1dc4c996808e4dc805d18812b229181b",
+        "externalIds": {
+          "MAG": "2321080534",
+          "DOI": "10.1021/JZ100894U",
+          "CorpusId": 100951945
+        },
+        "title": "Computational Design of Porous Organic Frameworks for High-Capacity Hydrogen Storage by Incorporating Lithium Tetrazolide Moieties",
+        "year": 2010,
+        "citationCount": 40,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JZ100894U?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JZ100894U, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108939113",
+            "name": "Yingxin Sun"
+          },
+          {
+            "authorId": "6027972",
+            "name": "T. Ben"
+          },
+          {
+            "authorId": "2144734425",
+            "name": "Lin Wang"
+          },
+          {
+            "authorId": "144456432",
+            "name": "S. Qiu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1fbdd9693e8a448c459edbfc226901967fbd53ce",
+        "externalIds": {
+          "MAG": "2120239485",
+          "DOI": "10.1039/b904095a",
+          "CorpusId": 5676823,
+          "PubMed": "19462068"
+        },
+        "title": "Conformational isomers of extraordinary stability: carboxamidate-bridged dimetalloorganic compounds.",
+        "year": 2009,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/b904095a?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/b904095a, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49598656",
+            "name": "Jianping Xie"
+          },
+          {
+            "authorId": "92153884",
+            "name": "Lei Zhou"
+          },
+          {
+            "authorId": "5945307",
+            "name": "P. Zavalij"
+          },
+          {
+            "authorId": "46492969",
+            "name": "M. Doyle"
+          },
+          {
+            "authorId": "2108940155",
+            "name": "Yinxin Sun"
+          },
+          {
+            "authorId": "2152797939",
+            "name": "Yang Liu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2da38f3a3ba581b56710e128b1150e50026df22a",
+        "externalIds": {
+          "MAG": "1559725706",
+          "DOI": "10.1063/1.3108364",
+          "CorpusId": 93145182
+        },
+        "title": "Molecular Simulation of Equilibrium Solubility and Diffusion of Water in Polymer Electrolyte Membranes",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.3108364?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.3108364, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2141683477",
+            "name": "Xiaofeng Li"
+          },
+          {
+            "authorId": "2146312901",
+            "name": "Feng Li"
+          },
+          {
+            "authorId": "2118757411",
+            "name": "Yue Shi"
+          },
+          {
+            "authorId": "2152521025",
+            "name": "Qing Chen"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3535cb994c72dd0f1fe1141777ce1d3be74148f5",
+        "externalIds": {
+          "MAG": "1985699520",
+          "DOI": "10.1016/J.FLUID.2009.07.023",
+          "CorpusId": 93173349
+        },
+        "title": "Prediction of partition coefficients and infinite dilution activity coefficients of 1-ethylpropylamine and 3-methyl-1-pentanol using force field methods",
+        "year": 2009,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2009.07.023?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2009.07.023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49421824",
+            "name": "Yang Liu"
+          },
+          {
+            "authorId": "2141683477",
+            "name": "Xiaofeng Li"
+          },
+          {
+            "authorId": "2151979044",
+            "name": "Ling Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "467505c388e10847e2c36678bd00d6a39295035c",
+        "externalIds": {
+          "MAG": "2072567117",
+          "DOI": "10.1016/j.jhazmat.2009.01.052",
+          "CorpusId": 30011954,
+          "PubMed": "19231074"
+        },
+        "title": "Molecular dynamics simulations of AP/HMX composite with a modified force field.",
+        "year": 2009,
+        "citationCount": 70,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jhazmat.2009.01.052?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jhazmat.2009.01.052, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8480657",
+            "name": "Weihua Zhu"
+          },
+          {
+            "authorId": "2108203451",
+            "name": "Xijun Wang"
+          },
+          {
+            "authorId": "3350225",
+            "name": "Jijun Xiao"
+          },
+          {
+            "authorId": "8480657",
+            "name": "Weihua Zhu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2704547",
+            "name": "Heming Xiao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "90ee05536fa9de5b9183172560b95ddaf922cb67",
+        "externalIds": {
+          "MAG": "2269424394",
+          "DOI": "10.1007/S11426-009-0053-8",
+          "CorpusId": 101018238
+        },
+        "title": "A theoretical study of hydrothermal stability of P-modified ZSM-5 zeolites",
+        "year": 2009,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S11426-009-0053-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S11426-009-0053-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143851751",
+            "name": "Jing Yang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bc836d44870507cb5fb71ea29217ca647f2db3a3",
+        "externalIds": {
+          "MAG": "2063006849",
+          "DOI": "10.1021/JP907921Q",
+          "CorpusId": 97356343
+        },
+        "title": "An Ab Initio Force Field for Predicting Hydrogen Storage in IRMOF Materials",
+        "year": 2009,
+        "citationCount": 49,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP907921Q?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP907921Q, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "118454875",
+            "name": "Jia Fu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c7917d4a55dc406f15cfd7c24183cccbbfd3e898",
+        "externalIds": {
+          "MAG": "2036075263",
+          "DOI": "10.1021/JP811413M",
+          "CorpusId": 96408240
+        },
+        "title": "Simulation of NH3 Temperature-Programmed Desorption Curves Using an ab Initio Force Field",
+        "year": 2009,
+        "citationCount": 33,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP811413M?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP811413M, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92001301",
+            "name": "Lianchi Liu"
+          },
+          {
+            "authorId": "2145032836",
+            "name": "Lifeng Zhao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f69958d6cada782a87f65ad4a77d80e90945e7ab",
+        "externalIds": {
+          "MAG": "2075815179",
+          "DOI": "10.1016/J.MOLSTRUC.2008.06.020",
+          "CorpusId": 96574929
+        },
+        "title": "Ground and excited states calculations of 7-phenylamino-substituted coumarins",
+        "year": 2009,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MOLSTRUC.2008.06.020?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MOLSTRUC.2008.06.020, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112878941",
+            "name": "Bo Xu"
+          },
+          {
+            "authorId": "2143852412",
+            "name": "Jing Yang"
+          },
+          {
+            "authorId": "144499117",
+            "name": "Xuesong Jiang"
+          },
+          {
+            "authorId": "2146017052",
+            "name": "Yuanlong Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "121164459",
+            "name": "Jie Yin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "20346586ca16d586a74ca381829cc09324ab2fa1",
+        "externalIds": {
+          "MAG": "2085550967",
+          "DOI": "10.1063/1.2936986",
+          "CorpusId": 11743839,
+          "PubMed": "19045152"
+        },
+        "title": "On the accuracy of predicting shear viscosity of molecular liquids using the periodic perturbation method.",
+        "year": 2008,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2936986?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2936986, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145032836",
+            "name": "Lifeng Zhao"
+          },
+          {
+            "authorId": "48317997",
+            "name": "T. Cheng"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "247155e9656bdccb2599b6a117c51ffb122acac0",
+        "externalIds": {
+          "MAG": "2152220498",
+          "DOI": "10.1007/S11426-008-0079-3",
+          "CorpusId": 98078093
+        },
+        "title": "Prediction of adsorption of small molecules in porous materials based on ab initio force field method",
+        "year": 2008,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S11426-008-0079-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S11426-008-0079-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92001301",
+            "name": "Lianchi Liu"
+          },
+          {
+            "authorId": "118454875",
+            "name": "Jia Fu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6c0b260926fb18e1223b019b11a86f735d96b85a",
+        "externalIds": {
+          "MAG": "1989829479",
+          "DOI": "10.1016/J.FLUID.2008.06.021",
+          "CorpusId": 95552520
+        },
+        "title": "One force field for predicting multiple thermodynamic properties of liquid and vapor ethylene oxide",
+        "year": 2008,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2008.06.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2008.06.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2141683477",
+            "name": "Xiaofeng Li"
+          },
+          {
+            "authorId": "2145032836",
+            "name": "Lifeng Zhao"
+          },
+          {
+            "authorId": "48317997",
+            "name": "T. Cheng"
+          },
+          {
+            "authorId": "92001301",
+            "name": "Lianchi Liu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a4ecf9b65d06a90fff26a791755b443b6b12e112",
+        "externalIds": {
+          "MAG": "2091883276",
+          "DOI": "10.1021/JP7112522",
+          "CorpusId": 97272855
+        },
+        "title": "Silicon-induced strain relaxation and enhanced gallium surfactant effects on gallium nitride island shaping",
+        "year": 2008,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP7112522?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP7112522, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48085517",
+            "name": "Z. Fang"
+          },
+          {
+            "authorId": "2107473338",
+            "name": "J. Y. Kang"
+          },
+          {
+            "authorId": "71732474",
+            "name": "Wei Huang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2115193380",
+            "name": "M. Lu"
+          },
+          {
+            "authorId": "92017496",
+            "name": "and J. F. Kong"
+          },
+          {
+            "authorId": "145964599",
+            "name": "W. Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed11ebae73413583cd9084cea499b93e2c7c2475",
+        "externalIds": {
+          "MAG": "2005399001",
+          "DOI": "10.1021/jp710217p",
+          "CorpusId": 21547897,
+          "PubMed": "18303868"
+        },
+        "title": "Electrostatic and covalent contributions in the coordination bonds of transition metal complexes.",
+        "year": 2008,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jp710217p?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jp710217p, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9482969",
+            "name": "Z. Xiong"
+          },
+          {
+            "authorId": "2152797939",
+            "name": "Yang Liu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21b8eda188a525d3313ef14ef5008bb549d56035",
+        "externalIds": {
+          "MAG": "2057166233",
+          "DOI": "10.1021/JP071775Y",
+          "CorpusId": 96571752
+        },
+        "title": "Semi-ionic Model for Metal Oxides and Their Interfaces with Organic Molecules",
+        "year": 2007,
+        "citationCount": 77,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP071775Y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP071775Y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145032836",
+            "name": "Lifeng Zhao"
+          },
+          {
+            "authorId": "2148925170",
+            "name": "A. Liu"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c99c2ef009ab3f28f59b84a102fd80f09e856100",
+        "externalIds": {
+          "MAG": "2030340999",
+          "DOI": "10.1016/J.FLUID.2007.06.028",
+          "CorpusId": 94861748
+        },
+        "title": "Prediction of shear viscosities using periodic perturbation method and OPLS force field",
+        "year": 2007,
+        "citationCount": 36,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2007.06.028?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2007.06.028, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145032836",
+            "name": "Lifeng Zhao"
+          },
+          {
+            "authorId": "2108203451",
+            "name": "Xijun Wang"
+          },
+          {
+            "authorId": "2151979044",
+            "name": "Ling Wang"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "58f19744b3d3b97614bf8e2f73e78de3fcbeadde",
+        "externalIds": {
+          "MAG": "1992146822",
+          "DOI": "10.1021/JP055329R",
+          "CorpusId": 19495745,
+          "PubMed": "16553392"
+        },
+        "title": "Microsolvation effect, hydrogen-bonding pattern, and electron affinity of the uracil-water complexes U-(H2O)n (n = 1, 2, 3).",
+        "year": 2006,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP055329R?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP055329R, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8537966",
+            "name": "Xiaoguang Bao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2103078",
+            "name": "N. Wong"
+          },
+          {
+            "authorId": "3300567",
+            "name": "J. Gu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "97d48544b6d2954bfe4c7894a1c8c00506ee335a",
+        "externalIds": {
+          "MAG": "2168154738",
+          "DOI": "10.1016/J.FLUID.2005.05.007",
+          "CorpusId": 97540031
+        },
+        "title": "Prediction of the heat of mixing for binary fluids using molecular dynamics simulation",
+        "year": 2005,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2005.05.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2005.05.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47708863",
+            "name": "J. Dai"
+          },
+          {
+            "authorId": "49763028",
+            "name": "Chuanjie Wu"
+          },
+          {
+            "authorId": "8537966",
+            "name": "Xiaoguang Bao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b641480fba4a2bd83b84dcf0448bed2962a54f21",
+        "externalIds": {
+          "MAG": "2042954818",
+          "DOI": "10.1016/J.FLUID.2005.08.008",
+          "CorpusId": 98322352
+        },
+        "title": "Prediction of Henry's law constants of small gas molecules in liquid ethylene oxide and ethanol using force field methods",
+        "year": 2005,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2005.08.008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2005.08.008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49763028",
+            "name": "Chuanjie Wu"
+          },
+          {
+            "authorId": "2141683477",
+            "name": "Xiaofeng Li"
+          },
+          {
+            "authorId": "47708863",
+            "name": "J. Dai"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c5927dcda58f6e76b5a1c00b1396b67ab3511c83",
+        "externalIds": {
+          "MAG": "2074810115",
+          "DOI": "10.1016/J.THEOCHEM.2005.03.040",
+          "CorpusId": 97082141
+        },
+        "title": "An ab initio study of the alpha-fluorination effects on phosphatase inhibitors",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.THEOCHEM.2005.03.040?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.THEOCHEM.2005.03.040, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49763028",
+            "name": "Chuanjie Wu"
+          },
+          {
+            "authorId": "145337407",
+            "name": "K. Zhao"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bd588c5ad3a72ce69bb870e0720cd62c06a01fb4",
+        "externalIds": {
+          "MAG": "1994615485",
+          "DOI": "10.1016/J.FLUID.2003.11.001",
+          "CorpusId": 94923315
+        },
+        "title": "Prediction of fluid densities using automatically derived VDW parameters",
+        "year": 2004,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FLUID.2003.11.001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FLUID.2003.11.001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dbfc27d136937fd8ccbcba3db0fde9f887f06bef",
+        "externalIds": {
+          "MAG": "2151258883",
+          "DBLP": "journals/jcc/McQuaidSR04",
+          "DOI": "10.1002/jcc.10316",
+          "CorpusId": 8069730,
+          "PubMed": "14634994"
+        },
+        "title": "Development and validation of COMPASS force field parameters for molecules with aliphatic azide chains",
+        "year": 2004,
+        "citationCount": 217,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/jcc.10316?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/jcc.10316, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153703640",
+            "name": "M. McQuaid"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "96135306",
+            "name": "D. Rigby"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21b8826ef977f8f9663f05f3ca7239723d44964a",
+        "externalIds": {
+          "MAG": "1988771277",
+          "DOI": "10.1021/JP992913P",
+          "CorpusId": 93676038
+        },
+        "title": "COMPASS Force Field for 14 Inorganic Molecules, He, Ne, Ar, Kr, Xe, H2, O2, N2, NO, CO, CO2, NO2, CS2, and SO2, in Liquid Phases",
+        "year": 2000,
+        "citationCount": 199,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP992913P?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP992913P, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2119894273",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "144568307",
+            "name": "Yi Ren"
+          },
+          {
+            "authorId": "33114172",
+            "name": "An-Min Tian"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7f9d4901972ea6e86d505f43bbde322a6ef93fb3",
+        "externalIds": {
+          "MAG": "1985661020",
+          "DOI": "10.1021/JP991786U",
+          "CorpusId": 93418037
+        },
+        "title": "Molecular Modeling of Energetic Materials: The Parameterization and Validation of Nitrate Esters in the COMPASS Force Field",
+        "year": 2000,
+        "citationCount": 452,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP991786U?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP991786U, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5752622",
+            "name": "S. Bunte"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0c3b76c6d8e33276055e43a243bcabd1ca85dd7c",
+        "externalIds": {
+          "MAG": "2024955711",
+          "DOI": "10.1016/S1089-3156(98)00042-7",
+          "CorpusId": 95665447
+        },
+        "title": "The COMPASS force field: parameterization and validation for phosphazenes",
+        "year": 1998,
+        "citationCount": 1206,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S1089-3156(98)00042-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S1089-3156(98)00042-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "78671947",
+            "name": "Pengyu Y. Ren"
+          },
+          {
+            "authorId": "91302193",
+            "name": "J. Fried"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "05f44b854d2869112d2d8c1b0c1f990cb148ad79",
+        "externalIds": {
+          "MAG": "2010182933",
+          "DOI": "10.1002/(SICI)1097-0126(199711)44:3<311::AID-PI880>3.0.CO;2-H",
+          "CorpusId": 94998837
+        },
+        "title": "Computer simulations of poly(ethylene oxide): force field, pvt diagram and cyclization behaviour",
+        "year": 1997,
+        "citationCount": 423,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/(SICI)1097-0126(199711)44:3<311::AID-PI880>3.0.CO;2-H?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/(SICI)1097-0126(199711)44:3<311::AID-PI880>3.0.CO;2-H, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "96135306",
+            "name": "D. Rigby"
+          },
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "2457143",
+            "name": "B. Eichinger"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4f6f820795455af7a802645c3a4d2892354681cd",
+        "externalIds": {
+          "MAG": "2027245438",
+          "DOI": "10.1021/JA963077P",
+          "CorpusId": 94820029
+        },
+        "title": "Molecular Structures and Conformations of PolyphosphazenesA Study Based on Density Functional Calculations of Oligomers",
+        "year": 1997,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JA963077P?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JA963077P, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a18502cb82da1e97597f7f874f68a2864853a719",
+        "externalIds": {
+          "MAG": "2113709266",
+          "DOI": "10.1016/S1386-1425(97)00013-9",
+          "CorpusId": 98322790
+        },
+        "title": "Polysiloxanes: ab initio force field and structural, conformational and thermophysical properties",
+        "year": 1997,
+        "citationCount": 243,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S1386-1425(97)00013-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S1386-1425(97)00013-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "96135306",
+            "name": "D. Rigby"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a51c41158edf37d3d6fec8eb1d5057e74209b5c7",
+        "externalIds": {
+          "MAG": "1992138082",
+          "DOI": "10.1063/1.470826",
+          "CorpusId": 95616127
+        },
+        "title": "Computation of polarizability anisotropies for molecules in dilute solution: An approach to the local field correction",
+        "year": 1996,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.470826?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.470826, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "91062654",
+            "name": "S. J. Mumby"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0c3553de0636e93f338edce9828156d6891e22c4",
+        "externalIds": {
+          "MAG": "1985703955",
+          "DOI": "10.1021/J100016A022",
+          "CorpusId": 94095390
+        },
+        "title": "Ab Initio Calculations on Small Molecule Analogs of Polycarbonates",
+        "year": 1995,
+        "citationCount": 125,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/J100016A022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/J100016A022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "91062654",
+            "name": "S. J. Mumby"
+          },
+          {
+            "authorId": "143891386",
+            "name": "J. Maple"
+          },
+          {
+            "authorId": "143770231",
+            "name": "A. Hagler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "38c19f6945717388b582fe514c6d30e4722997a1",
+        "externalIds": {
+          "MAG": "2006571183",
+          "DOI": "10.1021/MA00107A006",
+          "CorpusId": 95232204
+        },
+        "title": "Ab initio calculations and force field development for computer simulation of polysilanes",
+        "year": 1995,
+        "citationCount": 579,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/MA00107A006?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/MA00107A006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "74315487c7b5d226dc6f41eb17d78c32b34cd8f8",
+        "externalIds": {
+          "DBLP": "journals/jcc/Sun94",
+          "MAG": "2020534103",
+          "DOI": "10.1002/jcc.540150708",
+          "CorpusId": 3259760
+        },
+        "title": "Force field for computation of conformational energies, structures, and vibrational frequencies of aromatic polyesters",
+        "year": 1994,
+        "citationCount": 414,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/jcc.540150708?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/jcc.540150708, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ec971923a0a0e6a9e96fb835300d38c5377acb6f",
+        "externalIds": {
+          "MAG": "2072976471",
+          "DOI": "10.1021/JA00086A030",
+          "CorpusId": 96937625
+        },
+        "title": "An ab Initio CFF93 All-Atom Force Field for Polycarbonates",
+        "year": 1994,
+        "citationCount": 1073,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JA00086A030?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JA00086A030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "91062654",
+            "name": "S. J. Mumby"
+          },
+          {
+            "authorId": "143891386",
+            "name": "J. Maple"
+          },
+          {
+            "authorId": "143770231",
+            "name": "A. Hagler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ada75d18b67eff5ebd18c1d53769b41c2df12702",
+        "externalIds": {
+          "MAG": "55181399",
+          "DOI": "10.1016/B978-0-444-89778-7.50107-9",
+          "CorpusId": 92596479
+        },
+        "title": "Atomistic Simulations of Hydrogen Bonded Polyurethanes",
+        "year": 1993,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/B978-0-444-89778-7.50107-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/B978-0-444-89778-7.50107-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f000f95349fef80999d978de2de165aeaa20b3c1",
+        "externalIds": {
+          "MAG": "2007409364",
+          "DOI": "10.1021/MA00074A014",
+          "CorpusId": 94856629
+        },
+        "title": "Ab initio characterizations of molecular structures, conformation energies, and hydrogen-bonding properties for polyurethane hard segments",
+        "year": 1993,
+        "citationCount": 124,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/MA00074A014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/MA00074A014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "15814727f6f6d8eacfd6cf4f33a9dd4e216a9191",
+        "externalIds": {
+          "MAG": "2086477961",
+          "DOI": "10.1063/1.462082",
+          "CorpusId": 96643968
+        },
+        "title": "The infrared spectrum and structure of hydrogen fluoride clusters and the liquid : semiclassical and classical studies",
+        "year": 1992,
+        "citationCount": 36,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.462082?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.462082, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "144909993",
+            "name": "R. Watts"
+          },
+          {
+            "authorId": "7386540",
+            "name": "U. Buck"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3eb24f38ed994da6b83ceac77d453f9e300381de",
+        "externalIds": {
+          "MAG": "2089431929",
+          "DOI": "10.1063/1.458410",
+          "CorpusId": 98001038
+        },
+        "title": "Diffusion Monte Carlo simulations of hydrogen fluoride dimers",
+        "year": 1990,
+        "citationCount": 73,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.458410?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.458410, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "144909993",
+            "name": "R. Watts"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0f42b1027e133bbf3a0fe2eddc8e86aec621c791",
+        "externalIds": {
+          "MAG": "2087526697",
+          "DOI": "10.1021/JA00251A041",
+          "CorpusId": 97473940
+        },
+        "title": "Why are .pi. bonds to phosphorus more stable toward addition reactions than .pi. bonds to silicon",
+        "year": 1987,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JA00251A041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JA00251A041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144571028",
+            "name": "Huai Sun"
+          },
+          {
+            "authorId": "1896779",
+            "name": "D. Hrovat"
+          },
+          {
+            "authorId": "2179143",
+            "name": "W. T. Borden"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

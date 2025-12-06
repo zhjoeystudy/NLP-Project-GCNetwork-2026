@@ -1,0 +1,1841 @@
+{
+  "name": "Zhaoguang Wang",
+  "author_ids": [
+    "1876809314"
+  ],
+  "author_data": {
+    "authorId": "1876809314",
+    "name": "Zhaoguang Wang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "6f7c7dc9ac081b7ead86ffc0ed07c725795d3453",
+        "externalIds": {
+          "DOI": "10.1016/j.snb.2023.133875",
+          "CorpusId": 258318436
+        },
+        "title": "SERS/photothermal-based dual-modal lateral flow immunoassays for sensitive and simultaneous antigen detection of respiratory viral infections",
+        "year": 2023,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.snb.2023.133875?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.snb.2023.133875, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149043757",
+            "name": "Jiajie Liang"
+          },
+          {
+            "authorId": "1734221",
+            "name": "Lei Wu"
+          },
+          {
+            "authorId": "2143382214",
+            "name": "Yaqi Wang"
+          },
+          {
+            "authorId": "118115534",
+            "name": "Wanli Liang"
+          },
+          {
+            "authorId": "72107154",
+            "name": "Yanqiang Hao"
+          },
+          {
+            "authorId": "2215317298",
+            "name": "Minzhang Tan"
+          },
+          {
+            "authorId": "2153498394",
+            "name": "Guanbo He"
+          },
+          {
+            "authorId": "2215300608",
+            "name": "Dequan Lv"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2215300289",
+            "name": "Tengyue Zeng"
+          },
+          {
+            "authorId": "2118044924",
+            "name": "Xiaoli Zhang"
+          },
+          {
+            "authorId": "2110373903",
+            "name": "Chen Lu"
+          },
+          {
+            "authorId": "15082003",
+            "name": "Qifang Song"
+          },
+          {
+            "authorId": "2054591733",
+            "name": "Bin Peng"
+          },
+          {
+            "authorId": "153198990",
+            "name": "J. Zhao"
+          },
+          {
+            "authorId": "2215376712",
+            "name": "Bing Zhu"
+          },
+          {
+            "authorId": "2111321025",
+            "name": "Yong Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8484ae682c3b2cf2db701c0ec1fe321a9df264c9",
+        "externalIds": {
+          "DOI": "10.1016/j.icheatmasstransfer.2023.106894",
+          "CorpusId": 259468700
+        },
+        "title": "Temporal design of flow intermittency in grooved channel for advanced heat transfer enhancement",
+        "year": 2023,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.icheatmasstransfer.2023.106894?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.icheatmasstransfer.2023.106894, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2192942431",
+            "name": "Zhihan Zhang"
+          },
+          {
+            "authorId": "40344116",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a6a738aab7c3e7f0433d8634a3e242837ea04e2",
+        "externalIds": {
+          "DOI": "10.1080/10407782.2023.2165581",
+          "CorpusId": 257320020
+        },
+        "title": "Energy buffer mechanism for heat transfer enhancement in grooved channel cooling with flow intermittency",
+        "year": 2023,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10407782.2023.2165581?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10407782.2023.2165581, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109087106",
+            "name": "Zhihan Zhang"
+          },
+          {
+            "authorId": "2217908055",
+            "name": "Yujie Tang"
+          },
+          {
+            "authorId": "40344116",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": "Abstract Driven by the ever-growing heat load in industrial applications such as fast charging electrical vehicle batteries and high-performance processors, advanced cooling technologies for efficient thermal management are urgently needed. This numerical work demonstrates the great potential of flow intermittency in grooved channels for thermal performance improvement at laminar condition, and aims to reveal the underlying mechanism that governs the heat transfer enhancement. The open-source computational fluid dynamics code OpenFOAM is employed to resolve the intermittent channel flow with triangular surface grooves. The time-averaged Reynolds number Re m = 100 and the Strouhal number St = 0.2 are maintained, while the close time ratio γ ranges from 0.1 to 0.9. The thermal performance improvement is attributed to the “energy buffer” mechanism by cavity vortices, which induces strong near-wall reverse flow and promotes effective mainstream-boundary flow mixing. The results indicate that the averaged surface Nusselt number consistently increases with the close time ratio and at γ = 0.9 reaches 1.9 times of the steady-flow value. Particularly the heat transfer performance inside grooves is remarkably improved by a maximum of 175%. This novel concept of synergizing flow intermittency and surface structure achieves notable heat transfer enhancement under constant coolant consumption, and shows ample design space for further optimization."
+      },
+      {
+        "paperId": "af7c3f1aa2cc438e6bbd84383f5c514657a90413",
+        "externalIds": {
+          "ArXiv": "2306.02352",
+          "CorpusId": 259076432
+        },
+        "title": "Mechanical transistors for logic-with-memory computing",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.02352, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2123906864",
+            "name": "Huyue Chen"
+          },
+          {
+            "authorId": "2116334055",
+            "name": "Chao Song"
+          },
+          {
+            "authorId": "2109165012",
+            "name": "Jiahao Wu"
+          },
+          {
+            "authorId": "2120933964",
+            "name": "Bihui Zou"
+          },
+          {
+            "authorId": "2109086588",
+            "name": "Zhihan Zhang"
+          },
+          {
+            "authorId": "2218802242",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2218856190",
+            "name": "Wenming Zhang"
+          },
+          {
+            "authorId": "2067609804",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "47771603",
+            "name": "Jaehyung Ju"
+          }
+        ],
+        "abstract": "As a potential revolutionary topic in future information processing, mechanical computing has gained tremendous attention for replacing or supplementing conventional electronics vulnerable to power outages, security attacks, and harsh environments. Despite its potential for constructing intelligent matter towards nonclassical computing systems beyond the von Neumann architecture, most works on mechanical computing demonstrated that the ad hoc design of simple logic gates cannot fully realize a universal mechanical processing framework involving interconnected arithmetic logic components and memory. However, such a logic-with-memory computing architecture is critical for complex and persistent state-dependent computations such as sequential logic. Here we propose a mechanical transistor (M-Transistor), abstracting omnipresent temperatures as the input-output mechanical bits, which consists of a metamaterial thermal channel as the gate terminal driving a nonlinear bistable soft actuator to selectively connect the output terminal to two other variable thermal sources. This M-Transistor is an elementary unit to modularly form various combinational and sequential circuits, such as complex logic gates, registers (volatile memory), and long-term memories (non-volatile memory) with much fewer units than the electronic counterparts. Moreover, they can establish a universal processing core comprising an arithmetic circuit and a register in a compact, reprogrammable network involving periodic read, write, memory, and logic operations of the mechanical bits. Our work contributes to realizing a non-electric universal mechanical computing architecture that combines multidisciplinary engineering with structural mechanics, materials science, thermal engineering, physical intelligence, and computational science."
+      },
+      {
+        "paperId": "970c695736b3931bb29312da533f24e1f0bf9f06",
+        "externalIds": {
+          "DOI": "10.3390/aerospace9100627",
+          "CorpusId": 253070971
+        },
+        "title": "Influence of Gas-to-Wall Temperature Ratio on the Leakage Flow and Cooling Performance of a Turbine Squealer Tip",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2226-4310/9/10/627/pdf?version=1666273183",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/aerospace9100627?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/aerospace9100627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48985980",
+            "name": "Dongjie Yan"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2155869029",
+            "name": "Jie Li"
+          },
+          {
+            "authorId": "2113721944",
+            "name": "Wenbo Xie"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2145894685",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": "In high-pressure turbines, there is a large difference in temperature between the mainstream and the turbine blade surface. Most of the turbine blade tip heat transfer studies were conducted under the assumption that the Over-Tip-Leakage (OTL) flow field is independent of the wall thermal condition. Recent numerical and experimental studies have revealed that the two-way coupling effect between aerodynamics and heat transfer should not be neglected. The heat transfer coefficient obtained by the conventional method is not able to match the realistic engine condition accurately. This study investigates the impact of the wall thermal boundary condition on the tip cooling performance of squealer turbine blades. The RANS CFD result was validated against experimental tip heat transfer data obtained from a high-speed test rig with the effect of high-speed relative casing motion. The aerothermal performance for both uncooled and cooled squealer tips was studied at two different gas-to-wall temperature ratios, 1.7 and 1.1; the reference temperature is 204 K. It was found that the location and strength of cavity vortices varied with different wall thermal boundary conditions, leading to different signatures in tip heat transfer and cooling performance. It is recommended that the experimental heat transfer data and film cooling effectiveness obtained at the near-adiabatic wall boundary condition should be corrected before their application to the tip cooling design process. It would be more reliable to match the wall-to-gas temperature ratio during the tip experimental study."
+      },
+      {
+        "paperId": "a6a057e5c227ff77394b78f3d6d031217d04c013",
+        "externalIds": {
+          "DOI": "10.1109/IEMT55343.2022.9969473",
+          "CorpusId": 254459263
+        },
+        "title": "Co-Design of Intermittent Jet and Surface Structure for Heat Sink Cooling Enhancement",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEMT55343.2022.9969473?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEMT55343.2022.9969473, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2195049499",
+            "name": "Xincheng Wu"
+          },
+          {
+            "authorId": "49707190",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2145894685",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": "With the rise of dark silicon, liquid cooling has become essential for high-performance integrated circuits, like central processing units (CPUs), to support continuous and reliable operations. The state-of-the-art liquid cooling designs commonly adopt quasi-steady coolant flow rate and suffer deteriorating cooling efficiency as the thermal boundary layer develops. This work introduces an intermittent jet and surface structure co-design approach for electronics cooling, and demonstrates the enhancement of cooling performance by both numerical simulation and experimental measurement. The proposed co-design approach is evaluated based on a commercial CPU liquid cooler. The coolant flow rate is controlled to follow a trapezoidal waveform, and the heat sink surface is manufactured with cylindrical grooves. The numerical results show that the flow intermittency continually disrupts the growth of thermal boundary layer and promotes secondary motion of cavity vortices, leading to a reduction of the overall thermal resistance up to 35%. The cooling performance is consistently improved as the duty cycle decreases and the intermittency frequency increases. This tendency is confirmed by experimental results conducted at the same intermittency conditions and heat sink geometries."
+      },
+      {
+        "paperId": "d16828196f43d9ce400c043557931c009f9ec89e",
+        "externalIds": {
+          "DOI": "10.1109/ICACR55854.2022.9935549",
+          "CorpusId": 253270862
+        },
+        "title": "A Hybrid Data Storage Method for a Robotic Arm Digital Twin Prototype",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICACR55854.2022.9935549?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICACR55854.2022.9935549, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2189584993",
+            "name": "Yijia Lou"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2189580304",
+            "name": "Shuimiao Du"
+          },
+          {
+            "authorId": "2189579136",
+            "name": "Wanyu Liu"
+          },
+          {
+            "authorId": "2189584292",
+            "name": "Suyao Kong"
+          }
+        ],
+        "abstract": "This paper constructs a digital twin system of robotic arm on Unity3D platform, since the digital twin system needs to store a large amount of data, we selected, in this paper, a hybrid data storage method by optimizing the database storage structure: adopting a row-based storage structure for storing real-time data and a column-based storage structure for storing historical data. Real-time data is stored with the help of SQLite database and historical data is stored with the help of HBase. Experiments illustrated that we could achieve the preliminary goal of storing data of digital twin system in a reasonable and accurate way."
+      },
+      {
+        "paperId": "e43c2d1adff340d9c79ba15da6071f7f913a61d6",
+        "externalIds": {
+          "DOI": "10.1016/j.jce.2022.01.007",
+          "CorpusId": 219326371
+        },
+        "title": "The competence-loyalty tradeoff in China's political selection",
+        "year": 2022,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jce.2022.01.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jce.2022.01.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "49483576",
+            "name": "Yang Yao"
+          },
+          {
+            "authorId": "2383204279",
+            "name": "Junni Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9691741d0cbe18e7426d35323abda45b39bbc822",
+        "externalIds": {
+          "MAG": "3176727726",
+          "DOI": "10.1016/J.IJMULTIPHASEFLOW.2021.103723",
+          "CorpusId": 237706392
+        },
+        "title": "Secondary Atomization of Liquid Metal Droplets at Moderate Weber Numbers",
+        "year": 2021,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJMULTIPHASEFLOW.2021.103723?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJMULTIPHASEFLOW.2021.103723, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103589685",
+            "name": "T. Hopfes"
+          },
+          {
+            "authorId": "50424217",
+            "name": "J. Petersen"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "91022121",
+            "name": "M. Giglmaier"
+          },
+          {
+            "authorId": "1686492",
+            "name": "N. Adams"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e5d2c867fa53332cb3f57660b5457e9744265462",
+        "externalIds": {
+          "MAG": "3126149383",
+          "DOI": "10.1063/5.0039098",
+          "CorpusId": 234037757
+        },
+        "title": "Experimental investigation of shock-induced tandem droplet breakup",
+        "year": 2021,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://mediatum.ub.tum.de/doc/1595511/document.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0039098?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0039098, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "103589685",
+            "name": "T. Hopfes"
+          },
+          {
+            "authorId": "91022121",
+            "name": "M. Giglmaier"
+          },
+          {
+            "authorId": "1686492",
+            "name": "N. Adams"
+          }
+        ],
+        "abstract": "For deeper insights into the dynamics of dense sprays, the present experimental work investigates the shock-induced breakup of two identically sized water droplets in tandem formation. The breakup process is visualized in a shadowgraph system and captured by an ultra-high-speed camera. The experimental Weber number ranges from 13 to 180, and the separation distance between the droplets is varied between 1.2 and 10.5 times of the droplet diameter. While the tandem formation exerts marginal influence on the lead droplet, the breakup intensity of the trailing droplet is consistently attenuated as the separation distance falls below critical levels. The time of initial deformation is postponed, the maximum cross-stream diameter is reduced, and the mean drag coefficient is lowered. These effects are more profound at lower Weber numbers and closer separation distances. The attenuation of the breakup intensity is also reflected by the formation of smaller bags in bag and bag-and-stamen morphologies and by the narrower cross-stream dispersion of fragments in multibag and shear stripping morphologies. When positioned in close proximity to the lead droplet, the trailing droplet fails to follow the conventional breakup morphologies. Instead, it either punctures or coalesces with the lead droplet."
+      },
+      {
+        "paperId": "37322e125a9a482debd75c49738acb8afaeed519",
+        "externalIds": {
+          "PubMedCentral": "7415765",
+          "MAG": "3047700704",
+          "DOI": "10.1007/s00348-020-03026-1",
+          "CorpusId": 221112873,
+          "PubMed": "32801446"
+        },
+        "title": "Effect of Mach number on droplet aerobreakup in shear stripping regime",
+        "year": 2020,
+        "citationCount": 52,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/s00348-020-03026-1.pdf",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7415765, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "103589685",
+            "name": "T. Hopfes"
+          },
+          {
+            "authorId": "91022121",
+            "name": "M. Giglmaier"
+          },
+          {
+            "authorId": "1686492",
+            "name": "N. Adams"
+          }
+        ],
+        "abstract": "The present experimental study investigates the shear stripping breakup of single droplets in subsonic and supersonic gaseous flows. In contrast to most research that places emphasis on the Weber number (We), we focus on the individual effects exerted by flow Mach (M∞) and Reynolds numbers (Re). Millimeter-sized droplets made of either ethylene glycol or water are exposed to shock-induced flows. Shadowgraph and schlieren images of the breakup process are recorded by an ultra-high-speed camera. The experimental We is constrained at 1100, while M∞ is varied from 0.3 to 1.19 and Re from 2600 to 24,000. A systematic analysis of the experiment series reveals that the breakup pattern alters with M∞ although a constant We is maintained. The classical stripping behavior with fine mist shed from the peripheral sheet changes to rupture of multiple bags along the periphery at M∞ = 0.63, and further to stretching of ligament structures from the leeward surface at M∞ = 1.19. The corresponding breakup initiation is delayed and the resultant fragments are sized less uniformly and distributed over a narrower spread. In terms of the early-stage deformation, droplets experience less intense flattening and slower sheet growth at higher M∞. The change of Re introduces additional variations, but only to a minor extent."
+      },
+      {
+        "paperId": "656a4551dfc3edf23880710a30dd4e4078ea7803",
+        "externalIds": {
+          "MAG": "3035142893",
+          "DOI": "10.1061/(asce)as.1943-5525.0001167",
+          "CorpusId": 225291018
+        },
+        "title": "Novel Extreme Learning Machine Using Kalman Filter for Performance Prediction of Aircraft Engine in Dynamic Behavior",
+        "year": 2020,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1061/(asce)as.1943-5525.0001167?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1061/(asce)as.1943-5525.0001167, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145053993",
+            "name": "F. Lu"
+          },
+          {
+            "authorId": "7162222",
+            "name": "Jindong Wu"
+          },
+          {
+            "authorId": "2394379058",
+            "name": "Jin-Quan Huang"
+          },
+          {
+            "authorId": "49233106",
+            "name": "Xiaojie Qiu"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": "AbstractIn this paper, a novel state-propagation extreme learning machine using a Kalman filter (KF-ELM) is proposed. In comparison with the plain extreme learning machine, the proposed algorithm t..."
+      },
+      {
+        "paperId": "aaff1ab3f90bb978f49cffb52041c8eebaabc02a",
+        "externalIds": {
+          "MAG": "2988039287",
+          "PubMedCentral": "6840060",
+          "DOI": "10.1093/geroni/igz038.1053",
+          "CorpusId": 207956915
+        },
+        "title": "THE EFFECT OF CAREGIVING ON THE DEPRESSIVE SYMPTOMS OF OLDER SPOUSAL CAREGIVERS IN CHINA",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://academic.oup.com/innovateage/article-pdf/3/Supplement_1/S285/32996743/igz038.1053.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6840060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50062244",
+            "name": "Xinyi Zhao"
+          },
+          {
+            "authorId": "2109532703",
+            "name": "Huiying Liu"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "14689966",
+            "name": "Quan Zhang"
+          },
+          {
+            "authorId": "5643135",
+            "name": "V. Lou"
+          }
+        ],
+        "abstract": "understand the differences between such spouses. Using the Medical Expenditures Panel Survey 2016 Experiences with Cancer Supplement, spousal dyads in which one spouse had cancer were identified (n=670). Cancer survivors reported which family members or friends, if any, provided care during or after their cancer treatment. Survivor and spouse sociodemographic characteristics and spouse psychosocial characteristics including depression (Patient Health Questionnaire-2), distress (Kessler-6), and self-rated health were self-reported in the survey. The proportion of spouses identified as caregivers was calculated and compared with those not identified as caregivers on dyadic characteristics. Multivariable logistic regressions compared spouses’ depression, distress, and self-rated health by identification as a caregiver. All analyses employed survey weighting. Most married cancer survivors reported that their spouse was a caregiver (32%) or that they did not have a caregiver (65%); very few did not list their spouse as a caregiver (3%). Survivors who were white (non-Hispanic) or off treatment were less likely to report that their spouse was a caregiver (30% vs. 46%, p0.10; 9.6% vs 11.1%, p>0.10; and 46% vs 50%, p>0.10, respectively). The findings suggest that spouses’ experiences may be similar regardless of whether they are considered a caregiver, with implications for research and service delivery."
+      },
+      {
+        "paperId": "01b60531155a0749a591d2d91f6ec99b7b1c9008",
+        "externalIds": {
+          "MAG": "2918192195",
+          "DOI": "10.1115/1.861851_ch78",
+          "CorpusId": 139313184
+        },
+        "title": "Experimental investigation on destructive potential of shock-induced bubble collapse",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://cav2018.jhu.edu/wp-content/uploads/Wang-Zhaoguang.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.861851_ch78?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.861851_ch78, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "103589685",
+            "name": "T. Hopfes"
+          },
+          {
+            "authorId": "91022121",
+            "name": "M. Giglmaier"
+          },
+          {
+            "authorId": "1686492",
+            "name": "N. Adams"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6a8aa97b85a8710cbfd26834d21bedc8c9a360a3",
+        "externalIds": {
+          "MAG": "2948498956",
+          "CorpusId": 195582170
+        },
+        "title": "Influence of non-Newtonian gelatinous fluids on bubble collapse dynamics",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "103589685",
+            "name": "T. Hopfes"
+          },
+          {
+            "authorId": "91022121",
+            "name": "M. Giglmaier"
+          },
+          {
+            "authorId": "1686492",
+            "name": "N. Adams"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a349817491dc37bf8ff6fafc71d8b4b3298b17c4",
+        "externalIds": {
+          "MAG": "2920340765",
+          "DOI": "10.1115/1.861851_ch85",
+          "CorpusId": 139877792
+        },
+        "title": "Experimental Study on the Effects of Phase Change During a Bubble Collapse",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://asmedigitalcollection.asme.org/ebooks/chapter-pdf/3823094/861851_ch85.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.861851_ch85?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.861851_ch85, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103589685",
+            "name": "T. Hopfes"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "91022121",
+            "name": "M. Giglmaier"
+          },
+          {
+            "authorId": "1686492",
+            "name": "N. Adams"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ca55db496d14b3ee463cff26034dd6cd0f40a6af",
+        "externalIds": {
+          "MAG": "2759790657",
+          "DOI": "10.1080/03602559.2017.1381250",
+          "CorpusId": 104125179
+        },
+        "title": "Influence of Solvent-Evaporation Effect on the Structure and Properties of PVDF-g-PNIPAAm Membranes",
+        "year": 2018,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/03602559.2017.1381250?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/03602559.2017.1381250, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "47780980",
+            "name": "Zhengyi Liu"
+          },
+          {
+            "authorId": "46307837",
+            "name": "Li Chen"
+          },
+          {
+            "authorId": "2243340183",
+            "name": "Yiping Zhao"
+          },
+          {
+            "authorId": "48971614",
+            "name": "Xia Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d890a7348a9def37e6b53d00f6cf5d37f574b8fc",
+        "externalIds": {
+          "MAG": "2910551132",
+          "CorpusId": 127112383
+        },
+        "title": "Impact of sensor housing geometries onto transient stagnation pressure measurements in supersonic flows",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "91022121",
+            "name": "M. Giglmaier"
+          },
+          {
+            "authorId": "89927266",
+            "name": "A. Obrecht"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "103589685",
+            "name": "T. Hopfes"
+          },
+          {
+            "authorId": "1686492",
+            "name": "N. Adams"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f9a3daa1e1968bb2eebe924a866c2068d70dfed9",
+        "externalIds": {
+          "MAG": "3031955892",
+          "DOI": "10.3877/CMA.J.ISSN.2095-1221.2018.03.011",
+          "CorpusId": 223768903
+        },
+        "title": "New progress in very small embryonic-like stem cell research",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.3877/CMA.J.ISSN.2095-1221.2018.03.011?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3877/CMA.J.ISSN.2095-1221.2018.03.011, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152477344",
+            "name": "Feng Xu"
+          },
+          {
+            "authorId": "2059217695",
+            "name": "Guang-Hui Cui"
+          },
+          {
+            "authorId": "2155192544",
+            "name": "Qian Liu"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2051349367",
+            "name": "Qilong Cao"
+          },
+          {
+            "authorId": "2108819941",
+            "name": "Dong Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "48d43b4210a1ded8eccdcb749a2b487e1d2a77de",
+        "externalIds": {
+          "MAG": "2555756734",
+          "DOI": "10.1115/1.4035243",
+          "CorpusId": 125762210
+        },
+        "title": "Control of Blow-Down Wind Tunnel Using Combined Extended Kalman and Nonlinear Predictive Filters",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4035243?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4035243, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "735a89ba65d4d38a669050056564d0af0f3bc79a",
+        "externalIds": {
+          "MAG": "2539573324",
+          "DOI": "10.1016/J.SCRIPTAMAT.2016.10.025",
+          "CorpusId": 138705596
+        },
+        "title": "Strengthening effect of nanoscale precipitation and transformation induced plasticity in a hot rolled copper-containing ferrite-based lightweight steel",
+        "year": 2017,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.SCRIPTAMAT.2016.10.025?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.SCRIPTAMAT.2016.10.025, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155107095",
+            "name": "Junfeng Wang"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "31174056",
+            "name": "Xiaodong Wang"
+          },
+          {
+            "authorId": "2116902392",
+            "name": "Qi Yang"
+          },
+          {
+            "authorId": "2337240855",
+            "name": "Xuejun Jin"
+          },
+          {
+            "authorId": "2152718733",
+            "name": "L. Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8fa2ad1c08086c251ec2f115bc284e3fcd7e7a38",
+        "externalIds": {
+          "DBLP": "conf/iecon/GuoHWAZ17",
+          "DOI": "10.1109/IECON.2017.8216061",
+          "CorpusId": 58022764
+        },
+        "title": "Multilevel cooperative on-line computing architecture under dispatching cloud",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2017.8216061?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2017.8216061, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2148902692",
+            "name": "Jian Guo"
+          },
+          {
+            "authorId": "50049681",
+            "name": "Xiaojing Hu"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2289468",
+            "name": "Tianyu An"
+          },
+          {
+            "authorId": "2145806615",
+            "name": "Jun Zhao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1ce1561b1632b8ad70900cdc4d71c3aa431da805",
+        "externalIds": {
+          "MAG": "2522564671",
+          "DOI": "10.1115/1.4035175",
+          "CorpusId": 126310049
+        },
+        "title": "COOLING INJECTION EFFECT ON A TRANSONIC SQUEALER TIP - PART 1: EXPERIMENTAL HEAT TRANSFER RESULTS AND CFD VALIDATION",
+        "year": 2016,
+        "citationCount": 66,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4035175?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4035175, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107397685",
+            "name": "H. Ma"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "31382146",
+            "name": "Li He"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "46659335",
+            "name": "Lipo Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5e9f6114847874e45d2d6f7e1dd9086a4477de29",
+        "externalIds": {
+          "MAG": "2521943440",
+          "DOI": "10.1115/1.4035200",
+          "CorpusId": 114292470
+        },
+        "title": "Cooling Injection Effect on a Transonic Squealer Tip: Part 2 — Analysis of Aerothermal Interaction Physics",
+        "year": 2016,
+        "citationCount": 44,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4035200?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4035200, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107397685",
+            "name": "H. Ma"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "31382146",
+            "name": "Li He"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "46659335",
+            "name": "Lipo Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "53bbccf4885eab988398a3d8fc80609152c5e329",
+        "externalIds": {
+          "MAG": "2293018872",
+          "DOI": "10.1115/GT2015-42908",
+          "CorpusId": 112410989
+        },
+        "title": "Control of Blow-Down Wind Tunnel Using Combined Extended and Nonlinear Predictive Filters",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/GT2015-42908?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/GT2015-42908, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c87c6b751b5aff0466a3a5cccbe7afe0262aea37",
+        "externalIds": {
+          "MAG": "1666902334",
+          "DOI": "10.1115/1.860328_ch19",
+          "CorpusId": 109886663
+        },
+        "title": "Virtual Reality Based on Interactive Mechanical Simulation for Design Improvement",
+        "year": 2014,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.860328_ch19?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.860328_ch19, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143951776",
+            "name": "G. Dumont"
+          },
+          {
+            "authorId": "1827584",
+            "name": "C. Pontonnier"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5b812aa5d376365ac36518650e314a505f1b008b",
+        "externalIds": {
+          "MAG": "2106186299",
+          "DOI": "10.1115/GT2013-95281",
+          "CorpusId": 108561310
+        },
+        "title": "Advanced Flow Control for Supersonic Blowdown Wind Tunnel Using Extended Kalman Filter",
+        "year": 2013,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/GT2013-95281?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/GT2013-95281, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "17657202",
+            "name": "Jiaqi Xi"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "db2f7427b166fe9ac3e07eade5541b48426a842d",
+        "externalIds": {
+          "DBLP": "conf/www/QianWGHGMSS12",
+          "MAG": "2048888499",
+          "DOI": "10.1145/2187836.2187844",
+          "CorpusId": 16004263
+        },
+        "title": "Periodic transfers in mobile applications: network-wide origin, impact, and optimization",
+        "year": 2012,
+        "citationCount": 117,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2187836.2187844?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2187836.2187844, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1741886557",
+            "name": "Feng Qian"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2315753899",
+            "name": "Yudong Gao"
+          },
+          {
+            "authorId": "3139301",
+            "name": "Junxian Huang"
+          },
+          {
+            "authorId": "1731297",
+            "name": "Alexandre Gerber"
+          },
+          {
+            "authorId": "3895596",
+            "name": "Z. Morley Mao"
+          },
+          {
+            "authorId": "35049639",
+            "name": "S. Sen"
+          },
+          {
+            "authorId": "1704170",
+            "name": "Oliver Spatscheck"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fa96f4c6fe5d9d02443f3bf04e81df10e065ec3a",
+        "externalIds": {
+          "DBLP": "conf/ndss/QianWXMZW12",
+          "MAG": "2401472080",
+          "CorpusId": 7432218
+        },
+        "title": "You Can Run, but You Can't Hide: Exposing Network Location for Targeted DoS Attacks in Cellular Networks",
+        "year": 2012,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1794927",
+            "name": "Zhiyun Qian"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2149105828",
+            "name": "Qiang Xu"
+          },
+          {
+            "authorId": "3895596",
+            "name": "Z. Morley Mao"
+          },
+          {
+            "authorId": "2108843609",
+            "name": "Ming Zhang"
+          },
+          {
+            "authorId": "1997552",
+            "name": "Yi-Min Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "34164c085d4b74bb2e3a61bc6ed8f6bd59e878cd",
+        "externalIds": {
+          "MAG": "2128404326",
+          "DBLP": "conf/mobisys/QianWGMSS11",
+          "DOI": "10.1145/1999995.2000026",
+          "CorpusId": 5775652
+        },
+        "title": "Profiling resource usage for mobile applications: a cross-layer approach",
+        "year": 2011,
+        "citationCount": 298,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1999995.2000026?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1999995.2000026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1741886557",
+            "name": "Feng Qian"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "1731297",
+            "name": "Alexandre Gerber"
+          },
+          {
+            "authorId": "3895596",
+            "name": "Z. Morley Mao"
+          },
+          {
+            "authorId": "35049639",
+            "name": "S. Sen"
+          },
+          {
+            "authorId": "1704170",
+            "name": "Oliver Spatscheck"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "80a306cff0275418543c461f9c615cd9976c1737",
+        "externalIds": {
+          "DBLP": "conf/sigcomm/WangQXMZ11",
+          "MAG": "2107187535",
+          "DOI": "10.1145/2018436.2018479",
+          "CorpusId": 2614211
+        },
+        "title": "An untold story of middleboxes in cellular networks",
+        "year": 2011,
+        "citationCount": 267,
+        "openAccessPdf": {
+          "url": "http://www.eecs.umich.edu/%7Ezmao/Papers/netpiculet.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2018436.2018479?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2018436.2018479, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "1794927",
+            "name": "Zhiyun Qian"
+          },
+          {
+            "authorId": "2149105828",
+            "name": "Qiang Xu"
+          },
+          {
+            "authorId": "3895596",
+            "name": "Z. Morley Mao"
+          },
+          {
+            "authorId": "2108843609",
+            "name": "Ming Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9fba1ded747732c2762f225543d6742b63f7773f",
+        "externalIds": {
+          "MAG": "2171870484",
+          "DOI": "10.1145/1993744.1993777",
+          "CorpusId": 1433746
+        },
+        "title": "Cellular data network infrastructure characterization and implication on mobile content placement",
+        "year": 2011,
+        "citationCount": 96,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1993744.1993777?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1993744.1993777, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149105828",
+            "name": "Qiang Xu"
+          },
+          {
+            "authorId": "3139301",
+            "name": "Junxian Huang"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "1741886557",
+            "name": "Feng Qian"
+          },
+          {
+            "authorId": "1731297",
+            "name": "Alexandre Gerber"
+          },
+          {
+            "authorId": "3895596",
+            "name": "Z. Morley Mao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a7450615507b8426b5c04eabfa6dc42f7d920bfc",
+        "externalIds": {
+          "MAG": "2285550063",
+          "CorpusId": 179437906
+        },
+        "title": "New Results - Physical modelling and simulation",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "143951776",
+            "name": "G. Dumont"
+          },
+          {
+            "authorId": "3425252",
+            "name": "L. Glondu"
+          },
+          {
+            "authorId": "144601425",
+            "name": "M. Marchal"
+          },
+          {
+            "authorId": "1897899",
+            "name": "Quentin Avril"
+          },
+          {
+            "authorId": "1799106",
+            "name": "V. Gouranton"
+          },
+          {
+            "authorId": "1809163",
+            "name": "B. Arnaldi"
+          },
+          {
+            "authorId": "1827584",
+            "name": "C. Pontonnier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b4b42b12cc300965cd86d7a19a75cff033c8907d",
+        "externalIds": {
+          "MAG": "1991289634",
+          "DOI": "10.1115/WINVR2011-5520",
+          "CorpusId": 109011360
+        },
+        "title": "Interactive Two-Stage Rendering Technique of Deformable Part Through Haptic Interface",
+        "year": 2011,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/WINVR2011-5520?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/WINVR2011-5520, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "143951776",
+            "name": "G. Dumont"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "beb09a52f8d98d47c59edb37d1f3e995ef7d04e9",
+        "externalIds": {
+          "MAG": "616294815",
+          "DBLP": "phd/hal/Wang11",
+          "CorpusId": 2734863
+        },
+        "title": "Interactive project review of deformable parts through haptic interfaces in Virtual Reality",
+        "year": 2011,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e2dd044475dab42cdbeac25f1490a5bb5f21bc13",
+        "externalIds": {
+          "DBLP": "conf/sigmetrics/XuHWQGM11",
+          "MAG": "3086403475",
+          "DOI": "10.1145/2007116.2007149",
+          "CorpusId": 236639943
+        },
+        "title": "Cellular data network infrastructure characterization and implication on mobile content placement",
+        "year": 2011,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "http://www.eecs.umich.edu/%7Ezmao/Papers/sigmetrics2011.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2007116.2007149?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2007116.2007149, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149105828",
+            "name": "Qiang Xu"
+          },
+          {
+            "authorId": "3139301",
+            "name": "Junxian Huang"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2083933879",
+            "name": "Feng Qian"
+          },
+          {
+            "authorId": "1731297",
+            "name": "Alexandre Gerber"
+          },
+          {
+            "authorId": "152117487",
+            "name": "Z. Mao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f442992d1cc37298d2ecd8743b494d5c88c5a7a7",
+        "externalIds": {
+          "MAG": "1991788709",
+          "DOI": "10.1007/S12008-011-0136-6",
+          "CorpusId": 108892293
+        },
+        "title": "Haptic manipulation of deformable CAD parts with a two-stage method",
+        "year": 2011,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12008-011-0136-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12008-011-0136-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "143951776",
+            "name": "G. Dumont"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "121e217b2dd08387a06d65ce0f487d36e03ec1d2",
+        "externalIds": {
+          "MAG": "2737023679",
+          "CorpusId": 66905485
+        },
+        "title": "New Results - Representations of objects in virtual worlds",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1799106",
+            "name": "V. Gouranton"
+          },
+          {
+            "authorId": "1809163",
+            "name": "B. Arnaldi"
+          },
+          {
+            "authorId": "1897899",
+            "name": "Quentin Avril"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "143951776",
+            "name": "G. Dumont"
+          },
+          {
+            "authorId": "2094605",
+            "name": "Loïc Tching"
+          },
+          {
+            "authorId": "144601425",
+            "name": "M. Marchal"
+          },
+          {
+            "authorId": "3425252",
+            "name": "L. Glondu"
+          },
+          {
+            "authorId": "73661998",
+            "name": "Charles Potonnier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4ffcd50592eee39748d864b00b14a7c138e50a9a",
+        "externalIds": {
+          "DBLP": "conf/codes/ZhangTQWDMY10",
+          "MAG": "2554125638",
+          "DOI": "10.1145/1878961.1878982",
+          "CorpusId": 1458775
+        },
+        "title": "Accurate online power estimation and automatic battery behavior based power model generation for smartphones",
+        "year": 2010,
+        "citationCount": 1250,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1878961.1878982?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1878961.1878982, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107923217",
+            "name": "Lide Zhang"
+          },
+          {
+            "authorId": "1871670",
+            "name": "B. Tiwana"
+          },
+          {
+            "authorId": "1794927",
+            "name": "Zhiyun Qian"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "1792688",
+            "name": "R. Dick"
+          },
+          {
+            "authorId": "3895596",
+            "name": "Z. Morley Mao"
+          },
+          {
+            "authorId": "2145452879",
+            "name": "Lei Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "99af5b9db7a22a23edba12733afdb4e395e951fc",
+        "externalIds": {
+          "DBLP": "conf/icnp/QianWGMSS10",
+          "MAG": "2100210097",
+          "DOI": "10.1109/ICNP.2010.5762777",
+          "CorpusId": 2151638
+        },
+        "title": "TOP: Tail Optimization Protocol For Cellular Radio Resource Allocation",
+        "year": 2010,
+        "citationCount": 149,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICNP.2010.5762777?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICNP.2010.5762777, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1741886557",
+            "name": "Feng Qian"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "1731297",
+            "name": "Alexandre Gerber"
+          },
+          {
+            "authorId": "3895596",
+            "name": "Z. Morley Mao"
+          },
+          {
+            "authorId": "35049639",
+            "name": "S. Sen"
+          },
+          {
+            "authorId": "1704170",
+            "name": "Oliver Spatscheck"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a6cbcaf1b8917555773d8f7402ad65f1c34f84ed",
+        "externalIds": {
+          "MAG": "2607066551",
+          "CorpusId": 14372512
+        },
+        "title": "Real Time Interaction with Deformable Industrial CAD Model through Haptic Interface in VR",
+        "year": 2010,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "143951776",
+            "name": "G. Dumont"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c9a517b586568f58efcb1db6f542da572bf3297d",
+        "externalIds": {
+          "MAG": "1989035845",
+          "DOI": "10.1016/J.MATCHEMPHYS.2010.08.044",
+          "CorpusId": 94713346
+        },
+        "title": "Controllable synthesis of copper selenide nanocrystals through a green paraffin-acetate method",
+        "year": 2010,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MATCHEMPHYS.2010.08.044?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MATCHEMPHYS.2010.08.044, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6676985",
+            "name": "Aiyu Zhang"
+          },
+          {
+            "authorId": "47428334",
+            "name": "Qian Ma"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "144448414",
+            "name": "M. Lü"
+          },
+          {
+            "authorId": "144418480",
+            "name": "Ping Yang"
+          },
+          {
+            "authorId": "2123204",
+            "name": "Guangjun Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fd58d2a9eb0d86c85e10c0392b7a2e73c43d3e22",
+        "externalIds": {
+          "MAG": "2144190599",
+          "DBLP": "conf/imc/QianWGMSS10",
+          "DOI": "10.1145/1879141.1879159",
+          "CorpusId": 8708527
+        },
+        "title": "Characterizing radio resource allocation for 3G networks",
+        "year": 2010,
+        "citationCount": 298,
+        "openAccessPdf": {
+          "url": "http://www.eecs.umich.edu/%7Ezmao/Papers/RRC3G_imc2010.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1879141.1879159?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1879141.1879159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1741886557",
+            "name": "Feng Qian"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "1731297",
+            "name": "Alexandre Gerber"
+          },
+          {
+            "authorId": "3895596",
+            "name": "Z. Morley Mao"
+          },
+          {
+            "authorId": "35049639",
+            "name": "S. Sen"
+          },
+          {
+            "authorId": "1704170",
+            "name": "Oliver Spatscheck"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "94fbbf4b090e88c0e7e1da5ef5bf231de0b685cf",
+        "externalIds": {
+          "MAG": "1968988165",
+          "DOI": "10.1021/JP900367D",
+          "CorpusId": 93222273
+        },
+        "title": "Nanocrystalline Metal Chalcogenides Obtained Open to Air: Synthesis, Morphology, Mechanism, and Optical Properties",
+        "year": 2009,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP900367D?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP900367D, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6676985",
+            "name": "Aiyu Zhang"
+          },
+          {
+            "authorId": "47428334",
+            "name": "Qian Ma"
+          },
+          {
+            "authorId": "144448414",
+            "name": "M. Lü"
+          },
+          {
+            "authorId": "2123204",
+            "name": "Guangjun Zhou"
+          },
+          {
+            "authorId": "2109439675",
+            "name": "Chunzhong Li"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b5b7511d4be3c67f98daaf8a46adb7506f042a3b",
+        "externalIds": {
+          "MAG": "2624934347",
+          "CorpusId": 195941042
+        },
+        "title": "Deformation Computation of CAD Models for Haptic Manipulation",
+        "year": 2009,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "143951776",
+            "name": "G. Dumont"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

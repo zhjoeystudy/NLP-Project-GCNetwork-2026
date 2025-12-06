@@ -1,0 +1,297 @@
+{
+  "name": "Yibo Pi",
+  "author_ids": [
+    "145011512"
+  ],
+  "author_data": {
+    "authorId": "145011512",
+    "name": "Yibo Pi",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "5adf6be4fded13b735af716a244b02b647c16ce9",
+        "externalIds": {
+          "DBLP": "journals/cn/YuPTW23",
+          "DOI": "10.1016/j.comnet.2022.109533",
+          "CorpusId": 255047001
+        },
+        "title": "Coordinated parallel resource allocation for integrated access and backhaul networks",
+        "year": 2023,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.comnet.2022.109533?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.comnet.2022.109533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115908209",
+            "name": "Mengxin Yu"
+          },
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64391118eaf353470c12a330d0d98bcd108e61a7",
+        "externalIds": {
+          "DBLP": "phd/us/Pi21",
+          "CorpusId": 248435909
+        },
+        "title": "Evaluating and Improving Internet Load Balancing with Large-Scale Latency Measurements",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "40d63c247e36708366c6f4472b6c3642106241a2",
+        "externalIds": {
+          "DBLP": "journals/pomacs/PiJDQ20",
+          "MAG": "3035304832",
+          "DOI": "10.1145/3392150",
+          "CorpusId": 219534788
+        },
+        "title": "Latency Imbalance Among Internet Load-Balanced Paths",
+        "year": 2020,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3392150?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3392150, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          },
+          {
+            "authorId": "1720760",
+            "name": "S. Jamin"
+          },
+          {
+            "authorId": "2544751",
+            "name": "P. Danzig"
+          },
+          {
+            "authorId": "2083933680",
+            "name": "Feng Qian"
+          }
+        ],
+        "abstract": "Load balancers choose among load-balanced paths to distribute traffic as if it makes no difference using one path or another. This work shows that the latency difference between load-balanced paths (called latency imbalance ), previously deemed insignificant, is now prevalent from the perspective of the cloud and affects various latency-sensitive applications. In this work, we present the first large-scale measurement study of latency imbalance from a cloud-centric view. Using public cloud around the globe, we measure latency imbalance both between data centers (DCs) in the cloud and from the cloud to the public Internet. Our key findings include that 1) Amazon's and Alibaba's clouds together have latency difference between load-balanced paths larger than 20ms to 21% of public IPv4 addresses; 2) Google's secret in having lower latency imbalance than other clouds is to use its own well-balanced private WANs to transit traffic close to the destinations and that 3) latency imbalance is also prevalent between DCs in the cloud, where 8 pairs of DCs are found to have load-balanced paths with latency difference larger than 40ms. We further evaluate the impact of latency imbalance on three applications (i.e., NTP, delay-based geolocation and VoIP) and propose potential solutions to improve application performance. Our experiments show that all three applications can benefit from considering latency imbalance, where the accuracy of delay-based geolocation can be greatly improved by simply changing how \\textttping measures the minimum path latency."
+      },
+      {
+        "paperId": "fa9a56dce9c63e010045d61853ee7d7623c26c22",
+        "externalIds": {
+          "MAG": "2899570504",
+          "DBLP": "journals/ton/PiJDS18",
+          "DOI": "10.1109/TNET.2018.2878019",
+          "CorpusId": 56594400
+        },
+        "title": "AP-Atoms: A High-Accuracy Data-Driven Client Aggregation for Global Load Balancing",
+        "year": 2018,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNET.2018.2878019?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNET.2018.2878019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          },
+          {
+            "authorId": "1720760",
+            "name": "S. Jamin"
+          },
+          {
+            "authorId": "2544751",
+            "name": "P. Danzig"
+          },
+          {
+            "authorId": "143687712",
+            "name": "J. Shaha"
+          }
+        ],
+        "abstract": "In Internet mapping, IP address space is divided into a set of client aggregation units, which are the finest-grained units for global load balancing. Choosing the proper level of aggregation is a complex problem, which determines the number of aggregation units that a mapping system has to maintain and client redirection. In this paper, using Internet-wide measurements provided by a commercial global load balancing service provider, we show that even for the best existing client aggregation, almost 17% of clients have latency more than 50 ms apart from the average latency of clients in the same aggregation unit. To address this, we propose a data-driven client aggregation, AP-atoms, which can trade off scalability for accuracy and adapt for changing network conditions. Since AP-atoms are obtained from the passive measurements of existing traffic between server providers and clients, no extra measurement overheads are incurred. Our experiments show that by using the same scale of client aggregations, AP-atoms can reduce the number of widely dispersed clients by almost  $2\\times $  and the 98th percentile difference in clients’ latencies by almost 100 ms."
+      },
+      {
+        "paperId": "f481e6375285f91661c2d3ece6a7b0c62f77706e",
+        "externalIds": {
+          "DBLP": "journals/tpds/WangPT17",
+          "MAG": "2620841248",
+          "DOI": "10.1109/TPDS.2017.2710197",
+          "CorpusId": 39727381
+        },
+        "title": "Scheduling of Electric Vehicle Charging via Multi-Server Fair Queueing",
+        "year": 2017,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TPDS.2017.2710197?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TPDS.2017.2710197, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "238238979a47a277c1f30ae66f9c4c8befa5a0f5",
+        "externalIds": {
+          "CorpusId": 203635246
+        },
+        "title": "Cyber-Physical Systems for Smart Grid by Yibo Pi",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2dd9c59b0dbe5c7ec1137514088aab71df1369d0",
+        "externalIds": {
+          "MAG": "2039728341",
+          "DOI": "10.4028/www.scientific.net/AMM.599-601.1416",
+          "CorpusId": 110666842
+        },
+        "title": "Campus Tracking System Based on IoT",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/www.scientific.net/AMM.599-601.1416?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/www.scientific.net/AMM.599-601.1416, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2e28360233f33f8939e57f723e99283124a449d3",
+        "externalIds": {
+          "DBLP": "journals/jsac/WangPMH14",
+          "MAG": "2038114401",
+          "DOI": "10.1109/JSAC.2014.2332120",
+          "CorpusId": 6555178
+        },
+        "title": "Network Coordinated Power Point Tracking for Grid-Connected Photovoltaic Systems",
+        "year": 2014,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JSAC.2014.2332120?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JSAC.2014.2332120, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          },
+          {
+            "authorId": "2444912",
+            "name": "Wenguang Mao"
+          },
+          {
+            "authorId": "3435486",
+            "name": "Huaiyu Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a30af2a05d4867c073027567a261c9ece7abcb99",
+        "externalIds": {
+          "MAG": "2037652264",
+          "DBLP": "conf/ictc/PiZ0H13",
+          "DOI": "10.1109/ICTC.2013.6675333",
+          "CorpusId": 22887165
+        },
+        "title": "A cyber-physical system framework for smart grid wireless communications",
+        "year": 2013,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICTC.2013.6675333?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICTC.2013.6675333, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          },
+          {
+            "authorId": "2108545641",
+            "name": "Yuhang Zhang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "3435486",
+            "name": "Huaiyu Huang"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

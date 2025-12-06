@@ -1,0 +1,3729 @@
+{
+  "name": "Shensheng Zhang",
+  "author_ids": [
+    "2600399"
+  ],
+  "author_data": {
+    "authorId": "2600399",
+    "name": "Shensheng Zhang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "e9056b359f0033b8e880ea0b5af7d7f101155893",
+        "externalIds": {
+          "MAG": "2598596717",
+          "DOI": "10.1016/J.IJOM.2017.02.667",
+          "CorpusId": 79162522
+        },
+        "title": "Computer-assisted navigation in mandibular reconstruction with fibula free flap",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "http://www.ijoms.com/article/S0901502717307282/pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJOM.2017.02.667?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJOM.2017.02.667, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Jinyang Wu"
+          },
+          {
+            "authorId": "8456451",
+            "name": "Jiayuan Sun"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2136362202",
+            "name": "Chongqing Yang"
+          },
+          {
+            "authorId": "49821564",
+            "name": "Bing Xu"
+          },
+          {
+            "authorId": "39772629",
+            "name": "G. Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0aad90fd5759f400a7af40d175e50431bc6108db",
+        "externalIds": {
+          "MAG": "2514308725",
+          "DOI": "10.1016/J.IJOM.2015.08.898",
+          "CorpusId": 79200575
+        },
+        "title": "Magnetic resonance imaging applied to the diagnosis of perforation of the temporomandibular joint",
+        "year": 2015,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJOM.2015.08.898?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJOM.2015.08.898, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48652513",
+            "name": "P. Shen"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "24a65005d538a97fcc10318154e67c85bc600268",
+        "externalIds": {
+          "MAG": "2513995410",
+          "DOI": "10.1016/J.IJOM.2015.08.573",
+          "CorpusId": 57815861
+        },
+        "title": "A novel system for navigation- and robot-assisted craniofacial surgery",
+        "year": 2015,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJOM.2015.08.573?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJOM.2015.08.573, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3380709",
+            "name": "Haijun Gui"
+          },
+          {
+            "authorId": "46702379",
+            "name": "Hui Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "36280642",
+            "name": "N. Luan"
+          },
+          {
+            "authorId": "46393910",
+            "name": "Yanping Lin"
+          },
+          {
+            "authorId": "2015055",
+            "name": "S. Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8e9b28936e6a21fa7794ba650190c125095fa97e",
+        "externalIds": {
+          "DBLP": "journals/tpds/TongCZL11",
+          "MAG": "2100259345",
+          "DOI": "10.1109/TPDS.2011.127",
+          "CorpusId": 16082847
+        },
+        "title": "A Distributed Algorithm for Web Service Composition Based on Service Agent Model",
+        "year": 2011,
+        "citationCount": 58,
+        "openAccessPdf": {
+          "url": "http://fi.ict.ac.cn/uploads/PublicationsAmpTalks/6_Tong.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TPDS.2011.127?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TPDS.2011.127, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "757d0acc7f886d91b95b7d4d0c92e653c8eb6afc",
+        "externalIds": {
+          "MAG": "2068247631",
+          "DOI": "10.1007/S11771-010-0557-6",
+          "CorpusId": 57810429
+        },
+        "title": "Screen image sequence compression method utilizing adaptive block size coding and hierarchical GOP structure",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S11771-010-0557-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S11771-010-0557-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155226836",
+            "name": "Xing Wu"
+          },
+          {
+            "authorId": "2061654284",
+            "name": "Liang Mei"
+          },
+          {
+            "authorId": "2052639946",
+            "name": "Qi Xi"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2109294000",
+            "name": "Yan-wei Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "80148a4fe8ef9c20e4715d4bade8b855db3c0896",
+        "externalIds": {
+          "MAG": "3023593513",
+          "DBLP": "journals/tmc/LiuRJHZZZ10",
+          "DOI": "10.1109/TMC.2010.162",
+          "CorpusId": 14645409
+        },
+        "title": "Design, Realization, and Evaluation of xShare for Impromptu Sharing of Mobile Phones",
+        "year": 2010,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "http://ahmad.rahmati.com/papers/10.TMC.xShare.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMC.2010.162?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMC.2010.162, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3180228",
+            "name": "Yunxin Liu"
+          },
+          {
+            "authorId": "2047954649",
+            "name": "Ahmad Rahmati"
+          },
+          {
+            "authorId": "2585860",
+            "name": "Hyukjae Jang"
+          },
+          {
+            "authorId": "2115593992",
+            "name": "Yuanhe Huang"
+          },
+          {
+            "authorId": "2171880383",
+            "name": "Lin Zhong"
+          },
+          {
+            "authorId": "2109115333",
+            "name": "Yongguang Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "008b35d0a7dc074773509b3c20796aa551ed54cc",
+        "externalIds": {
+          "MAG": "2062764980",
+          "DOI": "10.1016/J.IJOM.2009.03.074",
+          "CorpusId": 58438595
+        },
+        "title": "Navigation-guided oral and maxillofacial surgery",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJOM.2009.03.074?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJOM.2009.03.074, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39772629",
+            "name": "G. Shen"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "47074042",
+            "name": "C. Wang"
+          },
+          {
+            "authorId": "47119477",
+            "name": "Xi-fu Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "123dbd05dc71d26e45e7f1718054305c45088ae4",
+        "externalIds": {
+          "MAG": "1993745289",
+          "DBLP": "journals/ieicet/ZhangZH09",
+          "DOI": "10.1587/TRANSINF.E92.D.1186",
+          "CorpusId": 4709401
+        },
+        "title": "A Fuzzy Control-Based Service Configuration Approach for Ubiquitous Computing Applications",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1587/transinf.e92.d.1186",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1587/TRANSINF.E92.D.1186?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1587/TRANSINF.E92.D.1186, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          }
+        ],
+        "abstract": "This paper proposes a novel service configuration approach that can realize dynamic critical Quality of Service (QoS) adaptation to ever-changing and resource-limited ubiquitous computing environments. In the approach, service configuration is reduced to a Fuzzy Control System (FCS) which aims to achieve critical QoS variations on minimal level with less power cost. Two configuration strategies, service chain reconfiguration and QoS parameters adjustment, along with a configuration algorithm, are implemented to handle different types of QoS variations. A self-optimizing algorithm is designed to enhance the adaptation of the FCS. Simulation results validate the proposed approach."
+      },
+      {
+        "paperId": "1534cf9839f330e0b57fa8df97cb73551c0bf5cc",
+        "externalIds": {
+          "DBLP": "conf/mobisys/LiuRHJZZZ09",
+          "MAG": "2153635880",
+          "DOI": "10.1145/1555816.1555819",
+          "CorpusId": 17580333
+        },
+        "title": "xShare: supporting impromptu sharing of mobile phones",
+        "year": 2009,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/1555816.1555819?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/1555816.1555819, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3180228",
+            "name": "Yunxin Liu"
+          },
+          {
+            "authorId": "2047954649",
+            "name": "Ahmad Rahmati"
+          },
+          {
+            "authorId": "2115593992",
+            "name": "Yuanhe Huang"
+          },
+          {
+            "authorId": "2585860",
+            "name": "Hyukjae Jang"
+          },
+          {
+            "authorId": "2171880383",
+            "name": "Lin Zhong"
+          },
+          {
+            "authorId": "2109115333",
+            "name": "Yongguang Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1e2fb9825780b6b415e5c31beed8eb1443dd389c",
+        "externalIds": {
+          "MAG": "2099340178",
+          "DBLP": "conf/services/TongCZL09",
+          "DOI": "10.1109/SERVICES-I.2009.36",
+          "CorpusId": 11478477
+        },
+        "title": "A Distributed Agent Coalition Algorithm for Web Service Composition",
+        "year": 2009,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SERVICES-I.2009.36?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SERVICES-I.2009.36, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "23fe12c9ad01f9ff0268ac70172f2ad4844e48be",
+        "externalIds": {
+          "MAG": "353292627",
+          "CorpusId": 58760678
+        },
+        "title": "A semi-automated detection for motility of small bowel with MRI sequence (医用画像)",
+        "year": 2009,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2153098854",
+            "name": "Xing Wu"
+          },
+          {
+            "authorId": "7377952",
+            "name": "Yenwei Chen"
+          },
+          {
+            "authorId": "2052639946",
+            "name": "Qi Xi"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "35668592",
+            "name": "A. Furukawa"
+          },
+          {
+            "authorId": "2306527",
+            "name": "S. Kanasaki"
+          },
+          {
+            "authorId": "34740780",
+            "name": "M. Wakamiya"
+          },
+          {
+            "authorId": "145447050",
+            "name": "K. Murata"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "358d6dc3c5bdde22376c45767bb0ff7c4f81092c",
+        "externalIds": {
+          "MAG": "1982199034",
+          "DBLP": "journals/kybernetes/TongCZM09",
+          "DOI": "10.1108/03684920910944236",
+          "CorpusId": 9847262
+        },
+        "title": "A fuzzy evaluation system for web services selection using extended QoS model",
+        "year": 2009,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1108/03684920910944236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/03684920910944236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2301137",
+            "name": "Yujie Mou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6cfdbfed7937692e9a2379d4cb39b30a306b08fc",
+        "externalIds": {
+          "MAG": "2157772960",
+          "DBLP": "conf/iih-msp/XiWZ09",
+          "DOI": "10.1109/IIH-MSP.2009.230",
+          "CorpusId": 7425621
+        },
+        "title": "Compound Image Compression with Multi-step Text Extraction Method",
+        "year": 2009,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IIH-MSP.2009.230?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IIH-MSP.2009.230, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2052639946",
+            "name": "Qi Xi"
+          },
+          {
+            "authorId": "2155226836",
+            "name": "Xing Wu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f7e432d59f97c84c650b2f8cdd6ed89b4bb9649c",
+        "externalIds": {
+          "MAG": "2078978464",
+          "DOI": "10.1049/EL.2009.2118",
+          "CorpusId": 122931767
+        },
+        "title": "Orientation adaptive fast marching method for contour tracking of small intestine",
+        "year": 2009,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1049/EL.2009.2118?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1049/EL.2009.2118, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2207128001",
+            "name": "Xiaojing Wu"
+          },
+          {
+            "authorId": "2052639946",
+            "name": "Qi Xi"
+          },
+          {
+            "authorId": "7377952",
+            "name": "Yenwei Chen"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f8eda29848ec67ee1ee49bbedfe2cc7b756f6f26",
+        "externalIds": {
+          "MAG": "2057143909",
+          "DOI": "10.1631/JZUS.A0820422",
+          "CorpusId": 62728524
+        },
+        "title": "Adaptive service configuration approach for quality of service management in ubiquitous computing environments",
+        "year": 2009,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1631/JZUS.A0820422?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1631/JZUS.A0820422, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fb3c15b1b2af1d43dbf937bde462064cf3122b0a",
+        "externalIds": {
+          "DBLP": "conf/ccgrid/TongCZ09",
+          "MAG": "2121417482",
+          "DOI": "10.1109/CCGRID.2009.95",
+          "CorpusId": 16925057
+        },
+        "title": "An Agent-Based Approach for Autonomic Web Service Workflow Model",
+        "year": 2009,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CCGRID.2009.95?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CCGRID.2009.95, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0693fb66b710ed4bf7c12eeb1c3ffb4d1da2414e",
+        "externalIds": {
+          "MAG": "1505679916",
+          "DOI": "10.1007/S12204-008-0226-1",
+          "CorpusId": 54104228
+        },
+        "title": "A QoS aware service composition protocol in mobile ad hoc networks",
+        "year": 2008,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-008-0226-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-008-0226-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "282e218b7facada14ad3914790272ab2db8da137",
+        "externalIds": {
+          "MAG": "2098524755",
+          "DOI": "10.1109/ICICSE.2008.24",
+          "CorpusId": 17614832
+        },
+        "title": "Fusing Received Signal Strength from Multiple Access Points for WLAN User Location Estimation",
+        "year": 2008,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICSE.2008.24?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICSE.2008.24, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48985294",
+            "name": "Minghua Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3c751ffc1ecc71802d2c917e43770f2c41161cf0",
+        "externalIds": {
+          "MAG": "2088971152",
+          "DBLP": "conf/icnsc/TongCZ08",
+          "DOI": "10.1109/ICNSC.2008.4525473",
+          "CorpusId": 8798017
+        },
+        "title": "An Agent-Based Web Service Workflow Model",
+        "year": 2008,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICNSC.2008.4525473?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICNSC.2008.4525473, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d72a57740e0a38daad7c881e613e89175f459a04",
+        "externalIds": {
+          "MAG": "1991928096",
+          "DBLP": "journals/fgcs/HanZCWZ08",
+          "DOI": "10.1016/j.future.2007.07.013",
+          "CorpusId": 44371426
+        },
+        "title": "A resource aware software partitioning algorithm based on mobility constraints in pervasive grid environments",
+        "year": 2008,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.future.2007.07.013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.future.2007.07.013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "145030969",
+            "name": "Ye Wen"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e7254ddae199a158b73389bdd0cb7a1245514ed8",
+        "externalIds": {
+          "MAG": "2015675731",
+          "DOI": "10.1007/S12204-008-0547-0",
+          "CorpusId": 121758201
+        },
+        "title": "Probability-based clustering and its application to WLAN location estimation",
+        "year": 2008,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-008-0547-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-008-0547-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112153226",
+            "name": "Minghua Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "02edcfcd9a43ac9a530d03e8a47946832fb67fff",
+        "externalIds": {
+          "CorpusId": 51744474
+        },
+        "title": "Verifying Dynamic Workflow Change based on Executable Path",
+        "year": 2007,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2112672636",
+            "name": "Haiyan Zhao"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2092380807",
+            "name": "L. Minglu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "23f18b9eddf634b4ef7c1003685c2be8f8e96186",
+        "externalIds": {
+          "MAG": "2078702394",
+          "DBLP": "journals/ieicet/HanZLZ07",
+          "DOI": "10.1093/ietisy/e90-d.11.1877",
+          "CorpusId": 18345091
+        },
+        "title": "An On-Demand QoS Service Composition Protocol for MANETs",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1093/ietisy/e90-d.11.1877?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1093/ietisy/e90-d.11.1877, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2306339083",
+            "name": "Guoqi Li"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3155b01d15ef7ebd57cac45570d120d7c2aa648a",
+        "externalIds": {
+          "MAG": "1589808314",
+          "DBLP": "conf/apweb/TongCZ07",
+          "DOI": "10.1007/978-3-540-72909-9_44",
+          "CorpusId": 45267723
+        },
+        "title": "A Distributed Genetic Algorithm for Optimizing the Quality of Grid Workflow",
+        "year": 2007,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-72909-9_44?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-72909-9_44, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "35821d0da1cdb12d795ee312a7fb8aa821c3b025",
+        "externalIds": {
+          "MAG": "2341343482",
+          "CorpusId": 63564411
+        },
+        "title": "Dynamic Software Allocation Algorithm for Saving Power in Pervasive Computing",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "367d219b10cd27cbc526055ca2f952515d2d3650",
+        "externalIds": {
+          "DBLP": "conf/appt/ZhangZD07",
+          "MAG": "1801680711",
+          "DOI": "10.1007/978-3-540-76837-1_10",
+          "CorpusId": 42227344
+        },
+        "title": "Virtual Disk Monitor Based on Multi-core EFI",
+        "year": 2007,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-76837-1_10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-76837-1_10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2032681",
+            "name": "Xizhe Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "50663653",
+            "name": "Zijian Deng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "86d3af257b6348fdb4ec66f64e5163e1adccc9d2",
+        "externalIds": {
+          "MAG": "1843497649",
+          "DBLP": "conf/uic/ZhangZH07",
+          "DOI": "10.1007/978-3-540-73549-6_100",
+          "CorpusId": 43686225
+        },
+        "title": "A Pervasive Service Framework for Pervasive Computing Applications",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-73549-6_100?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-73549-6_100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a28c42e8a01112674ab4f317ce496d79ae6358c",
+        "externalIds": {
+          "DBLP": "conf/iccS/ZhangZ07",
+          "MAG": "1537285672",
+          "DOI": "10.1007/978-3-540-72588-6_8",
+          "CorpusId": 19656552
+        },
+        "title": "An Accurate and Fast WLAN User Location Estimation Method Based on Received Signal Strength",
+        "year": 2007,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/978-3-540-72588-6_8.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-72588-6_8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-72588-6_8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48985294",
+            "name": "Minghua Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c082a9f6d8ffaa41f0a5ef14c511d6db6e6b7c49",
+        "externalIds": {
+          "MAG": "2605414380",
+          "CorpusId": 64572711
+        },
+        "title": "Ontology matching based on fuzzy similarity expression",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "47446371",
+            "name": "Pengfei Qian"
+          },
+          {
+            "authorId": "83419258",
+            "name": "Lt"
+          },
+          {
+            "authorId": "152268749",
+            "name": "strong gt"
+          },
+          {
+            "authorId": "2143404491",
+            "name": "Yinglin Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eb379f552f34dbe6f7d543db8857d70d4f5b55a6",
+        "externalIds": {
+          "MAG": "2111784358",
+          "DBLP": "conf/otm/ZhangXLZD07",
+          "DOI": "10.1007/978-3-540-76843-2_39",
+          "CorpusId": 37340523
+        },
+        "title": "A Multi-core Security Architecture Based on EFI",
+        "year": 2007,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-76843-2_39?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-76843-2_39, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2032681",
+            "name": "Xizhe Zhang"
+          },
+          {
+            "authorId": "47779288",
+            "name": "Yong Xie"
+          },
+          {
+            "authorId": "144981963",
+            "name": "Xuejia Lai"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "50663653",
+            "name": "Zijian Deng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0cb2547438c860f800f7ad51172f32991978aa54",
+        "externalIds": {
+          "DBLP": "journals/cii/DaiLHLZ06",
+          "MAG": "2038288540",
+          "DOI": "10.1016/j.compind.2006.04.017",
+          "CorpusId": 11829516
+        },
+        "title": "An interactive web system for integrated three-dimensional customization",
+        "year": 2006,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.compind.2006.04.017?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.compind.2006.04.017, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3350516",
+            "name": "Kaiyu Dai"
+          },
+          {
+            "authorId": "1686611",
+            "name": "Yinsheng Li"
+          },
+          {
+            "authorId": "2146365380",
+            "name": "Jin Han"
+          },
+          {
+            "authorId": "48574668",
+            "name": "X. Lu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0f9cde0d2b2935fdd41adf772681d543d08c162f",
+        "externalIds": {
+          "MAG": "2189508801",
+          "CorpusId": 110821258
+        },
+        "title": "A NOVEL INDOOR LOCALIZATIONMETHOD BASED ON RECEIVED SIGNAL STRENGTH USINGDISCRETEFOURIERTRANSFORM",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48985294",
+            "name": "Minghua Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2446762",
+            "name": "Haibin Mei"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1895ba26ef65316e3849ae657e2cf81a62483816",
+        "externalIds": {
+          "MAG": "26769364",
+          "DBLP": "conf/iccS/CaoLWZ06",
+          "DOI": "10.1007/11758532_128",
+          "CorpusId": 14983338
+        },
+        "title": "A Distributed Re-configurable Grid Workflow Engine",
+        "year": 2006,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007%2F11758532_128.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11758532_128?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11758532_128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          },
+          {
+            "authorId": "2149191393",
+            "name": "Wei Wei"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1fb25905c6b8eb10ebfd5d71937eba7d4cd11654",
+        "externalIds": {
+          "DBLP": "conf/isda/ZhangZH06",
+          "MAG": "2162838403",
+          "DOI": "10.1109/ISDA.2006.76",
+          "CorpusId": 14833011
+        },
+        "title": "A Proactive Service Mechanism Based on Linguistic Variable and Multiple Attribute Decision Making",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISDA.2006.76?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISDA.2006.76, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1fb45cf1987b0bb24c6ac06c0f01a8ac1b9e5c1f",
+        "externalIds": {
+          "DBLP": "conf/wasa/HanZZ06",
+          "MAG": "1606154639",
+          "DOI": "10.1007/11814856_8",
+          "CorpusId": 41729762
+        },
+        "title": "A Generic Software Partitioning Algorithm for Pervasive Computing",
+        "year": 2006,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11814856_8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11814856_8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "32c4199a117fb5322460df5275755adb0e3caadc",
+        "externalIds": {
+          "MAG": "1546409208",
+          "DBLP": "conf/wasa/ZhangZH06",
+          "DOI": "10.1007/11814856_9",
+          "CorpusId": 40484383
+        },
+        "title": "A New Methodology of QoS Evaluation and Service Selection for Ubiquitous Computing",
+        "year": 2006,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11814856_9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11814856_9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "36180f211616b72646f16a301e9cdf09e702ffc7",
+        "externalIds": {
+          "MAG": "2120096335",
+          "DBLP": "conf/apscc/TongZ06",
+          "DOI": "10.1109/APSCC.2006.6",
+          "CorpusId": 16995956
+        },
+        "title": "A Fuzzy Multi-attribute Decision Making Algorithm for Web Services Selection Based on QoS",
+        "year": 2006,
+        "citationCount": 49,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/APSCC.2006.6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/APSCC.2006.6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3aca254028742c44331b9c90474057c62fa6aafc",
+        "externalIds": {
+          "MAG": "2115803445",
+          "DOI": "10.1109/WCICA.2006.1713147",
+          "CorpusId": 11395221
+        },
+        "title": "Ontology Mapping Approach Based on Concept Partial Relation",
+        "year": 2006,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WCICA.2006.1713147?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WCICA.2006.1713147, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47446371",
+            "name": "Pengfei Qian"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "40c514eb9b8c5c2ff17f3ead449a0bb6373134e0",
+        "externalIds": {
+          "MAG": "2120369097",
+          "DOI": "10.1109/ICMLC.2006.258769",
+          "CorpusId": 36896954
+        },
+        "title": "Context-Based Qos Model and its Application in Ubiquitous Computing",
+        "year": 2006,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICMLC.2006.258769?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICMLC.2006.258769, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5236c573d65009d7efaeb65867531368065d5f14",
+        "externalIds": {
+          "MAG": "2168582649",
+          "DOI": "10.1109/WCICA.2006.1713180",
+          "CorpusId": 14267119
+        },
+        "title": "Context-Aware Service Selection Engine for Ubiquitous Computing Application",
+        "year": 2006,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WCICA.2006.1713180?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WCICA.2006.1713180, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5d28e2510c05a173ad337893af41a91b9e9e67ab",
+        "externalIds": {
+          "MAG": "1878864002",
+          "DBLP": "conf/uic/ZhangZT06",
+          "DOI": "10.1007/11833529_22",
+          "CorpusId": 30336122
+        },
+        "title": "Adaptive Service Delivery for Mobile Users in Ubiquitous Computing Environments",
+        "year": 2006,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11833529_22?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11833529_22, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7be51b5ecb3ba2f132107f0d41eaf28db7f2207c",
+        "externalIds": {
+          "DBLP": "conf/dasc/HanZZ06",
+          "MAG": "2104383572",
+          "DOI": "10.1109/DASC.2006.43",
+          "CorpusId": 14834569
+        },
+        "title": "Self-Adaptive Pervasive Computing Application Based on Code Mobility",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/DASC.2006.43?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/DASC.2006.43, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7c9ed76ba445be81c4b54c7569073eb48d0ac45f",
+        "externalIds": {
+          "MAG": "1507101383",
+          "DBLP": "conf/uic/HanZZ06",
+          "DOI": "10.1007/11833529_65",
+          "CorpusId": 19865587
+        },
+        "title": "Energy Saving of Mobile Devices Based on Component Migration and Replication in Pervasive Computing",
+        "year": 2006,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11833529_65?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11833529_65, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8e790ef7f6affba111e722b1a60ebdd695ce548d",
+        "externalIds": {
+          "DBLP": "conf/apscc/HanZZ06",
+          "MAG": "2139237859",
+          "DOI": "10.1109/APSCC.2006.47",
+          "CorpusId": 15225594
+        },
+        "title": "Dynamic Selection and Optimization of Design Paradigms in Mobile Services",
+        "year": 2006,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/APSCC.2006.47?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/APSCC.2006.47, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9ad9da4f7bd583f0cf568d5de125eef80cacb2de",
+        "externalIds": {
+          "MAG": "1519666293",
+          "DBLP": "conf/aswc/WangWZSD06",
+          "DOI": "10.1007/11836025_10",
+          "CorpusId": 26478740
+        },
+        "title": "Matching Large Scale Ontology Effectively",
+        "year": 2006,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11836025_10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11836025_10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145058573",
+            "name": "Zongjiang Wang"
+          },
+          {
+            "authorId": "2108816054",
+            "name": "Yinglin Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2052468712",
+            "name": "Ge Shen"
+          },
+          {
+            "authorId": "2056897699",
+            "name": "Tao Du"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "acc5482913b43cc77be41ff959ca4fb41cde4d39",
+        "externalIds": {
+          "DBLP": "conf/apweb/QianZ06",
+          "MAG": "1544274304",
+          "DOI": "10.1007/11610113_109",
+          "CorpusId": 494725
+        },
+        "title": "Ontology Mapping Approach Based on OCL",
+        "year": 2006,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11610113_109?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11610113_109, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47446371",
+            "name": "Pengfei Qian"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b785457d488e3f1526c685d86511d342884bf1fe",
+        "externalIds": {
+          "DBLP": "conf/icicic/HanZZ06",
+          "MAG": "2097818856",
+          "DOI": "10.1109/ICICIC.2006.443",
+          "CorpusId": 17004527
+        },
+        "title": "Dynamic Resource Aware Software Configuration for Pervasive Application",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICIC.2006.443?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICIC.2006.443, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4d0148cc026c2aaf75bb8faaf42230b4e85fc47",
+        "externalIds": {
+          "MAG": "2027239751",
+          "DBLP": "conf/IEEEcit/MouCZZ05",
+          "DOI": "10.1109/CIT.2005.132",
+          "CorpusId": 62642465
+        },
+        "title": "Interactive Web service choice-making based on extended QoS model",
+        "year": 2006,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CIT.2005.132?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CIT.2005.132, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2301137",
+            "name": "Yujie Mou"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2108239853",
+            "name": "Jianhong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dbc4f6d22d3fab18b6cdd3702be41378eaf966b0",
+        "externalIds": {
+          "MAG": "1977984013",
+          "DBLP": "conf/smc/ZhangZHT06",
+          "DOI": "10.1109/ICSMC.2006.384473",
+          "CorpusId": 30448543
+        },
+        "title": "User-Centric Service Provision Model for Adaptive Ubiquitous Computing Applications",
+        "year": 2006,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2006.384473?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2006.384473, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "3057916",
+            "name": "H. Tong"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e91b0271c4e2ba6def90634938c8105eef97e820",
+        "externalIds": {
+          "MAG": "1785733074",
+          "DBLP": "conf/ksem/WangWZSD06",
+          "DOI": "10.1007/11811220_38",
+          "CorpusId": 39698030
+        },
+        "title": "Effective Large Scale Ontology Mapping",
+        "year": 2006,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11811220_38?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11811220_38, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145058573",
+            "name": "Zongjiang Wang"
+          },
+          {
+            "authorId": "2108816054",
+            "name": "Yinglin Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2052468712",
+            "name": "Ge Shen"
+          },
+          {
+            "authorId": "2056897699",
+            "name": "Tao Du"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ea13ec4fb12a81e3526653b39d5983938719f479",
+        "externalIds": {
+          "DBLP": "journals/infsof/CaoWLZL06",
+          "MAG": "2060047817",
+          "DOI": "10.1016/j.infsof.2005.04.007",
+          "CorpusId": 1802580
+        },
+        "title": "An interactive service customization model",
+        "year": 2006,
+        "citationCount": 49,
+        "openAccessPdf": {
+          "url": "http://eil.stanford.edu/publications/jian_cao/an interactive service process customization model.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.infsof.2005.04.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.infsof.2005.04.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "1901146",
+            "name": "K. Law"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f2a2af5ac2b1ba8c9e145f4b7c41f1bb3ef7c967",
+        "externalIds": {
+          "MAG": "2103480518",
+          "DBLP": "conf/imsccs/QianZ06",
+          "DOI": "10.1109/IMSCCS.2006.97",
+          "CorpusId": 2819503
+        },
+        "title": "Ontology Mapping Meta-model Based on Set & Relation Theory",
+        "year": 2006,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IMSCCS.2006.97?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IMSCCS.2006.97, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47446371",
+            "name": "Pengfei Qian"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "15827db8c0336bfe82497e19d5bbe532ffe02ba3",
+        "externalIds": {
+          "MAG": "2114577226",
+          "DBLP": "conf/iri/WangWZ05",
+          "DOI": "10.1109/IRI-05.2005.1506442",
+          "CorpusId": 16028878
+        },
+        "title": "Collaborative knowledge management by integrating knowledge modeling and workflow modeling",
+        "year": 2005,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IRI-05.2005.1506442?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IRI-05.2005.1506442, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108816131",
+            "name": "Yinglin Wang"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1962964995a0a65acc371e08559da30dc020174b",
+        "externalIds": {
+          "MAG": "16635803",
+          "DOI": "10.1007/3-540-27912-1_22",
+          "CorpusId": 59692533
+        },
+        "title": "An Operation Semantics Exchange Model for Distributed Design",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "http://hdl.handle.net/10397/70125",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-27912-1_22?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-27912-1_22, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109525391",
+            "name": "Chun Chen"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2056605746",
+            "name": "Zheru Chi"
+          },
+          {
+            "authorId": "2108124308",
+            "name": "Jingyi Zhang"
+          },
+          {
+            "authorId": "46255707",
+            "name": "Lei Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "205e6a0a55e7f39daa441a4047e9dd3a582c7472",
+        "externalIds": {
+          "DBLP": "journals/jss/HuangZCD05",
+          "MAG": "2047348614",
+          "DOI": "10.1016/j.jss.2003.11.018",
+          "CorpusId": 11567677
+        },
+        "title": "A practical pattern recovery approach based on both structural and behavioral analysis",
+        "year": 2005,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jss.2003.11.018?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jss.2003.11.018, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3026511",
+            "name": "Heyuan Huang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2111769227",
+            "name": "Yonghong Duan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2a20f80cd2a5d5e8d032872c09f89154b5c08557",
+        "externalIds": {
+          "DBLP": "conf/asian/DuZW05",
+          "MAG": "98771992",
+          "DOI": "10.1007/11596370_33",
+          "CorpusId": 37417505
+        },
+        "title": "Parallel Learning of Bayesian Networks Based on Ordering of Sets",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11596370_33?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11596370_33, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2056897699",
+            "name": "Tao Du"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2145058573",
+            "name": "Zongjiang Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "348835e80e97344bcfa9bd211903e5402e7b60bf",
+        "externalIds": {
+          "DBLP": "conf/IEEEscc/CaoWZL05",
+          "MAG": "2154529825",
+          "DOI": "10.1109/SCC.2005.13",
+          "CorpusId": 8019309
+        },
+        "title": "A multi-agent negotiation based service composition method for on-demand service",
+        "year": 2005,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SCC.2005.13?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SCC.2005.13, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4671d19df36dacccdb6d9c25839a1004c3ad2741",
+        "externalIds": {
+          "CorpusId": 14839002
+        },
+        "title": "CONCURRENT ENGINEERING : Research and Applications Distributed Design Process Coordination based on a Service Event Notification Model",
+        "year": 2005,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4a9036a7386ace8ea2a0ce4e2e14a202b234d0b4",
+        "externalIds": {
+          "DBLP": "conf/IEEEscc/MouCZ05",
+          "MAG": "2146474396",
+          "DOI": "10.1109/SCC.2005.78",
+          "CorpusId": 14478967
+        },
+        "title": "Research on business goal oriented process knowledge retrieving",
+        "year": 2005,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SCC.2005.78?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SCC.2005.78, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2301137",
+            "name": "Yujie Mou"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "574de0f8f24f785cf0a49321265980a995b177b6",
+        "externalIds": {
+          "MAG": "2066384022",
+          "DBLP": "conf/cscwd/ChenZCW05",
+          "DOI": "10.1109/CSCWD.2005.194232",
+          "CorpusId": 15626580
+        },
+        "title": "An operation-based exchange mechanism in heterogeneous CAD collaboration",
+        "year": 2005,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CSCWD.2005.194232?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CSCWD.2005.194232, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109525391",
+            "name": "Chun Chen"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2056605746",
+            "name": "Zheru Chi"
+          },
+          {
+            "authorId": "2157434131",
+            "name": "Chen Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "67c10222c97ed50e4289fb4684871a8f3be263b7",
+        "externalIds": {
+          "MAG": "2149194010",
+          "DBLP": "conf/IEEEcit/DuZW05",
+          "DOI": "10.1109/CIT.2005.176",
+          "CorpusId": 6836639
+        },
+        "title": "Structure Learning Based on Ordering of Sets",
+        "year": 2005,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CIT.2005.176?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CIT.2005.176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2056897699",
+            "name": "Tao Du"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2145058573",
+            "name": "Zongjiang Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6a2d5adc2309159593e3e631a663710a1184567a",
+        "externalIds": {
+          "MAG": "43011742",
+          "DOI": "10.1007/3-540-27912-1_32",
+          "CorpusId": 59730596
+        },
+        "title": "Active Learning with Ensembles for DOE",
+        "year": 2005,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-27912-1_32?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-27912-1_32, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2056897699",
+            "name": "Tao Du"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8511e6096861ea2517f1e29d8a553c305409ac1c",
+        "externalIds": {
+          "MAG": "2113757669",
+          "DOI": "10.1007/3-540-27912-1_82",
+          "CorpusId": 62649239
+        },
+        "title": "An Efficient Planning System for Service Composition",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-27912-1_82?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-27912-1_82, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108239853",
+            "name": "Jianhong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8b7dfbcd0f3d9cb6fc8f373a1bc11b07251e425b",
+        "externalIds": {
+          "DBLP": "conf/gcc/CaoMWZL05",
+          "MAG": "1555126703",
+          "DOI": "10.1007/11590354_52",
+          "CorpusId": 41723693
+        },
+        "title": "A Dynamic Grid Workflow Model Based On Workflow Component Reuse",
+        "year": 2005,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/11590354_52?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/11590354_52, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2301137",
+            "name": "Yujie Mou"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a37a8ee1dae6e025f4b8fda9be2b10f473e55fc8",
+        "externalIds": {
+          "MAG": "2262213810",
+          "DOI": "10.1007/3-540-27912-1_54",
+          "CorpusId": 57549845
+        },
+        "title": "Model Driven Information Resource Integration",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-27912-1_54?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-27912-1_54, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47446371",
+            "name": "Pengfei Qian"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b36f86bc1199fe10cbd746b28cc841991933c80f",
+        "externalIds": {
+          "MAG": "2027173024",
+          "DBLP": "journals/or/LiuZWC02",
+          "DOI": "10.1007/BF02940119",
+          "CorpusId": 2980993
+        },
+        "title": "A case study of an inter-enterprise workflow-supported supply chain management system",
+        "year": 2005,
+        "citationCount": 177,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF02940119?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF02940119, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30819236",
+            "name": "Jianxun Liu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2108816131",
+            "name": "Yinglin Wang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b97046287f9393f35325fe73b84d277592590b08",
+        "externalIds": {
+          "MAG": "137100337",
+          "DOI": "10.1007/3-540-27912-1_61",
+          "CorpusId": 59541680
+        },
+        "title": "A Mobile Access Control Architecture for Multiple Security Domains Environment",
+        "year": 2005,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-27912-1_61?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-27912-1_61, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110822458",
+            "name": "Ye Tang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "46255707",
+            "name": "Lei Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c86d09c860683114495e61318ea8fbe7b3b5e2d3",
+        "externalIds": {
+          "MAG": "142619242",
+          "DOI": "10.1007/3-540-27912-1_67",
+          "CorpusId": 53927440
+        },
+        "title": "A Practical Partition-based Approach for Ontology Version",
+        "year": 2005,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-27912-1_67?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-27912-1_67, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145058573",
+            "name": "Zongjiang Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2108816054",
+            "name": "Yinglin Wang"
+          },
+          {
+            "authorId": "2056897699",
+            "name": "Tao Du"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ff6414152a9598d2e95b2120f1de6a183de8979a",
+        "externalIds": {
+          "DBLP": "conf/pdcat/HanZZF05",
+          "MAG": "2135742293",
+          "DOI": "10.1109/PDCAT.2005.66",
+          "CorpusId": 1527701
+        },
+        "title": "An adaptable software architecture based on mobile components in pervasive computing",
+        "year": 2005,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PDCAT.2005.66?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PDCAT.2005.66, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3267190",
+            "name": "Songqiao Han"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2144288240",
+            "name": "Yong Zhang"
+          },
+          {
+            "authorId": "2498360",
+            "name": "Change Fan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1dc196ec8ee5bb294dfd0eb10cbbb4e4bf9a280b",
+        "externalIds": {
+          "MAG": "1539224923",
+          "DBLP": "conf/pdcat/YeZLJ04",
+          "DOI": "10.1007/978-3-540-30501-9_70",
+          "CorpusId": 31965053
+        },
+        "title": "OITASSF: An Omnipotent Integration Technology for Application System Security Functions",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-30501-9_70?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-30501-9_70, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112409644",
+            "name": "Tang Ye"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "152638148",
+            "name": "Lianxin Lei"
+          },
+          {
+            "authorId": "4279134",
+            "name": "Jingyi Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "25bcf27d29e1fcdd98325a336205e9ebf177ee81",
+        "externalIds": {
+          "DBLP": "conf/IEEEcit/BarhoomZ04",
+          "MAG": "1992844729",
+          "DOI": "10.1109/CIT.2004.1357210",
+          "CorpusId": 23009203
+        },
+        "title": "Trusted Exam Marks System at IUG using XML-signature",
+        "year": 2004,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CIT.2004.1357210?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CIT.2004.1357210, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2002613",
+            "name": "Tawfiq S. M. Barhoom"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "285d30d30ed7b74c1a86171f120deeefc61f35d7",
+        "externalIds": {
+          "DBLP": "conf/pdcat/ZhangZC04",
+          "DOI": "10.1007/978-3-540-30501-9_172",
+          "CorpusId": 20849155
+        },
+        "title": "Planning Based Service Composition System",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-30501-9_172?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-30501-9_172, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108239853",
+            "name": "Jianhong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2da75505c27c91b3efe6e7856658d2bc35eac3a5",
+        "externalIds": {
+          "MAG": "2142764309",
+          "DBLP": "conf/smc/MouZC04",
+          "DOI": "10.1109/ICSMC.2004.1400644",
+          "CorpusId": 11848954
+        },
+        "title": "Providing knowledge support in business process: a context based approach",
+        "year": 2004,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2004.1400644?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2004.1400644, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2301137",
+            "name": "Yujie Mou"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4880784fb96df51092709e99a41309d777518280",
+        "externalIds": {
+          "DBLP": "conf/IEEEscc/MouCZ04",
+          "MAG": "1522196236",
+          "DOI": "10.1109/SCC.2004.1358031",
+          "CorpusId": 10981204
+        },
+        "title": "A process component model for enterprise business knowledge reuse",
+        "year": 2004,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SCC.2004.1358031?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SCC.2004.1358031, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2301137",
+            "name": "Yujie Mou"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4bfd58345b35a56848e1e290de427a15c9cbd1da",
+        "externalIds": {
+          "MAG": "1510824366",
+          "DBLP": "conf/gcc/CaoWZLL04",
+          "DOI": "10.1007/978-3-540-30208-7_13",
+          "CorpusId": 14751592
+        },
+        "title": "Engineering Process Coordination Based on a Service Event Notification Model",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-30208-7_13?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-30208-7_13, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          },
+          {
+            "authorId": "1901146",
+            "name": "K. Law"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "750a36d0e6c4c08cd1907b8afb3cefdcb7ceed29",
+        "externalIds": {
+          "DBLP": "conf/IEEEscc/CaoZLW04",
+          "MAG": "1565730144",
+          "DOI": "10.1109/SCC.2004.1358013",
+          "CorpusId": 9758837
+        },
+        "title": "Verification of dynamic process model change to support the adaptive workflow",
+        "year": 2004,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SCC.2004.1358013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SCC.2004.1358013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9ed133caa8bc5917243b05006f14354e04d75872",
+        "externalIds": {
+          "DBLP": "conf/IEEEscc/ZhangZCM04",
+          "DOI": "10.1109/SCC.2004.1358075",
+          "CorpusId": 7237665
+        },
+        "title": "Improved HTN Planning Approach for Service Composition",
+        "year": 2004,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SCC.2004.1358075?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SCC.2004.1358075, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108239853",
+            "name": "Jianhong Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2301137",
+            "name": "Yujie Mou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b70888fc52657544f30cd9b4de9da61ee12b38f8",
+        "externalIds": {
+          "DBLP": "journals/eaai/CaoWZL04",
+          "MAG": "2024363755",
+          "DOI": "10.1016/j.engappai.2004.08.030",
+          "CorpusId": 24908446
+        },
+        "title": "A dynamically reconfigurable system based on workflow and service agents",
+        "year": 2004,
+        "citationCount": 33,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engappai.2004.08.030?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engappai.2004.08.030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d084d2f79aae8b6f73b2d9ce3b8bbd24925c4333",
+        "externalIds": {
+          "DBLP": "journals/candie/LiuBZ04",
+          "MAG": "2004303512",
+          "DOI": "10.1016/j.cie.2003.12.003",
+          "CorpusId": 44624926
+        },
+        "title": "Modeling integrated CAPP/PPS systems",
+        "year": 2004,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.cie.2003.12.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.cie.2003.12.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "40120805",
+            "name": "Min Liu"
+          },
+          {
+            "authorId": "143642688",
+            "name": "Li Bai"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e867c637193edb4cb7904e2cdd85968ee7eea98d",
+        "externalIds": {
+          "DBLP": "conf/IEEEcit/WangCLZ04",
+          "MAG": "2128267415",
+          "DOI": "10.1109/CIT.2004.1357326",
+          "CorpusId": 7706305
+        },
+        "title": "Managing e-government IT infrastructure: an approach combining autonomic computing and awareness based collaboration",
+        "year": 2004,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CIT.2004.1357326?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CIT.2004.1357326, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146041313",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2932285",
+            "name": "J. Leckie"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fe56177b96c3ea577bab0921bbd2052815c97dcb",
+        "externalIds": {
+          "DBLP": "conf/smc/MouZC04a",
+          "MAG": "2165188829",
+          "DOI": "10.1109/ICSMC.2004.1401191",
+          "CorpusId": 11820255
+        },
+        "title": "Supporting collaborative work with process management enhanced corporate portal",
+        "year": 2004,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2004.1401191?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2004.1401191, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2301137",
+            "name": "Yujie Mou"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1d41c583dec82e01dc16078ff3872954c9499242",
+        "externalIds": {
+          "DBLP": "conf/gcc/ZhangCZ03",
+          "MAG": "1955230873",
+          "DOI": "10.1007/978-3-540-24680-0_147",
+          "CorpusId": 16093599
+        },
+        "title": "Fuzzy Synthesis Evaluation Improved Task Distribution in WfMS",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-24680-0_147?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-24680-0_147, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107960783",
+            "name": "Xiaoguang Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2112b4523eb04e11fa4e0643fd7ba29b21004977",
+        "externalIds": {
+          "MAG": "1506903591",
+          "DBLP": "conf/gcc/CaoLZD03",
+          "DOI": "10.1007/978-3-540-24679-4_157",
+          "CorpusId": 18409197
+        },
+        "title": "Composing Web Services Based on Agent and Workflow",
+        "year": 2003,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-24679-4_157?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-24679-4_157, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "1708917",
+            "name": "Minglu Li"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "1757917",
+            "name": "Qianni Deng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "26f4715c2aff249aa47c52f9ff2c66624e37c879",
+        "externalIds": {
+          "MAG": "196559978",
+          "DBLP": "conf/ecbs/DongS03",
+          "DOI": "10.1109/ECBS.2003.1194782",
+          "CorpusId": 8610025
+        },
+        "title": "Using p - calculus to Formalize UML Activity Diagram",
+        "year": 2003,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ECBS.2003.1194782?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ECBS.2003.1194782, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144041880",
+            "name": "D. Yang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "46f647cb700774e72ed300248db9dd14589af1b0",
+        "externalIds": {
+          "MAG": "1587311804",
+          "DBLP": "conf/apweb/YangZ03",
+          "DOI": "10.1007/3-540-36901-5_36",
+          "CorpusId": 31119202
+        },
+        "title": "Goal-Oriented Analysis and Agent-Based Design of Agile Supply Chain",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-36901-5_36?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-36901-5_36, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144041880",
+            "name": "D. Yang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5265fe71b810669403ee82d6bec566bec54bb156",
+        "externalIds": {
+          "DBLP": "conf/gcc/ZhouCZ03",
+          "MAG": "1660859102",
+          "DOI": "10.1007/978-3-540-24680-0_160",
+          "CorpusId": 15624036
+        },
+        "title": "A Multi-agent System Based on ECA Rule",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-24680-0_160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-24680-0_160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110695360",
+            "name": "Xiaojun Zhou"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5d1e08998365ba1aee21b975d5f2c593c15913ef",
+        "externalIds": {
+          "MAG": "1763196159",
+          "DBLP": "conf/gcc/WangZ03",
+          "DOI": "10.1007/978-3-540-24680-0_157",
+          "CorpusId": 2153342
+        },
+        "title": "Cooperative Ants Approach for a 2D Navigational Map of 3D Virtual Scene",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-540-24680-0_157?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-540-24680-0_157, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1831004",
+            "name": "Jiangchun Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6398bdec2c0fc441698bec9794ac092d0d8cc5c4",
+        "externalIds": {
+          "CorpusId": 20438218,
+          "PubMed": "14566979"
+        },
+        "title": "Approach for workflow modeling using pi-calculus.",
+        "year": 2003,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "150084685",
+            "name": "Dong Yang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "70be40862022eb6a35f320f4ed790e6e6f2418cb",
+        "externalIds": {
+          "DBLP": "conf/smc/HuZL03",
+          "MAG": "1513915867",
+          "DOI": "10.1109/ICSMC.2003.1245627",
+          "CorpusId": 29827704
+        },
+        "title": "P/spl I.bar/DROCE model based supply chain management system and its verification",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2003.1245627?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2003.1245627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112911554",
+            "name": "Tao Hu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "46708601",
+            "name": "Baohong Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8c593e901efae06ec3ee6846d0912b6958212cfa",
+        "externalIds": {
+          "DBLP": "conf/ecbs/YangZ03",
+          "DOI": "10.1109/ECBS.2003.1194783",
+          "CorpusId": 29025637
+        },
+        "title": "Modeling workflow process models with statechart",
+        "year": 2003,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ECBS.2003.1194783?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ECBS.2003.1194783, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152324289",
+            "name": "Dong Yang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9c316f9944aac24a6c23a0475f61d61e7fb4d5c0",
+        "externalIds": {
+          "DBLP": "conf/awic/ZhangZCW03",
+          "MAG": "1519887057",
+          "DOI": "10.1007/3-540-44831-4_22",
+          "CorpusId": 39647399
+        },
+        "title": "Semantic Interoperability Based on Ontology Mapping in Distributed Collaborative Design Environment",
+        "year": 2003,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-44831-4_22?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-44831-4_22, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4279134",
+            "name": "Jingyi Zhang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2109525391",
+            "name": "Chun Chen"
+          },
+          {
+            "authorId": "2153213868",
+            "name": "Bo Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "aa1d0fd16b4a854609cf71cc9d1b930b25afc233",
+        "externalIds": {
+          "MAG": "1523015810",
+          "DBLP": "conf/iccS/WangZL03",
+          "DOI": "10.1007/3-540-44863-2_27",
+          "CorpusId": 6088524
+        },
+        "title": "Multiple-Level Grid Algorithm for Getting 2D Road Map in 3D Virtual Scene",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007%2F3-540-44863-2_27.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-44863-2_27?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-44863-2_27, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1831004",
+            "name": "Jiangchun Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2119195854",
+            "name": "Jianqiang Luo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b80412b4cc12205baac5b67bf0af0ccf621412a6",
+        "externalIds": {
+          "MAG": "2136754095",
+          "CorpusId": 208012040
+        },
+        "title": "P_DROCE model based supply chain management system and its verification.",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2112911554",
+            "name": "Tao Hu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "46708601",
+            "name": "Baohong Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c2b6749dc8932d1ea66ad0eb64e6d8a3b54b2dda",
+        "externalIds": {
+          "MAG": "2149550606",
+          "DBLP": "conf/smc/HuangZ03",
+          "DOI": "10.1109/ICSMC.2003.1244600",
+          "CorpusId": 34751789
+        },
+        "title": "Hierarchical process patterns: construct software processes in a stepwise way",
+        "year": 2003,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2003.1244600?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2003.1244600, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3026511",
+            "name": "Heyuan Huang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c555569e647e3f8c70d1ffbf2741fc182c6deb35",
+        "externalIds": {
+          "DBLP": "conf/apsec/ZhangCZ03",
+          "MAG": "2144843550",
+          "DOI": "10.1109/APSEC.2003.1254412",
+          "CorpusId": 27472349
+        },
+        "title": "An extended policy language for role resolution in project-oriented workflow",
+        "year": 2003,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/APSEC.2003.1254412?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/APSEC.2003.1254412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107960783",
+            "name": "Xiaoguang Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f31f1afd1f353a2e1391bd92ba5ffe2379791f6e",
+        "externalIds": {
+          "MAG": "1503574989",
+          "DBLP": "conf/smc/WeiZZ03",
+          "DOI": "10.1109/ICSMC.2003.1244431",
+          "CorpusId": 45367512
+        },
+        "title": "A meta-model for large-scale software system",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2003.1244431?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2003.1244431, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2313860",
+            "name": "Yinxing Wei"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "9404385",
+            "name": "Farong Zhong"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f67a47656b752cf33ab59987d762ac06e47a7c3a",
+        "externalIds": {
+          "MAG": "2110084576",
+          "DBLP": "conf/smc/WangHZ03",
+          "DOI": "10.1109/ICSMC.2003.1245755",
+          "CorpusId": 42240068
+        },
+        "title": "Ontology-based reconfigurable case-based reasoning system for knowledge integration",
+        "year": 2003,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2003.1245755?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2003.1245755, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108816054",
+            "name": "Yinglin Wang"
+          },
+          {
+            "authorId": "2112911554",
+            "name": "Tao Hu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "700bec7d33601faf4c801d7312d187d7f4cad0b8",
+        "externalIds": {
+          "MAG": "2016088658",
+          "DBLP": "journals/ijitdm/CaoZ02",
+          "DOI": "10.1142/S0219622002000270",
+          "CorpusId": 38191397
+        },
+        "title": "An Integrated Multi-Agent CSCW System for Concurrent Product Development",
+        "year": 2002,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1142/S0219622002000270?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/S0219622002000270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "98001770f6be03a1a65eb96de6faba0f64784810",
+        "externalIds": {
+          "MAG": "1484685295",
+          "DBLP": "conf/edcis/WeiZC02",
+          "DOI": "10.1007/3-540-45785-2_36",
+          "CorpusId": 29906490
+        },
+        "title": "Coordination among Multi-agents Using Process Calculus and ECA Rule",
+        "year": 2002,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-45785-2_36?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-45785-2_36, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2313860",
+            "name": "Yinxing Wei"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c06f60b09d19a9ed9d64959c2c985d9e4428a0c2",
+        "externalIds": {
+          "MAG": "1596279713",
+          "DBLP": "conf/edcis/LiuZCH02",
+          "DOI": "10.1007/3-540-45785-2_6",
+          "CorpusId": 35033179
+        },
+        "title": "An Agent Enhanced Framework to Support Pre-dispatching of Tasks in Workflow Management Systems",
+        "year": 2002,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-45785-2_6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-45785-2_6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30819236",
+            "name": "Jianxun Liu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2216769770",
+            "name": "Jinmin Hu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e17c8e9404538b0ec421c763327d8e6e81e09eda",
+        "externalIds": {
+          "MAG": "1488049861",
+          "DBLP": "conf/smc/LiuZH02",
+          "DOI": "10.1109/ICSMC.2002.1175712",
+          "CorpusId": 58421687
+        },
+        "title": "A workflow model supporting pre-dispatching of tasks",
+        "year": 2002,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2002.1175712?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2002.1175712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30819236",
+            "name": "Jianxun Liu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2216769770",
+            "name": "Jinmin Hu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e3ba49be0dd516cea10afcc18028451f1194eac2",
+        "externalIds": {
+          "DBLP": "conf/waim/CaoZZ02",
+          "MAG": "1596667691",
+          "DOI": "10.1007/3-540-45703-8_18",
+          "CorpusId": 27072428
+        },
+        "title": "Team Work Oriented Flexible Workflow Management System",
+        "year": 2002,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/3-540-45703-8_18?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/3-540-45703-8_18, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2107960783",
+            "name": "Xiaoguang Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed94081f475a135f0b20beac23e41cbeac63be1c",
+        "externalIds": {
+          "MAG": "2537160275",
+          "DOI": "10.1109/IWADS.2002.1194671",
+          "CorpusId": 5293461
+        },
+        "title": "Research on DFx evaluation system for distributed design based on multi-agent",
+        "year": 2002,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWADS.2002.1194671?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWADS.2002.1194671, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3350516",
+            "name": "Kaiyu Dai"
+          },
+          {
+            "authorId": "2108816131",
+            "name": "Yinglin Wang"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "2108124308",
+            "name": "Jingyi Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "47b64bc0e99a9ed549beed420a512196c015108a",
+        "externalIds": {
+          "DBLP": "conf/smc/LuZ01",
+          "DOI": "10.1109/ICSMC.2001.973050",
+          "CorpusId": 13812932
+        },
+        "title": "Reconfiguration based agile supply chain system",
+        "year": 2001,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2001.973050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2001.973050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46655289",
+            "name": "Chunxia Lu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4cc8c8ac2a69852a181e88fa57a2ec705cee81d8",
+        "externalIds": {
+          "MAG": "2169687702",
+          "DBLP": "conf/wecwis/LiDZ01",
+          "DOI": "10.1109/WECWIS.2001.933927",
+          "CorpusId": 3104023
+        },
+        "title": "Virtual certificate authority for virtual enterprises",
+        "year": 2001,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WECWIS.2001.933927?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WECWIS.2001.933927, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116273156",
+            "name": "Biao Li"
+          },
+          {
+            "authorId": "3350516",
+            "name": "Kaiyu Dai"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5b5d9849f6fe2c3f00c81539fec81b960b11c727",
+        "externalIds": {
+          "DBLP": "conf/smc/LiuZC01",
+          "MAG": "1880587148",
+          "DOI": "10.1109/ICSMC.2001.971954",
+          "CorpusId": 13810846
+        },
+        "title": "An inter-enterprise workflow management system for B2B e-commerce and supply chain: a case study",
+        "year": 2001,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2001.971954?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2001.971954, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30819236",
+            "name": "Jianxun Liu"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          },
+          {
+            "authorId": "145128217",
+            "name": "Jian Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "53fd9fceae8cb10f5b293b7565ae8c94ea0daf6a",
+        "externalIds": {
+          "MAG": "2083364528",
+          "DOI": "10.1117/12.235575",
+          "CorpusId": 58306122
+        },
+        "title": "Composition application protocol for AP interoperability",
+        "year": 1996,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.235575?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.235575, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112800683",
+            "name": "X. Hou"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "563db949a1872199ca55e1131f6c82cf8074504e",
+        "externalIds": {
+          "MAG": "2117201397",
+          "DOI": "10.1117/12.235593",
+          "CorpusId": 62595461
+        },
+        "title": "Assembly model for concurrent engineering",
+        "year": 1996,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.235593?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.235593, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112800683",
+            "name": "X. Hou"
+          },
+          {
+            "authorId": "2600399",
+            "name": "Shensheng Zhang"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

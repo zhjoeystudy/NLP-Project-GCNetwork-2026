@@ -1,0 +1,924 @@
+{
+  "name": "Kwee-Yan Teh",
+  "author_ids": [
+    "46963741"
+  ],
+  "author_data": {
+    "authorId": "46963741",
+    "name": "Kwee-Yan Teh",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "836f26e7b91ff97e201204bae5048d901dde44cf",
+        "externalIds": {
+          "DOI": "10.1063/5.0083437",
+          "CorpusId": 247988525
+        },
+        "title": "Force of droplet impact on thin liquid films",
+        "year": 2022,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0083437?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0083437, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2161615054",
+            "name": "Xiaolong Yu"
+          },
+          {
+            "authorId": "2112573813",
+            "name": "Yifan Shao"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": "Inertia-dominated droplet impact transfers momentum to a dry flat target within a short span of time t characterized by (droplet diameter D)/(impact speed U). We investigate experimentally how impact force dynamics change when a droplet hits a thin liquid film of thickness H, less than or approximately equal to the droplet diameter, atop the flat target. Impact force and morphology are recorded simultaneously by piezoelectric force sensing and high-speed video imaging. Compared with a dry surface, the force of droplet impact on a thin liquid film is found to follow the same initial [Formula: see text] scaling and reach a slightly higher peak value, but at a significantly later time. Modeling the impact process as a perfect inelastic collision between the droplet and a liquid column of height equal to the film thickness yields the proper timescale [Formula: see text] to characterize temporal evolution of the impact force near the inertial peak and through its subsequent exponential decay. The impact crater penetration depth developing within the thin film over the same time span is also found to collapse to a self-similar form based on this characteristic timescale, which attests to the validity of the inelastic collision model in capturing the underlying impact flow physics."
+      },
+      {
+        "paperId": "8ee4f1cad872c1ba69e6fe61398e25ad9ddc750d",
+        "externalIds": {
+          "DOI": "10.1115/icef2021-66274",
+          "CorpusId": 244446898
+        },
+        "title": "Application of Conditional Space-Time Proper Orthogonal Decomposition to Engine In-Cylinder Flow Analysis",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/icef2021-66274?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/icef2021-66274, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2057937889",
+            "name": "R. Gao"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "2000475661",
+            "name": "Fengnian Zhao"
+          },
+          {
+            "authorId": "2152971627",
+            "name": "Mengqi Liu"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": "\n The cycle-to-cycle variation of engine in-cylinder flow is critical for the improvement of performance for spark-ignition internal combustion engines. Proper orthogonal decomposition (POD), with its ability to extract the most energetic fluctuation structure, is widely used to analyze the in-cylinder flow and understand the variation of its evolution in different cycles. However, both of the two existing approaches to use POD for engine flow analysis encounter difficulties when applied for this purpose. Phase-dependent POD decomposes a data set in which all samples are taken at a certain engine phase (crank angle) from different cycles, but the POD results at neighboring engine phases do not necessarily evolve coherently. Phase-invariant POD, when applied to analyze tumble flow, stretches/compresses and interpolates the flow fields obtained at different engine phases onto the same grid, and this deformation means that phase-invariant POD results are no longer significant in energy sense. To overcome these difficulties, we propose an adaptation of conditional space-time POD to work with engine flow, with which the flow within a range of engine phases in each cycle is considered as one sample. It is shown that the low-order modes obtained with conditional space-time POD capture fluctuation structures that evolve coherently, and these results are compared and contrasted with those of the two existing POD approaches. A reduced-order model of the engine in-cylinder flow is constructed based on the partial sum of the modes and coefficients obtained from the conditional space-time POD, and it is shown that this new reduced-order model identifies structure that is both coherent spatially and temporally."
+      },
+      {
+        "paperId": "dc072cf450650ed78d35ad932af06d72c42d3599",
+        "externalIds": {
+          "MAG": "3029235524",
+          "DOI": "10.1177/1468087420917246",
+          "CorpusId": 219754963
+        },
+        "title": "Temporal evolution analysis of in-cylinder flow by means of proper orthogonal decomposition",
+        "year": 2020,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1468087420917246?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1468087420917246, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2121271460",
+            "name": "Li Shen"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "101499721",
+            "name": "Penghui Ge"
+          },
+          {
+            "authorId": "2000475661",
+            "name": "Fengnian Zhao"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": "In-cylinder flow fields and their temporal evolution have strong effect on the combustion dynamics of internal combustion engines. Proper orthogonal decomposition is a statistical tool to analyze these flow fields by decomposing them into flow patterns (known as proper orthogonal decomposition modes) and corresponding coefficients with their contribution to the ensemble flow kinetic energy successively maximized. However, neither of the two prevailing proper orthogonal decomposition approaches satisfactorily describes the temporal behavior of the flow fields. The phase-dependent proper orthogonal decomposition approach is limited to analyzing spatial flow structures at a certain engine phase. The phase-invariant proper orthogonal decomposition approach attempts to account for both spatial and temporal variations, but at the expense of diminished statistical and physical significance. In this article, we seek to understand the temporal behavior of tumble flow fields by analyzing the evolution of low-order phase-dependent proper orthogonal decomposition modes over multiple crank angles. The concept of relevance index is first generalized to enable comparison between two vectorial fields of different sizes. This metric is then used to quantify the directional similarities between the two lowest proper orthogonal decomposition modes obtained at sequential crank angles. The mode shapes are observed to evolve gradually and naturally over most crank angles, but change significantly at certain crank angles during intake. The results indicate that each of the low-order modes features strong velocity fluctuations in different regions of the tumble plane, and different numbers of modes are needed to represent the dominant features of tumble flow at different engine phases. Based on this understanding, we propose to use the partial sum of those proper orthogonal decomposition modes and their coefficients to form a low-order approximation model of the in-cylinder tumble flow, in order to reduce flow field complexity and noise while retaining its major spatial and temporal features."
+      },
+      {
+        "paperId": "121b08f318acbf1360a5b07c3528f67645fa6e4e",
+        "externalIds": {
+          "MAG": "2995242134",
+          "DOI": "10.1115/icef2019-7132",
+          "CorpusId": 213591125
+        },
+        "title": "Classifying IC Engine Swirl Fields by Complex Moments",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/icef2019-7132?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/icef2019-7132, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "101499721",
+            "name": "Penghui Ge"
+          },
+          {
+            "authorId": "2000475661",
+            "name": "Fengnian Zhao"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": "\n Engine in-cylinder flow varies from cycle to cycle, which contributes to variation of the mixing and combustion processes between fuel and air. Such flow field cyclic variability at the macroscopic scale is distinct from random fluctuations at the microscopic scale about the ensemble mean velocity field due to turbulence. At the extreme, the mean velocity field may bear no resemblance to any instantaneous flow field within the ensemble. Rather, these instantaneous fields may appear multimodal. Yet previous attempts to define and identify the flow modes were either qualitative (by visual inspection), or based on strict point-by-point velocity difference between two flow fields. The former approach is clearly subjective; the latter does not accommodate translational and rotational variations of in-cylinder flow patterns relative to a flow mode. Such spatial variations, in location and orientation, of the flow patterns can be quantified by the technique of complex moment normalization. The algebraic properties of complex moments are also intimately related to the geometric and physical properties of two-dimensional/two-component flow fields. In this paper, we take the normalized moments as flow field attributes for further cluster analysis. This analysis approach is demonstrated using a set of in-cylinder flow fields obtained by high-speed particle image velocimetry on a swirl plane of a research optical engine operating under low intake swirl setting. The resulting classification of the flow fields into several clusters (flow modes) are discussed, and the potential and limitations of the analysis approach are appraised."
+      },
+      {
+        "paperId": "5be3ab1f15783e93802bca918c591c484bb53c1d",
+        "externalIds": {
+          "MAG": "2924284372",
+          "DOI": "10.1115/1.4043307",
+          "CorpusId": 115447480
+        },
+        "title": "Effects of Outlier Flow Field on the Characteristics of In-Cylinder Coherent Structures Identified by Proper Orthogonal Decomposition-Based Conditional Averaging and Quadruple Proper Orthogonal Decomposition",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4043307?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4043307, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2057937889",
+            "name": "R. Gao"
+          },
+          {
+            "authorId": "2121271460",
+            "name": "Li Shen"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "101499721",
+            "name": "Penghui Ge"
+          },
+          {
+            "authorId": "2000475661",
+            "name": "Fengnian Zhao"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": "Proper orthogonal decomposition (POD) offers an approach to quantify cycle-to-cycle variation (CCV) of the flow field inside the internal combustion engine cylinder. POD decomposes instantaneous flow fields (also called snapshots) into a series of orthonormal flow patterns (called POD modes) and the corresponding mode coefficients. The POD modes are rank-ordered by decreasing kinetic energy content, and the low-order, high-energy modes are interpreted as constituting the large-scale coherent flow structure that varies from engine cycle to engine cycle. Various POD-based analysis techniques have thus been proposed to characterize engine flow field CCV using these low-order modes. The validity of such POD-based analyses rests, as a matter of course, on the reliability of the underlying POD results (modes and coefficients). Yet a POD mode can be disproportionately skewed by a single outlier snapshot within a large data set, and an algorithm exists to define and identify such outliers. In this paper, the effects of a candidate outlier snapshot on the results of POD-based conditional averaging and quadruple POD analyses are examined for two sets of crank angle-resolved flow fields on the midtumble plane of an optical engine cylinder recorded by high-speed particle image velocimetry (PIV). The results with and without the candidate outlier are compared and contrasted. In the case of POD-based conditional averaging, the presence of the outlier scrambles the composition of snapshot subsets that define large-scale flow pattern variations, and thus substantially alters the coherent flow structures that are identified; for quadruple POD, the shape of coherent structures and the number of modes to define them are not significantly affected by the outlier."
+      },
+      {
+        "paperId": "63a5fa515c67582ab02b13953bc08d9f4228ef79",
+        "externalIds": {
+          "MAG": "2907542193",
+          "DOI": "10.1115/ICEF2018-9561",
+          "CorpusId": 126973757
+        },
+        "title": "Effects of Outlier Flow Field on the Characteristics of In-Cylinder Coherent Structures Identified by POD-Based Conditional Averaging and Quadruple POD",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/ICEF2018-9561?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/ICEF2018-9561, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2057937889",
+            "name": "R. Gao"
+          },
+          {
+            "authorId": "2121271460",
+            "name": "Li Shen"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "101499721",
+            "name": "Penghui Ge"
+          },
+          {
+            "authorId": "2000475661",
+            "name": "Fengnian Zhao"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": "Proper Orthogonal Decomposition (POD) offers an approach to quantify cycle-to-cycle variation (CCV) of the flow field inside the internal combustion engine cylinder. POD decomposes instantaneous flow fields (also called snapshots) into a series of orthonormal flow patterns (called POD modes) and the corresponding mode coefficients. The POD modes are rank-ordered by decreasing kinetic energy content, and the low-order, high-energy modes are interpreted as constituting the large-scale coherent flow structure that varies from engine cycle to engine cycle. Various POD-based analysis techniques have thus been proposed to characterize engine flow field CCV using these low-order modes. The validity of such POD-based analyses rests, as a matter of course, on the reliability of the underlying POD results (modes and coefficients). Yet a POD mode can be disproportionately skewed by a single outlier snapshot within a large data set, and an algorithm exists to define and identify such outliers. In this paper, the effects of a candidate outlier snapshot on the results of POD-based conditional averaging and quadruple POD analyses are examined for two sets of crank angle-resolved flow fields on the mid-tumble plane of an optical engine cylinder recorded by high-speed particle image velocimetry. The results with and without the candidate outlier are compared and contrasted. In the case of POD-based conditional averaging, the presence of the outlier scrambles the composition of snapshot subsets that define large-scale flow pattern variations, and thus substantially alters the coherent flow structures that are identified; for quadruple POD, the shape of coherent structures as well as the number of modes to define them are not significantly affected by the outlier."
+      },
+      {
+        "paperId": "697cfb6811ea60f9273afa360b25d1a26ad624ea",
+        "externalIds": {
+          "MAG": "2795910521",
+          "DOI": "10.4271/2018-01-0207",
+          "CorpusId": 125782750
+        },
+        "title": "Tumble Vortex Characterization by Complex Moments",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2018-01-0207?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2018-01-0207, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145312609",
+            "name": "Zhenghao Liu"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "101499721",
+            "name": "Penghui Ge"
+          },
+          {
+            "authorId": "2000475661",
+            "name": "Fengnian Zhao"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cb83ec399061c3e3953b8bfbc88aa67256508406",
+        "externalIds": {
+          "MAG": "2891406117",
+          "DOI": "10.1007/s12239-018-0087-z",
+          "CorpusId": 116133042
+        },
+        "title": "Energy Consumption Analysis of Different Bev Powertrain Topologies by Design Optimization",
+        "year": 2018,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12239-018-0087-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12239-018-0087-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Bin Wang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "2114794349",
+            "name": "Jie Zhong"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a6c2f945e47aac9917caef784eeaf992be47f836",
+        "externalIds": {
+          "MAG": "2589327490",
+          "DOI": "10.4271/2017-01-0612",
+          "CorpusId": 114641182
+        },
+        "title": "Detecting Outliers in Crank Angle Resolved Engine Flow Field Datasets for Proper Orthogonal Decomposition Analysis",
+        "year": 2017,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2017-01-0612?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2017-01-0612, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2121271460",
+            "name": "Li Shen"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "101499721",
+            "name": "Penghui Ge"
+          },
+          {
+            "authorId": "46393889",
+            "name": "Yusheng Wang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f7322df3290cc8377e393a1a839d66293e12167d",
+        "externalIds": {
+          "MAG": "2750370285",
+          "DOI": "10.4271/2017-01-2214",
+          "CorpusId": 125413313
+        },
+        "title": "Cycle-to-Cycle Variation of In-Cylinder Tumble Flow by Moment Normalization",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2017-01-2214?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2017-01-2214, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "101499721",
+            "name": "Penghui Ge"
+          },
+          {
+            "authorId": "46393889",
+            "name": "Yusheng Wang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "016cf52040bb3aaa8b8de2bcc535e438b5817272",
+        "externalIds": {
+          "MAG": "2157227842",
+          "DOI": "10.2514/1.B34050",
+          "CorpusId": 122707802
+        },
+        "title": "Optimal Architecture for Efficient Simple-Cycle Steady-Flow Combustion Engines",
+        "year": 2011,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/1.B34050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/1.B34050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "41209415",
+            "name": "Sankaran Ramakrishnan"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "47760666",
+            "name": "Shannon L. Miller"
+          },
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "558c0714c2955ce81d5ce800230f0e09411705fa",
+        "externalIds": {
+          "MAG": "1993368573",
+          "DOI": "10.1177/1468087411404299",
+          "CorpusId": 109018763
+        },
+        "title": "Assessing the feasibility of increasing engine efficiency through extreme compression",
+        "year": 2011,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1468087411404299?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1468087411404299, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107200798",
+            "name": "S. L. Miller"
+          },
+          {
+            "authorId": "94305534",
+            "name": "M. Svrcek"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dd10db97323f6a093f5356f5c0ae56fa0e2a5736",
+        "externalIds": {
+          "MAG": "2767705900",
+          "DOI": "10.1016/J.ENERGY.2010.11.002",
+          "CorpusId": 102709660
+        },
+        "title": "Requirements for designing chemical engines with reversible reactions",
+        "year": 2011,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENERGY.2010.11.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENERGY.2010.11.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47760666",
+            "name": "Shannon L. Miller"
+          },
+          {
+            "authorId": "94305534",
+            "name": "M. Svrcek"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2c755e4e88593ab3b3aa5c3d4baf5a7e2b067088",
+        "externalIds": {
+          "MAG": "1995155425",
+          "DOI": "10.1016/j.jbiotec.2010.02.009",
+          "CorpusId": 42582261,
+          "PubMed": "20184925"
+        },
+        "title": "Thermodynamic analysis of fermentation and anaerobic growth of baker's yeast for ethanol production.",
+        "year": 2010,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jbiotec.2010.02.009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jbiotec.2010.02.009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "47931115",
+            "name": "A. Lutz"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a960fec8c278e0e13a3d6a074f607e415e1d69d1",
+        "externalIds": {
+          "MAG": "104604181",
+          "DOI": "10.2172/1011225",
+          "CorpusId": 56285253
+        },
+        "title": "Development of efficient, integrated cellulosic biorefineries : LDRD final report.",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc840676/m2/1/high_res_d/1011225.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2172/1011225?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2172/1011225, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "71427616",
+            "name": "E. Hecht"
+          },
+          {
+            "authorId": "12096151",
+            "name": "C. Shaddix"
+          },
+          {
+            "authorId": "91472494",
+            "name": "G. M. Buffleben"
+          },
+          {
+            "authorId": "6500641",
+            "name": "D. Dibble"
+          },
+          {
+            "authorId": "47931115",
+            "name": "A. Lutz"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1e6438013300fcc7bd3aa548857ef3ad29479433",
+        "externalIds": {
+          "MAG": "2014941388",
+          "DOI": "10.1115/IMECE2009-10401",
+          "CorpusId": 84698248
+        },
+        "title": "Thermodynamic Analysis of Fermentation and Anaerobic Growth of Baker’s Yeast",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IMECE2009-10401?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IMECE2009-10401, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "46a72205150aed0065c46b2af00908d025685b07",
+        "externalIds": {
+          "MAG": "2035202900",
+          "DOI": "10.1115/IMECE2009-10704",
+          "CorpusId": 110859497
+        },
+        "title": "Identification of Optimal Architecture for Efficient Simple-Cycle Gas Turbine Engines",
+        "year": 2009,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IMECE2009-10704?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IMECE2009-10704, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "41209415",
+            "name": "Sankaran Ramakrishnan"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c06cf94f0229d4f0cfc866544801fd18d0fa6a99",
+        "externalIds": {
+          "MAG": "2038798708",
+          "DOI": "10.1243/14680874JER01508",
+          "CorpusId": 94922354
+        },
+        "title": "Thermodynamic requirements for maximum internal combustion engine cycle efficiency. Part 1: Optimal combustion strategy",
+        "year": 2008,
+        "citationCount": 59,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1243/14680874JER01508?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1243/14680874JER01508, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "47760666",
+            "name": "Shannon L. Miller"
+          },
+          {
+            "authorId": "2247936579",
+            "name": "Christopher F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c7cb937136c50b0c957b1752bcef336ad66cd759",
+        "externalIds": {
+          "MAG": "2061748456",
+          "DOI": "10.1243/14680874JER01608",
+          "CorpusId": 97919206
+        },
+        "title": "Thermodynamic requirements for maximum internal combustion engine cycle efficiency. Part 2: Work extraction and reactant preparation strategies",
+        "year": 2008,
+        "citationCount": 40,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1243/14680874JER01608?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1243/14680874JER01608, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "47760666",
+            "name": "Shannon L. Miller"
+          },
+          {
+            "authorId": "2247936579",
+            "name": "Christopher F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "243a6db0ff3152fd3864c209980423e896915a43",
+        "externalIds": {
+          "MAG": "630929310",
+          "CorpusId": 136384037
+        },
+        "title": "Thermodynamics of efficient, simple-cycle combustion engines",
+        "year": 2007,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "55973bf4ef868bd9b5c178ee97a6e21da2487bd3",
+        "externalIds": {
+          "MAG": "1969772859",
+          "DOI": "10.1115/IMECE2006-13581",
+          "CorpusId": 120389796
+        },
+        "title": "An Optimal Control Approach to Minimizing Entropy Generation in an Adiabatic IC Engine With Fixed Compression Ratio",
+        "year": 2006,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IMECE2006-13581?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IMECE2006-13581, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6157d7fb79ac6545f7e9da5250f4e84ce99de35a",
+        "externalIds": {
+          "CorpusId": 7621940
+        },
+        "title": "Final Technical Report Development of Low-Irreversibility Engines Work Sponsored by the Global Climate and Energy Project at Stanford University Submitted",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          },
+          {
+            "authorId": "70546440",
+            "name": "P. Caton"
+          },
+          {
+            "authorId": "2107200798",
+            "name": "S. L. Miller"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "86a371572ada624a52d630388f40b669c3918040",
+        "externalIds": {
+          "MAG": "2068950639",
+          "DBLP": "conf/cdc/TehE06",
+          "DOI": "10.1109/CDC.2006.377728",
+          "CorpusId": 6076139
+        },
+        "title": "An Optimal Control Approach to Minimizing Entropy Generation in an Adiabatic Internal Combustion Engine",
+        "year": 2006,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CDC.2006.377728?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CDC.2006.377728, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce59e2fe9e72c68cf39897c2090f943a472e6a6a",
+        "externalIds": {
+          "MAG": "2899591708",
+          "CorpusId": 6341194
+        },
+        "title": "Development of Low-Exergy-Loss , High-Efficiency Chemical Engines",
+        "year": 2006,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          },
+          {
+            "authorId": "50783116",
+            "name": "Shannon N. Miller"
+          },
+          {
+            "authorId": "94305534",
+            "name": "M. Svrcek"
+          },
+          {
+            "authorId": "2075396215",
+            "name": "Saranya Ramakrishnan"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "2065813326",
+            "name": "O. Lacroix"
+          },
+          {
+            "authorId": "2115847708",
+            "name": "Joe A. Wilson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d2b227db2c6a06fa1c3b47d29dd944e3b158f907",
+        "externalIds": {
+          "MAG": "2075497075",
+          "DOI": "10.1115/IMECE2006-13622",
+          "CorpusId": 110008208
+        },
+        "title": "Optimizing Piston Velocity Profile for Maximum Work Output From an IC Engine",
+        "year": 2006,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IMECE2006-13622?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IMECE2006-13622, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e20e1ee5d6381d730385947f7fb930414196ecc1",
+        "externalIds": {
+          "MAG": "2560752123",
+          "CorpusId": 16039793
+        },
+        "title": "Development of Low-Irreversibility Engines",
+        "year": 2005,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "27167820",
+            "name": "C. F. Edwards"
+          },
+          {
+            "authorId": "46963741",
+            "name": "Kwee-Yan Teh"
+          },
+          {
+            "authorId": "2107200798",
+            "name": "S. L. Miller"
+          },
+          {
+            "authorId": "70546440",
+            "name": "P. Caton"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

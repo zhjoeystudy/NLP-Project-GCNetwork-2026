@@ -1,0 +1,674 @@
+{
+  "name": "Mian Li",
+  "author_ids": [
+    "2124951698",
+    "2162338782",
+    "145615921"
+  ],
+  "author_data": {
+    "authorId": "2124951698",
+    "name": "Mian Li",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "aef2d9d20be98285b454f8231070b8c5225e288a",
+        "externalIds": {
+          "DOI": "10.1016/j.jprocont.2023.103158",
+          "CorpusId": 266808464
+        },
+        "title": "Efficient model predictive control of boiler coal combustion based on NARX neutral network",
+        "year": 2024,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jprocont.2023.103158?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jprocont.2023.103158, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2157684645",
+            "name": "Zongyang Hu"
+          },
+          {
+            "authorId": "2256986278",
+            "name": "Jiuwen Fang"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "2253989074",
+            "name": "Baosheng Gao"
+          },
+          {
+            "authorId": "2253463915",
+            "name": "Lingcan Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d40728274b031d577a8aa1b59a5b3ead369edab1",
+        "externalIds": {
+          "DOI": "10.1016/j.jobe.2024.109165",
+          "CorpusId": 268843594
+        },
+        "title": "Risk assessment of fire safety in large-scale commercial and high-rise buildings based on intuitionistic fuzzy and social graph",
+        "year": 2024,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jobe.2024.109165?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jobe.2024.109165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108765078",
+            "name": "Yijie Wang"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "156162055431cc4d16b8d86cce80d55b7a1d59be",
+        "externalIds": {
+          "DOI": "10.1016/j.jobe.2023.107624",
+          "CorpusId": 261153943
+        },
+        "title": "A novel IoT-based framework with Prognostics and Health Management and short term fire risk assessment in smart firefighting system",
+        "year": 2023,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jobe.2023.107624?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jobe.2023.107624, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108765078",
+            "name": "Yijie Wang"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "2889972",
+            "name": "Linzao Hou"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "2233541136",
+            "name": "Weimin Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "55a3c52e7965e0846e828c0e488c465bd01433bf",
+        "externalIds": {
+          "DBLP": "journals/jcise/ZhengWWCLQ23",
+          "DOI": "10.1115/1.4055514",
+          "CorpusId": 252107007
+        },
+        "title": "Data-Driven Sensor Selection for Signal Estimation of Vertical Wheel Forces in Vehicles",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4055514?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4055514, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2142380528",
+            "name": "Xueke Zheng"
+          },
+          {
+            "authorId": "49416173",
+            "name": "Y. Wang"
+          },
+          {
+            "authorId": "2144668762",
+            "name": "Le Wang"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "2114967203",
+            "name": "Yu Qiu"
+          }
+        ],
+        "abstract": "\n Sensor selection is one of the key factors that dictate the performance of estimating vertical wheel forces in vehicle durability design. To select K most relevant sensors among S candidate ones that best fit the response of one vertical wheel force, it has S!/(K!(S-K)!) possible choices to evaluate, which is not practical unless K or S is small. In order to tackle this issue, this paper proposes a data-driven method based on maximizing the marginal likelihood of the data of the vertical wheel force without knowing the dynamics of vehicle systems. Although the resulting optimization problem is a mixed-integer programming problem, it is relaxed to a convex problem with continuous variables and linear constraints. The proposed sensor selection method is flexible and easy to implement, and no additional hyper-parameters needed to be tuned using cross-validation. The feasibility and effectiveness of the proposed method are verified using experimental data in vehicle durability design. The results show that the proposed method has good performance with different data sizes and model orders, in providing sub-optimal sensor configurations for estimating vertical wheel forces in vehicles."
+      },
+      {
+        "paperId": "8614927416a65f96e70ce962a66f055c683ae070",
+        "externalIds": {
+          "DOI": "10.1007/s12204-021-2352-y",
+          "CorpusId": 240192945
+        },
+        "title": "Stochastic Model Predictive Control Approach to Autonomous Vehicle Lane Keeping",
+        "year": 2021,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-021-2352-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-021-2352-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111574696",
+            "name": "Chen Zhang"
+          },
+          {
+            "authorId": "2274097275",
+            "name": "Zhuang Cheng"
+          },
+          {
+            "authorId": "2142380528",
+            "name": "Xueke Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8fa45a43b3a3c0867455ac715fb84d247449d750",
+        "externalIds": {
+          "MAG": "3180514088",
+          "DOI": "10.1080/0305215X.2021.1940989",
+          "CorpusId": 237798970
+        },
+        "title": "Multistart global optimization with tunnelling and an evolutionary strategy supervised by a martingale",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://figshare.com/articles/journal_contribution/Multistart_global_optimization_with_tunnelling_and_an_evolutionary_strategy_supervised_by_a_martingale/14963253/1/files/28818864.pdf",
+          "status": "GREEN",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/0305215X.2021.1940989?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/0305215X.2021.1940989, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": "ABSTRACT Global optimization is one of the most difficult research topics in the optimization area. In the past few decades, many stochastic methods have been proposed that proved to be effective. In this article, a new multistart global optimization method, using tunnelling and an evolutionary strategy and supervised by a martingale (MGO-TEM) is proposed, which also belongs to the stochastic family. MGO-TEM is under a multistart framework such that a local search method will be called when a new sample point is generated. A sampling technique that is a hybrid of tunnelling and an evolutionary strategy is proposed in MGO-TEM with a set of stopping criteria whose derivation is based on martingale theory. Through experiments, MGO-TEM is compared with 10 other well-known algorithms on 55 single-objective test functions, and the results show that MGO-TEM is superior to all of them. Moreover, MGO-TEM is user-friendly since there are only two parameters to be tuned."
+      },
+      {
+        "paperId": "96db81f089c3a09c3f2102abc3b8fe1ce60154b9",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2107-11511",
+          "ArXiv": "2107.11511",
+          "DOI": "10.1016/j.ymssp.2022.109946",
+          "CorpusId": 236429002
+        },
+        "title": "Primary-Auxiliary Model Scheduling Based Estimation of the Vertical Wheel Force in a Full Vehicle System",
+        "year": 2021,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2107.11511",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.11511, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2142380528",
+            "name": "Xueke Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "29882571",
+            "name": "Shuixin Xiao"
+          },
+          {
+            "authorId": "2114967203",
+            "name": "Yu Qiu"
+          },
+          {
+            "authorId": "2155661232",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "10182821a148d595e3390ed42eba43b678a1d60c",
+        "externalIds": {
+          "MAG": "3024476654",
+          "DOI": "10.1080/15567036.2020.1760970",
+          "CorpusId": 219408476
+        },
+        "title": "Collaborative optimization for deep peak-shaving and ultra-clean emission of coal-fired boiler using flue gas recycling technology",
+        "year": 2020,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/15567036.2020.1760970?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/15567036.2020.1760970, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2157684645",
+            "name": "Zongyang Hu"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "153091670",
+            "name": "Jiuwen Fang"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          }
+        ],
+        "abstract": "Nowadays, deep peak-shaving of coal-fired boilers is critical for energy saving. However, the deep peak-shaving performance of coal-fired boilers is constrained by the performance of the catalyst o..."
+      },
+      {
+        "paperId": "9d13ddb5789b82ebd7658ca025a2dfed7ed9e985",
+        "externalIds": {
+          "MAG": "3036647500",
+          "ArXiv": "2006.09575",
+          "DOI": "10.4171/EM/448",
+          "CorpusId": 219721364
+        },
+        "title": "Lobachevsky-type formulas via Fourier analysis",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://ems.press/content/serial-article-files/24816",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2006.09575, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "104096302",
+            "name": "Horst Hohberger"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": "Recently renewed interest in the Lobachevsky-type integrals and interesting identities involving the cardinal sine motivate an extension of the classical Parseval formula involving both periodic and non-periodic functions. We develop a version of the Parseval formula that is often more practical in applications and illustrate its use by extending recent results on Lobachevsky-type integrals. Some previously known, interesting identities are re-proved in a more transparent manner and new formulas for integrals involving cardinal sine and Bessel functions are given."
+      },
+      {
+        "paperId": "e7d007bc3e870b8e2fab087e4715af1e2335a929",
+        "externalIds": {
+          "MAG": "3129199791",
+          "DOI": "10.1115/IMECE2020-23519",
+          "CorpusId": 234521567
+        },
+        "title": "Modeling Odor Optimization of Vehicles Based on Data-Driven Goal Programming",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IMECE2020-23519?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IMECE2020-23519, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2168213520",
+            "name": "Hou Linzao"
+          },
+          {
+            "authorId": "2155661232",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          }
+        ],
+        "abstract": "\n In recent years, there is an increase in customer requirement on the comfort of vehicles. As a result, reducing the odor inside the vehicles has become an important and elusive task. Extensive experimental results show that the odor inside vehicles mainly comes from VOC (volatile organic compounds) emitted by the interior ornaments and parts. Given there are many VOC components affecting the odor, determining which VOC components are essential to the odor becomes a main difficulty in optimizing the odor in vehicles. In this paper, we proposed a new approach to optimize the odor of VOC in vehicles based on data-driven modeling and goal programming. To this end, we first collected mass spectrograms of vehicle parts and their odor ratings, where the mass spectrograms are obtained by mass spectrometer and ratings are scored by olfactory engineers. Then we used these data to build a data-driven model based on Weber-Fechner Law. The data-driven model is solved using lasso regression. Based on the data-driven model, we found out the contributions of the VOC components to the odor rating, which enables us to focus on certain specific VOC components that contribute much to the odor ratings. By strategically reducing those specific VOC components using goal programming, we finally obtained an optimized design with a better odor rating. To be specific, when performing the optimization, instead of minimizing the VOC odor rating, we set an ideal odor rating as the goal and formulated the optimization as a goal programming problem. To validate our approach, we collected 179 VOC mass spectrograms to train and test our data-driven model. The average accuracy of predicting odor ratings from mass spectrograms can reach 85% ∼ 90%. This data-driven model implies the contributions of VOC components on different mass weights to the odor rating, and the selected high-contribution mass weights can give reasonable optimization scheme to reduce the VOC gas odor."
+      },
+      {
+        "paperId": "22b5bb470f67742e24f82af8385065b6a6fd9096",
+        "externalIds": {
+          "DBLP": "journals/tie/CaiZLL18",
+          "MAG": "2623334844",
+          "DOI": "10.1109/TIE.2017.2714140",
+          "CorpusId": 3534070
+        },
+        "title": "Robust Control of PMSM Using Geometric Model Reduction and $\\mu$-Synthesis",
+        "year": 2018,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TIE.2017.2714140?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TIE.2017.2714140, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "144542415",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "48d43b4210a1ded8eccdcb749a2b487e1d2a77de",
+        "externalIds": {
+          "MAG": "2555756734",
+          "DOI": "10.1115/1.4035243",
+          "CorpusId": 125762210
+        },
+        "title": "Control of Blow-Down Wind Tunnel Using Combined Extended Kalman and Nonlinear Predictive Filters",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4035243?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4035243, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c0195ab5eb4f663e4062a82dda5fa04b764b7cb9",
+        "externalIds": {
+          "DBLP": "conf/iecon/CaiZLL17",
+          "MAG": "2775205527",
+          "DOI": "10.1109/IECON.2017.8217511",
+          "CorpusId": 36114714
+        },
+        "title": "Optimal selection of PI parameters of FOC for PMSM using structured H∞-synthesis",
+        "year": 2017,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2017.8217511?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2017.8217511, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "145111960",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d9e918e1c974a0a87e8577057cb11722196d1b97",
+        "externalIds": {
+          "DBLP": "conf/iecon/ZhengCL17",
+          "MAG": "2775554688",
+          "DOI": "10.1109/IECON.2017.8216383",
+          "CorpusId": 23910764
+        },
+        "title": "Energy management of electric vehicles with permanent magnet synchronous in-wheel motors using pontryagin's minimum principle",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2017.8216383?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2017.8216383, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2bd97ec8e95810403ddc7ca67bf227d31499296c",
+        "externalIds": {
+          "MAG": "2567839668",
+          "DBLP": "conf/iecon/CaiZLL16",
+          "DOI": "10.1109/IECON.2016.7793602",
+          "CorpusId": 1261335
+        },
+        "title": "Robust control of PMSM using geometric model reduction and μ-synthesis",
+        "year": 2016,
+        "citationCount": 52,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2016.7793602?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2016.7793602, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "145111960",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8fdd794ef2aa91a6ec1757c71b605cbd9b77c95c",
+        "externalIds": {
+          "DBLP": "conf/iecon/ZhengCL16",
+          "MAG": "2569513301",
+          "DOI": "10.1109/IECON.2016.7793211",
+          "CorpusId": 3544938
+        },
+        "title": "An on-line active energy flow split strategy for battery-ultracapacitor energized PMSM driving system",
+        "year": 2016,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2016.7793211?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2016.7793211, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "53bbccf4885eab988398a3d8fc80609152c5e329",
+        "externalIds": {
+          "MAG": "2293018872",
+          "DOI": "10.1115/GT2015-42908",
+          "CorpusId": 112410989
+        },
+        "title": "Control of Blow-Down Wind Tunnel Using Combined Extended and Nonlinear Predictive Filters",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/GT2015-42908?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/GT2015-42908, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5b812aa5d376365ac36518650e314a505f1b008b",
+        "externalIds": {
+          "MAG": "2106186299",
+          "DOI": "10.1115/GT2013-95281",
+          "CorpusId": 108561310
+        },
+        "title": "Advanced Flow Control for Supersonic Blowdown Wind Tunnel Using Extended Kalman Filter",
+        "year": 2013,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/GT2013-95281?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/GT2013-95281, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "17657202",
+            "name": "Jiaqi Xi"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

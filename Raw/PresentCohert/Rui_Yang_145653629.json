@@ -1,0 +1,1912 @@
+{
+  "name": "Rui Yang",
+  "author_ids": [
+    "145653629"
+  ],
+  "author_data": {
+    "authorId": "145653629",
+    "name": "Rui Yang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "6cc1f4b3e81d9d7f6e0a4e111275122942136344",
+        "externalIds": {
+          "DOI": "10.1063/5.0238991",
+          "CorpusId": 281181122
+        },
+        "title": "Multimode tunable atomically thin vibrating-channel-transistor resonators with ultra-efficient electromechanical transduction",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0238991?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0238991, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "2257036041",
+            "name": "Philip X.‐L. Feng"
+          }
+        ],
+        "abstract": "Transistors based on two-dimensional (2D) semiconductors have emerged as promising candidates for ultra-scaled computing devices. By suspending the 2D channels and inducing mechanical resonance modes in the 2D semiconducting membranes, they form 2D vibrating-channel-transistor (VCT) resonators with ultralow power consumption. Yet on-chip electronic detection and tuning of multimode resonances in these 2D VCT resonators have been challenging due to the ultrasmall vibration amplitudes and rich multimode dynamics at radio frequencies (RF). Here, we leverage the atomic-scale thickness, ultrahigh strain limit, as well as strain-engineering effects on band structure and carrier mobility of 2D molybdenum disulfide (MoS2) sheets, and experimentally demonstrate multimode 2D MoS2 VCT resonators. Using all-electronic signal transduction, we show single-, bi-, and tri-layer MoS2 VCT resonators with up to the 14th resonance mode, thanks to the ultra-efficient electromechanical transduction enabled by internal multiphysics coupling. Measured gate dependency of multimode resonances exhibits frequency tuning ranges of Δf/f0 up to 326%. These 2D VCT resonators provide a unique platform for engineering on-chip integrated and ultra-scaled RF signal transduction, sensing, and analog computing elements with multimode and hyperspectral capabilities."
+      },
+      {
+        "paperId": "3a8deb5d21a4f8d5db3703e97100d9b5a68dc455",
+        "externalIds": {
+          "DOI": "10.1016/j.chip.2023.100038",
+          "CorpusId": 256716097
+        },
+        "title": "On-chip mechanical computing: status, challenges, and opportunities",
+        "year": 2023,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.chip.2023.100038",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.chip.2023.100038?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.chip.2023.100038, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48170449",
+            "name": "Luming Wang"
+          },
+          {
+            "authorId": "2109991888",
+            "name": "Pengcheng Zhang"
+          },
+          {
+            "authorId": "26591196",
+            "name": "Zuheng Liu"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "97d1676115513e40ddeac05f77c370320d1e59de",
+        "externalIds": {
+          "DOI": "10.1109/MEMS49605.2023.10052324",
+          "CorpusId": 257260724
+        },
+        "title": "Large-Scale Arrays of Tunable Monolayer MoS2 Nanoelectromechanical Resonators",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MEMS49605.2023.10052324?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MEMS49605.2023.10052324, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "26591196",
+            "name": "Zuheng Liu"
+          },
+          {
+            "authorId": "48170449",
+            "name": "Luming Wang"
+          },
+          {
+            "authorId": "2109991888",
+            "name": "Pengcheng Zhang"
+          },
+          {
+            "authorId": "2057099276",
+            "name": "M. Xie"
+          },
+          {
+            "authorId": "2087536209",
+            "name": "Yueyang Jia"
+          },
+          {
+            "authorId": "47558464",
+            "name": "Ying Chen"
+          },
+          {
+            "authorId": "47959881",
+            "name": "H. Jia"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          }
+        ],
+        "abstract": "We report on the first demonstration on scaled fabrication of electrically tunable monolayer molybdenum disulfide (MoS2) nanoelectromechanical resonator arrays. A centimeter-sized monolayer MoS2 film is grown by chemical vapor deposition (CVD), and then transferred onto the substrate with pre-patterned microtrench and electrode arrays, resulting in freely suspended nanoelectromechanical resonator arrays based on two-dimensional (2D) MoS2 membranes. Raman and photoluminescence (PL) measurements confirm the monolayer thickness and uniformity of material properties. We experimentally demonstrate resonance excitation and detection, nonlinear resonances, as well as electrostatic frequency tuning, in these arrayed MoS2 resonators. The resonators show resonance frequency tuning ranges (Δf/f0) up to 21%, as well as gate tuning of quality (Q) factors (|ΔQ/Q0|) by up to 44%. These arrays of 2D nanoelectromechanical resonators can enable more complex circuits at large scale."
+      },
+      {
+        "paperId": "031bd178fce9fb9d7d44fc705125e47c7a502023",
+        "externalIds": {
+          "DOI": "10.1021/acs.nanolett.2c01250",
+          "CorpusId": 250313461,
+          "PubMed": "35792575"
+        },
+        "title": "Raman Spectroscopic Probe for Nonlinear MoS2 Nanoelectromechanical Resonators.",
+        "year": 2022,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.nanolett.2c01250?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.nanolett.2c01250, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "31026400",
+            "name": "S. Yousuf"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "2109991888",
+            "name": "Pengcheng Zhang"
+          },
+          {
+            "authorId": "26591196",
+            "name": "Zuheng Liu"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "Resonant nanoelectromechanical systems (NEMS) enabled by two-dimensional (2D) semiconductors have been actively explored and engineered for making ultrascaled transducers toward applications in ultralow-power signal processing, communication, and sensing. Although the transduction of miniscule resonant motions has been achieved by low-noise optical or electronic techniques, direct probing of strain in vibrating 2D semiconductor membranes and the interplay between the spectroscopic and mechanical properties are still largely unexplored. Here, we experimentally demonstrate dynamical phonon softening in atomically thin molybdenum disulfide (MoS2) NEMS resonators by directly coupling Raman spectroscopy with optical interferometry resonance motion detection. In single-layer, bilayer, and trilayer (1L to 3L) MoS2 circular membrane NEMS resonators, we show that high-amplitude nonlinear resonances can enhance the Raman signal amplitude, as well as introduce Raman modes softening up to 0.8 cm-1. These results shall pave the way for engineering the coupling and control between collective mechanical vibrations and Raman modes of the constituent crystals in 2D transducers."
+      },
+      {
+        "paperId": "0c8de8bbe7695b1d16f1eddd63459d8d17a05c35",
+        "externalIds": {
+          "DOI": "10.1021/acsnano.1c08380",
+          "CorpusId": 246487977,
+          "PubMed": "35107966"
+        },
+        "title": "Strain-Modulated Dissipation in Two-Dimensional Molybdenum Disulfide Nanoelectromechanical Resonators.",
+        "year": 2022,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsnano.1c08380?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsnano.1c08380, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109991888",
+            "name": "Pengcheng Zhang"
+          },
+          {
+            "authorId": "2087536209",
+            "name": "Yueyang Jia"
+          },
+          {
+            "authorId": "2057099276",
+            "name": "M. Xie"
+          },
+          {
+            "authorId": "26591196",
+            "name": "Zuheng Liu"
+          },
+          {
+            "authorId": "2072820936",
+            "name": "Sheng Shen"
+          },
+          {
+            "authorId": "2153251673",
+            "name": "Jianyong Wei"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          }
+        ],
+        "abstract": "Resonant nanoelectromechanical systems (NEMS) based on two-dimensional (2D) materials such as molybdenum disulfide (MoS2) are interesting for highly sensitive mass, force, photon, or inertial transducers, as well as for fundamental research approaching the quantum limit, by leveraging the mechanical degree of freedom in these atomically thin materials. For these mechanical resonators, the quality factor (Q) is essential, yet the mechanism and tuning methods for energy dissipation in 2D NEMS resonators have not been fully explored. Here, we demonstrate that by tuning static strain and vibration-induced strain in suspended MoS2 using gate voltages, we can effectively tune the Q in 2D MoS2 NEMS resonators. We further show that for doubly clamped resonators, the Q increases with larger DC gate voltage, while fully clamped drumhead resonators show the opposite trend. Using DC gate voltages, we can tune the Q by ΔQ/Q = 448% for fully clamped resonators, and by ΔQ/Q = 369% for doubly clamped resonators. We develop the strain-modulated dissipation model for these 2D NEMS resonators, which is verified against our measurement data for 8 fully clamped resonators and 7 doubly clamped resonators. We find that static tensile strain decreases dissipation while vibration-induced strain increases dissipation, and the actual dependence of Q on DC gate voltage depends on the competition between these two effects, which is related to the device boundary condition. Such strain dependence of Q is useful for optimizing the resonance linewidth in 2D NEMS resonators toward low-power, ultrasensitive, and frequency-selective devices for sensing and signal processing."
+      },
+      {
+        "paperId": "19f226135fa0b4ca86829ec86eaa0f8918783285",
+        "externalIds": {
+          "ArXiv": "2208.07164",
+          "PubMedCentral": "9620412",
+          "DOI": "10.1021/acsnano.2c01673",
+          "CorpusId": 251564690,
+          "PubMed": "36054880"
+        },
+        "title": "Nanomechanical Resonators: Toward Atomic Scale",
+        "year": 2022,
+        "citationCount": 125,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1021/acsnano.2c01673",
+          "status": "HYBRID",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2208.07164, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112878588",
+            "name": "Bo Xu"
+          },
+          {
+            "authorId": "2109991888",
+            "name": "Pengcheng Zhang"
+          },
+          {
+            "authorId": "2148345254",
+            "name": "Jiankai Zhu"
+          },
+          {
+            "authorId": "26591196",
+            "name": "Zuheng Liu"
+          },
+          {
+            "authorId": "93972123",
+            "name": "A. Eichler"
+          },
+          {
+            "authorId": "2220076924",
+            "name": "Xu-Qian Zheng"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "40134884",
+            "name": "Aneesh Dash"
+          },
+          {
+            "authorId": "2059592355",
+            "name": "S. More"
+          },
+          {
+            "authorId": "30472809",
+            "name": "Song Wu"
+          },
+          {
+            "authorId": "2125060589",
+            "name": "Yanan Wang"
+          },
+          {
+            "authorId": "47959881",
+            "name": "H. Jia"
+          },
+          {
+            "authorId": "2144083136",
+            "name": "A. Naik"
+          },
+          {
+            "authorId": "8616193",
+            "name": "A. Bachtold"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          }
+        ],
+        "abstract": "The quest for realizing and manipulating ever smaller man-made movable structures and dynamical machines has spurred tremendous endeavors, led to important discoveries, and inspired researchers to venture to previously unexplored grounds. Scientific feats and technological milestones of miniaturization of mechanical structures have been widely accomplished by advances in machining and sculpturing ever shrinking features out of bulk materials such as silicon. With the flourishing multidisciplinary field of low-dimensional nanomaterials, including one-dimensional (1D) nanowires/nanotubes and two-dimensional (2D) atomic layers such as graphene/phosphorene, growing interests and sustained effort have been devoted to creating mechanical devices toward the ultimate limit of miniaturization—genuinely down to the molecular or even atomic scale. These ultrasmall movable structures, particularly nanomechanical resonators that exploit the vibratory motion in these 1D and 2D nano-to-atomic-scale structures, offer exceptional device-level attributes, such as ultralow mass, ultrawide frequency tuning range, broad dynamic range, and ultralow power consumption, thus holding strong promises for both fundamental studies and engineering applications. In this Review, we offer a comprehensive overview and summary of this vibrant field, present the state-of-the-art devices and evaluate their specifications and performance, outline important achievements, and postulate future directions for studying these miniscule yet intriguing molecular-scale machines."
+      },
+      {
+        "paperId": "59021d2c7868d5489d6ccbbc946658470ccc818d",
+        "externalIds": {
+          "DOI": "10.1039/d1nr03286k",
+          "CorpusId": 241119155,
+          "PubMed": "34730595"
+        },
+        "title": "Thermal hysteresis controlled reconfigurable MoS2 nanomechanical resonators.",
+        "year": 2021,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "https://www.osti.gov/biblio/1978811",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/d1nr03286k?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/d1nr03286k, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "Two-dimensional (2D) structures from layered materials have enabled a number of novel devices including resonant nanoelectromechanical systems (NEMS). 2D NEMS resonators are highly responsive to strain, allowing their resonance frequencies to be efficiently tuned over broad ranges, which is a feature difficult to attain in conventional micromachined resonators. In electrically configured and tuned devices, high external voltages are typically required to set and maintain different frequencies, limiting their applications. Here we experimentally demonstrate molybdenum disulfide (MoS2) nanomechanical resonators that can be reconfigured between different frequency bands with zero maintaining voltage in a non-volatile fashion. By leveraging the thermal hysteresis in these 2D resonators, we use heating and cooling pulses to reconfigure the device frequency, with no external voltage required to maintain each frequency. We further show that the frequency spacing between the bands can be tuned by the thermal pulse strength, offering full control over the programmable operation. Such reconfigurable MoS2 resonators may provide an alternative pathway toward small-form-factor and low-power tunable devices in future reconfigurable radio-frequency circuits with multi-band capability."
+      },
+      {
+        "paperId": "5bc39202e3678362a9f76e4470bf738f7b8fc852",
+        "externalIds": {
+          "DOI": "10.1109/MEMS51782.2021.9375188",
+          "CorpusId": 232317611
+        },
+        "title": "Hybrid Nanoelectromechanical Switch and Resistive Memory in Silicon Nanowires by VLSI NEMS",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MEMS51782.2021.9375188?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MEMS51782.2021.9375188, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2057099276",
+            "name": "M. Xie"
+          },
+          {
+            "authorId": "2087536209",
+            "name": "Yueyang Jia"
+          },
+          {
+            "authorId": "3301257",
+            "name": "L. Duraffourg"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "Logic and memory have been separated components in mainstream computing architectures. In highly scaled nanoelectronic devices, power consumption in data transfer has been an increasingly important challenge. Here we propose and demonstrate that suspended, movable silicon nanowires (SiNWs) can enable a new type of voltage-programmable hybrid device consisting of a nanoelectro-mechanical switch and a resistive switching memory. During nanoelectromechanical switching, the device shows minimal leakage in the off state. We design the suspended SiNW so that after it is in contact with the actuating electrode, the contact is maintained even after the programming voltage turns off, thus forming a one-time-programmable antifuse. In maintained contact mode, the device further shows resistive switching behavior. Making use of the native oxide on the SiNWs as the dielectric medium, the resistive switching memory operates at a very low current on the order of 10 – 100 nA, which is beneficial for reducing the leakage towards memory array integration. Such a programmable hybrid nanoelectromechanical logic and resistive switching memory device may be promising for new logic-memory integration architectures."
+      },
+      {
+        "paperId": "725d2f18b193eab65d95c9ed3c9e3d323932ff96",
+        "externalIds": {
+          "DOI": "10.1109/MEMS51782.2021.9375457",
+          "CorpusId": 232315914
+        },
+        "title": "Strain-Modulated Equivalent Circuit Model and Dissipation Model for 2D MoS2 Nems Resonators",
+        "year": 2021,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MEMS51782.2021.9375457?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MEMS51782.2021.9375457, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109991888",
+            "name": "Pengcheng Zhang"
+          },
+          {
+            "authorId": "2087536209",
+            "name": "Yueyang Jia"
+          },
+          {
+            "authorId": "2072820936",
+            "name": "Sheng Shen"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          }
+        ],
+        "abstract": "Nanoelectromechanical systems (NEMS) resonators based on two-dimensional (2D) semiconductors such as molybdenum disulfide (MoS2) are highly promising for resonant sensors that can be homogeneously integrated with 2D logic circuits. However, the accurate modeling of the equivalent circuit and quality factor in these NEMS devices are largely unexplored. Here, we present a strain-modulated equivalent circuit and dissipation model focusing on NEMS resonators based on a 2D semiconductor: MoS2. Especially, we find that when these suspended MoS2 devices are in motion, the AC strain can induce changes in conductance, resulting in significant modifications in the output signal, which is unique to 2D semiconductors. The DC strain also modulates the quality factor because strain-induced potential energy is a crucial factor for the performance of a stretched membrane, which is verified against experimental results. The equivalent circuit and dissipation analysis build the solid platform for interfacing 2D NEMS resonators with external circuits and optimizing the quality factor. This study lay the foundation for using 2D resonators in high-sensitivity transducers and high-quality radio-frequency (RF) integrated circuits."
+      },
+      {
+        "paperId": "e5d2e0b9b06b1e3733de90da56a22bd7653a25c7",
+        "externalIds": {
+          "MAG": "3172914272",
+          "DBLP": "journals/chinaf/WangFZY21",
+          "DOI": "10.1007/s11432-020-3241-9",
+          "CorpusId": 235641791
+        },
+        "title": "Nanomechanics: emerging opportunities for future computing",
+        "year": 2021,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11432-020-3241-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11432-020-3241-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "73205245",
+            "name": "Jiawei Fang"
+          },
+          {
+            "authorId": "2109991888",
+            "name": "Pengcheng Zhang"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d9b8622996e0902ed58299bbe3a870a370872b50",
+        "externalIds": {
+          "MAG": "3107466801",
+          "DOI": "10.1002/smll.202005594",
+          "CorpusId": 227165741,
+          "PubMed": "33236527"
+        },
+        "title": "Electrodynamic Force, Casimir Effect, and Stiction Mitigation in Silicon Carbide Nanoelectromechanical Switches.",
+        "year": 2020,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://rss.onlinelibrary.wiley.com/doi/am-pdf/10.1002/smll.202005594",
+          "status": "BRONZE",
+          "license": "publisher-specific, author manuscript",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/smll.202005594?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/smll.202005594, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2117850512",
+            "name": "Jiang Qian"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "Logic switches enabled by nanoelectromechanical systems (NEMS) offer abrupt on/off-state transition with zero off-state leakage and minimal subthreshold swing, making them uniquely suited for enhancing mainstream electronics in a range of applications, such as power gating, high-temperature and high-voltage logic, and ultralow-power circuits requiring zero standby leakage. As NEMS switches are scaled with genuinely nanoscale gaps and contacts, quantum mechanical electrodynamic force (EDF) takes an important role and may be the ultimate cause of the plaguing problem of stiction. Here, combined with experiments on three-terminal silicon carbide (SiC) NEMS switches, a theoretical investigation is performed to elucidate the origin of EDF and Casimir effect leading to stiction, and to develop a stiction-mitigation design. The EDF calculation with full Lifshitz formula using the actual material and device parameters is provided. Finite element modeling and analytical calculations demonstrate that EDF becomes dominant over elastic restoring force in such SiC NEMS when the switching gap shrinks to a few nanometers, leading to irreversible stiction at contact. Artificially corrugated contact surfaces are designed to reduce the contact area and the EDF, thus evading stiction. This rational surface engineering reduces the EDF down to 4% compared with the case of unengineered, flat contact surfaces."
+      },
+      {
+        "paperId": "b644eb1187cadf3cd3df74e55baa172f08ba674a",
+        "externalIds": {
+          "MAG": "2794793615",
+          "PubMedCentral": "5903902",
+          "DOI": "10.1126/sciadv.aao6653",
+          "CorpusId": 4937294,
+          "PubMed": "29670938"
+        },
+        "title": "Electrically tunable single- and few-layer MoS2 nanoelectromechanical systems with broad dynamic range",
+        "year": 2018,
+        "citationCount": 147,
+        "openAccessPdf": {
+          "url": "https://www.science.org/doi/pdf/10.1126/sciadv.aao6653?download=true",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5903902, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "2668207",
+            "name": "K. He"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "48384686",
+            "name": "J. Shan"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "Atomically thin semiconductor resonators vibrating at radio frequencies with exceptional tunability and broad dynamic range. Atomically thin semiconducting crystals [such as molybdenum disulfide (MoS2)] have outstanding electrical, optical, and mechanical properties, thus making them excellent constitutive materials for innovating new two-dimensional (2D) nanoelectromechanical systems (NEMS). Although prototype structures have recently been demonstrated toward functional devices such as ultralow-power, high-frequency tunable oscillators and ultrasensitive resonant transducers, both electrical tunability and large dynamic range (DR) are critical and desirable. We report the first experimental demonstration of clearly defined single-, bi-, and trilayer MoS2 2D resonant NEMS operating in the very high frequency band (up to ~120 MHz) with outstanding electrical tunability and DR. Through deterministic measurement and calibration, we discover that these 2D atomic layer devices have remarkably broad DR (up to ~70 to 110 dB), in contrast to their 1D NEMS counterparts that are expected to have limited DR. These 2D devices, therefore, open avenues for efficiently tuning and strongly coupling the electronic, mechanical, and optical properties in atomic layer semiconducting devices and systems."
+      },
+      {
+        "paperId": "06b8390ff9ad450094dfc06dac9a5a1ec3dc3296",
+        "externalIds": {
+          "MAG": "2672900020",
+          "DOI": "10.1021/acs.nanolett.7b00730",
+          "CorpusId": 206739882,
+          "PubMed": "28628325"
+        },
+        "title": "Tuning Optical Signatures of Single- and Few-Layer MoS2 by Blown-Bubble Bulge Straining up to Fracture.",
+        "year": 2017,
+        "citationCount": 96,
+        "openAccessPdf": {
+          "url": "https://figshare.com/articles/journal_contribution/Tuning_Optical_Signatures_of_Single-_and_Few-Layer_MoS_sub_2_sub_by_Blown-Bubble_Bulge_Straining_up_to_Fracture/5179057/1/files/8827789.pdf",
+          "status": "BRONZE",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.nanolett.7b00730?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.nanolett.7b00730, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "48359698",
+            "name": "Souvik Ghosh"
+          },
+          {
+            "authorId": "2112389194",
+            "name": "Hao Tang"
+          },
+          {
+            "authorId": "2247190649",
+            "name": "R. Sankaran"
+          },
+          {
+            "authorId": "2244900577",
+            "name": "C. Zorman"
+          },
+          {
+            "authorId": "2250035740",
+            "name": "Philip X.-L. Feng"
+          }
+        ],
+        "abstract": "Emerging atomic layer semiconducting crystals such as molybdenum disulfide (MoS2) are promising candidates for flexible electronics and strain-tunable devices due to their ultrahigh strain limits (up to ∼20-30%) and strain-tunable bandgaps. However, high strain levels, controllable isotropic and anisotropic biaxial strains in single- and few-layer MoS2 on device-oriented flexible substrates permitting convenient and fast strain tuning, remain unexplored. Here, we demonstrate a \"blown-bubble\" bulge technique for efficiently applying large strains to atomic layer MoS2 devices on a flexible substrate. As the strain increases via bulging, we achieve continuous tuning of Raman and photoluminescence (PL) signatures in single- and few-layer MoS2, including splitting of Raman peaks. With proper clamping of the MoS2 crystals, we apply up to ∼9.4% strain in the flexible substrate, which causes a doubly clamped single-layer MoS2 to fracture at 2.2-2.6% strain measured by PL and 2.9-3.5% strain measured by Raman spectroscopy. This study opens new pathways for exploiting 2D semiconductors on stretchable substrates for flexible electronics, mechanical transducers, tunable optoelectronics, and biomedical transducers on curved and bulging surfaces."
+      },
+      {
+        "paperId": "39dc9ba3da3f72abd339318696abbee8b44cb5e3",
+        "externalIds": {
+          "MAG": "2593670733",
+          "DOI": "10.1109/MEMSYS.2017.7863366",
+          "CorpusId": 28278791
+        },
+        "title": "Local-gate electrical actuation, detection, and tuning of atomic-layer M0S2 nanoelectromechanical resonators",
+        "year": 2017,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MEMSYS.2017.7863366?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MEMSYS.2017.7863366, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2118428949",
+            "name": "Changyao Chen"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "2617170",
+            "name": "D. Czaplewski"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4c2fec7874be08696a434f88217d6273bc32eaa2",
+        "externalIds": {
+          "ArXiv": "1603.06862",
+          "MAG": "3099481866",
+          "DOI": "10.1039/c6nr00492j",
+          "CorpusId": 206037509,
+          "PubMed": "27030574"
+        },
+        "title": "Single- and few-layer WTe2 and their suspended nanostructures: Raman signatures and nanomechanical resonances.",
+        "year": 2016,
+        "citationCount": 36,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1603.06862",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1603.06862, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "40027886",
+            "name": "Fan Ye"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "40446790",
+            "name": "Jin Hu"
+          },
+          {
+            "authorId": "144294179",
+            "name": "Z. Mao"
+          },
+          {
+            "authorId": "2182023393",
+            "name": "Jiang Wei"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "Single crystal tungsten ditelluride (WTe2) has recently been discovered to exhibit non-saturating extreme magnetoresistance in bulk; it has also emerged as a new layered material from which atomic layer crystals can be extracted. While atomically thin WTe2 is attractive for its unique properties, little research has been conducted on single- and few-layer WTe2. Here we report the isolation of single- and few-layer WTe2, as well as the fabrication and characterization of the first WTe2 suspended nanostructures. We have observed new Raman signatures of single- and few-layer WTe2 that have been theoretically predicted but have not been reported to date, in both on-substrate and suspended WTe2 flakes. We have further probed the nanomechanical properties of suspended WTe2 structures by measuring their flexural resonances, and obtain a Young's modulus of E(Y) ≈ 80 GPa for the suspended WTe2 flakes. This study paves the way for future investigations and utilizations of the multiple new Raman fingerprints of single- and few-layer WTe2, and for explorations of mechanical control of WTe2 atomic layers."
+      },
+      {
+        "paperId": "58d720c423570fae160efebd4ca0cc051809cb87",
+        "externalIds": {
+          "MAG": "2513063268",
+          "ArXiv": "1609.07801",
+          "DOI": "10.1021/acs.nanolett.6b01598",
+          "CorpusId": 206735008,
+          "PubMed": "27505636"
+        },
+        "title": "Resolving and Tuning Mechanical Anisotropy in Black Phosphorus via Nanomechanical Multimode Resonance Spectromicroscopy.",
+        "year": 2016,
+        "citationCount": 72,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1609.07801",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1609.07801, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "47959881",
+            "name": "H. Jia"
+          },
+          {
+            "authorId": "2220076924",
+            "name": "Xu-Qian Zheng"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "40576643",
+            "name": "G. Ye"
+          },
+          {
+            "authorId": "49794929",
+            "name": "Xinfa Chen"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "Black phosphorus (P) has emerged as a layered semiconductor with a unique crystal structure featuring corrugated atomic layers and strong in-plane anisotropy in its physical properties. Here, we demonstrate that the crystal orientation and mechanical anisotropy in free-standing black P thin layers can be precisely determined by spatially resolved multimode nanomechanical resonances. This offers a new means for resolving important crystal orientation and anisotropy in black P device platforms in situ beyond conventional optical and electrical calibration techniques. Furthermore, we show that electrostatic-gating-induced straining can continuously tune the mechanical anisotropic effects on multimode resonances in black P electromechanical devices. Combined with finite element modeling (FEM), we also determine the Young's moduli of multilayer black P to be 116.1 and 46.5 GPa in the zigzag and armchair directions, respectively."
+      },
+      {
+        "paperId": "977e459107a46328fd25ad8bec31142fe4c45917",
+        "externalIds": {
+          "MAG": "2519623813",
+          "DOI": "10.1109/FCS.2016.7546737",
+          "CorpusId": 42742074
+        },
+        "title": "Single- and few-layer transfer-printed CVD MoS2 nanomechanical resonators with enhancement by thermal annealing",
+        "year": 2016,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/FCS.2016.7546737?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/FCS.2016.7546737, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47959881",
+            "name": "H. Jia"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "31669442",
+            "name": "A. Nguyen"
+          },
+          {
+            "authorId": "27208135",
+            "name": "S. N. Alvillar"
+          },
+          {
+            "authorId": "38740151",
+            "name": "Sarah Bobek"
+          },
+          {
+            "authorId": "11614462",
+            "name": "Michelle Wurch"
+          },
+          {
+            "authorId": "48908878",
+            "name": "Chun-Yu Huang"
+          },
+          {
+            "authorId": "145559716",
+            "name": "L. Bartels"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dfaee8e7e073a51e38c05e77a0254cb0cabf0a1d",
+        "externalIds": {
+          "MAG": "2625848686",
+          "CorpusId": 136183525
+        },
+        "title": "Coupling Two-Dimensional (2D) Nanoelectromechanical Systems (NEMS) with Electronic and Optical Properties of Atomic Layer Molybdenum Disulfide (MoS2)",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f5116aaacd6b07819d95da406bbe2dcf1fdebb4f",
+        "externalIds": {
+          "MAG": "2292840331",
+          "DOI": "10.1109/MEMSYS.2016.7421557",
+          "CorpusId": 33245745
+        },
+        "title": "All-electrical readout of atomically-thin MoS2 nanoelectromechanical resonators in the VHF band",
+        "year": 2016,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MEMSYS.2016.7421557?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MEMSYS.2016.7421557, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f565556e5758afccc442fc1c4bd4b69a3921862a",
+        "externalIds": {
+          "MAG": "2952481313",
+          "ArXiv": "1607.03951",
+          "DOI": "10.1039/c6nr01118g",
+          "CorpusId": 206038664,
+          "PubMed": "27150738"
+        },
+        "title": "Large-scale arrays of single- and few-layer MoS2 nanomechanical resonators.",
+        "year": 2016,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1607.03951",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1607.03951, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47959881",
+            "name": "H. Jia"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "31669442",
+            "name": "A. Nguyen"
+          },
+          {
+            "authorId": "27208135",
+            "name": "S. N. Alvillar"
+          },
+          {
+            "authorId": "14016322",
+            "name": "Thomas A. Empante"
+          },
+          {
+            "authorId": "145559716",
+            "name": "L. Bartels"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "We report the fabrication of large-scale arrays of suspended molybdenum disulfide (MoS2) atomic layers, as two-dimensional (2D) MoS2 nanomechanical resonators. We employ a water-assisted lift-off process to release chemical vapor deposited (CVD) MoS2 atomic layers from a donor substrate, followed by an all-dry transfer onto microtrench arrays. The resultant large arrays of suspended single- and few-layer MoS2 drumhead resonators (0.5-2 μm in diameter) offer fundamental resonances (f0) in the very high frequency (VHF) band (up to ∼120 MHz) and excellent figures-of-merit up to f0 × Q ≈ 3 × 10(10) Hz. A stretched circular diaphragm model allows us to estimate low pre-tension levels of typically ∼15 mN m(-1) in these devices. Compared to previous approaches, our transfer process features high yield and uniformity with minimal liquid and chemical exposure (only involving DI water), resulting in high-quality MoS2 crystals and exceptional device performance and homogeneity; and our process is readily applicable to other 2D materials."
+      },
+      {
+        "paperId": "0904c5ba88f4cfcb7ef8a94325441483e0c3af11",
+        "externalIds": {
+          "MAG": "2249583343",
+          "DOI": "10.1109/NANO.2015.7388835",
+          "CorpusId": 36210012
+        },
+        "title": "Capacitance-voltage (C-V) characterization in very thin suspended silicon nanowires for NEMS-CMOS integration in 160nm Silicon-on-Insulator (SOI)",
+        "year": 2015,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/NANO.2015.7388835?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/NANO.2015.7388835, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "35066545",
+            "name": "M. A. Tupta"
+          },
+          {
+            "authorId": "5516859",
+            "name": "C. Marcoux"
+          },
+          {
+            "authorId": "7495917",
+            "name": "P. Andreucci"
+          },
+          {
+            "authorId": "3301257",
+            "name": "L. Duraffourg"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1310a1f6cec37d93587e418004b9fe75b0c4e50a",
+        "externalIds": {
+          "MAG": "1559930125",
+          "DOI": "10.1109/FCS.2015.7138822",
+          "CorpusId": 26662843
+        },
+        "title": "Calibrating temperature coefficient of frequency (TCf) and thermal expansion coefficient (α) of MoS2 nanomechanical resonators",
+        "year": 2015,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/FCS.2015.7138822?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/FCS.2015.7138822, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3c9717d2db9ad5ccbdfba2ffb892e332d9f4862b",
+        "externalIds": {
+          "MAG": "2105775231",
+          "ArXiv": "1504.01058",
+          "DOI": "10.1039/C4NR04829F",
+          "CorpusId": 17148806,
+          "PubMed": "25385657"
+        },
+        "title": "Black phosphorus nanoelectromechanical resonators vibrating at very high frequencies.",
+        "year": 2015,
+        "citationCount": 111,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1504.01058",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1504.01058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "47959881",
+            "name": "H. Jia"
+          },
+          {
+            "authorId": "2110301377",
+            "name": "Xuqiang Zheng"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2108724177",
+            "name": "Zefang Wang"
+          },
+          {
+            "authorId": "40576643",
+            "name": "G. Ye"
+          },
+          {
+            "authorId": "49794929",
+            "name": "Xinfa Chen"
+          },
+          {
+            "authorId": "48384686",
+            "name": "J. Shan"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "We report on the experimental demonstration of a new type of nanoelectromechanical resonator based on black phosphorus crystals. Facilitated by a highly efficient dry transfer technique, crystalline black phosphorus flakes are harnessed to enable drumhead resonators vibrating at high and very high frequencies (HF and VHF bands, up to ∼100 MHz). We investigate the resonant vibrational responses from the black phosphorus crystals by devising both electrical and optical excitation schemes, in addition to measuring the undriven thermomechanical motions in these suspended nanostructures. Flakes with thicknesses from ∼200 nm down to ∼20 nm clearly exhibit elastic characteristics transitioning from the plate to the membrane regime. Both frequency- and time-domain measurements of the nanomechanical resonances show that very thin black phosphorus crystals hold interesting potential for moveable and vibratory devices and for semiconductor transducers where high-speed mechanical motions could be coupled to the attractive electronic and optoelectronic properties of black phosphorus."
+      },
+      {
+        "paperId": "9d3c930a8039965a3a43ffb7a09904e6fc034bf4",
+        "externalIds": {
+          "MAG": "2026344362",
+          "DOI": "10.1016/J.DIAMOND.2014.11.015",
+          "CorpusId": 44028202
+        },
+        "title": "High frequency torsional-mode nanomechanical resonators enabled by very thin nanocrystalline diamond diaphragms",
+        "year": 2015,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.DIAMOND.2014.11.015?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.DIAMOND.2014.11.015, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "5712971",
+            "name": "C. Zorman"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a4245da08ed8e3a005ef5ee007b11fb38fe7e469",
+        "externalIds": {
+          "MAG": "2523200292",
+          "DOI": "10.1088/0960-1317/25/9/095014",
+          "CorpusId": 48211236
+        },
+        "title": "Probing contact-mode characteristics of silicon nanowire electromechanical systems with embedded piezoresistive transducers",
+        "year": 2015,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0960-1317/25/9/095014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0960-1317/25/9/095014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2055131262",
+            "name": "Tina He"
+          },
+          {
+            "authorId": "35066545",
+            "name": "M. A. Tupta"
+          },
+          {
+            "authorId": "5516859",
+            "name": "C. Marcoux"
+          },
+          {
+            "authorId": "7495917",
+            "name": "P. Andreucci"
+          },
+          {
+            "authorId": "3301257",
+            "name": "L. Duraffourg"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a91ec4e4ddc67634efbe1ab518525c59a4423c0a",
+        "externalIds": {
+          "MAG": "2207826818",
+          "DOI": "10.1115/IPACK2015-48590",
+          "CorpusId": 138548988
+        },
+        "title": "Molybdenum Disulfide (MoS2) Nanomechanical Resonators Integrated on Microchannels",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IPACK2015-48590?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IPACK2015-48590, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2109724754",
+            "name": "Zhenyu Li"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "af86532dc7da3d84b2476ea7ae34380835059cbe",
+        "externalIds": {
+          "ArXiv": "1507.04407",
+          "MAG": "2952910005",
+          "DOI": "10.1116/1.4927371",
+          "CorpusId": 30238708
+        },
+        "title": "Environmental, thermal, and electrical susceptibility of black phosphorus field effect transistors",
+        "year": 2015,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1507.04407",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1507.04407, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "21244653",
+            "name": "Arnob Islam"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2220076924",
+            "name": "Xu-Qian Zheng"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": "Atomic layers of black phosphorus (P) isolated from its layered bulk make a new two-dimensional (2D) semiconducting crystal with sizable direct bandgap, high carrier mobility, and promises for 2D electronics and optoelectronics. However, the integrity of black P crystal could be susceptible to a number of environmental variables and processes, resulting in degradation in device performance even before the device optical image suggests so. Here, the authors perform a systematic study of the environmental effects on black P electronic devices through continued measurements over a month under a number of controlled conditions, including ambient light, air, and humidity, and identify evolution of device performance under each condition. The authors further examine effects of thermal and electrical treatments on inducing morphology and performance changes and failure modes in black P devices. The results suggest that procedures well established for nanodevices in other 2D materials may not directly apply to black P devices, and improved procedures need to be devised to attain stable device operation."
+      },
+      {
+        "paperId": "ba506ec39a8dd976c2994eb2c9498c2c42dc0114",
+        "externalIds": {
+          "MAG": "1486335555",
+          "DOI": "10.1109/FCS.2015.7138958",
+          "CorpusId": 1968782
+        },
+        "title": "Observation of strong temperature hysteresis in molybdenum disulfide (MoS2) vibrating nanomechanical resonators",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/FCS.2015.7138958?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/FCS.2015.7138958, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "21244653",
+            "name": "Arnob Islam"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ba8312f470aadb4f8afd15d76a0f8a4fcf21463d",
+        "externalIds": {
+          "MAG": "2125636452",
+          "DOI": "10.1039/c5nr06118k",
+          "CorpusId": 205982910,
+          "PubMed": "26580457"
+        },
+        "title": "Electromechanical coupling and design considerations in single-layer MoS2 suspended-channel transistors and resonators.",
+        "year": 2015,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c5nr06118k?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c5nr06118k, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "21244653",
+            "name": "Arnob Islam"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f4d7ecb42908f7a8b6b23d4af953ef3b19dd1576",
+        "externalIds": {
+          "MAG": "1988273024",
+          "DOI": "10.1109/MEMSYS.2015.7051099",
+          "CorpusId": 29947053
+        },
+        "title": "Two-dimensional MoS2 nanomechanical resonators freelysuspended on microtrenches on flexible substrate",
+        "year": 2015,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MEMSYS.2015.7051099?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MEMSYS.2015.7051099, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "2354899",
+            "name": "Peng Wang"
+          },
+          {
+            "authorId": "8752834",
+            "name": "R. Lujan"
+          },
+          {
+            "authorId": "38995538",
+            "name": "T. Ng"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3e22f29cd9a3500996c36f4c9d0a89a025ab5d83",
+        "externalIds": {
+          "MAG": "1986695788",
+          "DOI": "10.1063/1.4867866",
+          "CorpusId": 36093626
+        },
+        "title": "6H-SiC microdisk torsional resonators in a “smart-cut” technology",
+        "year": 2014,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4867866?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4867866, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "31168973",
+            "name": "Kalyan Ladhane"
+          },
+          {
+            "authorId": "34635302",
+            "name": "D. Young"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "46c8a1ae7ad0f878874fb54bd5f5d0f035744073",
+        "externalIds": {
+          "MAG": "2018590805",
+          "DOI": "10.1109/MEMSYS.2014.6765760",
+          "CorpusId": 29804357
+        },
+        "title": "Smart-cut 6H-silicon carbide (SiC) microdisk torsional resonators with sensitive photon radiation detection",
+        "year": 2014,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MEMSYS.2014.6765760?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MEMSYS.2014.6765760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "31168973",
+            "name": "Kalyan Ladhane"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "34635302",
+            "name": "D. Young"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "507e411e63351b0bfd81c9f42803f488bbb6d982",
+        "externalIds": {
+          "MAG": "1969475011",
+          "DOI": "10.1039/c4nr03472d",
+          "CorpusId": 942678,
+          "PubMed": "25219778"
+        },
+        "title": "Electrical breakdown of multilayer MoS2 field-effect transistors with thickness-dependent mobility.",
+        "year": 2014,
+        "citationCount": 66,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c4nr03472d?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c4nr03472d, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "587ff42ecf85be885dd0f03364c0af9a19af981a",
+        "externalIds": {
+          "CorpusId": 36403756
+        },
+        "title": "Multilayer MoS 2 transistors enabled by a facile dry-transfer technique and thermal annealing",
+        "year": 2014,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2110301377",
+            "name": "Xuqiang Zheng"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "49380611",
+            "name": "Christopher J. Miller"
+          },
+          {
+            "authorId": "2104612383",
+            "name": "Philip X.-L. Fengb"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9f0f1c292030b5442abac8d0a84817b428d7dda2",
+        "externalIds": {
+          "MAG": "2321517547",
+          "DOI": "10.1021/am406005a",
+          "CorpusId": 206792485,
+          "PubMed": "24556018"
+        },
+        "title": "Fabrication of electrically conductive metal patterns at the surface of polymer films by microplasma-based direct writing.",
+        "year": 2014,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/am406005a?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/am406005a, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48359698",
+            "name": "Souvik Ghosh"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "1399088009",
+            "name": "Michelle Kaumeyer"
+          },
+          {
+            "authorId": "2244900577",
+            "name": "C. Zorman"
+          },
+          {
+            "authorId": "2254582804",
+            "name": "Stuart J. Rowan"
+          },
+          {
+            "authorId": "2250035740",
+            "name": "Philip X.-L. Feng"
+          },
+          {
+            "authorId": "2247190649",
+            "name": "R. Sankaran"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "aa47740b3558a4bb4ce4562bd7159908d67a442e",
+        "externalIds": {
+          "DBLP": "conf/date/BhuniaRHRYMF14",
+          "MAG": "2310588934",
+          "DOI": "10.7873/DATE2014.246",
+          "CorpusId": 14758263
+        },
+        "title": "Toward ultralow-power computing at exteme with silicon carbide (SiC) nanoelectromechanical logic",
+        "year": 2014,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7873/DATE2014.246?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7873/DATE2014.246, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145787089",
+            "name": "S. Bhunia"
+          },
+          {
+            "authorId": "35010086",
+            "name": "V. Ranganathan"
+          },
+          {
+            "authorId": "2055131262",
+            "name": "Tina He"
+          },
+          {
+            "authorId": "32712027",
+            "name": "S. Rajgopal"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2413923",
+            "name": "M. Mehregany"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "adeada3eaed00b5bface059d73f1fc92c9a10f18",
+        "externalIds": {
+          "MAG": "2086030261",
+          "DOI": "10.1109/FCS.2014.6860012",
+          "CorpusId": 43620989
+        },
+        "title": "Temperature dependence of torsional and flexural modes in 6H-SiC microdisk resonators",
+        "year": 2014,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/FCS.2014.6860012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/FCS.2014.6860012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "31168973",
+            "name": "Kalyan Ladhane"
+          },
+          {
+            "authorId": "34635302",
+            "name": "D. Young"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f5cfae1d3bd975bf8a1ad36e704d5989c30e382c",
+        "externalIds": {
+          "MAG": "1989897891",
+          "DOI": "10.1116/1.4898117",
+          "CorpusId": 135949948
+        },
+        "title": "Multilayer MoS2 transistors enabled by a facile dry-transfer technique and thermal annealing",
+        "year": 2014,
+        "citationCount": 112,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1116/1.4898117?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1116/1.4898117, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2220076924",
+            "name": "Xu-Qian Zheng"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "49380611",
+            "name": "Christopher J. Miller"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f6e13fda632345adbb35991b4968e562fa60ffd8",
+        "externalIds": {
+          "MAG": "2052014541",
+          "DOI": "10.1109/IEDM.2014.7047008",
+          "CorpusId": 33201989
+        },
+        "title": "Two-dimensional nanoelectromechanical systems (2D NEMS) via atomically-thin semiconducting crystals vibrating at radio frequencies",
+        "year": 2014,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/iedm.2014.7047008",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2014.7047008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2014.7047008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "2110301377",
+            "name": "Xuqiang Zheng"
+          },
+          {
+            "authorId": "2668207",
+            "name": "K. He"
+          },
+          {
+            "authorId": "48384686",
+            "name": "J. Shan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "63414aef32e0854e9cf8584c256d8cb208464837",
+        "externalIds": {
+          "MAG": "2132160826",
+          "DOI": "10.1109/TRANSDUCERS.2013.6626855",
+          "CorpusId": 36395995
+        },
+        "title": "Time-domain AC characterization of silicon carbide (SiC) nanoelectromechanical switches toward high-speed operations",
+        "year": 2013,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TRANSDUCERS.2013.6626855?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TRANSDUCERS.2013.6626855, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2055131262",
+            "name": "Tina He"
+          },
+          {
+            "authorId": "35010086",
+            "name": "V. Ranganathan"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "32712027",
+            "name": "S. Rajgopal"
+          },
+          {
+            "authorId": "145787089",
+            "name": "S. Bhunia"
+          },
+          {
+            "authorId": "2413923",
+            "name": "M. Mehregany"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8760075f5c041f9bd817038f1d97dfd9c8357133",
+        "externalIds": {
+          "MAG": "2018235277",
+          "DOI": "10.1109/EFTF-IFC.2013.6702300",
+          "CorpusId": 31851014
+        },
+        "title": "Multimode characteristics in mechanically-coupled silicon carbide (SiC) nanowire array resonators",
+        "year": 2013,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/EFTF-IFC.2013.6702300?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/EFTF-IFC.2013.6702300, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "46195226",
+            "name": "Jaesung Lee"
+          },
+          {
+            "authorId": "47197303",
+            "name": "Zenghui Wang"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b6a534639aef0ca8519e13e20909067f7469d0e4",
+        "externalIds": {
+          "MAG": "2038010285",
+          "DOI": "10.1109/IEDM.2013.6724562",
+          "CorpusId": 13290505
+        },
+        "title": "Silicon carbide (SiC) nanoelectromechanical switches and logic gates with long cycles and robust performance in ambient air and at high temperature",
+        "year": 2013,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEDM.2013.6724562?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEDM.2013.6724562, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2055131262",
+            "name": "Tina He"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "35010086",
+            "name": "V. Ranganathan"
+          },
+          {
+            "authorId": "32712027",
+            "name": "S. Rajgopal"
+          },
+          {
+            "authorId": "35066545",
+            "name": "M. A. Tupta"
+          },
+          {
+            "authorId": "145787089",
+            "name": "S. Bhunia"
+          },
+          {
+            "authorId": "2413923",
+            "name": "M. Mehregany"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d874593ca58ae436ab05628167728f50d52719eb",
+        "externalIds": {
+          "MAG": "2049684183",
+          "DOI": "10.1109/MEMSYS.2013.6474292",
+          "CorpusId": 33965643
+        },
+        "title": "Robust silicon carbide (SiC) nanoelectromechanical switches with long cycles in ambient and high temperature conditions",
+        "year": 2013,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MEMSYS.2013.6474292?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MEMSYS.2013.6474292, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2055131262",
+            "name": "Tina He"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "32712027",
+            "name": "S. Rajgopal"
+          },
+          {
+            "authorId": "35066545",
+            "name": "M. A. Tupta"
+          },
+          {
+            "authorId": "145787089",
+            "name": "S. Bhunia"
+          },
+          {
+            "authorId": "2413923",
+            "name": "M. Mehregany"
+          },
+          {
+            "authorId": "2250035740",
+            "name": "Philip X.-L. Feng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f5437e92b3fd87e9985307781686665a73109d70",
+        "externalIds": {
+          "MAG": "2011839986",
+          "DBLP": "conf/nems/HeYRBMF13",
+          "DOI": "10.1109/NEMS.2013.6559791",
+          "CorpusId": 25635099
+        },
+        "title": "Dual-gate silicon carbide (SiC) lateral nanoelectromechanical switches",
+        "year": 2013,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/NEMS.2013.6559791?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/NEMS.2013.6559791, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2055131262",
+            "name": "Tina He"
+          },
+          {
+            "authorId": "145653629",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "32712027",
+            "name": "S. Rajgopal"
+          },
+          {
+            "authorId": "145787089",
+            "name": "S. Bhunia"
+          },
+          {
+            "authorId": "2413923",
+            "name": "M. Mehregany"
+          },
+          {
+            "authorId": "144960466",
+            "name": "P. Feng"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

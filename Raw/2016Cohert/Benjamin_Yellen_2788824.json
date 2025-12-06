@@ -1,0 +1,3858 @@
+{
+  "name": "Benjamin Yellen",
+  "author_ids": [
+    "2788824"
+  ],
+  "author_data": {
+    "authorId": "2788824",
+    "name": "B. Yellen",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "a7c59214cce0e915fbcae51e9b1f9b1c8e43fbce",
+        "externalIds": {
+          "DOI": "10.1101/2020.12.31.424955",
+          "CorpusId": 230716798
+        },
+        "title": "Comparing instance segmentation methods for analyzing clonal growth of single cells in microfluidic chips",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1101/2020.12.31.424955",
+          "status": "GREEN",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1101/2020.12.31.424955?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1101/2020.12.31.424955, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6450449",
+            "name": "E. SoRelle"
+          },
+          {
+            "authorId": "2113329335",
+            "name": "Scott White"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "84679208",
+            "name": "K. Wood"
+          },
+          {
+            "authorId": "4135178",
+            "name": "M. Luftig"
+          },
+          {
+            "authorId": "48209969",
+            "name": "Cliburn Chan"
+          }
+        ],
+        "abstract": "Appropriately tailored segmentation techniques can extract detailed quantitative information from biological image datasets to characterize and better understand sample distributions. Practically, high-resolution characterization of biological samples such as cell populations can provide insights into the sources of variance in biomarker expression, drug resistance, and other phenotypic aspects, but it is still unclear what is the best method for extracting this information from large image-based datasets. We present a software pipeline and comparison of multiple image segmentation methods to extract single-cell morphological and fluorescence quantitation from time lapse images of clonal growth rates using a recently reported microfluidic system. The inputs in all pipelines consist of thousands of unprocessed images and the outputs are the detection of cell counts, chamber identifiers, and individual morphological properties of each clone over time detected through multi-channel fluorescence and bright field imaging. Our conclusion is that unsupervised learning methods for cell segmentation substantially outperform supervised statistical methods with respect to accuracy and have key advantages including individual cell instance detection and flexibility through model training. We expect this system and software to have broad utility for researchers interested in high-throughput single-cell biology."
+      },
+      {
+        "paperId": "2485c8c0e26139d62f43b029bbbe90b9db37eea9",
+        "externalIds": {
+          "MAG": "2999086771",
+          "DOI": "10.1021/acs.analchem.9b05099",
+          "CorpusId": 210191097,
+          "PubMed": "31934750"
+        },
+        "title": "Injection Molded Microfluidics for Establishing High-Density Single Cell Arrays in an Open Hydrogel Format.",
+        "year": 2020,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc7295173?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.analchem.9b05099?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.analchem.9b05099, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155505289",
+            "name": "Ying Li"
+          },
+          {
+            "authorId": "66552029",
+            "name": "J. Motschman"
+          },
+          {
+            "authorId": "2054092234",
+            "name": "Sean T Kelly"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": "Here, we develop an injection molded microfluidic approach for single cell analysis by making use of (1) rapidly curing injectable hydrogels, (2) a high density microfluidic weir trap array, and (3) reversibly bonded PDMS lids that are strong enough to withstand the injection molding process, but which can be peeled off after the hydrogel sets. This approach allows for single cell patterns to be created with densities exceeding 40 cells per mm2, is amenable to high speed imaging, and creates microfluidic devices that enable efficient nutrient and gas exchange and the delivery of specific biological and chemical reagents to individual cells. We show that it is possible to organize up to 10 000 single cells in a few minutes on the device, and we developed an image analysis program to automatically analyze the single-cell capture efficiency. The results show single cell trapping rates were better than 80%. We also demonstrate that the genomic DNA of the single cells trapped in the hydrogel can be amplified via localized, multiple displacement amplification in a massively parallel format, which offers a promising strategy for analyzing single cell genomes. Finally, we show the ability to perform selective staining of individual cells with a commercial bioprinter, providing proof of concept of its ability to deliver tailored reagents to specific cells in an array for future downstream analysis. This injection molded microfluidic approach leverages the benefits of both closed and open microfluidics, allows multiday single cell cultures, direct access to the trapped cells for genotypic end point studies."
+      },
+      {
+        "paperId": "4ef953403d26974448a35378749cbf5558e61e6b",
+        "externalIds": {
+          "PubMedCentral": "8448449",
+          "MAG": "3111861960",
+          "DOI": "10.1101/2020.12.18.423559",
+          "CorpusId": 229549861,
+          "PubMed": "34533995"
+        },
+        "title": "Massively parallel quantification of phenotypic heterogeneity in single-cell drug responses",
+        "year": 2020,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "https://www.science.org/doi/pdf/10.1126/sciadv.abf9840?download=true",
+          "status": "GREEN",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8448449, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2310207",
+            "name": "J. Zawistowski"
+          },
+          {
+            "authorId": "91124056",
+            "name": "Eric Czech"
+          },
+          {
+            "authorId": "2041988657",
+            "name": "Caleb I Sanford"
+          },
+          {
+            "authorId": "6450449",
+            "name": "E. SoRelle"
+          },
+          {
+            "authorId": "4135178",
+            "name": "M. Luftig"
+          },
+          {
+            "authorId": "2176706",
+            "name": "Z. G. Forbes"
+          },
+          {
+            "authorId": "84679208",
+            "name": "K. Wood"
+          },
+          {
+            "authorId": "2422524",
+            "name": "Jeff Hammerbacher"
+          }
+        ],
+        "abstract": "Single cell analysis tools have made significant advances in characterizing genomic heterogeneity, however tools for measuring phenotypic heterogeneity have lagged due to the increased difficulty of handling live biology. Here, we report a single cell phenotyping tool capable of measuring image-based clonal properties at scales approaching 100,000 clones per experiment. These advances are achieved by exploiting a novel flow regime in ladder microfluidic networks that, under appropriate conditions, yield a mathematically perfect cell trap. Machine learning and computer vision tools are used to control the imaging hardware and analyze the cellular phenotypic parameters within these images. Using this platform, we quantified the responses of tens of thousands of single cell-derived acute myeloid leukemia (AML) clones to targeted therapy, identifying rare resistance and morphological phenotypes at frequencies down to 0.05%. This approach can be extended to higher-level cellular architectures such as cell pairs and organoids and on-chip live-cell fluorescence assays."
+      },
+      {
+        "paperId": "c6839c43d8eb2b41048c695e586a6fe76fd0d245",
+        "externalIds": {
+          "MAG": "3097803558",
+          "DOI": "10.1201/9781315117058-3",
+          "CorpusId": 228954560
+        },
+        "title": "Magnetic Forces and Torques: Separation, Tweezing, and Materials Assembly in Biology",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781315117058-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781315117058-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cd2c040c60a09dd153e8b6a9d0861d016a107e7d",
+        "externalIds": {
+          "MAG": "3092995567",
+          "DOI": "10.1039/d0an01164a",
+          "CorpusId": 224813419,
+          "PubMed": "33079081"
+        },
+        "title": "Rapid capture of biomolecules from blood via stimuli-responsive elastomeric particles for acoustofluidic separation.",
+        "year": 2020,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/d0an01164a?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/d0an01164a, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107897631",
+            "name": "Linying Li"
+          },
+          {
+            "authorId": "143949975",
+            "name": "C. W. Shields"
+          },
+          {
+            "authorId": "2377287423",
+            "name": "Jin Huang"
+          },
+          {
+            "authorId": "2108657295",
+            "name": "Yiqun Zhang"
+          },
+          {
+            "authorId": "6285277",
+            "name": "K. Ohiri"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "4490344",
+            "name": "A. Chilkoti"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          }
+        ],
+        "abstract": "The detection of biomarkers in blood often requires extensive and time-consuming sample preparation to remove blood cells and concentrate the biomarker(s) of interest. We demonstrate proof-of-concept for a chip-based, acoustofluidic method that enables the rapid capture and isolation of a model protein biomarker (i.e., streptavidin) from blood for off-chip quantification. Our approach makes use of two key components - namely, soluble, thermally responsive polypeptides fused to ligands for the homogeneous capture of biomarkers from whole blood and silicone microparticles functionalized with similar, tethered, thermally responsive polypeptides. When the two components are mixed together and subjected to a mild thermal trigger, the thermally responsive moieties undergo a phase transition, causing the untethered (soluble) polypeptides to co-aggregate with the particle-bound polypeptides. The mixture is then diluted with warm buffer and injected into a microfluidic channel supporting a bulk acoustic standing wave. The biomarker-bearing particles migrate to the pressure antinodes, whereas blood cells migrate to the pressure node, leading to rapid separation with efficiencies exceeding 90% in a single pass. The biomarker-bearing particles can then be analyzed via flow cytometry, with a limit of detection of 0.75 nM for streptavidin spiked in blood plasma. Finally, by cooling the solution below the solubility temperature of the polypeptides, greater than 75% of the streptavidin is released from the microparticles, offering a unique approach for downstream analysis (e.g., sequencing or structural analysis). Overall, this methodology has promise for the detection, enrichment and analysis of some biomarkers from blood and other complex biological samples."
+      },
+      {
+        "paperId": "709b301385552382900c7d015361d2afdbdd8009",
+        "externalIds": {
+          "MAG": "2808792789",
+          "DOI": "10.1039/c8lc00196k",
+          "CorpusId": 49344993,
+          "PubMed": "29931016"
+        },
+        "title": "An acoustofluidic trap and transfer approach for organizing a high density single cell array.",
+        "year": 2018,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc6078799?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c8lc00196k?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c8lc00196k, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6285277",
+            "name": "K. Ohiri"
+          },
+          {
+            "authorId": "2054092234",
+            "name": "Sean T Kelly"
+          },
+          {
+            "authorId": "66552029",
+            "name": "J. Motschman"
+          },
+          {
+            "authorId": "2113284684",
+            "name": "Kevin H. Lin"
+          },
+          {
+            "authorId": "84679208",
+            "name": "K. Wood"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ab83e8e312c7006775103cec06e69317615a5c94",
+        "externalIds": {
+          "CorpusId": 264668410
+        },
+        "title": "Electronic Supplemental Information For : An Acoustofluidic Trap and Transfer Approach for Organizing a High Density Single Cell Array",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "6285277",
+            "name": "K. Ohiri"
+          },
+          {
+            "authorId": "2054092234",
+            "name": "Sean T Kelly"
+          },
+          {
+            "authorId": "66552029",
+            "name": "J. Motschman"
+          },
+          {
+            "authorId": "2113284684",
+            "name": "Kevin H. Lin"
+          },
+          {
+            "authorId": "2262804017",
+            "name": "Kris C Wood"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "09ab41647e2cf37e7b06db1d9fff71277cd16b5a",
+        "externalIds": {
+          "MAG": "2585195862",
+          "CorpusId": 99632956
+        },
+        "title": "Kinetic growth of binary colloidal crystals in monolayer",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48953381",
+            "name": "A. Pham"
+          },
+          {
+            "authorId": "103640137",
+            "name": "Ryohei Seto"
+          },
+          {
+            "authorId": "50506862",
+            "name": "E. Fried"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4f4f41983c482917fc75c5fce4f7f1a2def20890",
+        "externalIds": {
+          "MAG": "2616956932",
+          "CorpusId": 136237413
+        },
+        "title": "Phase separation in two-dimensional colloidal suspension using rotating magnetic fields",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48953381",
+            "name": "A. Pham"
+          },
+          {
+            "authorId": "144686272",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "48905859",
+            "name": "Paige Detwiler"
+          },
+          {
+            "authorId": "4490344",
+            "name": "A. Chilkoti"
+          },
+          {
+            "authorId": "3226545",
+            "name": "J. Socolar"
+          },
+          {
+            "authorId": "47559546",
+            "name": "P. Charbonneau"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "63e5df465804962a7f4555964cf743bc6ad7c89e",
+        "externalIds": {
+          "MAG": "2582448147",
+          "DOI": "10.1021/acsami.6b15836",
+          "CorpusId": 206440269,
+          "PubMed": "28117566"
+        },
+        "title": "Poly(oligo(ethylene glycol) methyl ether methacrylate) Brushes on High-κ Metal Oxide Dielectric Surfaces for Bioelectrical Environments.",
+        "year": 2017,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.6b15836?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.6b15836, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3326207",
+            "name": "D. Joh"
+          },
+          {
+            "authorId": "46895566",
+            "name": "Felicia A. McGuire"
+          },
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "2086691170",
+            "name": "J. Andrews"
+          },
+          {
+            "authorId": "2057374782",
+            "name": "Rohan K. Achar"
+          },
+          {
+            "authorId": "15616556",
+            "name": "Zackary A Zimmers"
+          },
+          {
+            "authorId": "1399012748",
+            "name": "Darush Mozhdehi"
+          },
+          {
+            "authorId": "49394111",
+            "name": "Rebecca Blair"
+          },
+          {
+            "authorId": "12575027",
+            "name": "Faris M Albarghouthi"
+          },
+          {
+            "authorId": "2305675104",
+            "name": "William Oles"
+          },
+          {
+            "authorId": "2054475825",
+            "name": "Jacob Richter"
+          },
+          {
+            "authorId": "46263837",
+            "name": "C. Fontes"
+          },
+          {
+            "authorId": "5637726",
+            "name": "A. Hucknall"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "3752052",
+            "name": "A. Franklin"
+          },
+          {
+            "authorId": "4490344",
+            "name": "A. Chilkoti"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0486743abc307e91903c6419d7cad2277cf6966c",
+        "externalIds": {
+          "MAG": "2262846853",
+          "DOI": "10.1063/1.4941273",
+          "CorpusId": 123952534
+        },
+        "title": "Elastic metamaterial beam with remotely tunable stiffness",
+        "year": 2016,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4941273?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4941273, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2105608706",
+            "name": "Wei Qian"
+          },
+          {
+            "authorId": "1392283276",
+            "name": "Yu Zhengyue"
+          },
+          {
+            "authorId": "6761729",
+            "name": "Xiaole Wang"
+          },
+          {
+            "authorId": "144091936",
+            "name": "Y. Lai"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "05e8a6b9573c1d879e06fd058487b0f1ff1bd1b4",
+        "externalIds": {
+          "MAG": "2306408399",
+          "DOI": "10.1119/1.4941099",
+          "CorpusId": 123390791
+        },
+        "title": "Electromagnetic braking revisited with a magnetic point dipole model",
+        "year": 2016,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1119/1.4941099?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1119/1.4941099, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "95440189",
+            "name": "Sara Land"
+          },
+          {
+            "authorId": "2915359",
+            "name": "P. McGuire"
+          },
+          {
+            "authorId": "102495243",
+            "name": "Nikhil Bumb"
+          },
+          {
+            "authorId": "1991281",
+            "name": "B. Mann"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0810dbcbb2e34ccd4d38544c1619fa6fe60976c7",
+        "externalIds": {
+          "MAG": "2289565023",
+          "PubMedCentral": "4828217",
+          "DOI": "10.3791/53861",
+          "CorpusId": 6523644,
+          "PubMed": "27022681"
+        },
+        "title": "Fabrication and Operation of Acoustofluidic Devices Supporting Bulk Acoustic Standing Waves for Sheathless Focusing of Particles",
+        "year": 2016,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "https://www.jove.com/pdf/53861/fabrication-operation-acoustofluidic-devices-supporting-bulk-acoustic",
+          "status": "GREEN",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4828217, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143949975",
+            "name": "C. W. Shields"
+          },
+          {
+            "authorId": "33675725",
+            "name": "D. Cruz"
+          },
+          {
+            "authorId": "6285277",
+            "name": "K. Ohiri"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          }
+        ],
+        "abstract": "Acoustophoresis refers to the displacement of suspended objects in response to directional forces from sound energy. Given that the suspended objects must be smaller than the incident wavelength of sound and the width of the fluidic channels are typically tens to hundreds of micrometers across, acoustofluidic devices typically use ultrasonic waves generated from a piezoelectric transducer pulsating at high frequencies (in the megahertz range). At characteristic frequencies that depend on the geometry of the device, it is possible to induce the formation of standing waves that can focus particles along desired fluidic streamlines within a bulk flow. Here, we describe a method for the fabrication of acoustophoretic devices from common materials and clean room equipment. We show representative results for the focusing of particles with positive or negative acoustic contrast factors, which move towards the pressure nodes or antinodes of the standing waves, respectively. These devices offer enormous practical utility for precisely positioning large numbers of microscopic entities (e.g., cells) in stationary or flowing fluids for applications ranging from cytometry to assembly."
+      },
+      {
+        "paperId": "11d1d3079e0c5ba51556883b55b3d0e37eb2eb45",
+        "externalIds": {
+          "MAG": "2394672904",
+          "ArXiv": "1605.05389",
+          "DOI": "10.1039/C6SM01072E",
+          "CorpusId": 29129873,
+          "PubMed": "27477956"
+        },
+        "title": "Crystallization kinetics of binary colloidal monolayers.",
+        "year": 2016,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1605.05389",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1605.05389, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48953381",
+            "name": "A. Pham"
+          },
+          {
+            "authorId": "103640137",
+            "name": "Ryohei Seto"
+          },
+          {
+            "authorId": "8078021",
+            "name": "Johannes Schönke"
+          },
+          {
+            "authorId": "3326207",
+            "name": "D. Joh"
+          },
+          {
+            "authorId": "4490344",
+            "name": "A. Chilkoti"
+          },
+          {
+            "authorId": "50506862",
+            "name": "E. Fried"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": "Experiments and simulations are used to study the kinetics of crystal growth in a mixture of magnetic and nonmagnetic particles suspended in ferrofluid. The growth process is quantified using both a bond order parameter and a mean domain size parameter. The largest single crystals obtained in experiments consist of approximately 1000 particles and form if the area fraction is held between 65-70% and the field strength is kept in the range of 8.5-10.5 Oe. Simulations indicate that much larger single crystals containing as many as 5000 particles can be obtained under impurity-free conditions within a few hours. If our simulations are modified to include impurity concentrations as small as 1-2%, then the results agree quantitatively with the experiments. These findings provide an important step toward developing strategies for growing single crystals that are large enough to enable follow-on investigations across many subdisciplines in condensed matter physics."
+      },
+      {
+        "paperId": "178eaebc268c2ae9c52cdd25148a9f07c90700bc",
+        "externalIds": {
+          "MAG": "2596937051",
+          "DOI": "10.4172/2155-6210.C1.030",
+          "CorpusId": 116326932
+        },
+        "title": "Automated single cell arrays based on magnetophoretic circuits",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4172/2155-6210.C1.030?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4172/2155-6210.C1.030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "40afd59cfc7bcd9a55612f27a874891aea6109d8",
+        "externalIds": {
+          "MAG": "2518991580",
+          "DOI": "10.1021/acsami.6b09591",
+          "CorpusId": 21264692,
+          "PubMed": "27622731"
+        },
+        "title": "Magnetically Responsive Negative Acoustic Contrast Microparticles for Bioanalytical Applications.",
+        "year": 2016,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.6b09591?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.6b09591, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6285277",
+            "name": "K. Ohiri"
+          },
+          {
+            "authorId": "2253274979",
+            "name": "Benjamin A. Evans"
+          },
+          {
+            "authorId": "2251738098",
+            "name": "C. W. Shields"
+          },
+          {
+            "authorId": "2253200386",
+            "name": "Robert A. Gutiérrez"
+          },
+          {
+            "authorId": "2253353976",
+            "name": "Nick J. Carroll"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2253350985",
+            "name": "Gabriel P. López"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "53f88e3287632b61165a18acb910b6a4ff2eecb6",
+        "externalIds": {
+          "MAG": "2511180082",
+          "DOI": "10.1039/C6LC00719H",
+          "CorpusId": 5042674,
+          "PubMed": "27713979"
+        },
+        "title": "Magnetic separation of acoustically focused cancer cells from blood for magnetographic templating and analysis.",
+        "year": 2016,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C6LC00719H?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C6LC00719H, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5746445",
+            "name": "C. Shields IV"
+          },
+          {
+            "authorId": "2110221788",
+            "name": "Jeffrey L. Wang"
+          },
+          {
+            "authorId": "6285277",
+            "name": "K. Ohiri"
+          },
+          {
+            "authorId": "2230663172",
+            "name": "Eric D. Essoyan"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2058956737",
+            "name": "A. Armstrong"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "644d9030654f97fc343ce38b5bf1bb8ec3bf3613",
+        "externalIds": {
+          "MAG": "2522849213",
+          "DOI": "10.1039/C6LC00878J",
+          "CorpusId": 29565659,
+          "PubMed": "27714014"
+        },
+        "title": "Magnetophoretic transistors in a tri-axial magnetic field.",
+        "year": 2016,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc5072173?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C6LC00878J?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C6LC00878J, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "3326207",
+            "name": "D. Joh"
+          },
+          {
+            "authorId": "12575027",
+            "name": "Faris M Albarghouthi"
+          },
+          {
+            "authorId": "4490344",
+            "name": "A. Chilkoti"
+          },
+          {
+            "authorId": "2057875451",
+            "name": "David M. Murdoch"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8254197abc57a15720e6ef919f641f440ee11be9",
+        "externalIds": {
+          "ArXiv": "1612.01632",
+          "MAG": "2605415268",
+          "DOI": "10.1103/PhysRevE.95.052607",
+          "CorpusId": 26170575,
+          "PubMed": "28618506"
+        },
+        "title": "Phase diagram and aggregation dynamics of a monolayer of paramagnetic colloids.",
+        "year": 2016,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "https://link.aps.org/accepted/10.1103/PhysRevE.95.052607",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1612.01632, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48953381",
+            "name": "A. Pham"
+          },
+          {
+            "authorId": "2244224416",
+            "name": "Zhuang Yuan"
+          },
+          {
+            "authorId": "48905859",
+            "name": "Paige Detwiler"
+          },
+          {
+            "authorId": "3226545",
+            "name": "J. Socolar"
+          },
+          {
+            "authorId": "47559546",
+            "name": "P. Charbonneau"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": "We have developed a tunable colloidal system and a corresponding theoretical model for studying the phase behavior of particles assembling under the influence of long-range magnetic interactions. A monolayer of paramagnetic particles is subjected to a spatially uniform magnetic field with a static perpendicular component and a rapidly rotating in-plane component. The sign and strength of the interactions vary with the tilt angle θ of the rotating magnetic field. For a purely in-plane field, θ=90^{∘}, interactions are attractive and the experimental results agree well with both equilibrium and out-of-equilibrium predictions based on a two-body interaction model. For tilt angles 50^{∘}≲θ≲55^{∘}, the two-body interaction gives a short-range attractive and long-range repulsive interaction, which predicts the formation of equilibrium microphases. In experiments, however, a different type of assembly is observed. Inclusion of three-body (and higher-order) terms in the model does not resolve the discrepancy. We further characterize the anomalous regime by measuring the time-dependent cluster size distribution."
+      },
+      {
+        "paperId": "d05309e12a044a88c01fdf070d9e6831f7b60201",
+        "externalIds": {
+          "MAG": "2196031153",
+          "DOI": "10.1002/adfm.201503898",
+          "CorpusId": 6608899,
+          "PubMed": "27418922"
+        },
+        "title": "Magnetophoretic Conductors and Diodes in a 3D Magnetic Field",
+        "year": 2016,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc4939439?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adfm.201503898?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adfm.201503898, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "3326207",
+            "name": "D. Joh"
+          },
+          {
+            "authorId": "2263618681",
+            "name": "Melissa A. Triggiano"
+          },
+          {
+            "authorId": "7499757",
+            "name": "C. Baker"
+          },
+          {
+            "authorId": "4490344",
+            "name": "A. Chilkoti"
+          },
+          {
+            "authorId": "2057875451",
+            "name": "David M. Murdoch"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5a671d74d50c7ae355f9f76b4448167cfc5b7c68",
+        "externalIds": {
+          "MAG": "2164473158",
+          "DOI": "10.1002/adma.201500462",
+          "CorpusId": 1871094,
+          "PubMed": "26179877"
+        },
+        "title": "Assembly of Colloidal Molecules, Polymers, and Crystals in Acoustic and Magnetic Fields",
+        "year": 2015,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adma.201500462?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adma.201500462, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "48953381",
+            "name": "A. Pham"
+          },
+          {
+            "authorId": "33675725",
+            "name": "D. Cruz"
+          },
+          {
+            "authorId": "145662312",
+            "name": "Christopher Reyes"
+          },
+          {
+            "authorId": "144054144",
+            "name": "B. Wiley"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8600b89fb51a6563e282381cf038a7e261b43c5d",
+        "externalIds": {
+          "MAG": "2240399868",
+          "CorpusId": 139040149
+        },
+        "title": "Computational and experimental study of magnetic colloidal assembly and martensitic transition",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2116845211",
+            "name": "Lin Fu"
+          },
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "31279158",
+            "name": "C. Marcoux"
+          },
+          {
+            "authorId": "3226545",
+            "name": "J. Socolar"
+          },
+          {
+            "authorId": "47559546",
+            "name": "P. Charbonneau"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "92268515e08046bbf1c1e6ef1903208d51545c4a",
+        "externalIds": {
+          "MAG": "2178431685",
+          "DOI": "10.1063/1.4936219",
+          "CorpusId": 27183652,
+          "PubMed": "26648596"
+        },
+        "title": "Dynamic trajectory analysis of superparamagnetic beads driven by on-chip micromagnets.",
+        "year": 2015,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc4662676?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4936219?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4936219, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2494857",
+            "name": "Xinghao Hu"
+          },
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "7646088",
+            "name": "Byeonghwa Lim"
+          },
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "7473552",
+            "name": "M. Howdyshell"
+          },
+          {
+            "authorId": "2976877",
+            "name": "R. Sooryakumar"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "1964185",
+            "name": "Cheolgi Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9d9b03825d1d3360044b553f0be1acbd1b91c8a3",
+        "externalIds": {
+          "MAG": "2152417054",
+          "DOI": "10.1002/adma.201502352",
+          "CorpusId": 17475047,
+          "PubMed": "26349853"
+        },
+        "title": "Characterizing the Switching Thresholds of Magnetophoretic Transistors",
+        "year": 2015,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc4642725?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adma.201502352?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adma.201502352, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "3326207",
+            "name": "D. Joh"
+          },
+          {
+            "authorId": "8395445",
+            "name": "Melissa Van Heest"
+          },
+          {
+            "authorId": "49399514",
+            "name": "J. Yi"
+          },
+          {
+            "authorId": "7499757",
+            "name": "C. Baker"
+          },
+          {
+            "authorId": "7451968",
+            "name": "Zohreh Taherifard"
+          },
+          {
+            "authorId": "2319488",
+            "name": "D. Margolis"
+          },
+          {
+            "authorId": "2160117265",
+            "name": "J. Victor Garcia"
+          },
+          {
+            "authorId": "4490344",
+            "name": "A. Chilkoti"
+          },
+          {
+            "authorId": "2057875451",
+            "name": "David M. Murdoch"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c7bedbdf76d3a49822773b1210e6f07257115a27",
+        "externalIds": {
+          "MAG": "2053091656",
+          "DOI": "10.1063/1.4905875",
+          "CorpusId": 25268681,
+          "PubMed": "25713687"
+        },
+        "title": "Two-dimensional spatial manipulation of microparticles in continuous flows in acoustofluidic systems.",
+        "year": 2015,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc4304957?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4905875?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4905875, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92152341",
+            "name": "Lu Gao"
+          },
+          {
+            "authorId": "27139310",
+            "name": "C. Wyatt Shields"
+          },
+          {
+            "authorId": "32973708",
+            "name": "L. Johnson"
+          },
+          {
+            "authorId": "2344721",
+            "name": "S. Graves"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f2b4f5b02713b746713de24f88407fe617bf541e",
+        "externalIds": {
+          "MAG": "3102369181",
+          "ArXiv": "1502.02955",
+          "DOI": "10.1039/C5SM00009B",
+          "CorpusId": 16835501,
+          "PubMed": "25677504"
+        },
+        "title": "Phase transformations in binary colloidal monolayers.",
+        "year": 2015,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://dukespace.lib.duke.edu/dspace/bitstream/10161/12618/1/Yang2015.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1502.02955, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "2116844940",
+            "name": "Lin Fu"
+          },
+          {
+            "authorId": "31279158",
+            "name": "C. Marcoux"
+          },
+          {
+            "authorId": "3226545",
+            "name": "J. Socolar"
+          },
+          {
+            "authorId": "47559546",
+            "name": "P. Charbonneau"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": "Phase transformations can be difficult to characterize at the microscopic level due to the inability to directly observe individual atomic motions. Model colloidal systems, by contrast, permit the direct observation of individual particle dynamics and of collective rearrangements, which allows for real-space characterization of phase transitions. Here, we study a quasi-two-dimensional, binary colloidal alloy that exhibits liquid-solid and solid-solid phase transitions, focusing on the kinetics of a diffusionless transformation between two crystal phases. Experiments are conducted on a monolayer of magnetic and nonmagnetic spheres suspended in a thin layer of ferrofluid and exposed to a tunable magnetic field. A theoretical model of hard spheres with point dipoles at their centers is used to guide the choice of experimental parameters and characterize the underlying materials physics. When the applied field is normal to the fluid layer, a checkerboard crystal forms; when the angle between the field and the normal is sufficiently large, a striped crystal assembles. As the field is slowly tilted away from the normal, we find that the transformation pathway between the two phases depends strongly on crystal orientation, field strength, and degree of confinement of the monolayer. In some cases, the pathway occurs by smooth magnetostrictive shear, while in others it involves the sudden formation of martensitic plates."
+      },
+      {
+        "paperId": "335ac4e51d11c27fb08eac5ccd88cc3bad97d70a",
+        "externalIds": {
+          "MAG": "2083345640",
+          "DOI": "10.1063/1.4885840",
+          "CorpusId": 43426549,
+          "PubMed": "25379081"
+        },
+        "title": "Magnetographic array for the capture and enumeration of single cells and cell pairs.",
+        "year": 2014,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "https://aip.scitation.org/doi/pdf/10.1063/1.4885840",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4885840?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4885840, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143949975",
+            "name": "C. W. Shields"
+          },
+          {
+            "authorId": "2071334186",
+            "name": "Carissa E Livingston"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          },
+          {
+            "authorId": "2057875451",
+            "name": "David M. Murdoch"
+          }
+        ],
+        "abstract": "We present a simple microchip device consisting of an overlaid pattern of micromagnets and microwells capable of capturing magnetically labeled cells into well-defined compartments (with accuracies >95%). Its flexible design permits the programmable deposition of single cells for their direct enumeration and pairs of cells for the detailed analysis of cell-cell interactions. This cell arraying device requires no external power and can be operated solely with permanent magnets. Large scale image analysis of cells captured in this array can yield valuable information (e.g., regarding various immune parameters such as the CD4:CD8 ratio) in a miniaturized and portable platform."
+      },
+      {
+        "paperId": "33c68a2f31574840d886131b0f8dadac8115aa22",
+        "externalIds": {
+          "MAG": "1970718963",
+          "DOI": "10.1063/1.4870041",
+          "CorpusId": 119661568
+        },
+        "title": "Dynamically-tunable colloidal band-pass and band-gap filters",
+        "year": 2014,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4870041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4870041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153847353",
+            "name": "Mukarram A Tahir"
+          },
+          {
+            "authorId": "2901754",
+            "name": "F. Nori"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "87aa89c01fe4b20ee462f16865e27313794ab4d6",
+        "externalIds": {
+          "MAG": "2142039532",
+          "DOI": "10.1038/ncomms4846",
+          "CorpusId": 17110077,
+          "PubMed": "24828763"
+        },
+        "title": "Magnetophoretic circuits for digital control of single particles and cells",
+        "year": 2014,
+        "citationCount": 116,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/ncomms4846.pdf",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/ncomms4846?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/ncomms4846, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7646088",
+            "name": "Byeonghwa Lim"
+          },
+          {
+            "authorId": "143772558",
+            "name": "V. Reddy"
+          },
+          {
+            "authorId": "2494857",
+            "name": "Xinghao Hu"
+          },
+          {
+            "authorId": "2154856790",
+            "name": "K. Kim"
+          },
+          {
+            "authorId": "7433654",
+            "name": "M. Jadhav"
+          },
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "89730742",
+            "name": "Young‐Woock Noh"
+          },
+          {
+            "authorId": "1751086",
+            "name": "Y. Lim"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "1964185",
+            "name": "Cheolgi Kim"
+          }
+        ],
+        "abstract": "The ability to manipulate small fluid droplets, colloidal particles and single cells with the precision and parallelization of modern-day computer hardware has profound applications for biochemical detection, gene sequencing, chemical synthesis and highly parallel analysis of single cells. Drawing inspiration from general circuit theory and magnetic bubble technology, here we demonstrate a class of integrated circuits for executing sequential and parallel, timed operations on an ensemble of single particles and cells. The integrated circuits are constructed from lithographically defined, overlaid patterns of magnetic film and current lines. The magnetic patterns passively control particles similar to electrical conductors, diodes and capacitors. The current lines actively switch particles between different tracks similar to gated electrical transistors. When combined into arrays and driven by a rotating magnetic field clock, these integrated circuits have general multiplexing properties and enable the precise control of magnetizable objects. One of the main goals of lap-on-a-chip systems is to manipulate single particles with automation of modern-day computer circuits. Lim et al.develop an integrated circuit for transporting magnetic particles with time-varying magnetic fields that can be applied to the parallel analysis of single cells."
+      },
+      {
+        "paperId": "abfd8574aaba28159d526f84aee280286c8294a3",
+        "externalIds": {
+          "MAG": "2065643617",
+          "DOI": "10.1063/1.4885441",
+          "CorpusId": 122420014
+        },
+        "title": "Monolithically integrated Helmholtz coils by 3-dimensional printing",
+        "year": 2014,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "https://pubs.aip.org/aip/apl/article-pdf/doi/10.1063/1.4885441/8600111/253505_1_online.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4885441?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4885441, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144366595",
+            "name": "Long-Jie Li"
+          },
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fd9b3b908b8ccad731b580c1f028a2fdfdac10fd",
+        "externalIds": {
+          "MAG": "2083409347",
+          "DOI": "10.1063/1.4884609",
+          "CorpusId": 110931014
+        },
+        "title": "Optimization of magnetic switches for single particle and cell transport",
+        "year": 2014,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4884609?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4884609, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1399012702",
+            "name": "R. Abedini-Nassab"
+          },
+          {
+            "authorId": "2057875451",
+            "name": "David M. Murdoch"
+          },
+          {
+            "authorId": "1964185",
+            "name": "Cheolgi Kim"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "047c4fdffe8ad9e24c59771da3905dcb1f495868",
+        "externalIds": {
+          "MAG": "2244759415",
+          "CorpusId": 112494190
+        },
+        "title": "Colloidal Bandpass and Bandgap Filters",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "153847353",
+            "name": "Mukarram A Tahir"
+          },
+          {
+            "authorId": "145780706",
+            "name": "Yu-Qing Ouyang"
+          },
+          {
+            "authorId": "2901754",
+            "name": "F. Nori"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1f4ae298432eb8c4a97b77e1405dc129630ce05b",
+        "externalIds": {
+          "MAG": "2411144967",
+          "DOI": "10.1039/c3sm51119g",
+          "CorpusId": 21200993,
+          "PubMed": "24988939"
+        },
+        "title": "Field-directed of patchy anisotropic microparticles with defined shape.",
+        "year": 2013,
+        "citationCount": 70,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c3sm51119g?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c3sm51119g, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143949975",
+            "name": "C. W. Shields"
+          },
+          {
+            "authorId": "143949975",
+            "name": "C. W. Shields"
+          },
+          {
+            "authorId": "1708267032",
+            "name": "Sha Zhu"
+          },
+          {
+            "authorId": "1708267032",
+            "name": "Sha Zhu"
+          },
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "5862750",
+            "name": "B. Bharti"
+          },
+          {
+            "authorId": "5862750",
+            "name": "B. Bharti"
+          },
+          {
+            "authorId": "2233554207",
+            "name": "Jonathan Liu"
+          },
+          {
+            "authorId": "2233554207",
+            "name": "Jonathan Liu"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "3414273",
+            "name": "O. Velev"
+          },
+          {
+            "authorId": "3414273",
+            "name": "O. Velev"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1f81936a77552726e1915d34718a15f6df40cbf2",
+        "externalIds": {
+          "MAG": "2020885341",
+          "DOI": "10.1021/am3031954",
+          "CorpusId": 206778976,
+          "PubMed": "23484485"
+        },
+        "title": "Electric double layer formed by polarized ferroelectric thin films.",
+        "year": 2013,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/am3031954?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/am3031954, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46293146",
+            "name": "Robert J. Ferris"
+          },
+          {
+            "authorId": "48639950",
+            "name": "Shihong Lin"
+          },
+          {
+            "authorId": "7756377",
+            "name": "M. Thérézien"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "4851556",
+            "name": "S. Zauscher"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8365317b0716180e21550a2d161e2cdbdfd4fbf8",
+        "externalIds": {
+          "MAG": "2605649963",
+          "CorpusId": 99017241
+        },
+        "title": "Crystalline aggregates of magnetic colloidal particles",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3226545",
+            "name": "J. Socolar"
+          },
+          {
+            "authorId": "31279158",
+            "name": "C. Marcoux"
+          },
+          {
+            "authorId": "2116845211",
+            "name": "Lin Fu"
+          },
+          {
+            "authorId": "47559546",
+            "name": "P. Charbonneau"
+          },
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cd7a0233b31897056b6fbf87d7615c83bed92cd9",
+        "externalIds": {
+          "MAG": "1978595172",
+          "DOI": "10.1016/J.JSV.2013.04.013",
+          "CorpusId": 108881756
+        },
+        "title": "Optimization of an acoustic rectifier for uni-directional wave propagation in periodic mass–spring lattices",
+        "year": 2013,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JSV.2013.04.013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JSV.2013.04.013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "114304997",
+            "name": "Chunjiang Ma"
+          },
+          {
+            "authorId": "143635530",
+            "name": "R. Parker"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed3d7e53983b634134900d74590512ae11088850",
+        "externalIds": {
+          "MAG": "2337534705",
+          "CorpusId": 138280736
+        },
+        "title": "Binary Colloidal Superlattices Assembled by Magnetic Fields",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fb570bb9e61e0c210ce677f30e0ffa1300aafb50",
+        "externalIds": {
+          "MAG": "2335292470",
+          "DOI": "10.1021/nn400118e",
+          "CorpusId": 9597063,
+          "PubMed": "23373586"
+        },
+        "title": "Tunable assembly of colloidal crystal alloys using magnetic nanoparticle fluids.",
+        "year": 2013,
+        "citationCount": 57,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/nn400118e?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/nn400118e, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "2109094596",
+            "name": "Lu Gao"
+          },
+          {
+            "authorId": "143755846",
+            "name": "G. López"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0047bcdc3af79a089baa7d63728adb72025a1491",
+        "externalIds": {
+          "MAG": "2156626943",
+          "DOI": "10.1038/ncomms1798",
+          "CorpusId": 205312695,
+          "PubMed": "22531179"
+        },
+        "title": "Binary colloidal structures assembled through Ising interactions",
+        "year": 2012,
+        "citationCount": 107,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/ncomms1798.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/ncomms1798?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/ncomms1798, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47711531",
+            "name": "K. Khalil"
+          },
+          {
+            "authorId": "48900525",
+            "name": "Amanda Sagastegui"
+          },
+          {
+            "authorId": "2116612838",
+            "name": "Yu Li"
+          },
+          {
+            "authorId": "153847353",
+            "name": "Mukarram A Tahir"
+          },
+          {
+            "authorId": "3226545",
+            "name": "J. Socolar"
+          },
+          {
+            "authorId": "144054144",
+            "name": "B. Wiley"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cac55dd7dc3168bb2e915e137d5002850edb8349",
+        "externalIds": {
+          "MAG": "2334637850",
+          "DOI": "10.1103/PHYSREVE.85.041407",
+          "CorpusId": 10821806,
+          "PubMed": "22680475"
+        },
+        "title": "Origin of multiplexing capabilities of multifrequency magnetic ratchets.",
+        "year": 2012,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://link.aps.org/accepted/10.1103/PhysRevE.85.041407",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVE.85.041407?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVE.85.041407, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145780706",
+            "name": "Yu-Qing Ouyang"
+          },
+          {
+            "authorId": "153847353",
+            "name": "Mukarram A Tahir"
+          },
+          {
+            "authorId": "34691886",
+            "name": "D. Lichtenwalner"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fab7d2f2018415638ac848ca41b821b9674bdede",
+        "externalIds": {
+          "MAG": "2003427715",
+          "DOI": "10.1002/smll.201101173",
+          "CorpusId": 35045233,
+          "PubMed": "22102532"
+        },
+        "title": "Ferroelectric thin films in fluidic environments: a new interface for sensing and manipulation of matter.",
+        "year": 2012,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/smll.201101173?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/smll.201101173, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46293146",
+            "name": "Robert J. Ferris"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "4851556",
+            "name": "S. Zauscher"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "12442288e3115aeb259dbfeca9fa78dc106de166",
+        "externalIds": {
+          "MAG": "2021077964",
+          "DOI": "10.1103/PHYSREVE.84.011403",
+          "CorpusId": 15822626,
+          "PubMed": "21867167"
+        },
+        "title": "Transport of superparamagnetic beads through a two-dimensional potential energy landscape.",
+        "year": 2011,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVE.84.011403?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVE.84.011403, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153847353",
+            "name": "Mukarram A Tahir"
+          },
+          {
+            "authorId": "92152341",
+            "name": "Lu Gao"
+          },
+          {
+            "authorId": "2200638",
+            "name": "L. Virgin"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2ea61749733ab143a052dd9481eb08620f1f53b8",
+        "externalIds": {
+          "MAG": "2038743778",
+          "DOI": "10.1088/0960-1317/21/7/075022",
+          "CorpusId": 135660675
+        },
+        "title": "Self-aligned reduction lithography using backside exposure through embedded masks",
+        "year": 2011,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0960-1317/21/7/075022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0960-1317/21/7/075022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8170663",
+            "name": "N. Gottron"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75d12ae3820315935deb45b2779bbc1ceed9f679",
+        "externalIds": {
+          "MAG": "2029164125",
+          "DOI": "10.1039/c1lc20683d",
+          "CorpusId": 10975049,
+          "PubMed": "22038314"
+        },
+        "title": "Multiplexing superparamagnetic beads driven by multi-frequency ratchets.",
+        "year": 2011,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c1lc20683d?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c1lc20683d, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92152341",
+            "name": "Lu Gao"
+          },
+          {
+            "authorId": "153847353",
+            "name": "Mukarram A Tahir"
+          },
+          {
+            "authorId": "2200638",
+            "name": "L. Virgin"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bb57b5c3572687c7c5c7f81da0beb191996d8a91",
+        "externalIds": {
+          "MAG": "1994810393",
+          "DOI": "10.1021/nl200189w",
+          "CorpusId": 207590378,
+          "PubMed": "21417363"
+        },
+        "title": "Imaginary magnetic tweezers for massively parallel surface adhesion spectroscopy.",
+        "year": 2011,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/nl200189w?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/nl200189w, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116730142",
+            "name": "Ye Yang"
+          },
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "144054144",
+            "name": "B. Wiley"
+          },
+          {
+            "authorId": "4851556",
+            "name": "S. Zauscher"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "55bf1874a8635a9294b3bd1d82357cd0bf72964d",
+        "externalIds": {
+          "MAG": "2154590970",
+          "DOI": "10.1073/pnas.0909506107",
+          "CorpusId": 6176342,
+          "PubMed": "20404175"
+        },
+        "title": "Targeting stents with local delivery of paclitaxel-loaded magnetic nanoparticles using uniform fields",
+        "year": 2010,
+        "citationCount": 194,
+        "openAccessPdf": {
+          "url": "https://www.pnas.org/content/pnas/107/18/8346.full.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1073/pnas.0909506107?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1073/pnas.0909506107, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5409667",
+            "name": "M. Chorny"
+          },
+          {
+            "authorId": "3696546",
+            "name": "I. Fishbein"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "5199102",
+            "name": "I. Alferiev"
+          },
+          {
+            "authorId": "2096033668",
+            "name": "Marina A Bakay"
+          },
+          {
+            "authorId": "2253591",
+            "name": "S. Ganta"
+          },
+          {
+            "authorId": "5772317",
+            "name": "Richard F. Adamo"
+          },
+          {
+            "authorId": "5982822",
+            "name": "M. Amiji"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2692091",
+            "name": "R. Levy"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "87f89a60436faa08a56799ae69501836380169be",
+        "externalIds": {
+          "MAG": "2042293177",
+          "DOI": "10.1063/1.3483137",
+          "CorpusId": 120461401
+        },
+        "title": "Magnetically tunable self-assembly of colloidal rings",
+        "year": 2010,
+        "citationCount": 50,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.3483137?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.3483137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1452932282",
+            "name": "Kwan H. Li"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "afc3367ba4e7e601e2f5317265b7d7eb6c18bd80",
+        "externalIds": {
+          "MAG": "2053741088",
+          "DOI": "10.1117/12.861877",
+          "CorpusId": 121688767
+        },
+        "title": "Magnetic and optical manipulation of spherical metal-coated Janus particles",
+        "year": 2010,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.861877?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.861877, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4061886",
+            "name": "Nathan J. Jenness"
+          },
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "145231516",
+            "name": "R. Clark"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b1b87138d4c86a3c0eb178d8a37bae432dcd103a",
+        "externalIds": {
+          "MAG": "2112152641",
+          "DOI": "10.1039/c003836a",
+          "CorpusId": 6707230,
+          "PubMed": "20556295"
+        },
+        "title": "The synchronization of superparamagnetic beads driven by a micro-magnetic ratchet.",
+        "year": 2010,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c003836a?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c003836a, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92152341",
+            "name": "Lu Gao"
+          },
+          {
+            "authorId": "8170663",
+            "name": "N. Gottron"
+          },
+          {
+            "authorId": "2200638",
+            "name": "L. Virgin"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cccba081b3ff8f23d24f1aec9fd5354ee3273197",
+        "externalIds": {
+          "MAG": "2066407068",
+          "DOI": "10.1007/s00464-009-0735-5",
+          "CorpusId": 31328968,
+          "PubMed": "20033734"
+        },
+        "title": "Using external magnet guidance and endoscopically placed magnets to create suture-free gastro-enteral anastomoses",
+        "year": 2010,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00464-009-0735-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00464-009-0735-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "32264665",
+            "name": "Christopher J. Myers"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2110281228",
+            "name": "John Evans"
+          },
+          {
+            "authorId": "3769168",
+            "name": "E. DeMaria"
+          },
+          {
+            "authorId": "4177963",
+            "name": "A. Pryor"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1299daeb7a0c4c775579d3168d3826f2b3cf35a7",
+        "externalIds": {
+          "MAG": "2077634005",
+          "DOI": "10.1002/adma.200900892",
+          "CorpusId": 17244443,
+          "PubMed": "21049503"
+        },
+        "title": "Towards Holonomic Control of Janus Particles in Optomagnetic Traps",
+        "year": 2009,
+        "citationCount": 83,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adma.200900892?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adma.200900892, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "4061886",
+            "name": "Nathan J. Jenness"
+          },
+          {
+            "authorId": "145231516",
+            "name": "R. Clark"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "34c975e9cbcc666d9324fa9595affb09193a3591",
+        "externalIds": {
+          "MAG": "1986388977",
+          "DOI": "10.1021/nl803757u",
+          "CorpusId": 207557717,
+          "PubMed": "19326920"
+        },
+        "title": "Formation of ordered cellular structures in suspension via label-free negative magnetophoresis.",
+        "year": 2009,
+        "citationCount": 92,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc2681786?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/nl803757u?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/nl803757u, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2333184",
+            "name": "Melissa D. Krebs"
+          },
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "38704413",
+            "name": "B. Samanta"
+          },
+          {
+            "authorId": "144905427",
+            "name": "Avinash Bajaj"
+          },
+          {
+            "authorId": "3546532",
+            "name": "V. Rotello"
+          },
+          {
+            "authorId": "2133354",
+            "name": "E. Alsberg"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "41305a2f90551035b3251e403a50b91203d8d19c",
+        "externalIds": {
+          "MAG": "2143052859",
+          "DOI": "10.1038/nature07766",
+          "CorpusId": 4424245,
+          "PubMed": "19225522"
+        },
+        "title": "Magnetic assembly of colloidal superstructures with multipole symmetry",
+        "year": 2009,
+        "citationCount": 419,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/nature07766?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/nature07766, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "4056205",
+            "name": "H. Son"
+          },
+          {
+            "authorId": "38704413",
+            "name": "B. Samanta"
+          },
+          {
+            "authorId": "3546532",
+            "name": "V. Rotello"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "965694cf3f79c427096b0d8495052451112be9ba",
+        "externalIds": {
+          "MAG": "2060933996",
+          "DOI": "10.1103/PHYSREVE.80.011402",
+          "CorpusId": 8876071,
+          "PubMed": "19658704"
+        },
+        "title": "Nonlinear dynamics of superparamagnetic beads in a traveling magnetic-field wave.",
+        "year": 2009,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVE.80.011402?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVE.80.011402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2200638",
+            "name": "L. Virgin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a6b80ffc34381ff4b5eb13fcc1ca006ede74c2b7",
+        "externalIds": {
+          "MAG": "2264917278",
+          "DOI": "10.1007/978-0-387-85600-1_19",
+          "CorpusId": 124591279
+        },
+        "title": "Magnetic Manipulation of Colloidal Particles",
+        "year": 2009,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-0-387-85600-1_19?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-0-387-85600-1_19, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c61e52650c5dd81ef1cb3da90863760344066a6f",
+        "externalIds": {
+          "MAG": "1989391364",
+          "DOI": "10.1103/PHYSREVE.80.051402",
+          "CorpusId": 8616750,
+          "PubMed": "20364980"
+        },
+        "title": "Beyond diffusion-limited aggregation kinetics in microparticle suspensions.",
+        "year": 2009,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "https://scholarworks.umass.edu/bitstreams/6a5ea75f-b707-4564-9a22-47daf1e38fb0/download",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVE.80.051402?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVE.80.051402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "2333184",
+            "name": "Melissa D. Krebs"
+          },
+          {
+            "authorId": "2133354",
+            "name": "E. Alsberg"
+          },
+          {
+            "authorId": "38704413",
+            "name": "B. Samanta"
+          },
+          {
+            "authorId": "3546532",
+            "name": "V. Rotello"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "05e4aa81d46d468305d8d50d05b3a20568644771",
+        "externalIds": {
+          "MAG": "1979570744",
+          "DOI": "10.1063/1.2901140",
+          "CorpusId": 119755321
+        },
+        "title": "Magnetic field induced concentration gradients in magnetic nanoparticle suspensions: Theory and experiment",
+        "year": 2008,
+        "citationCount": 51,
+        "openAccessPdf": {
+          "url": "https://pubs.aip.org/aip/jap/article-pdf/doi/10.1063/1.2901140/13946744/063916_1_online.pdf",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2901140?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2901140, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "144857068",
+            "name": "David S. Sebba"
+          },
+          {
+            "authorId": "39042492",
+            "name": "A. Lazarides"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0d7849e559200fb9f0ffe666431103b479d1826d",
+        "externalIds": {
+          "MAG": "2169410023",
+          "DOI": "10.1073/pnas.0708338105",
+          "CorpusId": 4001535,
+          "PubMed": "18182491"
+        },
+        "title": "High field gradient targeting of magnetic nanoparticle-loaded endothelial cells to the surfaces of steel stents",
+        "year": 2008,
+        "citationCount": 258,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc2206599?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1073/pnas.0708338105?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1073/pnas.0708338105, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "32365352",
+            "name": "B. Polyak"
+          },
+          {
+            "authorId": "3696546",
+            "name": "I. Fishbein"
+          },
+          {
+            "authorId": "5409667",
+            "name": "M. Chorny"
+          },
+          {
+            "authorId": "5199102",
+            "name": "I. Alferiev"
+          },
+          {
+            "authorId": "29834040",
+            "name": "Darryl N. Williams"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2692091",
+            "name": "R. Levy"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "410c3d180113091021c1d0fb4c672e79b2b387b9",
+        "externalIds": {
+          "MAG": "1505581287",
+          "DOI": "10.1002/9780470061565.HBB138",
+          "CorpusId": 137373535
+        },
+        "title": "Manipulation and Detection of Magnetic Nanoparticles for Diagnostic Applications",
+        "year": 2008,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/9780470061565.HBB138?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/9780470061565.HBB138, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4eac8b75a6bfabdf5c1d0db4378ef7b6e8974118",
+        "externalIds": {
+          "DBLP": "journals/tbe/ForbesYHFBF08",
+          "MAG": "2118250440",
+          "DOI": "10.1109/TBME.2007.899347",
+          "CorpusId": 9950219,
+          "PubMed": "18270000"
+        },
+        "title": "Validation of High Gradient Magnetic Field Based Drug Delivery to Magnetizable Implants Under Flow",
+        "year": 2008,
+        "citationCount": 86,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TBME.2007.899347?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TBME.2007.899347, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2176706",
+            "name": "Z. G. Forbes"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "143702842",
+            "name": "G. Fridman"
+          },
+          {
+            "authorId": "2743432",
+            "name": "K. Barbee"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7c622f77910084543570dcb023c0a3f0775fa5c8",
+        "externalIds": {
+          "MAG": "2038471482",
+          "DOI": "10.1021/la801006g",
+          "CorpusId": 27965886,
+          "PubMed": "18630934"
+        },
+        "title": "Field gradients can control the alignment of nanorods.",
+        "year": 2008,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/la801006g?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/la801006g, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49821680",
+            "name": "Chinchun Ooi"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c7e839fb68a899749f69fdf8427166d73572d02d",
+        "externalIds": {
+          "MAG": "2754112289",
+          "DOI": "10.1063/1.2831789",
+          "CorpusId": 103878392
+        },
+        "title": "Concentration Gradients in Mixed Magnetic and Nonmagnetic Colloidal Suspensions",
+        "year": 2008,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2831789?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2831789, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d5b48b2316ca897514263609dfac5f12227c204a",
+        "externalIds": {
+          "MAG": "148175659",
+          "CorpusId": 136575340
+        },
+        "title": "Magnetically assembled ``ring-shaped'' colloidal particle structures",
+        "year": 2008,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "4056205",
+            "name": "H. Son"
+          },
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "38704413",
+            "name": "B. Samanta"
+          },
+          {
+            "authorId": "3546532",
+            "name": "V. Rotello"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fbb17f824405fb3a93c6b71d0ac1730c7a37d380",
+        "externalIds": {
+          "MAG": "2040947834",
+          "DOI": "10.1063/1.2835449",
+          "CorpusId": 121463957
+        },
+        "title": "On the controllability of nanorod alignment in magnetic fluids",
+        "year": 2008,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2835449?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2835449, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49821680",
+            "name": "Chinchun Ooi"
+          },
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2b477226fad87731e32a691dff6d6d6e2a83c6ac",
+        "externalIds": {
+          "CorpusId": 249518629
+        },
+        "title": "Regulation of Axon Guidance and Extension by 3-Dimensional Constraints",
+        "year": 2007,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "31918358",
+            "name": "Herb Francisco"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "1895526",
+            "name": "G. Gallo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d6c1216250b42aa215a34ab931bd797b482d08fd",
+        "externalIds": {
+          "MAG": "2140740244",
+          "DOI": "10.1109/TMAG.2007.894002",
+          "CorpusId": 28058838
+        },
+        "title": "Magnetic Tracking System: Monitoring Heart Valve Prostheses",
+        "year": 2007,
+        "citationCount": 47,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMAG.2007.894002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMAG.2007.894002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2241550234",
+            "name": "Jeremy A. Baldoni"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d796f18645f239a727d3d53e66c9cf883e5ac99f",
+        "externalIds": {
+          "MAG": "2026549867",
+          "DOI": "10.1039/B713547E",
+          "CorpusId": 8401297,
+          "PubMed": "18030387"
+        },
+        "title": "Traveling wave magnetophoresis for high resolution chip based separations.",
+        "year": 2007,
+        "citationCount": 133,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/B713547E?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/B713547E, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "4056205",
+            "name": "H. Son"
+          },
+          {
+            "authorId": "14507967",
+            "name": "Rodward L. Hewlin"
+          },
+          {
+            "authorId": "47536499",
+            "name": "Hao Shang"
+          },
+          {
+            "authorId": "5335467",
+            "name": "Gil U. Lee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eab9bdc99b20b34992e501f394a26260b4250c5c",
+        "externalIds": {
+          "MAG": "2006504633",
+          "DOI": "10.1016/J.BIOMATERIALS.2007.04.015",
+          "CorpusId": 35811463,
+          "PubMed": "17467794"
+        },
+        "title": "Regulation of axon guidance and extension by three-dimensional constraints.",
+        "year": 2007,
+        "citationCount": 89,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc1952179?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.BIOMATERIALS.2007.04.015?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.BIOMATERIALS.2007.04.015, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31918358",
+            "name": "Herb Francisco"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "1895526",
+            "name": "G. Gallo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "030a5d59ea24a17dc5dc81e0ecdc107f97940473",
+        "externalIds": {
+          "MAG": "2149646325",
+          "DOI": "10.1109/INTMAG.2006.375828",
+          "CorpusId": 6520555,
+          "PubMed": "15956215"
+        },
+        "title": "Arranging Matter by Magnetic Nanoparticle Assembly",
+        "year": 2006,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/INTMAG.2006.375828?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/INTMAG.2006.375828, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4ea62646faf44e4d5c7196b9ca965ef86969da86",
+        "externalIds": {
+          "MAG": "2169910681",
+          "DOI": "10.1109/TMAG.2006.879623",
+          "CorpusId": 9296828
+        },
+        "title": "Arraying Nonmagnetic Colloids by Magnetic Nanoparticle Assemblers",
+        "year": 2006,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMAG.2006.879623?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMAG.2006.879623, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "6501526",
+            "name": "Randall M. Erb"
+          },
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "47136211",
+            "name": "O. Hovorka"
+          },
+          {
+            "authorId": "2255152663",
+            "name": "Gary Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "954d1296e8c825bcc8ba77f878da725efdfb8dae",
+        "externalIds": {
+          "MAG": "2039439725",
+          "DOI": "10.1016/J.JAMCOLLSURG.2006.05.269",
+          "CorpusId": 71970325
+        },
+        "title": "In vivo evaluation of a magnetic stent based drug delivery system",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JAMCOLLSURG.2006.05.269?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JAMCOLLSURG.2006.05.269, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2176706",
+            "name": "Z. G. Forbes"
+          },
+          {
+            "authorId": "34825557",
+            "name": "F. R. Stoddard"
+          },
+          {
+            "authorId": "25106958",
+            "name": "S. Jagtap"
+          },
+          {
+            "authorId": "5679895",
+            "name": "D. Hansberry"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2743432",
+            "name": "K. Barbee"
+          },
+          {
+            "authorId": "40638492",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "49405395",
+            "name": "A. Brooks"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9da74ffd6b897ced3e52f8365dc49d0aa0e185d2",
+        "externalIds": {
+          "MAG": "2036465726",
+          "DOI": "10.1016/J.JCIS.2005.10.067",
+          "CorpusId": 40893937,
+          "PubMed": "16310800"
+        },
+        "title": "Cooperativity in the adsorption of magnetic colloidal particles.",
+        "year": 2006,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JCIS.2005.10.067?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JCIS.2005.10.067, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "13243894",
+            "name": "K. Komaee"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2069721435",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "144756369",
+            "name": "N. Dan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bdceb69636db4de9bbfd78f219f5f116f8c4e147",
+        "externalIds": {
+          "MAG": "2123057202",
+          "DOI": "10.1109/TMAG.2006.879614",
+          "CorpusId": 8963096
+        },
+        "title": "Model of Detecting Nonmagnetic Cavities in Ferrofluid for Biological Sensing Applications",
+        "year": 2006,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMAG.2006.879614?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMAG.2006.879614, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1665046287",
+            "name": "R. Erb"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c05ffa7d8d9f9071dbae25c18f93e959e817b0c3",
+        "externalIds": {
+          "MAG": "2001986103",
+          "DOI": "10.1063/1.2167641",
+          "CorpusId": 120190039
+        },
+        "title": "Manipulation of nonmagnetic nanobeads in dilute ferrofluid",
+        "year": 2006,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2167641?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2167641, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "31884674",
+            "name": "S. Kalghatgi"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cdfb5c5efbfa1eb0255e6123c8211febaa37d232",
+        "externalIds": {
+          "MAG": "2106682892",
+          "DOI": "10.1109/INTMAG.2006.375605",
+          "CorpusId": 30552290
+        },
+        "title": "Model for Label-Free Detection of Viruses inside Ferrofluid",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/INTMAG.2006.375605?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/INTMAG.2006.375605, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1665046287",
+            "name": "R. Erb"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1e8dafbfbd7201868164a499f46e82e062210e89",
+        "externalIds": {
+          "MAG": "2006081322",
+          "DOI": "10.1016/j.ymthe.2005.07.462",
+          "CorpusId": 84780481
+        },
+        "title": "919. Magnetic Nanoparticle Mediated Gene and Cell Delivery",
+        "year": 2005,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "http://www.cell.com/article/S1525001605011858/pdf",
+          "status": "HYBRID",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ymthe.2005.07.462?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ymthe.2005.07.462, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "29834040",
+            "name": "Darryl N. Williams"
+          },
+          {
+            "authorId": "5409667",
+            "name": "M. Chorny"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "3696546",
+            "name": "I. Fishbein"
+          },
+          {
+            "authorId": "5243633",
+            "name": "Stanley J. Stachelek"
+          },
+          {
+            "authorId": "8427820",
+            "name": "O. Nyanguile"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "49a6ec652a4c4cad23bba03d74d28914c2ba7ff9",
+        "externalIds": {
+          "MAG": "2900452727",
+          "DOI": "10.1557/PROC-877-S9.6",
+          "CorpusId": 139772509
+        },
+        "title": "Use of Ferrofluid Patterns as Diffusion Masks",
+        "year": 2005,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-877-S9.6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-877-S9.6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "31884674",
+            "name": "S. Kalghatgi"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "845df853ab043b63a0d71b87a8e59244484177d3",
+        "externalIds": {
+          "MAG": "2072836858",
+          "DOI": "10.1016/J.YMTHE.2005.07.461",
+          "CorpusId": 85267368
+        },
+        "title": "918. Nanoparticle Mediated Gene Delivery to Magnetized Implants",
+        "year": 2005,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "http://www.cell.com/article/S1525001605011846/pdf",
+          "status": "HYBRID",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.YMTHE.2005.07.461?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.YMTHE.2005.07.461, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "5409667",
+            "name": "M. Chorny"
+          },
+          {
+            "authorId": "3696546",
+            "name": "I. Fishbein"
+          },
+          {
+            "authorId": "29834040",
+            "name": "Darryl N. Williams"
+          },
+          {
+            "authorId": "6852081",
+            "name": "C. M. Klingerman"
+          },
+          {
+            "authorId": "5199102",
+            "name": "I. Alferiev"
+          },
+          {
+            "authorId": "8427820",
+            "name": "O. Nyanguile"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2692091",
+            "name": "R. Levy"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8d181ebd4df149fa988e417f7275937e55a01f85",
+        "externalIds": {
+          "MAG": "2217830909",
+          "DOI": "10.1557/PROC-877-S9.5",
+          "CorpusId": 123488149
+        },
+        "title": "Manipulation of Non-Magnetic Materials in Ferrofluid Containing Media",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-877-S9.5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-877-S9.5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a94a8f6a90943c604a28e2c80dd65b23f5b415e8",
+        "externalIds": {
+          "MAG": "2141509442",
+          "DOI": "10.1073/PNAS.0500409102",
+          "CorpusId": 138589241
+        },
+        "title": "Arranging matter by magnetic nanoparticle assemblers",
+        "year": 2005,
+        "citationCount": 221,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1073/pnas.0500409102",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1073/PNAS.0500409102?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1073/PNAS.0500409102, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "47136211",
+            "name": "O. Hovorka"
+          },
+          {
+            "authorId": "47398402",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d8d208c3e658ba0494184e37aaa559de9dcf53c4",
+        "externalIds": {
+          "MAG": "2031095330",
+          "DOI": "10.1016/J.COCIS.2005.08.002",
+          "CorpusId": 95886733
+        },
+        "title": "Magnetic separation, manipulation and assembly of solid phase in fluids",
+        "year": 2005,
+        "citationCount": 119,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COCIS.2005.08.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COCIS.2005.08.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e0f715db351e225050a008630a4ca7ca560f9088",
+        "externalIds": {
+          "MAG": "2007658785",
+          "DOI": "10.1063/1.1860811",
+          "CorpusId": 120826292
+        },
+        "title": "Self-consistent model of field gradient driven particle aggregation in magnetic fluids",
+        "year": 2005,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1860811?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1860811, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47136211",
+            "name": "O. Hovorka"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "144756369",
+            "name": "N. Dan"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "00e9ade8a806b31d9323a62a73a6e697df9ca873",
+        "externalIds": {
+          "MAG": "2098074438",
+          "DOI": "10.1109/NANO.2004.1392248",
+          "CorpusId": 31190079
+        },
+        "title": "Design and simulation of magnetically controlled nanoscale assembly",
+        "year": 2004,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/NANO.2004.1392248?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/NANO.2004.1392248, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2253473349",
+            "name": "I. Tsukerman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1758dd2486a69555a42dfd9469bb6304a1eb15b0",
+        "externalIds": {
+          "MAG": "1992173581",
+          "DOI": "10.1021/LA0352016",
+          "CorpusId": 26884651,
+          "PubMed": "15835123"
+        },
+        "title": "Programmable assembly of colloidal particles using magnetic microwell templates.",
+        "year": 2004,
+        "citationCount": 72,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/LA0352016?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/LA0352016, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3f272fa657c533554baee820e5323edf36ffe887",
+        "externalIds": {
+          "MAG": "1577683232",
+          "DOI": "10.1109/ISSMD.2004.1689549",
+          "CorpusId": 11139380
+        },
+        "title": "Locally targeted drug delivery to magnetic stents for therapeutic applications",
+        "year": 2004,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISSMD.2004.1689549?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISSMD.2004.1689549, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2176706",
+            "name": "Z. G. Forbes"
+          },
+          {
+            "authorId": "49261099",
+            "name": "D. Halverson"
+          },
+          {
+            "authorId": "143702842",
+            "name": "G. Fridman"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2277637252",
+            "name": "Michael Chorny"
+          },
+          {
+            "authorId": "2255152663",
+            "name": "Gary Friedman"
+          },
+          {
+            "authorId": "2277638902",
+            "name": "Kenneth A. Barbee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "517c58f352329e3af9dda564df2c850f56cd2815",
+        "externalIds": {
+          "MAG": "2002455536",
+          "DOI": "10.1002/adma.200305603",
+          "CorpusId": 135673198
+        },
+        "title": "Programmable Assembly of Heterogeneous Colloidal Particle Arrays",
+        "year": 2004,
+        "citationCount": 52,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adma.200305603?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adma.200305603, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7601626a546adff0e9c12afae4b73b850edc555c",
+        "externalIds": {
+          "MAG": "2183334679",
+          "CorpusId": 54052465
+        },
+        "title": "Ferrofluid Masking for Lithographic Applications",
+        "year": 2004,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b0850860a0e1a27be3b998e4d19ecda1ea19a958",
+        "externalIds": {
+          "MAG": "2171966800",
+          "DOI": "10.1109/TMAG.2004.829836",
+          "CorpusId": 44982048
+        },
+        "title": "Programmable self-aligning ferrofluid masks for lithographic applications",
+        "year": 2004,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMAG.2004.829836?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMAG.2004.829836, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2743432",
+            "name": "K. Barbee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "106bcd616dfd0867ae3c1b5c1b430bc267199f9c",
+        "externalIds": {
+          "MAG": "2029292167",
+          "DOI": "10.1063/1.1555908",
+          "CorpusId": 120807536
+        },
+        "title": "Printing superparamagnetic colloidal particle arrays on patterned magnetic film",
+        "year": 2003,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1555908?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1555908, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2991175",
+            "name": "A. Feinerman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "52c6e9c79c1243b6740d7ffffa3b92486f8f6776",
+        "externalIds": {
+          "MAG": "2055662130",
+          "DOI": "10.1063/1.1543134",
+          "CorpusId": 121442171
+        },
+        "title": "Analysis of repulsive interactions in chains of superparamagnetic colloidal particles for magnetic template-based self-assembly",
+        "year": 2003,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1543134?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1543134, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "59cc61c211d2c9916966367a73cba62ffb9978c6",
+        "externalIds": {
+          "MAG": "2126918578",
+          "DOI": "10.1109/TMAG.2003.810408",
+          "CorpusId": 122277943
+        },
+        "title": "Generalized finite-element method for magnetized nanoparticles",
+        "year": 2003,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMAG.2003.810408?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMAG.2003.810408, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "73022618",
+            "name": "A. Plaks"
+          },
+          {
+            "authorId": "2253473349",
+            "name": "I. Tsukerman"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7fbaae0f880248f13dc05fca2913a2f7840e9ddc",
+        "externalIds": {
+          "MAG": "2107659160",
+          "DOI": "10.1109/TMAG.2003.816260",
+          "CorpusId": 123054195
+        },
+        "title": "An approach to targeted drug delivery based on uniform magnetic fields",
+        "year": 2003,
+        "citationCount": 117,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMAG.2003.816260?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMAG.2003.816260, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2176706",
+            "name": "Z. G. Forbes"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2743432",
+            "name": "K. Barbee"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "823630af30a71eb7fd877294195d52f147208c69",
+        "externalIds": {
+          "MAG": "1485285347",
+          "DOI": "10.1109/INTMAG.2003.1230562",
+          "CorpusId": 35599273
+        },
+        "title": "Model of an approach to targeted drug delivery based on uniform magnetic fields",
+        "year": 2003,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/INTMAG.2003.1230562?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/INTMAG.2003.1230562, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "2176706",
+            "name": "Z. G. Forbes"
+          },
+          {
+            "authorId": "2743432",
+            "name": "K. Barbee"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bb69d9b0946ccb71511227796692ac8f1e426531",
+        "externalIds": {
+          "MAG": "2945273554",
+          "CorpusId": 182901724
+        },
+        "title": "Magnetic Driven Assembly of Colloidal Particles onto Patterned Surfaces",
+        "year": 2003,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dd5c64ef27ce2e42155577847c979d41b76d8920",
+        "externalIds": {
+          "MAG": "2138639091",
+          "DOI": "10.1109/TMAG.2003.816473",
+          "CorpusId": 34098921
+        },
+        "title": "Modeling stability of trapped ferromagnetic nanoparticle chains",
+        "year": 2003,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMAG.2003.816473?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMAG.2003.816473, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47136211",
+            "name": "O. Hovorka"
+          },
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e49d41690920b36d3f3bfa2c75a1877d70fae051",
+        "externalIds": {
+          "MAG": "2057736550",
+          "DOI": "10.1117/12.478161",
+          "CorpusId": 121604815
+        },
+        "title": "Magnetically driven assembly of superparamagnetic colloidal particles",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.478161?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.478161, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2991175",
+            "name": "A. Feinerman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cc0d809b382a920ed0e04831d9a4f1622509d943",
+        "externalIds": {
+          "MAG": "2093666714",
+          "DOI": "10.1063/1.1453951",
+          "CorpusId": 123341964
+        },
+        "title": "Analysis of interactions for magnetic particles assembling on magnetic templates",
+        "year": 2002,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1453951?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1453951, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2788824",
+            "name": "B. Yellen"
+          },
+          {
+            "authorId": "143703096",
+            "name": "G. Friedman"
+          },
+          {
+            "authorId": "2991175",
+            "name": "A. Feinerman"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

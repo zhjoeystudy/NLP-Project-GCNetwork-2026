@@ -1,0 +1,1954 @@
+{
+  "name": "Aimin Tang",
+  "author_ids": [
+    "47158110"
+  ],
+  "author_data": {
+    "authorId": "47158110",
+    "name": "Aimin Tang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "6cb2f0a1d645fa7d2b487fec6fface87090d79d8",
+        "externalIds": {
+          "ArXiv": "2502.16436",
+          "DOI": "10.1109/twc.2025.3633948",
+          "CorpusId": 276575841
+        },
+        "title": "Sensing-Assisted Channel Estimation for Bistatic OFDM ISAC Systems: Framework, Algorithm, and Analysis",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.16436, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2276803978",
+            "name": "Shuhan Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "2299062814",
+            "name": "Wenze Qu"
+          }
+        ],
+        "abstract": "Integrated sensing and communication (ISAC) has garnered significant attention in recent years. In this paper, we delve into the topic of sensing-assisted communication within ISAC systems. More specifically, a novel sensing-assisted channel estimation scheme is proposed for bistatic orthogonal-frequency-division-multiplexing (OFDM) ISAC systems. A framework of sensing-assisted channel estimator is first developed, integrating a tailored low-complexity sensing algorithm to facilitate real-time channel estimation and decoding. To address the potential sensing errors caused by low-complexity sensing algorithms, a sensing-assisted linear minimum mean square error (LMMSE) estimation algorithm is then developed. This algorithm incorporates tolerance factors designed to account for deviations between estimated and true channel parameters, enabling the construction of robust correlation matrices for LMMSE estimation. Additionally, we establish a systematic mechanism for determining these tolerance factors. A comprehensive analysis of the normalized mean square error (NMSE) performance and computational complexity is finally conducted, providing valuable insights into the selection of the estimator's parameters. The effectiveness of our proposed scheme is validated by extensive simulations. Compared to existing methods, our proposed scheme demonstrates superior performance, particularly in high signal-to-noise ratio (SNR) regions or with large bandwidths, while maintaining low computational complexity."
+      },
+      {
+        "paperId": "6f685d5034d986026f783f9743e5986c3cc5b84f",
+        "externalIds": {
+          "DBLP": "journals/network/WangT25",
+          "DOI": "10.1109/MNET.2024.3502242",
+          "CorpusId": 274171227
+        },
+        "title": "Facilitating Edge Intelligence via Joint Computing, Communications, and Sensing",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MNET.2024.3502242?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MNET.2024.3502242, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          }
+        ],
+        "abstract": "Edge intelligence has become indispensable for many applications of end users, as it provides AI services with low response time, high availability, and reduced communication overhead. However, edge intelligence does not only rely on an edge computing system. Instead, it also closely depend on the underlying communication network as well as the sensing capabilities in the edge computing system. Thus, to achieve best performance for edge intelligence, it is necessary to conduct edge computing, communication, and sensing (CCS) together. In this paper, joint CCS is studied by considering 6G networks as the communication network. First, a typical architecture is provided to show the key components of joint CCS and their close interactions. It also reveals the potential benefits of joint CCS for supporting various applications of edge intelligence. Second, the state-of-the-art research results on joint design between edge computing, communications, and sensing are presented. Next, the remaining challenges in joint CCS are identified. Finally, future research directions are highlighted, in the hope of stimulating research interests in creating the most effective infrastructure for edge intelligence."
+      },
+      {
+        "paperId": "d3ed09247090470324f70b16ba3dbef01a100781",
+        "externalIds": {
+          "DBLP": "conf/icc/WangTWQ25",
+          "DOI": "10.1109/ICC52391.2025.11161786",
+          "CorpusId": 281606355
+        },
+        "title": "Sensing-Assisted Channel Estimation for OFDM ISAC Systems",
+        "year": 2025,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC52391.2025.11161786?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC52391.2025.11161786, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2276803978",
+            "name": "Shuhan Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2317411924",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "2299062814",
+            "name": "Wenze Qu"
+          }
+        ],
+        "abstract": "The advent of integrated sensing and communication (ISAC) has brought new perspectives to the age-old topic of channel estimation. Leveraging sensing information as prior knowledge holds the potential to assist channel estimation, thereby enhancing communication performance. However, how to leverage the sensing information for channel estimation is still an open problem. We demonstrate that even small sensing errors can lead to significant channel estimation inaccuracies in wideband systems for existing channel estimation methods that directly utilize sensing information. To this end, a sensing-assisted channel estimation scheme is developed for the bistatic orthogonal-frequency-division-multiplexing (OFDM) system in this paper. An architecture for sensing-assisted channel estimation is first proposed. Next, a sensing-assisted linear minimum mean square error (LMMSE) estimation algorithm is developed, which is capable of effectively integrating inaccurate sensing information. The proposed algorithm incorporates delay and Doppler tolerance factors in the construction of channel correlation matrices for LMMSE, so as to combat the impact of errors in delay and Doppler estimation. Simulation results show that the proposed algorithm can significantly outperform the existing methods."
+      },
+      {
+        "paperId": "f7ce46a7ce73c121cc184827911da8030bf598eb",
+        "externalIds": {
+          "DOI": "10.1109/jsac.2025.3610408",
+          "CorpusId": 281371554
+        },
+        "title": "Device-Free Localization in ISAC Networks: Performance Limits and Fisher Information-Based Cooperative Localization",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/jsac.2025.3610408?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/jsac.2025.3610408, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2288035083",
+            "name": "Zijie Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2317411924",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "22e81cec3694b7093404c10f431d08453403f3d0",
+        "externalIds": {
+          "DBLP": "journals/icl/TangZWQ24",
+          "DOI": "10.1109/LCOMM.2024.3394545",
+          "CorpusId": 269469008
+        },
+        "title": "ISI-Resistant Reference Signal Design and Processing for OFDM Integrated Communications and Long-Range Radar Sensing",
+        "year": 2024,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LCOMM.2024.3394545?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LCOMM.2024.3394545, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2116282114",
+            "name": "Qimin Zhao"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "2299062814",
+            "name": "Wenze Qu"
+          }
+        ],
+        "abstract": "The cyclic prefix orthogonal-frequency-division-multiplexing (CP-OFDM) waveform is considered an important candidate for integrated sensing and communications (ISAC) in B5G/6G networks. However, due to the limited CP duration, especially for mmWave communications, the radar sensing can only achieve a short sensing range without inter-symbol-interference (ISI). To resolve this problem, a novel reference signal (RS) design and corresponding signal processing scheme are developed for OFDM long-range radar sensing. More specifically, the zero-power RS (ZP-RS) and non-zero-power RS (NZP-RS) are alternately deployed at subcarriers. The time samples in the second-half symbol-duration are first extracted, and then a simple fast-Fourier-transform (FFT) or that with additional pre-phase-rotation is conducted for subsequent radar sensing processing to achieve a long ISI-free sensing range. The performance gain over conventional design is first derived by mathematical analysis and further validated by simulation results."
+      },
+      {
+        "paperId": "32c39e797a16ef7aacc1204f4c741bbcd486f025",
+        "externalIds": {
+          "ArXiv": "2408.11295",
+          "DOI": "10.1109/JSAS.2024.3451411",
+          "CorpusId": 271915871
+        },
+        "title": "Channel Modeling Framework for Both Communications and Bistatic Sensing Under 3GPP Standard",
+        "year": 2024,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/jsas.2024.3451411",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.11295, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2261908716",
+            "name": "Chenhao Luo"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2261697406",
+            "name": "Fei Gao"
+          },
+          {
+            "authorId": "2264427460",
+            "name": "Jianguo Liu"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Integrated sensing and communications (ISAC) is considered a promising technology in the beyond 5G/6G networks. The channel model is essential for an ISAC system to evaluate the communication and sensing performance. Most existing channel modeling studies focus on the monostatic ISAC channel. In this article, the channel modeling framework for bistatic ISAC is considered. The proposed channel modeling framework extends the current 3GPP channel modeling framework and ensures the compatibility with the communication channel model. To support the bistatic sensing function, several key features for sensing are added. First, more clusters with weaker power are generated and retained to characterize the potential sensing targets. Second, the target model can be either deterministic or statistical, based on different sensing scenarios. Furthermore, for the statistical case, different reflection models are employed in the generation of rays, taking into account spatial coherence. The effectiveness of the proposed bistatic ISAC channel model framework is validated by both ray tracing simulations and experiment studies. The compatibility with the 3GPP communication channel model and how to use this framework for sensing evaluation are also demonstrated."
+      },
+      {
+        "paperId": "98e0b9546927d7324e4785015c8f972f54b98dce",
+        "externalIds": {
+          "DBLP": "conf/vtc/LuoTGLW24",
+          "DOI": "10.1109/VTC2024-Spring62846.2024.10683653",
+          "CorpusId": 272858842
+        },
+        "title": "Channel Modeling Framework for Bistatic ISAC Under 3GPP Standard",
+        "year": 2024,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VTC2024-Spring62846.2024.10683653?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VTC2024-Spring62846.2024.10683653, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2261908716",
+            "name": "Chenhao Luo"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2261697406",
+            "name": "Fei Gao"
+          },
+          {
+            "authorId": "2264427460",
+            "name": "Jianguo Liu"
+          },
+          {
+            "authorId": "2317411924",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Integrated sensing and communications (ISAC) is considered a promising technology in the B5G/6G networks. The channel model is essential for an ISAC system to evaluate the communication and sensing performance. Most existing channel modeling studies focus on the monostatic ISAC channel. In this paper, the channel modeling framework for bistatic ISAC is considered. The proposed channel modeling scheme extends the current 3GPP channel modeling framework and ensures the compatibility with the communication channel model. To support the bistatic sensing function, several key features for sensing are added. First, more clusters with weaker power are generated and retained to characterize the potential sensing targets. Second, the target model can be either deterministic or statistical, based on different sensing scenarios. Furthermore, for the statistical case, rays are generated considering spatial coherence for different reflection models. The effectiveness of the proposed bistatic ISAC channel model is validated by both Ray-tracing simulations and experiment studies. The compatibility with the 3GPP communication channel model is also demonstrated."
+      },
+      {
+        "paperId": "02cbf57a28e657cfb44072f9eec6db041b3a8f63",
+        "externalIds": {
+          "DOI": "10.1109/ICET58434.2023.10211552",
+          "CorpusId": 260933460
+        },
+        "title": "Integrated Communication and Localization Design Based on UWB Technology for Underground Substations",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICET58434.2023.10211552?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICET58434.2023.10211552, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2088605466",
+            "name": "Boyang Sun"
+          },
+          {
+            "authorId": "9192038",
+            "name": "Ruanming Huang"
+          },
+          {
+            "authorId": "2148403695",
+            "name": "Yanfeng Xia"
+          },
+          {
+            "authorId": "2198683762",
+            "name": "Zhixuan Shao"
+          },
+          {
+            "authorId": "2152295284",
+            "name": "Zhi-Meng Shen"
+          },
+          {
+            "authorId": "118013279",
+            "name": "Chenhao Luo"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          }
+        ],
+        "abstract": "Localization of people and machine is important for underground substations. However, conventional global navigation satellite system (GNSS) cannot work in such situation. Other localization technologies such as WiFi and RFID perform poorly in underground substations due to the influence of the environment, e.g. the blockage of walls, the congestion of space, and the complexity of environment. Moreover, an additional communication system is also required to collect the localization information from the deployed localization anchors, which leads to more cost. To solve the localization problem in underground substations, an integrated communication and localization design based on UWB technology is proposed in this paper. First, the integrated system architecture for both communication networking and localization is developed. The system structure consists of UWB communication base stations, a UWB communication gateway, target tags, and a local server. More specifically, mesh networking is adopted between UWB base stations for the sake of easy routing and network setup. Second, a single-anchor based Localization scheme is developed, where the double-sided two-way-ranging (DS-TWR) scheme is adopted for range estimation and phase difference of arrival (PDOA) algorithm is developed to estimate the angle of arrival (AoA). Moreover, by collecting the information from other anchors via the networking function, a joint localization scheme can further improve the localization accuracy. The proposed scheme is implemented and the localization anchor with three UWB modules for AoA estimation is designed. Experimental results show that the system can accurately estimate the location of the target with an average error 12 cm, satisfying the localization requirements in underground substations."
+      },
+      {
+        "paperId": "27114863a17613facc80379e10cf4a381ba81198",
+        "externalIds": {
+          "DBLP": "conf/vtc/ZhaoTWLZG23",
+          "DOI": "10.1109/VTC2023-Fall60731.2023.10333698",
+          "CorpusId": 266200329
+        },
+        "title": "Joint Transmit and Receive Beamforming for Integrated Bistatic Radar Sensing and MU-MIMO Communications",
+        "year": 2023,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VTC2023-Fall60731.2023.10333698?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VTC2023-Fall60731.2023.10333698, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116282114",
+            "name": "Qimin Zhao"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "2264427460",
+            "name": "Jianguo Liu"
+          },
+          {
+            "authorId": "2265091339",
+            "name": "Yanni Zhou"
+          },
+          {
+            "authorId": "2261697406",
+            "name": "Fei Gao"
+          }
+        ],
+        "abstract": "The integrated sensing and communications (ISAC) design has attracted great attention in recent years. Existing studies mainly focus on the monostatic radar sensing based on the assumption of full-duplex radio. However, since current legacy devices are all half-duplex radios, it is still important to investigate bistatic radar sensing based on half-duplex radios. In this paper, the 5G mmWave communication system with a hybrid beamforming architecture is considered, and the joint transmit and receive beamforming is designed for incorporating bistatic radar sensing function into the multi-user multi-input multi-output (MU-MIMO) communications. To overcome the critical problem of carrier-frequency-offset (CFO) and sampling-time-offset (STO) in bistatic sensing, the line-of-sight (LoS) signal is regarded as a virtual target for eliminating the CFO and STO. Therefore, the transmitter and radar receiver beamformers are jointly designed to maximize the radar signal-to-interference-plus-noise ratio (SINR), while satisfying the SINR constraints of both communication users and the virtual radar target. A hierarchical solution algorithm is developed to resolve this problem, in which a combined fully digital beamformer is first optimized for transmitter/sensing-receiver, and then the analog and digital beamformers for hybrid beamforming are derived from the fully digital beamformer. Simulation results show that compared to the separate beamforming design and the passive opportunistic sensing design, our joint design can achieve more than 5 dB and 7-22 dB radar sensing gain, respectively."
+      },
+      {
+        "paperId": "3a2db177873a2ad108869a536a30e413b602851c",
+        "externalIds": {
+          "DBLP": "journals/twc/WangTW23",
+          "DOI": "10.1109/TWC.2023.3236244",
+          "CorpusId": 256171923
+        },
+        "title": "Design of Orthogonal Pulse Waveforms With Tunable Frequency and Bandwidth for Carrier-Free THz Communications",
+        "year": 2023,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TWC.2023.3236244?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TWC.2023.3236244, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2153689658",
+            "name": "Xin Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Carrier-free pulse-based waveforms are desired in terahertz (THz) communications since pulse-based systems have simpler transceiver architectures than carrier-based systems. For such a pulse-based THz communication system, there still lacks pulse waveforms that can support high-order modulation and flexible multiple access. In this paper, a pulse-based waveform with continuously tunable center frequencies and bandwidths is designed for carrier-free THz communications. More specifically, a Gaussian pulse is utilized as the basic pulse, and then the weighted sum of its high-order derivatives is used to generate waveforms with tunable frequencies and bandwidths according to the probability density function of Rice distribution. Such a pulse-based waveform is called frequency and bandwidth continuously tunable (FBCT) pulse. By making the derivative orders of all weighted terms odd or even, a pair of orthogonal FBCT pulses can be generated. Based on the pair of orthogonal FBCT pulses, a basic pulse-based $M$ -ary quadrature amplitude modulation ( $\\text{P}M$ QAM) scheme can be readily achieved. Moreover, with frequency and bandwidth tunability, FBCT pulse can support pulse division multiple access (PDMA) with tunable bandwidth, through which frequencies with high molecular absorption loss can be avoided. Numerical results demonstrate that FBCT pulse is significantly effective and flexible in supporting carrier-free THz communications."
+      },
+      {
+        "paperId": "4213da03df589c3531b5d03c6591d884f742e875",
+        "externalIds": {
+          "DBLP": "conf/icait/SunXWZHWT23",
+          "DOI": "10.1109/ICAIT59485.2023.10367261",
+          "CorpusId": 266599504
+        },
+        "title": "A Reliable and Efficient UWB-Based Indoor Localization Scheme",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICAIT59485.2023.10367261?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICAIT59485.2023.10367261, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2088605466",
+            "name": "Boyang Sun"
+          },
+          {
+            "authorId": "2148403695",
+            "name": "Yanfeng Xia"
+          },
+          {
+            "authorId": "2276819986",
+            "name": "Xiaofeng Wang"
+          },
+          {
+            "authorId": "2108399919",
+            "name": "You Zhang"
+          },
+          {
+            "authorId": "9192038",
+            "name": "Ruanming Huang"
+          },
+          {
+            "authorId": "2276803978",
+            "name": "Shuhan Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          }
+        ],
+        "abstract": "Ultra Wideband (UWB) technique is a popular choice for indoor localization due to its immunity to interference and high range-estimation accuracy. However, the range-range based localization requires multiple anchors, e.g., 2D localization requires 3 anchors, which is not efficient and limits its application in complicated indoor or underground environment. Moreover, if the line-of-sight (LoS) path is blocked, the estimated range will suffer large errors and the localization is not reliable. To overcome these drawbacks, an efficient UWB-based reliable indoor localization scheme is proposed in this paper. We first develop a basic UWB-based 3D localization scheme with only a single anchor, where both range estimation and angle estimation are utilized. More specifically, a sparse array is designed to improve the angle estimation accuracy. After that, a reliable joint localization scheme is developed with two mechanisms. Firstly, a non-line-of-sight (NLoS) determination mechanism is designed to avoid using the estimated data obtained from NLoS paths. By examining whether the first path in channel impulse response (CIR) has the largest energy, the system can accurately discard the data with large errors. Secondly, an improved joint localization method with multiple anchors is proposed to further increase the localization accuracy. Since a minor error in angle of arrival (AoA) can result in a large deviation in range for a distant target, the position data obtained from these anchors are given smaller weights in acquisition of the final location. Experiments are conducted to validate our design and results show that the NLoS determination mechanism is effective, and the proposed joint localization method can improve the localization accuracy by 18%."
+      },
+      {
+        "paperId": "43aa00114fb7bcdd62bbe67edfbdfdde3c64dbeb",
+        "externalIds": {
+          "DBLP": "conf/globecom/WangTW23",
+          "DOI": "10.1109/GLOBECOM54140.2023.10437689",
+          "CorpusId": 268047434
+        },
+        "title": "Iterative Sensing-Assisted Beam Alignment for THz Communications: Theory and Method",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOBECOM54140.2023.10437689?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOBECOM54140.2023.10437689, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2288035083",
+            "name": "Zijie Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Terahertz (THz) communications in 6G offer high data rates and large bandwidths, but the effective range is limited by atmospheric absorption and scattering. Beamformer forms narrow beams to improve directional gain, but beamforming alone has limited accuracy, resulting in degraded communication quality, so beam alignment is necessary. Traditional linear scanning methods for beam alignment suffer from low accuracy due to restrictions on the beam sweeping step size. This problem can be mitigated in an integrated sensing and communication (ISAC) system that has strong built-in sensing ability to localize the target. To this end, this paper builds theoretical foundation on discussion of the relationship between estimation accuracy and beam misalignment displacement, and proposes an iterative sensing-assisted beam alignment method that iteratively aligns the beam directly to the target location estimated from the sensing system for continuous refinement of beam orientation. To support the proposed method, an ISAC hybrid bandwidth-time resource allocation scheme between communication and sensing sub-systems is designed. Numerical results validate that if allocating sufficient bandwidth-time resources to the sensing sub-system, the proposed method improves the system's capacity by 18.6% and 142.5% compared with traditional beam alignment and beamforming-only approaches, respectively."
+      },
+      {
+        "paperId": "461d5a12ade108c5d04707abc9103d5a5e72a2c0",
+        "externalIds": {
+          "DBLP": "conf/icc/LiLTWXGC23",
+          "DOI": "10.1109/ICC45041.2023.10279065",
+          "CorpusId": 264458837
+        },
+        "title": "Integrating Passive Bistatic Sensing into mmWave B5G/6G Networks: Design and Experiment Measurement",
+        "year": 2023,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC45041.2023.10279065?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC45041.2023.10279065, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153061002",
+            "name": "Songqian Li"
+          },
+          {
+            "authorId": "2261908716",
+            "name": "Chenhao Luo"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "2261695123",
+            "name": "Chaojun Xu"
+          },
+          {
+            "authorId": "2261697406",
+            "name": "Fei Gao"
+          },
+          {
+            "authorId": "2261682911",
+            "name": "Liyu Cai"
+          }
+        ],
+        "abstract": "Recently, integrated sensing and communications (ISAC) design has attracted great attention for B5G/6G networks. Existing ISAC studies are mainly focused on monostatic sensing with a full-duplex radio. However, full-duplex radio requires complicated self-interference cancellations and many current devices are half-duplex radios. Therefore, it is still interesting to investigate passive bistatic sensing with half-duplex radios. In this paper, integrating passive bistatic sensing into mmWave B5G/6G networks is investigated. The public reference signals are leveraged to extract the frequency-domain channel state information (CSI) for passive sensing. To address the problems of sampling-timing-offset and random phase error, a line-of-sight (LoS) path aided calibration mechanism is first developed. To achieve accurate localization for multiple targets, a novel super-resolution channel impulse response (CIR) based mechanism is then developed. The super-resolution CIR is achieved from CSI through a joint design of spatial-smoothing multiple signal classification (MUSIC) algorithm and template-based tap estimation. With the super-resolution CIR, multiple targets can be first distinguished in CIR taps and then localized by further estimating their angle of arrivals (AoAs). The proposed design is implemented and validated on a prototype system at 28 GHz with 500 MHz bandwidth in indoor environments. Experimental results show that our design can achieve accurate single-target and multi-target localization and tracking. The localization error is 26 cm at 80th percentile for single-person and 29 cm on average for multi-person setups. The average error to the planned path after the moving-averaged filter is 11 cm and 19 cm for single-person and two-person tracking, respectively."
+      },
+      {
+        "paperId": "5adf6be4fded13b735af716a244b02b647c16ce9",
+        "externalIds": {
+          "DBLP": "journals/cn/YuPTW23",
+          "DOI": "10.1016/j.comnet.2022.109533",
+          "CorpusId": 255047001
+        },
+        "title": "Coordinated parallel resource allocation for integrated access and backhaul networks",
+        "year": 2023,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.comnet.2022.109533?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.comnet.2022.109533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115908209",
+            "name": "Mengxin Yu"
+          },
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "720ee8154858485883a179f2339f392888feee6b",
+        "externalIds": {
+          "DBLP": "journals/tmc/YuTWL23",
+          "DOI": "10.1109/TMC.2022.3144128",
+          "CorpusId": 246068808
+        },
+        "title": "FDOE: Exploit Concurrent Communication Opportunities in Full-Duplex Wireless Mesh Networks",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMC.2022.3144128?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMC.2022.3144128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115908209",
+            "name": "Mengxin Yu"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "2144126058",
+            "name": "Jinnan Liu"
+          }
+        ],
+        "abstract": "In recent years, full-duplex communications in a single frequency channel have become a practical technology. However, existing full-duplex medium access control (MAC) protocols can hardly take full advantages of full-duplex transmission opportunities, because they are not capable of adding one more half-duplex link on an on-going half-duplex link to form a full-duplex link. Besides, the exposed-node issue in multi-hop wireless networks limits flexible establishment of full-duplex links. Such limitations waste full-duplex transmission opportunities, and thus degrade network performance. In this paper, an efficient full-duplex link establishment protocol called full-duplex opportunity exploitation (FDOE) is developed to exploit full-duplex transmission opportunities in a wireless mesh network. FDOE leverages rateless coding and pseudo-noise (PN) sequences to establish a full-duplex link whenever a full-duplex transmission opportunity is available. Such a distinct feature leads to significant improvement of network performance. FDOE is evaluated through theoretical analysis and extensive simulations. Performance results show that FDOE exploits full-duplex transmission opportunities efficiently in wireless mesh networks, and thus significantly outperforms existing MAC protocols."
+      },
+      {
+        "paperId": "bc3458b4620862dd6fe6eede6b60ee7abf0d2bd3",
+        "externalIds": {
+          "DBLP": "journals/cn/LeiTW24",
+          "ArXiv": "2310.20227",
+          "DOI": "10.48550/arXiv.2310.20227",
+          "CorpusId": 264820118
+        },
+        "title": "Achieving Scalable Capacity in Wireless Mesh Networks",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.20227, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2264072439",
+            "name": "Lei Lei"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2264381865",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Wireless mesh networks play a critical role in enabling key networking scenarios in beyond-5G (B5G) and 6G networks, including integrated access and backhaul (IAB), multi-hop sidelinks, and V2X. However, it still poses a challenge to deliver scalable per-node throughput via mesh networking, which significantly limits the potential of large-scale deployment of wireless mesh networks. Existing research has achieved $O(1)$ per-node throughput in a dense network, but how to achieve scalability remains an unresolved issue for an extended wireless network where the network size increases with a constant node density. This issue prevents a wireless mesh network from large-scale deployment. To this end, this paper aims to develop a theoretical approach to achieving scalable per-node throughput in wireless mesh networks. First, the key factors that limit the per-node throughput of wireless mesh networks are analyzed, through which two major ones are identified, i.e., link sharing and interference. Next, a multi-tier hierarchical architecture is proposed to overcome the link-sharing issue. The inter-tier interference under this architecture is then mitigated by utilizing orthogonal frequency allocation between adjacent tiers, while the intra-tier interference is reduced by considering two specific transmission schemes, one is MIMO spatial multiplexing with time-division, the other is MIMO beamforming. Theoretical analysis shows that the multi-tier mesh networking architecture can achieve a per-node throughput of $\\Theta(1)$ in both schemes, as long as certain conditions on network parameters including bandwidth, antenna numbers, and node numbers of each tier are satisfied. A case study on a realistic deployment of 10,000 nodes is then carried out, which demonstrates that a scalable throughput of $\\Theta(1)$ is achievable with a reasonable assumption on bandwidth and antenna numbers."
+      },
+      {
+        "paperId": "e4d01bf487a231d13b792204d09b7ead67063e12",
+        "externalIds": {
+          "DBLP": "journals/tgcn/ZhaoTW23",
+          "DOI": "10.1109/TGCN.2023.3234392",
+          "CorpusId": 255725586
+        },
+        "title": "Reference Signal Design and Power Optimization for Energy-Efficient 5G V2X Integrated Sensing and Communications",
+        "year": 2023,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TGCN.2023.3234392?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TGCN.2023.3234392, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116282114",
+            "name": "Qimin Zhao"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Recently, the development of integrated sensing and communications (ISAC) has attracted great attention. In this paper, the reference signal (RS) in 5G vehicle-to-everything (V2X) communications is leveraged for radar sensing. Particularly, the scattered RS design is adopted under the constraints of communication channel estimation and radar sensing ambiguity functions. To quantify the influence of RS design on channel estimation, the minimum mean square error (MMSE) via two-dimensional Wiener filter is derived in a closed-form for doubly-selective communication channel. The RS spacing and power allocation for RS and each data subcarrier are further jointly optimized to minimize the transmission power, while satisfying the requirements of communication data rate and radar sensing signal to noise ratio (SNR), which results in a mixed-integer non-linear programming (MINLP) problem. To address this problem, the successive convex approximation (SCA) based method is first developed to achieve a suboptimal solution. Next, we show that if the RS spacing is given, the optimal power allocation among RS and each data subcarrier can be achieved by solving three subproblems sequentially via (reverse) water-filling algorithms. Extensive simulations are carried out to validate the effectiveness of our proposed design. Compared to the existing subcarrier-wise RS design with uniform power allocation for data subcarriers, our design can reduce the power consumption by up to 12 dB."
+      },
+      {
+        "paperId": "2449135c682a2d522543694ae0ee04f998e4eb36",
+        "externalIds": {
+          "DBLP": "conf/icc/ZhaoLT022",
+          "DOI": "10.1109/ICC45855.2022.9838978",
+          "CorpusId": 251524610
+        },
+        "title": "Energy-Efficient Reference Signal Optimization for 5G V2X Joint Communication and Sensing",
+        "year": 2022,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC45855.2022.9838978?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC45855.2022.9838978, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116282114",
+            "name": "Qimin Zhao"
+          },
+          {
+            "authorId": "153061002",
+            "name": "Songqian Li"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Intelligent vehicles require both communications and radar sensing. Recently, the development of joint communication and automotive radar sensing has attracted great attention. In this paper, the reference signal (RS) in the orthogonal frequency division multiplexing (OFDM) waveform is leveraged for radar sensing in 5G vehicle-to-everything (V2X) communications. Unlike the existing studies that use the whole subcarriers as pilot subcarriers for radar sensing, the scattered RS pattern adopted in the 5G system is considered in our design. More specifically, the scattered RS placement and power allocation between RS and data are optimized to minimize the total transmission power for energy-efficient joint signal transmission, while satisfying both the communication and radar sensing requirements. The optimization problem is a mixed-integer non-linear programming (MINLP) problem. The optimal solution is solved by enumerating all possible RS placements with the optimal allocated power by solving a transformed convex optimization problem. Such an approach suffers a high computing complexity when there are a large number of possible RS placements. Therefore, an alternative heuristic approach is further developed to resolve the problem via successive convex approximation (SCA) method. Simulation results show that the heuristic method can well approach the optimal solution. Compared with existing studies, our proposed scheme can effectively improve energy efficiency."
+      },
+      {
+        "paperId": "2ac1ec0d90d279e900db3e2e5390362ab714ef41",
+        "externalIds": {
+          "DBLP": "journals/cn/HuangTZW22",
+          "DOI": "10.1016/j.comnet.2022.108830",
+          "CorpusId": 246808513
+        },
+        "title": "Physical layer forwarding for 5G multi-hop Backhaul networks",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.comnet.2022.108830?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.comnet.2022.108830, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2150607429",
+            "name": "Cheng Huang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "52200953",
+            "name": "Bangzhao Zhai"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "31cb8200d637395f05e563c6f861bfb9a2a55d7b",
+        "externalIds": {
+          "DBLP": "conf/mobisys/Xie0T22",
+          "DOI": "10.1145/3498361.3538947",
+          "CorpusId": 249705687
+        },
+        "title": "MetaSight: localizing blocked RFID objects by modulating NLOS signals via metasurfaces",
+        "year": 2022,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3498361.3538947?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3498361.3538947, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152167319",
+            "name": "Dianhan Xie"
+          },
+          {
+            "authorId": "2108077412",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          }
+        ],
+        "abstract": "It remains a challenging issue to localize blocked RFID objects. Existing solutions rely on non-line-of-sight (NLOS) signals reflected from environments, which are not reliable and cannot be accurately measured. To eliminate such limitations, this paper develops a new approach (called MetaSight) that localizes blocked objects by modulating NLOS signals via metasurfaces. More specifically, a programmable metasurface is designed such that each reflecting element can dynamically change frequencies and phases of reflected signals. With proper setting of frequencies and phases within a certain range of reflecting elements (i.e., the reflecting window) by a reflection beamforming algorithm, a unique NLOS signal path (called metasurface path or MS path) is established between an object and its reader. By shifting the reflecting window in time domain, multiple MS paths and the corresponding channel coefficients can be obtained sequentially. To make the sequential process fast, both the preamble and the payload of a frame are utilized for channel estimation. Based on the estimated channel coefficients of multiple MS paths, the 3D direction of the object viewed from the metasurface is derived through a 3D direction estimation algorithm. By consolidating the 3D directions from two separate metasurfaces, the object's 3D location is finally determined. MetaSight is implemented as a prototype system. Extensive experiments show that MetaSight can localize a blocked object with an average accuracy of 15 cm."
+      },
+      {
+        "paperId": "475845b35dabcf824af70117b727fd5dec6c9b5f",
+        "externalIds": {
+          "DBLP": "journals/jsac/WangCZT022",
+          "DOI": "10.1109/JSAC.2022.3180776",
+          "CorpusId": 250925707
+        },
+        "title": "LinkSlice: Fine-Grained Network Slice Enforcement Based on Deep Reinforcement Learning",
+        "year": 2022,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JSAC.2022.3180776?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JSAC.2022.3180776, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Tianxin Wang"
+          },
+          {
+            "authorId": "2124930063",
+            "name": "Suhong Chen"
+          },
+          {
+            "authorId": "2145510146",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2115214022",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "784d4c21d821a3e304b677b75724510da43cc0ba",
+        "externalIds": {
+          "DBLP": "journals/iotj/XieWTZ22",
+          "DOI": "10.1109/JIOT.2022.3202136",
+          "CorpusId": 251878005
+        },
+        "title": "A Portable RFID Localization Approach for Mobile Robots",
+        "year": 2022,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JIOT.2022.3202136?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JIOT.2022.3202136, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152167319",
+            "name": "Dianhan Xie"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "1701901",
+            "name": "Hongzi Zhu"
+          }
+        ],
+        "abstract": "Localizing RFID-tagged objects by a mobile robot plays an important role in many Internet of Things (IoT) applications. Existing RFID localization systems are infeasible, since they either demand bulky RFID infrastructures or cannot achieve sufficient localization accuracy. In this article, a portable localization (POLO) system is developed for a mobile robot to locate RFID-tagged objects. POLO consists of an RFID reader, a tag array, and a lightweight receiver. The reader is used for interrogating the RFID tag on an object. The tag array is designed to reflect the RFID signal from an object into multipath signals. The receiver captures such signals and estimates their multipath channel coefficients by a tag-array-assisted channel estimation (TCE) mechanism. Such channel coefficients are further exploited to determine the object’s direction by a spatial smoothing direction estimation (SSDE) algorithm. To resist the impact of multipath reflections from surroundings, more spatial information is exploited by placing the tag elements densely and collecting the channel coefficients during the robot’s movement. Based on the object’s direction, POLO guides the robot to approach the object. When the object is in proximity, its 3-D location is finally determined by a near-range positioning (NRP) algorithm. Moreover, POLO is designed to be compatible with commercial RFID systems. POLO is prototyped and evaluated via extensive experiments. Results show that the average angular error is within 1 degree when the object is in the far range (2–6 m), and the average location error is within 6 cm while the object is in the near range (~1 m)."
+      },
+      {
+        "paperId": "8b038e6eea189d6506f979cae15daf3546f7177b",
+        "externalIds": {
+          "DBLP": "conf/icc/LiT022",
+          "DOI": "10.1109/ICC45855.2022.9838713",
+          "CorpusId": 251526613
+        },
+        "title": "FreeCollision: Parallel Decoding for Concurrent OFDM-PHY WiFi Backscatter Communications",
+        "year": 2022,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC45855.2022.9838713?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC45855.2022.9838713, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153061002",
+            "name": "Songqian Li"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Backscatter communication is visioned as one of the promising technologies for future ultra-low power Internet of Things (IoT). The orthogonal-frequency-division-multiplexing physical-layer (OFDM-PHY) WiFi backscatter communications attract great attention in recent years. However, the severe tag transmission collisions highly degrade the system performance in a backscatter network, since complicated multiple access mechanisms, e.g., carrier sense multiple access, cannot be applied on backscatter tags. To address this problem, a novel parallel decoding design called FreeCollision is developed to enable concurrent OFDM-PHY WiFi backscatter communications. Without the prior knowledge of the number of collided tags, their channel state information, and modulation types, FreeCollsion can just use the I-Q symbols to resolve the collision by the design of a series of mechanisms: collided constellation recovery, concurrent virtual channel estimation, QPSK tag detection, and parallel demodulation. Simulation results verify the effectiveness of our proposed scheme. The successful decoding rate is more than 95% for 4 collided tags with BPSK modulation. The maximum successful transmission probability can be improved from 36.7% to 88% for slotted Aloha."
+      },
+      {
+        "paperId": "a74967a15902042a8014f52fbd0e5d98cec1f24c",
+        "externalIds": {
+          "DOI": "10.1109/MASS56207.2022.00087",
+          "CorpusId": 254905784
+        },
+        "title": "Analysis on the Scalability Issues of Wireless Mesh Networks: Key Factors and Potential Solutions",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MASS56207.2022.00087?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MASS56207.2022.00087, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2066699739",
+            "name": "L. Lei"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Wireless multi-hop networks (mesh) have been proven to be effective in extending network coverage. However, the pioneering research work of Gupta and Kumar [1] has shown that the achievable per-node throughput in a random network is $\\Theta(1/\\sqrt{n\\log n})$, which limits its potential for large-scale deployment. A scalable wireless mesh architecture is still not available. In contrast to most work has been concentrated on scaling law derivation, theoretical analysis carried out in this paper reveals that interference and link-sharing are the two key limiting factors of per-node throughput for extended networks. Based on the analysis, a multi-tier hierarchical architecture utilizing 3D beamforming is proposed to overcome the link-sharing problem and achieve scalability in extended networks. MIMO is also considered to be a powerful tool to increase both transmission rate and per-node throughput. Besides, a flexible hybrid architecture that integrates with wired infrastructures is proposed to reduce the difficulty of large-scale deployment of multi-tier mesh networks."
+      },
+      {
+        "paperId": "dbb59571a165587298916cd9823cdca16bf27316",
+        "externalIds": {
+          "DBLP": "conf/icc/WangT022",
+          "DOI": "10.1109/ICC45855.2022.9839107",
+          "CorpusId": 251526856
+        },
+        "title": "Frequency and Bandwidth Tunable Pulse Waveform Design for Carrier-Free THz Communications",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC45855.2022.9839107?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC45855.2022.9839107, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2153689658",
+            "name": "Xin Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2144671272",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Carrier-free pulse-based waveforms are desired in terahertz (THz) communications, since pulse-based systems have simpler transceiver architectures than carrier-based systems. Nowadays, Gaussian pulses and higher time order derivative (HTOD) Gaussian pulses are commonly used in pulse-based communications. However, existing Gaussian pulses span a large consecutive spectrum, so the communication distance is constrained by those frequencies with high molecular absorption loss. HTOD Gaussian pulses can avoid the frequency band of molecular absorption peak by tuning its center frequency, but the center frequency cannot be adjusted continuously. To resolve these issues, a pulse-based waveform with continuously tunable center frequencies and bandwidths is designed for carrier-free THz communications. More specifically, a Gaussian pulse is utilized as the basic pulse, and then the weighted sum of its high-order derivatives is used to generate waveforms with tunable frequencies and bandwidths according to the probability density function of Rice distribution. In this paper, such a pulse-based waveform is called frequency and bandwidth continuously tunable (FBCT) pulse. Moreover, with frequency and bandwidth tunability, FBCT pulse can support pulse division multiple access (PDMA) with tunable bandwidth, through which frequencies with high molecular absorption loss can be avoided. The basic mechanisms of multiple access based on FBCT pulse are analyzed. Numerical results demonstrate that FBCT pulse is significantly effective and flexible in supporting carrier-free THz communications."
+      },
+      {
+        "paperId": "f073eb0043d6171be2d779f85439fed1bbe2f0b2",
+        "externalIds": {
+          "DBLP": "journals/twc/LiuTW22",
+          "DOI": "10.1109/TWC.2021.3109427",
+          "CorpusId": 239180293
+        },
+        "title": "Joint Scheduling and Power Optimization for Delay Constrained Transmissions in Coded Caching Over Wireless Fading Channels",
+        "year": 2022,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TWC.2021.3109427?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TWC.2021.3109427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2388203",
+            "name": "Yao Liu"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Coded caching has become a hot research topic in recent years. However, existing studies rarely consider the delay constrained transmissions over wireless fading channels. For strict delay constrained content delivery over wireless fading channels, power optimization is usually required to achieve energy-efficient transmissions. Moreover, in coded caching, since the data to different users is transmitted via many coded multicast transmissions, the scheduling of these transmissions over fading channels is also critical for minimizing energy consumption. To this end, a joint scheduling and power optimization problem is formulated to minimize the expected energy consumption over wireless fading channels under strict delay constraints. Causal channel state information (CSI) is considered in this paper for practical cases, which nonetheless makes the optimal solution to this problem hard to achieve due to the uncertain future channel states. Therefore, a heuristic approach is developed to solve this problem. The number of slots for each coded multicast transmission is first determined by obtaining the optimal result of a nonlinear integer programming (NLIP) problem based on statistical channel estimations. Next, a closed-form inverse-waterfilling algorithm is carried out to allocate power for the coded transmissions under delay constraints, and then the one that saves the maximum energy consumption is scheduled for transmission. The heuristic approach is proved to achieve a result that is upper-bounded by a parameter times the optimal result of the original problem under non-causal CSI. Simulation results further show that compared to the benchmark with only slot allocation for each coded transmission, our approach with joint scheduling and power optimization can significantly save energy consumption while ensuring strict delay constraints."
+      },
+      {
+        "paperId": "0bcef1951cee67dc5413711b42956af5c56dec58",
+        "externalIds": {
+          "DBLP": "conf/infocom/XieWTZ21",
+          "DOI": "10.1109/INFOCOM42981.2021.9488882",
+          "CorpusId": 236479779
+        },
+        "title": "POLO: Localizing RFID-Tagged Objects for Mobile Robots",
+        "year": 2021,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/INFOCOM42981.2021.9488882?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/INFOCOM42981.2021.9488882, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152167319",
+            "name": "Dianhan Xie"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "1701901",
+            "name": "Hongzi Zhu"
+          }
+        ],
+        "abstract": "In many Internet-of-Things (IoT) applications, various RFID-tagged objects need to be localized by mobile robots. Existing RFID localization systems are infeasible, since they either demand bulky RFID infrastructures or cannot achieve sufficient localization accuracy. In this paper, a portable localization (POLO) system is developed for a mobile robot to locate RFID-tagged objects. Besides a single RFID reader on board, POLO is distinguished with a tag array and a lightweight receiver. The tag array is designed to reflect the RFID signal from an object into multi-path signals. The receiver captures such signals and estimates their multi-path channel coefficients by a tag-array-assisted channel estimation (TCE) mechanism. Such channel coefficients are further exploited to determine the object’s direction by a spatial smoothing direction estimation (SSDE) algorithm. Based on the object’s direction, POLO guides the robot to approach the object. When the object is in proximity, its 2D location is finally determined by a near-range positioning (NRP) algorithm. POLO is prototyped and evaluated via extensive experiments. Results show that the average angular error is within 1.6 degrees when the object is in the far-range (2~6 m), and the average location error is within 5 cm while the object is in the near-range (~1 m)."
+      },
+      {
+        "paperId": "15cd1d0588f6c7ace8f1e54e69f5303cfa091736",
+        "externalIds": {
+          "DBLP": "journals/jstsp/TangLW21",
+          "DOI": "10.1109/jstsp.2021.3118888",
+          "CorpusId": 243432687
+        },
+        "title": "Self-Interference-Resistant IEEE 802.11ad-Based Joint Communication and Automotive Radar Design",
+        "year": 2021,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/jstsp.2021.3118888?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/jstsp.2021.3118888, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "153061002",
+            "name": "Songqian Li"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "The IEEE 802.11ad based joint communication and radar sensing (JCRS) has attracted great attention for vehicles in recent years. Existing studies mostly assume full-duplex radio for radar receiver based on perfect self-interference cancellation. However, the self-interference may not be fully cancelled in practice. In this paper, imperfect self-interference cancellation is considered. To combat the strong self-interference, a novel JCRS is developed based on IEEE 802.11ad orthogonal frequency division multiplex physical-layer (OFDM PHY) for multi-target sensing. More specifically, the received radar signal is designed to be synchronized with self-interference, and two radar sensing functions are developed for short-range sensing and long-range sensing separately. The synchronization with self-interference resolves the difficulty in self-interference calibration in short-range sensing and prevents the inter-subcarrier-interference (ICI) from self-interference in long-range sensing. The Golay sequences in the preamble are leveraged to combat self-interference for short-range sensing, thanks to the relatively strong reflection signal. For long-range sensing, the pilot signal and a few self-interference-free OFDM symbols at the end of the data frame are leveraged to combat self-interference. Particularly, a novel pilot signal design is first developed to achieve subcarrier-wise pulse radar for accurate velocity and coarse range estimation, and then the self-interference-free OFDM symbols are utilized to achieve accurate range estimation. A strategy of frame transmissions is finally developed to integrate these two functions while balancing the performance between communications and sensing. Simulation results show that cm/s level velocity estimation and cm level range estimation can be achieved for up to 200-meter radar sensing."
+      },
+      {
+        "paperId": "2665d4aa35f3764a0e7203e1158c422125afb9d9",
+        "externalIds": {
+          "DBLP": "conf/pimrc/TangL021",
+          "DOI": "10.1109/PIMRC50174.2021.9569686",
+          "CorpusId": 240003222
+        },
+        "title": "Exploiting Joint-Cache-Channel Coding for Decentralized Coded Caching With Heterogeneous Link Rates and Cache Sizes",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PIMRC50174.2021.9569686?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PIMRC50174.2021.9569686, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2388203",
+            "name": "Yao Liu"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Coded caching can achieve significant caching gain by leveraging coded multicast for content delivery, which attracts great attentions in recent years. However, the coded multicast delivery design for decentralized coded caching with heterogeneous cache sizes and link rates is still an open problem. To this end, joint-cache-channel (JCC) coding is exploited in this paper. More specifically, a novel coded multicast delivery scheme that explores JCC coding is developed for the practical case with a finite number of packets per file. Instead of directly constructing the conflict graph at each packet level in existing studies, a packet-merging mechanism and a color-merging mechanism are developed to achieve the conflict graph in packet cluster level for coded multicast delivery so as to harvest the performance gain of JCC coding. The information-theoretic analysis of the transmission time via JCC coding is further conducted in the asymptotic regime when the number of packets per file approaches infinity, which provides the theoretical coded caching gain by JCC coding. Simulation results further show that compared to the existing method, the transmission time can be effectively reduced by our proposed scheme."
+      },
+      {
+        "paperId": "bca56d858d77a1fff6d5ecf891e0c3572b8f9be3",
+        "externalIds": {
+          "DBLP": "journals/jsac/ZhaiTPW21",
+          "MAG": "3156097243",
+          "DOI": "10.1109/JSAC.2021.3071818",
+          "CorpusId": 234787476
+        },
+        "title": "SS-OFDMA: Spatial-Spread Orthogonal Frequency Division Multiple Access for Terahertz Networks",
+        "year": 2021,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JSAC.2021.3071818?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JSAC.2021.3071818, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "52200953",
+            "name": "Bangzhao Zhai"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2098831506",
+            "name": "Chen Peng"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "How to achieve efficient multiple access for Terahertz (THz) networks is still an open problem. The key obstacle is the extremely narrow angular coverage by a highly directional THz beam. Thus, a hybrid THzPrism beamforming (HTB) architecture is designed in this paper to greatly enlarge angular coverage by spreading frequency subcarriers to different directions. Based on the HTB architecture, a spatial-spread orthogonal frequency division multiple access (SS-OFDMA) scheme is developed. To serve users dispersed in a large angular range, a user grouping mechanism is first designed for SS-OFDMA to utilize SDMA and suppress the inter-group interference. To improve the spectrum and energy efficiency for sporadic users within a group, a non-uniform beam spreading mechanism is then developed for SS-OFDMA by joint design of digital and analog beamforming. Finally, a resource allocation algorithm is designed to minimize the transmit power of the base station by optimizing the subarray allocation among groups as well as the subcarrier and power allocation for each user within a group. Compared with the existing schemes, SS-OFDMA increases the achievable data rate by up to 124%, reduces the power consumption by up to 71%, and increases the average number of concurrently served users by up to 147%."
+      },
+      {
+        "paperId": "cca7d11a5b90b8630a6ff8d870e0ce52cce47f11",
+        "externalIds": {
+          "DOI": "10.23919/JCC.2021.03.008",
+          "CorpusId": 232373612
+        },
+        "title": "Multi-source spinal coding for coded caching multicast transmissions in wireless networks",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23919/JCC.2021.03.008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23919/JCC.2021.03.008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Recently, coded caching has been treated as a promising technique to alleviate the traffic burden in wireless networks. To support high efficient coded caching multicast transmissions, the time-varying heterogeneous channel conditions need to be considered. In this paper, a practical and novel multi-source spinal coding (MSSC) scheme is developed for coded caching multicast transmissions under heterogeneous channel conditions. By exploring joint design of network coding and spinal coding (SC), MSSC can achieve unequal link rates in multicast transmissions for different users. Moreover, by leveraging the rate-less feature of SC in our design, MSSC can well adapt the link rates of all users in multicast transmissions without any feedback of time-varying channel conditions. A maximum likelihood (ML) based decoding process for MSSC is also developed, which can achieve a linear complexity with respect to the user number in the multicast transmission. Simulation results validate the effectiveness of the MSSC scheme. Compared to the existing scheme, the sum rate of MSSC in multicast transmissions is improved by about 20%. When applying MSSC in coded caching systems, the total transmission time can be reduced by up to 48% for time-varying channels."
+      },
+      {
+        "paperId": "0a7dc6af1f7c95b4c873a1c8946f7f6a942f036e",
+        "externalIds": {
+          "DBLP": "journals/twc/XieZTW20",
+          "MAG": "3011614851",
+          "DOI": "10.1109/TWC.2020.2979852",
+          "CorpusId": 216203732
+        },
+        "title": "Multi-Dimensional Busy-Tone Arbitration for OFDMA Random Access in IEEE 802.11ax",
+        "year": 2020,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TWC.2020.2979852?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TWC.2020.2979852, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152167319",
+            "name": "Dianhan Xie"
+          },
+          {
+            "authorId": "2107987859",
+            "name": "Jiawei Zhang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "IEEE 802.11ax has adopted orthogonal frequency division multiple access (OFDMA) to support multi-user (MU) transmissions. There exist two uplink MU OFDMA access methods in IEEE 802.11ax. The first one is uplink OFDMA random access (UORA) in which stations randomly select resource units (RUs) to send physical protocol data units (PPDUs), so its access efficiency is low. The second one is uplink OFDMA nonrandom access (UONRA) in which the access point (AP) schedules MU transmissions based on buffer status reports (BSR) from stations. However, stations usually rely on UORA to send BSRs, so the low efficiency of UORA can be a bottleneck of UONRA. Thus, UORA needs to be renovated to improve the performance of itself and UONRA. To this end, a multi-dimensional busy-tone arbitration (MBTA) mechanism is developed in this paper to reduce collisions among stations contending the same RU. Since there lacks an algorithm in IEEE 802.11ax to support coexistence of UORA and UONRA, a dynamic access-method selection (DAMS) algorithm is designed for the AP and stations to choose an optimal access method. Both MBTA and DAMS are analyzed rigorously and are further validated via simulations. The analytical and simulation results show that: 1) The MBTA dramatically improves the access efficiency of UORA; 2) DAMS always achieves a higher throughput than both UORA and UONRA."
+      },
+      {
+        "paperId": "5261d22084a8b1cdb0eea9e48ed64d25d34eaa9b",
+        "externalIds": {
+          "DBLP": "conf/iccnc/YuTWH20",
+          "MAG": "3013344879",
+          "DOI": "10.1109/ICNC47757.2020.9049790",
+          "CorpusId": 214762300
+        },
+        "title": "Joint Scheduling and Power Allocation for 6G Terahertz Mesh Networks",
+        "year": 2020,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICNC47757.2020.9049790?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICNC47757.2020.9049790, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115908209",
+            "name": "Mengxin Yu"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "144009212",
+            "name": "Chong Han"
+          }
+        ],
+        "abstract": "Self-backhauling is a promising solution for ultra-dense networks. Since the Teraherz (THz) band can provide a very broad bandwidth, THz-based self-backhauling is an attractive technology for 6G ultra-dense networks to achieve “near-wired” transmissions and reduce cost. Based on THz, small base stations form a wireless mesh backhaul network, and a small base station can communicate with multiple neighbors concurrently. However, in a mesh network, time-slot must be carefully scheduled among directional links to fully exploit concurrent transmission opportunities while avoid cross-link interference and conflictions. Besides, since the THz band has frequency-selective and distance-selective properties, when allocating sub-bands to links with different transmission distance, the Long-User-Central-Window (LUCW) principle must be followed. Moreover, transmit power needs to be proper allocated to avoid interference. Therefore, the resource allocation problem in 6G THz backhaul networks is complicated. In this paper, a joint time-slot scheduling, sub-band scheduling, and power allocation (JTSP) scheme is proposed to solve the problem. This problem is formulated as a mixed integer nonlinear program (MINLP) problem, which is NP-Complete. To reduce the computational complexity, a greedy shrinking algorithm (GSA) is designed in JTSP to obtain a suboptimal solution. The effectiveness of JTSP is validated by simulations. Results illustrate that compared with traditional methods and algorithms, the proposed scheme can achieve 12.5%-60.7% throughput gain."
+      },
+      {
+        "paperId": "54c5db061727ff5adbe1671b15f9a2710bcab593",
+        "externalIds": {
+          "MAG": "2945754479",
+          "DBLP": "journals/tnse/LiuTW20",
+          "DOI": "10.1109/TNSE.2019.2910867",
+          "CorpusId": 182217840
+        },
+        "title": "Joint Incentive and Resource Allocation Design for User Provided Network Under 5G Integrated Access and Backhaul Networks",
+        "year": 2020,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNSE.2019.2910867?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNSE.2019.2910867, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2388203",
+            "name": "Yao Liu"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "User provided network (UPN) allows a user with high channel quality to share the network access for users with poor channel quality. As a result, both the quality of experience and efficiency of network resource can be improved by UPN. However, the success of UPN relies heavily on the willingness of users to participate in sharing, so the design of incentive mechanisms is critical for UPN. In this paper, the UPN formed by D2D links under 5G integrated access and backhaul (IAB) networks is considered. In IAB networks, both access and backhaul links use wireless transmissions and dynamically share all the spectrum resources. Thus, the resource allocation for all the links also has a great impact on the UPN efficiency. To this end, a novel joint incentive and resource allocation design is explored. More specifically, considering the fairness between users, a Nash bargaining problem as a cooperative game is formulated by considering the user utility, the sensitivity of battery energy, the incentive compensation, and the limitation of network resources. To achieve the optimal Nash bargaining solution, a centralized algorithm is first designed, in which all the user information is collected by the operator for conducting centralized optimization. Thus, the centralized algorithm leads to a privacy problem. To this end, a distributed algorithm is developed to decompose the primal problem into subproblems for the operator and each user. By passing intermediate parameters between users and iterative execution of subproblems, the solution of the distributed algorithm is proved to converge to the optimal solution of the centralized algorithm. Extensive numerical results have been conducted to show that our design can effectively improve both the user experience and network throughput, i.e., operator's revenue."
+      },
+      {
+        "paperId": "5c5b75ce0ef3505cbbda37879b7446cdbcf22888",
+        "externalIds": {
+          "DBLP": "conf/globecom/Tang020",
+          "MAG": "3132140067",
+          "DOI": "10.1109/GLOBECOM42002.2020.9348201",
+          "CorpusId": 231972184
+        },
+        "title": "Self-Interference-Resistant IEEE 802.11ad-Based Joint Communication and Automotive Long Range Radar",
+        "year": 2020,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOBECOM42002.2020.9348201?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOBECOM42002.2020.9348201, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "The IEEE 802.11ad based joint communication and radar sensing has attracted great attentions for vehicles in recent years. The existing studies all assume full duplex communications between the transmitter and radar receiver based on perfect self-interference cancellation. However, the self-interference may not be fully cancelled due to the limitation of self-interference cancellation capability in practical cases, which will significantly degrade the sensing capability of the radar function, especially for the detection range. In this paper, the imperfect self-interference cancellation is considered and a novel joint communication and automotive long range radar sensing design is proposed based on OFDM frame structure in 802.11ad standard. The received signal model in the frequency domain synchronized with the self-interference is derived, in which the target reflection signal suffers inter-carrier-interference (ICI) and inter-symbol-interference (ISI). However, we show that the ISI can be leveraged for enhancing radar parameter estimation. Based on the received signal model, a novel pilot signal design is first developed to combat the self-interference for accurate velocity and coarse range estimation. Then, a few self-interference-free OFDM symbols at the end of the data frame are utilized to achieve accurate range estimation. Simulation results show that the decimeter-per-second level velocity estimation and centimeter level range estimation can be achieved for up to 200-meter radar sensing."
+      },
+      {
+        "paperId": "8a4fe696396c5bf58c2c820a802c1670b562e068",
+        "externalIds": {
+          "MAG": "3036331663",
+          "DBLP": "conf/wcnc/ZhaiYTW20",
+          "DOI": "10.1109/WCNC45663.2020.9120546",
+          "CorpusId": 219990116
+        },
+        "title": "Mesh Architecture for Efficient Integrated Access and Backhaul Networking",
+        "year": 2020,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WCNC45663.2020.9120546?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WCNC45663.2020.9120546, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "52200953",
+            "name": "Bangzhao Zhai"
+          },
+          {
+            "authorId": "2115908209",
+            "name": "Mengxin Yu"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Integrated access and backhaul (IAB) networking is envisioned as a key technology to support more flexible and dense deployment of base stations (BSs). However, existing directed acyclic graph (DAG) based IAB networking highly limits the flexibility and efficiency of link scheduling, due to the fixed parent-to-child relation between two adjacent IAB nodes. In this paper, a mesh-architecture based approach is developed to improve the efficiency of IAB networking. The key idea of the mesh architecture is to make the relationship between two adjacent IAB nodes configurable. Based on the mesh architecture, the two-stage scheduling scheme of IAB networks is revised. The typical scenarios where the mesh-architecture based IAB networking outperforms the DAG-based one are analyzed. Simulation results show that the mesh-architecture based IAB networking can effectively improve the throughput by 6.70%40.56% and substantially reduce the delay under various traffic loads, as compared to the DAG-based IAB networking."
+      },
+      {
+        "paperId": "ce0c07f47ba038a9876bd25b06a1faf4bd0c38d8",
+        "externalIds": {
+          "MAG": "3013881414",
+          "DBLP": "conf/iccnc/XieXTW20",
+          "DOI": "10.1109/ICNC47757.2020.9049788",
+          "CorpusId": 214762226
+        },
+        "title": "Rateless Adaptation for Mobile Visible Light Communications",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICNC47757.2020.9049788?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICNC47757.2020.9049788, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152167319",
+            "name": "Dianhan Xie"
+          },
+          {
+            "authorId": "2115474000",
+            "name": "Chao Xu"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Due to directional propagation of light signals, visible light communication (VLC) channel quality is sensitive to the distance and the angle between a VLC access point (AP) and a VLC terminal. When a terminal is mobile, VLC channel gain varies with the position of the terminal. Considering rotations of a terminal during mobility, channel variations are even more severe. As a result, data rates need to be adapted according to variable link qualities. The commonly used feedback-based adaptive modulation and coding (AMC) scheme cannot catch up with channel variations in VLC, resulting in staircase-shaped adaptation results. Smoother adaptation can be achieved by the seamless rate adaptation (SRA) scheme via rate compatible modulation (RCM). However, SRA does not provide an effective way to increase symbol distances, so the improvement on spectral efficiency is small. To address the shortcomings in the existing schemes, rateless adaptation (RLA) is developed for VLC systems in this paper based on spinal codes. With RLA, smooth rate adaptation is accomplished without channel state information (CSI) feedback, and spectral efficiency is also greatly improved. Simulation results show that, in mobile scenarios, RLA achieves at least 46% improvement over AMC and 19% improvement over SRA in terms of spectral efficiency."
+      },
+      {
+        "paperId": "e7f13f23eb476ba27fa654fa8371e3a97604e914",
+        "externalIds": {
+          "MAG": "3008131863",
+          "DBLP": "journals/wcl/ZhaiZTW20",
+          "DOI": "10.1109/LWC.2020.2974468",
+          "CorpusId": 214356571
+        },
+        "title": "THzPrism: Frequency-Based Beam Spreading for Terahertz Communication Systems",
+        "year": 2020,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LWC.2020.2974468?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LWC.2020.2974468, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "52200953",
+            "name": "Bangzhao Zhai"
+          },
+          {
+            "authorId": "2377262795",
+            "name": "Yilun Zhu"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "With large available bandwidths, Terahertz (THz) band communication has been envisioned as a key technique to satisfy the increasing demand for ultra-high-speed wireless communications. To overcome severe path loss of THz signals, large antenna array based beamforming, i.e., directional communication, is required for THz communications. Beamforming increases distance coverage, but it significantly reduces angular coverage, which severely limits the efficiency and flexibility of THz systems. In this letter, a novel phased array architecture called THzPrism is designed to conduct beamforming for THz systems. The key idea of THzPrism is to insert several true time delay devices in a phased array so as to achieve frequency-based beam spreading. As a result, THzPrism can significantly enlarge angular coverage while maintaining the distance coverage for THz systems. Both theoretical analysis and numerical results are conducted to validate the effectiveness of THzPrism."
+      },
+      {
+        "paperId": "ebfc04cc725fc00cb65a140184d3d36c48e94558",
+        "externalIds": {
+          "MAG": "2961117057",
+          "DBLP": "journals/tmc/XieMTW20",
+          "DOI": "10.1109/TMC.2019.2927478",
+          "CorpusId": 199006764
+        },
+        "title": "Collusion-Resistant Jamming for Securing Legacy Clients in Wireless Networks",
+        "year": 2020,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMC.2019.2927478?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMC.2019.2927478, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152167319",
+            "name": "Dianhan Xie"
+          },
+          {
+            "authorId": "2444912",
+            "name": "Wenguang Mao"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Existing physical layer security schemes are inapplicable to legacy devices operating on long coherence-time channels, since they demand changes in the physical layer. To this end, a new physical-layer security scheme is developed to secure legacy clients. In this scheme, secret keys are generated by a client and transmitted to the access point (AP). To protect these keys, a separated device called secrecy protector (SP) transmits jamming signals to prevent eavesdroppers from overhearing the keys. The SP is equipped with multiple antennas, each of which transmits an independent jamming stream with a pseudo-preamble. Since the SP can share jamming signals with the AP secretly, the AP can use a certain analog network coding scheme to remove jamming signals and decode the keys. In contrast, eavesdroppers have no knowledge of jamming signals to decode the keys. However, the long coherence-time channels are vulnerable to eavesdroppers, as they can guess the channel coefficients in a brute force way and then remove the jamming signals. Thus, frequency diversity is exploited to enhance the security of the system. Moreover, the design of jamming mechanisms resists collusion among eavesdroppers. Therefore, secret keys can be secretly shared between the AP and a client. The developed scheme is implemented on a software-defined radio platform. Performance results demonstrate that it can effectively deliver secure communications without any changes to the physical layer of legacy clients."
+      },
+      {
+        "paperId": "0480b522e60d2b22f7956d74acee3f598d47f4f1",
+        "externalIds": {
+          "MAG": "3010104080",
+          "DBLP": "conf/globecom/TangL019",
+          "DOI": "10.1109/GLOBECOM38437.2019.9013899",
+          "CorpusId": 211687268
+        },
+        "title": "Preference-Aware Caching and Cooperative Coded Multicasting Design for Wireless Backhaul Networks",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOBECOM38437.2019.9013899?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOBECOM38437.2019.9013899, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2388203",
+            "name": "Yao Liu"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "The joint considering of caching and coded multicasting can significantly improve caching gain, which has become a promising approach to address the explosive growth of wireless traffic demand. In this paper, the design of caching placement and coded multicasting for wireless backhaul networks is explored under heterogeneous file preferences, where the file preference of each small base station (BS) is assumed to be aware at the macro BS. To address the heterogeneous file preferences, a group-based caching and cooperative coded multicasting scheme is developed in this paper. By utilizing the spectral clustering method, the small BSs are first clustered into different groups with similar file preferences. Moreover, a cooperative caching strategy with symmetric file division is designed for each group, where the suboptimal caching proportion of the most popular files is achieved by an approximation analysis. By utilizing the group-based caching structure, an efficient greedy-based two-level cooperative coded multicasting algorithm is then developed. The proposed algorithm not only utilizes the coded multicasting opportunities within each group, but also explores the cooperative coding opportunities among groups. The effectiveness of our proposed scheme is verified by simulation results, which show that our proposed scheme can significantly reduce the traffic load compared to the existing schemes."
+      },
+      {
+        "paperId": "0a73259cb980ea4ae17639b1209a97d5a55cdb35",
+        "externalIds": {
+          "DBLP": "journals/adhoc/HuangZTW19",
+          "MAG": "2961444239",
+          "DOI": "10.1016/J.ADHOC.2019.101936",
+          "CorpusId": 199005811
+        },
+        "title": "Virtual mesh networking for achieving multi-hop D2D communications in 5G networks",
+        "year": 2019,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ADHOC.2019.101936?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ADHOC.2019.101936, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2150607429",
+            "name": "Cheng Huang"
+          },
+          {
+            "authorId": "52200953",
+            "name": "Bangzhao Zhai"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2e4e38028fbbae0091c0ad976c080afc9bc88567",
+        "externalIds": {
+          "MAG": "2956340983",
+          "DBLP": "conf/icc/XieWYT019",
+          "DOI": "10.1109/ICC.2019.8762086",
+          "CorpusId": 198168783
+        },
+        "title": "3D Passive Positioning Based on RFID Tag Array",
+        "year": 2019,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC.2019.8762086?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC.2019.8762086, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152167319",
+            "name": "Dianhan Xie"
+          },
+          {
+            "authorId": "39942396",
+            "name": "D. Weidman"
+          },
+          {
+            "authorId": "151225678",
+            "name": "Shaoxiong Yao"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "RFID-based passive positioning is essential for many Internet-of-Things applications. However, existing RFID-based passive positioning systems either have low precision or require multiple antenna arrays, which are bulky and expensive. In this paper, a 3D passive positioning scheme is developed based on RFID tag arrays. One of the tags can harvest the energy of the surrounding electromagnetic waves to power the embedded orientation sensors (an accelerometer and a magnetometer) and then send the orientation information of an object to an RFID reader. When an object is equipped with such RFID tag arrays, its direction can be estimated by exploring the phases of the signals reflected by the tags and the orientation of the object. Furthermore, based on the triangulation principle, the 3D location of an object can be determined by using multiple RFID tags on the object and two antennas at the RFID reader. Thus, compared with existing schemes, the required number of RFID antennas for 3D passive positioning is greatly reduced. The proposed scheme is implemented based on a COTS RFID platform. The experimental results show that the 90-percentile accuracy of the proposed system is within 9 centimeters."
+      },
+      {
+        "paperId": "545e816a61902bdcd724610746f426cab88fbb11",
+        "externalIds": {
+          "DBLP": "conf/globecom/ZhaiTTD019",
+          "MAG": "3010081338",
+          "DOI": "10.1109/GLOBECOM38437.2019.9014086",
+          "CorpusId": 211686061
+        },
+        "title": "AnalogMUSIC: A Concurrent Beam Training Scheme for Multiple Users in mmWave Systems",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOBECOM38437.2019.9014086?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOBECOM38437.2019.9014086, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "52200953",
+            "name": "Bangzhao Zhai"
+          },
+          {
+            "authorId": "1516195205",
+            "name": "Wenda Tang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "72983261",
+            "name": "Mingzeng Dai"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "In this paper, a multi-user concurrent beam training scheme, named AnalogMUSIC, is designed for mmWave systems with a single radio frequency (RF) chain. In AnalogMUSIC, a one-RF chain based multiple signal classification (MUSIC) algorithm is developed for accurate direction estimation, where the training beams are switched in a time-division manner. To pursue a short training time, the training beams are switched at rough directions predefined by a coarse- resolution codebook. We prove that the traditional MUSIC algorithm can be achieved in the frequency domain. For orthogonal frequency division multiple access (OFDMA) systems, the multi-user training signals can be decoupled in the frequency domain. Thus, AnalogMUSIC achieves the concurrent beam training for multiple users by allocating different subcarriers to different users. To further adapt the number of switched training beams to various channel conditions, two coarse-resolution codebooks and a beam mapping mechanism are designed. Extensive simulations show that AnalogMUSIC can effectively improve beam training accuracy and substantially reduce delay overhead, compared with the existing schemes."
+      },
+      {
+        "paperId": "ec4d3feeca3914d8a51b7ef80c91586fdf90a455",
+        "externalIds": {
+          "MAG": "2907216896",
+          "DBLP": "journals/ncn/ZhaiTHHW19",
+          "DOI": "10.1016/J.NANCOM.2018.12.002",
+          "CorpusId": 59551605
+        },
+        "title": "Antenna subarray management for hybrid beamforming in millimeter-Wave mesh backhaul networks",
+        "year": 2019,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.NANCOM.2018.12.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.NANCOM.2018.12.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "52200953",
+            "name": "Bangzhao Zhai"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2150607429",
+            "name": "Cheng Huang"
+          },
+          {
+            "authorId": "144009212",
+            "name": "Chong Han"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e84e90800b18548cb18d0a79dadf2410d21be557",
+        "externalIds": {
+          "DBLP": "journals/tcom/TangRW18",
+          "MAG": "2753079015",
+          "DOI": "10.1109/TCOMM.2017.2746106",
+          "CorpusId": 9014617
+        },
+        "title": "Coded Caching for Wireless Backhaul Networks With Unequal Link Rates",
+        "year": 2018,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TCOMM.2017.2746106?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TCOMM.2017.2746106, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145954342",
+            "name": "S. Roy"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eb5e5f55a533713ba134280caf7db071f8581cd1",
+        "externalIds": {
+          "MAG": "2789854028",
+          "DOI": "10.1007/s12204-018-1903-3",
+          "CorpusId": 125511452
+        },
+        "title": "Full Duplex Communications for Next Generation Cellular Networks: The Capacity Gain",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-018-1903-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-018-1903-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "3435486",
+            "name": "Huaiyu Huang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "efd76c4c85c193801dbadb412fe83dd7f9081ef7",
+        "externalIds": {
+          "DBLP": "conf/mass/TangXZ018",
+          "MAG": "2905194972",
+          "DOI": "10.1109/MASS.2018.00036",
+          "CorpusId": 54463196
+        },
+        "title": "Design and Implementation of an Integrated Visible Light Communication and WiFi System",
+        "year": 2018,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MASS.2018.00036?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MASS.2018.00036, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2115474000",
+            "name": "Chao Xu"
+          },
+          {
+            "authorId": "52200953",
+            "name": "Bangzhao Zhai"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": "Visible light communication by light-emitting diodes (LEDs) has become one of the promising technologies to boost the capacity of mobile networks, due to the low cost and high energy efficiency of LED lamps and the vast unregulated visible light bandwidth. However, VLC is only suitable for downlink data transmissions from LED illumination infrastructures to mobile users. Moreover, due to the line-of-sight (LOS) transmission feature of visible light, the VLC downlink can be easily interrupted by blockage of obstacles or rotation of receivers, which leads to unreliable coverage of mobile users. To overcome the above two drawbacks of VLC, an integrated VLC and WiFi system is designed in this paper. In our proposed system, a 2.5 sublayer called link convergence (LC) layer between the IP layer and the data link layer is designed to integrate WiFi radio and VLC radio. The following key mechanisms are designed in the LC layer to support efficient communications of the integrated system: (a) VLC radio access; (b) VLC ARP table; (c) VLC selective ARQ; (d) VLC link maintenance; (e) handover between WiFi and VLC. Since the integration is above date link layer, no MAC driver or protocol modifications are needed for WiFi in our system. A prototype of our designed integrated system is implemented. Experiment results validate the feasibility and effectiveness of our proposed system."
+      },
+      {
+        "paperId": "47efbd4bfcf3615af26e064261bb6a508c336d8b",
+        "externalIds": {
+          "MAG": "2782735906",
+          "DBLP": "conf/globecom/Tang0R17",
+          "DOI": "10.1109/GLOCOM.2017.8254697",
+          "CorpusId": 21279783
+        },
+        "title": "Centralized Coded Caching for Wireless Networks with Heterogeneous Channel Conditions",
+        "year": 2017,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOCOM.2017.8254697?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOCOM.2017.8254697, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "145954342",
+            "name": "S. Roy"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "81ea2cdb16aa8d7abd5957c8c6da678d8f6182be",
+        "externalIds": {
+          "MAG": "2759571974",
+          "DBLP": "journals/twc/TangWZ17",
+          "DOI": "10.1109/TWC.2017.2753785",
+          "CorpusId": 30497566
+        },
+        "title": "Cooperative Full Duplex Device to Device Communication Underlaying Cellular Networks",
+        "year": 2017,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TWC.2017.2753785?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TWC.2017.2753785, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "2115813324",
+            "name": "Chi Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f481e6375285f91661c2d3ece6a7b0c62f77706e",
+        "externalIds": {
+          "DBLP": "journals/tpds/WangPT17",
+          "MAG": "2620841248",
+          "DOI": "10.1109/TPDS.2017.2710197",
+          "CorpusId": 39727381
+        },
+        "title": "Scheduling of Electric Vehicle Charging via Multi-Server Fair Queueing",
+        "year": 2017,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TPDS.2017.2710197?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TPDS.2017.2710197, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "145011512",
+            "name": "Yibo Pi"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5a868813ce409d4f640a7ad45f4b15d8cc95dee3",
+        "externalIds": {
+          "MAG": "1975110788",
+          "DBLP": "journals/tmc/MaoWTQ16",
+          "DOI": "10.1109/TMC.2015.2402122",
+          "CorpusId": 14488822
+        },
+        "title": "ANC-ERA: Random Access for Analog Network Coding in Wireless Networks",
+        "year": 2016,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMC.2015.2402122?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMC.2015.2402122, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2444912",
+            "name": "Wenguang Mao"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "2112126140",
+            "name": "Hua Qian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "61cc4464f6617a5b2b197319ffe39ed105f7c23a",
+        "externalIds": {
+          "DBLP": "journals/twc/TangW15",
+          "MAG": "1650643421",
+          "DOI": "10.1109/TWC.2015.2443792",
+          "CorpusId": 23374126
+        },
+        "title": "A-Duplex: Medium Access Control for Efficient Coexistence Between Full-Duplex and Half-Duplex Communications",
+        "year": 2015,
+        "citationCount": 105,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TWC.2015.2443792?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TWC.2015.2443792, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "81ac5552b317bc144d9bc753763a52d6f5be375b",
+        "externalIds": {
+          "DBLP": "journals/adhoc/TangW15",
+          "MAG": "1964407974",
+          "DOI": "10.1016/j.adhoc.2014.09.001",
+          "CorpusId": 205288653
+        },
+        "title": "Balanced RF-circuit based self-interference cancellation for full duplex communications",
+        "year": 2015,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.adhoc.2014.09.001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.adhoc.2014.09.001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fd44af240591615a0d3d5d35f9bac7caf5aae5b0",
+        "externalIds": {
+          "DBLP": "journals/adhoc/WangTH15",
+          "MAG": "2073283450",
+          "DOI": "10.1016/j.adhoc.2014.09.002",
+          "CorpusId": 2697240
+        },
+        "title": "Full duplex random access for multi-user OFDMA communication systems",
+        "year": 2015,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.adhoc.2014.09.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.adhoc.2014.09.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "7889175",
+            "name": "Pengfei Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e51f3b6430f2e7cc44d2f09ee7d80483eb3dea3c",
+        "externalIds": {
+          "DBLP": "conf/globecom/TangW14",
+          "MAG": "1985461250",
+          "DOI": "10.1109/GLOCOM.2014.7037555",
+          "CorpusId": 13594564
+        },
+        "title": "Medium access control for a wireless LAN with a full duplex AP and half duplex stations",
+        "year": 2014,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOCOM.2014.7037555?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOCOM.2014.7037555, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47158110",
+            "name": "Aimin Tang"
+          },
+          {
+            "authorId": "145986671",
+            "name": "Xudong Wang"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

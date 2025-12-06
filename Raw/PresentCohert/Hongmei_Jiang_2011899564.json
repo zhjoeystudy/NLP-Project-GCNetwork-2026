@@ -1,0 +1,1082 @@
+{
+  "name": "Hongmei Jiang",
+  "author_ids": [
+    "2011899564"
+  ],
+  "author_data": {
+    "authorId": "2011899564",
+    "name": "Hongmei Jiang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "86b91f782642ec03424057de32aae5ea5389c5f5",
+        "externalIds": {
+          "DOI": "10.1016/j.ijheatfluidflow.2025.110118",
+          "CorpusId": 282342400
+        },
+        "title": "Aerothermal investigation of tip flow structures and heat transfer characteristics of different high-pressure turbine blade squealer tip designs",
+        "year": 2026,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijheatfluidflow.2025.110118?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijheatfluidflow.2025.110118, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2372537351",
+            "name": "Hongmei Li"
+          },
+          {
+            "authorId": "2321470348",
+            "name": "Ziyang Zhang"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2338968510",
+            "name": "Yun Jin"
+          },
+          {
+            "authorId": "2387472610",
+            "name": "Jinfang Teng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3d73fc569ca667edcfa87ddae7e68e2d069571ab",
+        "externalIds": {
+          "DOI": "10.1115/1.4069159",
+          "CorpusId": 280057288
+        },
+        "title": "Effects of Cutback Tip Trailing Edge Squealer on Turbine Blade Tip Thermal Behaviour under High-Speed Relative Casing Motion",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4069159?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4069159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321470348",
+            "name": "Ziyang Zhang"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2372537351",
+            "name": "Hongmei Li"
+          }
+        ],
+        "abstract": "\n In extreme operating conditions, over-tip-leakage (OTL) flow introduces high thermal load to high-pressure turbine blade tips, which can cause severe material damage and consequently affect the performance and reliability of the entire device. Tip trailing edge region is usually the initial and most susceptible area to thermal damage. The cutback trailing edge design of the squealer blade tip is a practical engineering option to facilitate the cooling of the blade tip trailing edge. This study examined the aerothermal behaviours of full cavity squealer tip, pressure-side cutback tip, and suction-side cutback tip. For the first time, the cutback blade tip thermal performance under high-speed relative casing motion was experimentally revealed. By Computational Fluid Dynamics method (CFD), the results indicate that suction-side cutback design significantly enhances the heat transfer inside of the cavity due to the prolongated stay of the cavity vortex. This effect is more evident when a greater length of the rim is removed. The experimental results suggest that the face-averaged heat transfer coefficient of the 75% Cx Suction-side Cutback design is 18% higher than that of Full Cavity Squealer tip in the cavity floor region, and 8.44% higher in the whole blade tip region. On the other hand, the pressure-side cutback design exhibits close overall tip aerothermal performance to that of the full cavity tip, making it a recommended design in engineering practice. Furthermore, as the tip clearance size increases, the effects of cutback designs become more insignificant."
+      },
+      {
+        "paperId": "aaf3e1316f2adc07f5256ebd988d99ff852c37f9",
+        "externalIds": {
+          "DOI": "10.1115/1.4068528",
+          "CorpusId": 278072811
+        },
+        "title": "EXPERIMENTAL STUDY ON THE HIGH RELATIVE CASING MOTION EFFECT ON TURBINE BLADE TIP AERODYNAMIC CHARACTERISTICS",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4068528?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4068528, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2319087929",
+            "name": "Xu Peng"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2321470348",
+            "name": "Ziyang Zhang"
+          }
+        ],
+        "abstract": "\n The high-speed relative motion between the casing and turbine blade tip significantly complicates the flow field distribution near the blade tip and greatly increases the difficulty of flow field measurement. In this paper, based on a novel high-speed disk rotor experimental rig, first-of-its-kind aerodynamic experimental results near the squealer near-tip region under high-speed relative casing motion conditions are presented. The outlet total pressure loss distribution, outlet flow angle, and near tip blade loading are measured and compared with those under stationary conditions. Additionally, RANS CFD simulations are employed to validate the results, and the aerodynamic effects near the blade tip under high-speed relative casing condition are thoroughly discussed. These results reveal the significant influence of high-speed relative casing motion on the flow field near the blade tip, showcasing a concentration of Over-Tip-Leakage (OTL) flow, enhancement of passage flow, changes in the flow field within the cavity, and interactions between vortices, among a series of findings."
+      },
+      {
+        "paperId": "c21a2b5e484e6b2f5a5c38839dbace51a36d2141",
+        "externalIds": {
+          "DOI": "10.1016/j.ijthermalsci.2025.110173",
+          "CorpusId": 280364634
+        },
+        "title": "Investigation of film cooling performance of squealer high-pressure turbine blade tip with inclined shelf and partition rib designs",
+        "year": 2025,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijthermalsci.2025.110173?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijthermalsci.2025.110173, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2372537351",
+            "name": "Hongmei Li"
+          },
+          {
+            "authorId": "2321470348",
+            "name": "Ziyang Zhang"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2338968510",
+            "name": "Yun Jin"
+          },
+          {
+            "authorId": "84591810",
+            "name": "Jinfang Teng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cf3ecd703e194cc8066e20c54b6b91e0ab42be29",
+        "externalIds": {
+          "DOI": "10.1016/j.tsep.2025.103227",
+          "CorpusId": 275379554
+        },
+        "title": "A novel design of pump-cooler for advanced electronic cooling",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.tsep.2025.103227?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.tsep.2025.103227, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2188269925",
+            "name": "Weihan Fan"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2339100123",
+            "name": "Yuze Zhang"
+          },
+          {
+            "authorId": "2265434554",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "2265483363",
+            "name": "Zhaoguang Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d7223350d4cc366d7013658cd01a9b9f699fe851",
+        "externalIds": {
+          "DOI": "10.1088/1361-6463/adfc7b",
+          "CorpusId": 280739596
+        },
+        "title": "Influence of multi-parameter dispersion on thermal conductivity of CMCs and thermal performance of turbine blades",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1361-6463/adfc7b?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1361-6463/adfc7b, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2377553710",
+            "name": "Shiwei Hu"
+          },
+          {
+            "authorId": "2377250523",
+            "name": "Jieling Li"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2376658364",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          }
+        ],
+        "abstract": "Ceramic matrix composites (CMCs) are increasingly utilized in aero-engine blades owing to their exceptional mechanical and thermal properties. However, variability in material components and processing technologies leads to dispersion in equivalent performance, potentially affecting the reliability of CMC turbine blades. Focused on unidirectional fiber-reinforced CMCs, the present study integrates numerical simulations and neural network models to investigate the influence of mesoscale geometric and thermal parameter variabilities on the dispersion of the equivalent thermal conductivity (ETC). Based on the obtained probability density function of ETC, further quantitative analysis is conducted to assess the effect on the maximum surface temperature, high-temperature area proportion, temperature variation range, and temperature standard deviation of turbine blades. The results indicate that the ETC is most predominantly sensitive to the fiber diameter. The coefficient of variation for the axial-direction ETC remains identical to the input parameters while that for the normal-direction ETC is significantly amplified under the nonlinear heat transfer features. The ETC dispersion induces a 14% fluctuation in the high-temperature area proportion at the blade surface and a maximum temperature variation over 10 K at the leading edge region."
+      },
+      {
+        "paperId": "fe565045841489af2bd5675a019b7837f0af4455",
+        "externalIds": {
+          "DOI": "10.1063/5.0249843",
+          "CorpusId": 275346769
+        },
+        "title": "Investigation on striped heat transfer characteristics of turbine blade tips",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/5.0249843?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/5.0249843, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2339265017",
+            "name": "Huanyu Gu"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2338968510",
+            "name": "Yun Jin"
+          },
+          {
+            "authorId": "2338909369",
+            "name": "Yifan Wang"
+          },
+          {
+            "authorId": "2340468685",
+            "name": "Gaoqian Lu"
+          },
+          {
+            "authorId": "2290545055",
+            "name": "Xingsi Han"
+          },
+          {
+            "authorId": "2338961918",
+            "name": "Qian Zhang"
+          },
+          {
+            "authorId": "2339066091",
+            "name": "Haoyan Guo"
+          }
+        ],
+        "abstract": "The formation mechanism of high thermal load at the blade tip plays an important role in effective cooling design and persistent operation of turbine blades. In this study, experimental investigation was conducted in a blow-down transonic wind tunnel to enable full optical access of a high-pressure turbine blade tip surface. Spatially resolved tip heat transfer coefficient was obtained for a flat tip by infrared transient thermal measurement. Combined with closely coupled unsteady self-adaptive turbulence eddy simulation numerical analysis, this paper first reveals alternating bands of high and low heat transfer coefficients (HTC) of the tip surface. Experimental data and computational fluid dynamics results consistently show this striped distribution of HTC, which indicates variations in the local heat transfer intensity. This phenomenon is linked to the formation of different types of vortices within the blade tip clearance. The clockwise (along flow direction) vortices originated from the detachment of the separation bubble, driven by the pressure gradient cross the clearance. As the clockwise vortices move cross the clearance, they induce low-energy fluid near the wall to form counterclockwise vortices, which alternate with the clockwise vortices in space. This alternating vortex pattern directly causes the high HTC stripes observed on the blade tip."
+      },
+      {
+        "paperId": "5bc83a5c7d3a39986c3b1e5ebd045a058c20620f",
+        "externalIds": {
+          "DOI": "10.1016/j.icheatmasstransfer.2024.107471",
+          "CorpusId": 269046300
+        },
+        "title": "Influence of incidence angle and squealer tip cutback on the aerothermal performance of a transonic turbine blade",
+        "year": 2024,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.icheatmasstransfer.2024.107471?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.icheatmasstransfer.2024.107471, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2148918396",
+            "name": "Shoumin Jiang"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2296037032",
+            "name": "Tao Zhi"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2296044122",
+            "name": "Yan Yifei"
+          },
+          {
+            "authorId": "2296097867",
+            "name": "Liming Song"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8ec389eb46942583f28e6a02921382e39084e2c8",
+        "externalIds": {
+          "DOI": "10.1115/1.4066534",
+          "CorpusId": 272658120
+        },
+        "title": "Aerodynamic Feasibility Investigation of the Novel Experimental Rig On Turbine Blade Tip with High Relative Motion",
+        "year": 2024,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4066534?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4066534, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2319087929",
+            "name": "Xu Peng"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2321470348",
+            "name": "Ziyang Zhang"
+          }
+        ],
+        "abstract": "\n The relative casing motion can significantly alter the Over-Tip-Leakage (OTL) flow aerodynamic performances. Traditional tip experimental facilities for relative motion researches, including stationary linear cascade with low speed moving belt, annular cascade with rotating outer wall and full-scale experimental rig with rotating blade, were either extremely costly, or not capable to reproduce enginerepresentative casing Mach number. Very recently, a novel design concept for high-speed disk rotor rig has been proposed for tip research. Subsequent to this research, the present study evaluates the aerodynamic performances and the periodicity of the disk rotor rig design using Reynolds-averaged Navier-Stokes Computational Fluid Dynamics (RANS CFD) simulation. Furthermore, first-of-its-kind experimental results of total pressure loss distributions measured by five-hole probe under high relative casing Mach number are reported. The results demonstrate the applicability of the disk rotor experimental rig for tip aerodynamic investigations."
+      },
+      {
+        "paperId": "b881a76ea8fdea608afea57f1c569b6b2f82ae11",
+        "externalIds": {
+          "DOI": "10.1016/j.ast.2024.109640",
+          "CorpusId": 273006077
+        },
+        "title": "Experimental Study on Aerodynamic Performance of Turbine Blade Squealer Tip with Different Trailing Edge Designs under High-Speed Relative Casing Motion",
+        "year": 2024,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ast.2024.109640?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ast.2024.109640, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2321470348",
+            "name": "Ziyang Zhang"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2319087929",
+            "name": "Xu Peng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c9c880eb4113cda1f6c4a85b4b65a7f9124da29e",
+        "externalIds": {
+          "DOI": "10.1115/gt2024-128395",
+          "CorpusId": 272248613
+        },
+        "title": "Cooling Injection Effect on the Suction Side Near-Tip Region of Turbine Blade With High-Speed Relative Casing Motion",
+        "year": 2024,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/gt2024-128395?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/gt2024-128395, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2319087929",
+            "name": "Xu Peng"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          }
+        ],
+        "abstract": "\n The high-speed relative casing motion between the casing and the turbine blade tip introduces significant complexities to the flow field near the tip, resulting in alterations to the heat transfer distribution on the suction surface of the blade near the tip, and further influence the arrangement of film cooling arrangements. However, due to the challenges associated with measuring heat transfer, the influence of cooling injection on the near-tip region of the suction side under high-speed relative casing motion still remains uncertain. This study aims to address this knowledge gap by conducting experiments on a high-speed disk rotor experimental rig. The heat transfer coefficient and cooling effectiveness are investigated for different cooling hole arrangements. Additionally, based on Computational Fluid Dynamic (CFD) method, the interaction mechanism of cooling injections under high-speed relative casing movement is comprehensively discussed. It is observed that the cooling effect, which would be effective under stationary conditions, is greatly diminished or even rendered ineffective when subjected to highspeed relative casing conditions. Furthermore, arranging the cooling holes at the location where the interaction between the Over-Tip-Leakage flow and the passage flow occurs would be an effective approach to enhance the cooling performance on blade near-tip suction side. The effect of different relative casing speed on suction side near-tip region cooling injection performances are also numerically investigated. These findings contribute to a better understanding of the considerations involved in the film cooling design of turbine blades."
+      },
+      {
+        "paperId": "253dbb87417101caec95c794c19136adaaa6d512",
+        "externalIds": {
+          "DOI": "10.1115/gt2022-83024",
+          "CorpusId": 253213873
+        },
+        "title": "Development of a Large-Scale High-Speed Linear Cascade Rig for Turbine Blade Tip Heat Transfer Study",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/gt2022-83024?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/gt2022-83024, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2109627197",
+            "name": "Xue Peng"
+          },
+          {
+            "authorId": "2151884789",
+            "name": "W. Xie"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2188504984",
+            "name": "Yongmin Gu"
+          },
+          {
+            "authorId": "2145894685",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": "\n The high-speed Over-Tip-Leakage (OTL) flow has significant impact on aerodynamic performance of the High-Pressure turbine (HPT) passage and generates high thermal load for the blade tip. Different tip sealing and cooling design strategies are applied to reduce the OTL loss and help turbine survive in high temperature environment. High-speed linear cascade experimental rigs play an important role in understanding the flow physics and evaluating their performance. Multiple blades and passages are often required to maintain a reasonable flow periodicity. To match the engine representative Reynolds number and Mach number, a high-speed multi-passage cascade design inevitably demands more compressed air supply. A very large amount of heating power is also required if the engine condition wall-to-gas temperature ratio needs to be matched. In this study, a simplified two-passage linear cascade rig for high-speed tip heat transfer research was developed. Both the design method and the rig performance are presented. Different from existing design method to match two-dimensional blade loading, this study shows there are other design flexibilities, such as assist blade tip gap, tailboard adjustment and profiling, adjustment, to match the periodic three-dimensional OTL flow structures. The design method was validated by experimental effort. High resolution tip heat transfer coefficient distribution at stationary and rotating conditions (Rotating Mach = 0.35) are reported. The enlarged test model can offer much more improved resolution of optical measurement near the tip region."
+      },
+      {
+        "paperId": "755de02c2c63d01b2c5d793bf2b42df41e3b02a9",
+        "externalIds": {
+          "DOI": "10.1115/gt2022-82460",
+          "CorpusId": 253218797
+        },
+        "title": "Improving the Aerodynamic Performance of a High-Loading Turbine Blade by End-Wall Surface Structures",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/gt2022-82460?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/gt2022-82460, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2142487186",
+            "name": "Yueyun Xi"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2145894685",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": "\n In turbomachinery, the end-wall secondary flow introduces significant aerodynamic penalty, especially for high-loading turbine blade designs. The advances in manufacturing technology offer increased design flexibility, especially on surface structure design and fabrication, opening a new option for secondary flow control. The present combined experimental and numerical study explores the potential aerodynamic performance benefit of end-wall surface structures. Aerodynamic loss measurements were performed by using a five-hole probe in a low-speed wind tunnel. The secondary flow structures of blades with normal and high loading were studied. End-wall surface structures were added to the high-loading blade design to mitigate the secondary flow developments. RANS CFD was conducted with the same inlet and exit boundary conditions measured in the experiments. Both the numerical and experimental results demonstrate that the end-wall surface structures can effectively reduce the secondary flow loss and alleviate the lift-off motion of passage vortex. The working principle of the end-wall structures is revealed through detailed analysis of the end-wall region flow structure. The end-wall structures have to be carefully designed according to the local development of secondary flow, and there is a large space for design optimization."
+      },
+      {
+        "paperId": "87280ee6c3327caf322c491d09a430edb5206c69",
+        "externalIds": {
+          "DOI": "10.1115/1.4055268",
+          "CorpusId": 251663176
+        },
+        "title": "Sensitivity of Adiabatic Cooling Effectiveness to Mainstream and Coolant Temperatures in Transonic Flow over an Idealized Blade Tip Model",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4055268?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4055268, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97590666",
+            "name": "Haiteng Ma"
+          },
+          {
+            "authorId": "90026606",
+            "name": "Weizhen Zeng"
+          },
+          {
+            "authorId": "2181979420",
+            "name": "Siming Dai"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          }
+        ],
+        "abstract": "\n Film cooling has been studied profusely in subsonic flows, but in transonic flow, the determination of adiabatic cooling effectiveness faces a dilemma in the state of the art. Specifically, derivation of reference temperature, or local recovery temperature, in adiabatic effectiveness is disputable. Some researchers designate it to be the adiabatic wall temperature for the uncooled model (linear regression method, LRM), but others calculate it from an iterative procedure based on a pair of cooling tests which only differs in coolant temperature (dual linear regression technique, DLRT). As the first of the kind effort to explore this dilemma, this paper carried out transient thermal measurements by infrared thermography, for transonic flow over an idealized blade tip model. Heat transfer experiments were conducted for the uncooled and cooled cases, at two mainstream temperatures (340K and 325K), and two coolant temperatures (276K and 287K). Data from these six experiments were processed by LRM and DLRT respectively. It is found that heat transfer coefficient is insensitive to temperature boundary conditions and data reduction methods, as expected. However, for adiabatic effectiveness, LRM results are sensitive to the 11K decrease of coolant temperature in areas confined to the upstream of cooling injection, and much less so to the 15K rise in mainstream temperature. DLRT result reduces globally and conspicuously with 15K increase in mainstream temperature. Furthermore, adiabatic effectiveness obtained by LRM is qualitatively different to that by DLRT, which is attributed to the large discrepancy of reference temperature between the two methods."
+      },
+      {
+        "paperId": "8ebbab649ead1a8b82eda56229e899b8bb095a93",
+        "externalIds": {
+          "DOI": "10.33737/gpps21-tc-148",
+          "CorpusId": 253016979
+        },
+        "title": "Numerical Investigation of the Reynolds Number Effect on Five-Hole Probe Calibration",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.33737/gpps21-tc-148",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.33737/gpps21-tc-148?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.33737/gpps21-tc-148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2188269925",
+            "name": "Weihan Fan"
+          },
+          {
+            "authorId": "2151884789",
+            "name": "W. Xie"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "115116803",
+            "name": "Yuze Zhang"
+          },
+          {
+            "authorId": "2145894685",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": "Five-hole probes are widely used in turbomachinery applications. However, the Reynolds number dependence of the probe calibration has not received enough attention. The experimental uncertainty remains unclear when a probe is applied to wind tunnel measurement with a Reynolds number range different from its calibration condition. This numerical study investigated the sensitivity of five-hole probe calibration for a range of Reynolds numbers (4500-138000). The detailed flow physics around five-hole probe tip at various flow regimes (incompressible flow and high subsonic flow) were analyzed. The deviation of surface pressure distribution and calibration coefficients at different Reynolds numbers were quantitatively evaluated. The results reveal that, two counter-rotating vortices are generated at probe tip at large flow angles, and regions affected by vortices vary much in pressure coefficient at different Reynolds numbers. A recommended region of hole positioning is found according to flow structure and calibration results. At lower Mach number, the calibration becomes more sensitive to Reynolds number, while at high Reynolds number range this sensitivity becomes lower. Also, a rounded front edge design of a five-hole probe is found to have higher Reynolds number sensitivity than a sharp front edge design. The present study provides a useful guidance to five-hole probe calibration strategy and probe geometry design, and also highlights the need for in-situ calibration rig development, particularly in turbomachinery experimental studies."
+      },
+      {
+        "paperId": "936722e336b78c867cf1807e587fbaff61471205",
+        "externalIds": {
+          "DOI": "10.33737/gpps21-tc-267",
+          "CorpusId": 253054180
+        },
+        "title": "Experimental Study of Turbine Blade Tip Heat Transfer with High-Speed Relative Casing Motion",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.33737/gpps21-tc-267",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.33737/gpps21-tc-267?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.33737/gpps21-tc-267, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2151884789",
+            "name": "W. Xie"
+          },
+          {
+            "authorId": "2109626892",
+            "name": "Xu Peng"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2188504984",
+            "name": "Yongmin Gu"
+          },
+          {
+            "authorId": "1861182",
+            "name": "Chien-Pin Chen"
+          },
+          {
+            "authorId": "2145894685",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": "The relative casing motion can significantly influence the HP turbine blade tip aerothermal performance. The existing experimental facilities either can not achieve high rotating speeds, or have difficulties to gain full optical access to the tip region. In this study, spatially resolved squealer tip heat transfer data were obtained from Infrared thermal measurement by using a novel high-speed disk rotor rig which can mimic the high-speed casing relative motion close to actual operating turbines. The Mach number and Reynolds number were also engine realistic. Distributions of tip heat transfer coefficient at a relative casing speed of 140m/s were compared with results at stationary condition. Distinctly different thermal performance with the effect of casing motion were observed both experimentally and numerically. With closely coupled RANS CFD analysis, the flow physics behind are further discussed. The key finding in the present study highlights the importance of relative casing motion for tip aerothermal management."
+      },
+      {
+        "paperId": "970c695736b3931bb29312da533f24e1f0bf9f06",
+        "externalIds": {
+          "DOI": "10.3390/aerospace9100627",
+          "CorpusId": 253070971
+        },
+        "title": "Influence of Gas-to-Wall Temperature Ratio on the Leakage Flow and Cooling Performance of a Turbine Squealer Tip",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2226-4310/9/10/627/pdf?version=1666273183",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/aerospace9100627?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/aerospace9100627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48985980",
+            "name": "Dongjie Yan"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2155869029",
+            "name": "Jie Li"
+          },
+          {
+            "authorId": "2113721944",
+            "name": "Wenbo Xie"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2145894685",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": "In high-pressure turbines, there is a large difference in temperature between the mainstream and the turbine blade surface. Most of the turbine blade tip heat transfer studies were conducted under the assumption that the Over-Tip-Leakage (OTL) flow field is independent of the wall thermal condition. Recent numerical and experimental studies have revealed that the two-way coupling effect between aerodynamics and heat transfer should not be neglected. The heat transfer coefficient obtained by the conventional method is not able to match the realistic engine condition accurately. This study investigates the impact of the wall thermal boundary condition on the tip cooling performance of squealer turbine blades. The RANS CFD result was validated against experimental tip heat transfer data obtained from a high-speed test rig with the effect of high-speed relative casing motion. The aerothermal performance for both uncooled and cooled squealer tips was studied at two different gas-to-wall temperature ratios, 1.7 and 1.1; the reference temperature is 204 K. It was found that the location and strength of cavity vortices varied with different wall thermal boundary conditions, leading to different signatures in tip heat transfer and cooling performance. It is recommended that the experimental heat transfer data and film cooling effectiveness obtained at the near-adiabatic wall boundary condition should be corrected before their application to the tip cooling design process. It would be more reliable to match the wall-to-gas temperature ratio during the tip experimental study."
+      },
+      {
+        "paperId": "d241c14488eba6012238a0c5699f8aa3b37fa056",
+        "externalIds": {
+          "DOI": "10.1115/gt2022-83169",
+          "CorpusId": 253212751
+        },
+        "title": "Interaction Mechanism of Transonic Squealer Tip Cooling With the Effect of High-Speed Relative Casing Motion",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/gt2022-83169?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/gt2022-83169, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2151884789",
+            "name": "W. Xie"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2109627197",
+            "name": "Xue Peng"
+          },
+          {
+            "authorId": "2145894685",
+            "name": "Qiang Zhang"
+          }
+        ],
+        "abstract": "\n The relative casing motion can significantly influence the turbine blade tip aerothermal performance. In this study, experimental investigation was conducted in a newly developed high-speed disk rotor rig which can mimic engine realistic highspeed casing relative motion while enabling full optical access to a transonic turbine blade tip surface. Spatially-resolved tip heat transfer data, including heat transfer coefficient and film cooling effectiveness, were obtained for a cooled transonic squealer tip by infrared transient thermal measurement. Combined with closely coupled RANS CFD analysis, this paper reveals an interesting interaction mechanism between the cooling injections from the pressure side and the cavity floor with and without the effect of relative casing motion. Both experimental data and CFD results show a consistent trend in both heat transfer and cooling performance. With the cavity cooling only, the cooling performance reduces with the effect of relative casing motion. However, with additional cooling injection from the pressure side, a significant improvement in the combined cooling performance with the relative casing motion can be observed. Such opposite trend highlights the importance of relative casing motion when ranking different tip cooling designs. With the consideration of relative casing motion, extra tip cooling benefit can be obtained by combining cooling injections from two different locations."
+      },
+      {
+        "paperId": "460e30e54a912fb6ba86981e32887a577de536f9",
+        "externalIds": {
+          "MAG": "3195068919",
+          "DOI": "10.1115/1.4052135",
+          "CorpusId": 238719911
+        },
+        "title": "Impact of Cooling Injection on Shock Wave over a Flat Tip in High Pressure Turbine",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4052135?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4052135, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "97590666",
+            "name": "Haiteng Ma"
+          },
+          {
+            "authorId": "2069638749",
+            "name": "W. Zeng"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2218253607",
+            "name": "Jun Hong"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a6584ae687cf52c2bc46baf0be55832dbed480fb",
+        "externalIds": {
+          "MAG": "3094625883",
+          "DOI": "10.1177/0954410020964690",
+          "CorpusId": 226327945
+        },
+        "title": "Influence of tip clearance and cavity depth on heat transfer in a cutback squealer tip",
+        "year": 2020,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/0954410020964690?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/0954410020964690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108301594",
+            "name": "Weijie Wang"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2014782518",
+            "name": "Q. Deng"
+          },
+          {
+            "authorId": "84591810",
+            "name": "Jinfang Teng"
+          },
+          {
+            "authorId": "2116673221",
+            "name": "Wensheng Yu"
+          }
+        ],
+        "abstract": "Numerical simulations are conducted to present the aerothermal performance of a turbine blade tip with cutback squealer rim. Two different tip clearance heights (0.5%, 1.0% of the blade span) and three different cavity depths (2.0%, 3.0%, and 6.0% of the blade span) are investigated. The results show that a high heat transfer coefficient (HTC) strip on the cavity floor appears near the suction side. It extends with the increase of tip clearance height and moves towards the suction side with the increase of cavity depth. The cutback region near the trailing edge has a high HTC value due to the flush of over-tip leakage flow. High HTC region shrinks to the trailing edge with the increase of cavity depth since there is more accumulated flow in the cavity for larger cavity depth. For small tip clearance cases, high HTC distribution appears on the pressure side rim. However, high HTC distribution is observed on suction side rim for large tip clearance height. This is mainly caused by the flow separation and reattachment on the squealer rims."
+      },
+      {
+        "paperId": "e0d9ecb8276dbf443fbd37b93c58b396d4bd9542",
+        "externalIds": {
+          "MAG": "2896422244",
+          "DOI": "10.1115/1.4041811",
+          "CorpusId": 125891986
+        },
+        "title": "Experimental Evidence of Temperature Ratio Effect on Turbine Blade Tip Heat Transfer",
+        "year": 2018,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4041811?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4041811, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "31382146",
+            "name": "Li He"
+          },
+          {
+            "authorId": "2478555",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "46659335",
+            "name": "Lipo Wang"
+          },
+          {
+            "authorId": "84591810",
+            "name": "Jinfang Teng"
+          }
+        ],
+        "abstract": "Determination of a scalable Nusselt number (based on “adiabatic heat transfer coefficient”) has been the primary objective of the most existing heat transfer experimental studies. Based on the assumption that the wall thermal boundary conditions do not affect the flow field, the thermal measurements were mostly carried out at near adiabatic condition without matching the engine realistic wall-to-gas temperature ratio (TR). Recent numerical studies raised a question on the validity of this conventional practice in some applications, especially for turbine blade. Due to the relatively low thermal inertia of the over-tip-leakage (OTL) flow within the thin clearance, the fluids' transport properties vary greatly with different wall thermal boundary conditions and the two-way coupling between OTL aerodynamics and heat transfer cannot be neglected. The issue could become more severe when the gas turbine manufacturers are making effort to achieve much tighter clearance. However, there has been no experimental evidence to back up these numerical findings. In this study, transient thermal measurements were conducted in a high-temperature linear cascade rig for a range of tip clearance ratio (G/S) (0.3%, 0.4%, 0.6%, and 1%). Surface temperature history was captured by infrared thermography at a range of wall-to-gas TRs. Heat transfer coefficient (HTC) distributions were obtained based on a conventional data processing technique. The profound influence of tip surface thermal boundary condition on heat transfer and OTL flow was revealed by the first-of-its-kind experimental data obtained in the present experimental study."
+      },
+      {
+        "paperId": "7eedc84bbd1fd923b36a64222ddbdc504c481328",
+        "externalIds": {
+          "MAG": "2749584882",
+          "DOI": "10.1115/1.4038619",
+          "CorpusId": 117308155
+        },
+        "title": "On Scaling Method to Investigate High-Speed Over-Tip-Leakage Flow at Low-Speed Condition",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://openaccess.city.ac.uk/id/eprint/19480/1/On%20scaling%20method%20to%20investigate%20high-speed%20over-tip-leakage%20flow%20at%20low-speed%20condition.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4038619?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4038619, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "31382146",
+            "name": "Li He"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "46659335",
+            "name": "Lipo Wang"
+          }
+        ],
+        "abstract": "Modern high-pressure turbine blades operate at high-speed conditions. The over-tip-leakage (OTL) flow can be high-subsonic or even transonic. From the consideration of problem simplification and cost reduction, the OTL flow has been studied extensively in low-speed experiments. It has been assumed a redesigned low-speed blade profile with a matched blade loading should be sufficient to scale the high-speed OTL flow down to the low-speed condition. In this paper, the validity of this conventional scaling approach is computationally examined. The computational fluid dynamics (CFD) methodology was first validated by experimental data conducted in both high- and low-speed conditions. Detailed analyses on the OTL flows at high- and low-speed conditions indicate that, only matching the loading distribution with a redesigned blade cannot ensure the match of the aerodynamic performance at the low-speed condition with that at the high-speed condition. Specifically, the discrepancy in the peak tip leakage mass flux can be as high as 22%, and the total pressure loss at the low-speed condition is 6% higher than the high-speed case. An improved scaling method is proposed hereof. As an additional dimension variable, the tip clearance can also be “scaled” down from the high-speed to low-speed case to match the cross-tip pressure gradient between pressure and suction surfaces. The similarity in terms of the overall aerodynamic loss and local leakage flow distribution can be improved by adjusting the tip clearance, either uniformly or locally."
+      },
+      {
+        "paperId": "a0f8278442c629ba53e869da74b9787fac9b58b9",
+        "externalIds": {
+          "MAG": "2186349909",
+          "DOI": "10.1115/1.4030980",
+          "CorpusId": 123249810
+        },
+        "title": "Analytical-Solution Based Corner Correction for Transient Thermal Measurement",
+        "year": 2015,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4030980?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4030980, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2154941531",
+            "name": "Wei Chen"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "47648453",
+            "name": "Li He"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6afde117ba4ec1ba2d3dc23c841177c33a772247",
+        "externalIds": {
+          "MAG": "1978754489",
+          "DOI": "10.1115/GT2014-26622",
+          "CorpusId": 108958004
+        },
+        "title": "A Simple Corner Correction Technique for Transient Thermal Measurement",
+        "year": 2014,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/GT2014-26622?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/GT2014-26622, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": null,
+            "name": "Wei Chen"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "31382146",
+            "name": "Li He"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b55b3f115533982f5966a2b1646b7df9244ee432",
+        "externalIds": {
+          "MAG": "2804515195",
+          "DOI": "10.1115/1.4025918",
+          "CorpusId": 110429734
+        },
+        "title": "Squealer Tip Leakage Flow Characteristics in Transonic Condition",
+        "year": 2013,
+        "citationCount": 56,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4025918?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4025918, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2157336695",
+            "name": "Wei Li"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "47834921",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "2152572034",
+            "name": "Sang woo Lee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0db120626db3bb497daab9df638da61f2dbfd6d4",
+        "externalIds": {
+          "MAG": "2084689607",
+          "DOI": "10.4028/www.scientific.net/AMM.152-154.1431",
+          "CorpusId": 110108327
+        },
+        "title": "Failure Analysis and Life Prediction of Coatings for Gas Turbines",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/www.scientific.net/AMM.152-154.1431?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/www.scientific.net/AMM.152-154.1431, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2046314261",
+            "name": "C. Che"
+          },
+          {
+            "authorId": "2145894582",
+            "name": "Qiang Zhang"
+          },
+          {
+            "authorId": "152512781",
+            "name": "F. Duan"
+          },
+          {
+            "authorId": "2146341770",
+            "name": "Tao Zhang"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4fb3c2b10864336aa05edf7750c56bebb9cea283",
+        "externalIds": {
+          "DOI": "10.1016/j.ijthermalsci.2025.110360",
+          "CorpusId": 281805014
+        },
+        "title": "Influence of anisotropic thermal conductivity on leading edge cooling performance of a film cooled CMC turbine vane",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ijthermalsci.2025.110360?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ijthermalsci.2025.110360, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2377250523",
+            "name": "Jieling Li"
+          },
+          {
+            "authorId": "2376658364",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2011899564",
+            "name": "Hongmei Jiang"
+          },
+          {
+            "authorId": "2296260962",
+            "name": "Shaopeng Lu"
+          },
+          {
+            "authorId": "2379476481",
+            "name": "Chen Zhou"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

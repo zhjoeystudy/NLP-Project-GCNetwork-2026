@@ -1,0 +1,1795 @@
+{
+  "name": "Xuyang Lu",
+  "author_ids": [
+    "47062859"
+  ],
+  "author_data": {
+    "authorId": "47062859",
+    "name": "Xuyang Lu",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "348521fe8fd7b9b776d3be787d18a7440ef0ad47",
+        "externalIds": {
+          "DBLP": "journals/jssc/LuVTS24",
+          "DOI": "10.1109/JSSC.2024.3384373",
+          "CorpusId": 269555573
+        },
+        "title": "Physical Layer Security Through Directional Modulation With Spatio-Temporal Millimeter-Wave Transmitter Arrays",
+        "year": 2024,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JSSC.2024.3384373?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JSSC.2024.3384373, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "2260779137",
+            "name": "Suresh Venkatesh"
+          },
+          {
+            "authorId": "50981870",
+            "name": "Bingjun Tang"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Physical layer security incorporates security features embedded in the communication channels without the need to exchange cryptographic keys. Interest in exploiting such mechanisms has been increasing rapidly for 5G and beyond, due to the low overhead and low-latency properties of such encoding. Although phased arrays, by their nature of the focused beams to users, introduce secrecy, they are still vulnerable to eavesdropping at the sidelobes. In this article, we present a class of spatio-temporal modulated arrays (STMAs) with custom CMOS integrated circuits (ICs) and packaged antennas operating in the 71–76-GHz range that creates secure cones in space by preserving signal fidelity in the intended direction while emulating a time-varying channel outside the secure cone. At unintended directions, the architecture intentionally spectrally aliases signals to create noise-like features and scrambles constellations with a one-to-many mapping (including infinite constellation splitting), making it challenging to invert the mapping by eavesdroppers. Through the architecture, the secure cone can be reconfigured in space on demand and narrowed when we increase the number of elements. We also show how reconfigurable time modulation (such as through frequency chirping) can create a non-repetitive mapping of the constellation to protect against colluding attacks."
+      },
+      {
+        "paperId": "e8985584eeca02f98096b0b95141038fac23c657",
+        "externalIds": {
+          "DBLP": "journals/tbcas/TangVLLSJS24",
+          "DOI": "10.1109/TBCAS.2024.3367668",
+          "CorpusId": 267850180,
+          "PubMed": "38393850"
+        },
+        "title": "High Sensitivity and High Throughput Magnetic Flow CMOS Cytometers With 2D Oscillator Array and Inter-Sensor Spectrogram Cross-Correlation",
+        "year": 2024,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TBCAS.2024.3367668?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TBCAS.2024.3367668, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2286043515",
+            "name": "Hao Tang"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "14628820",
+            "name": "Zhongtian Lin"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "2285732416",
+            "name": "Hooman Saeeidi"
+          },
+          {
+            "authorId": "2243273102",
+            "name": "Mehdi Javanmard"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In the paper, we present an integrated flow cytometer with a 2D array of magnetic sensors based on dual-frequency oscillators in a 65-nm CMOS process, with the chip packaged with microfluidic controls. The sensor architecture and the presented array signal processing allows uninhibited flow of the sample for high throughput without the need for hydrodynamic focusing to a single sensor. To overcome the challenge of sensitivity and specificity that comes as a trade off with high throughout, we perform two levels of signal processing. First, utilizing the fact that a magnetically tagged cell is expected to excite sequentially an array of sensors in a time-delayed fashion, we perform inter-site cross-correlation of the sensor spectrograms that allows us to suppress the probability of false detection drastically, allowing theoretical sensitivity reaching towards sub-ppM levels that is needed for rare cell or circulating tumor cell detection. In addition, we implement two distinct methods to suppress correlated low frequency drifts of singular sensors—one with an on-chip sensor reference and one that utilizes the frequency dependence of the susceptibility of super-paramagnetic magnetic beads that we deploy as tags. We demonstrate these techniques on a 7$\\times$7 sensor array in 65 nm CMOS technology packaged with microfluidics with magnetically tagged dielectric particles and cultu lymphoma cancer cells."
+      },
+      {
+        "paperId": "5d2426045efa1a03d452b377d908a221009f1880",
+        "externalIds": {
+          "DOI": "10.1109/USNC-URSI52151.2023.10238176",
+          "CorpusId": 261613036
+        },
+        "title": "Metasurface Tiles on Conformable Origami Platforms for Adaptive and Sparse Computational Microwave Imaging",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/USNC-URSI52151.2023.10238176?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/USNC-URSI52151.2023.10238176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "2238466460",
+            "name": "Daniel Sturm"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "2238467377",
+            "name": "Robert J. Lang"
+          }
+        ],
+        "abstract": "This article presents a computational imaging technique by making an interesting connection between two design methodologies namely, origami based shape morphing platforms and metasurfaces. Reconfigurable origami platforms mounted with cavity-backed metasurface antennas have been employed to demonstrate stand-off sparse computational imaging at mi-crowave frequencies (17 - 27 GHz). We use these apertures to perform diffraction-limited RF image reconstructions of 2D and 3D stand-off targets. Such modular, low-cost, conformable aperture find application in remote sensing, stand-off security imagers at checkpoints, automotive radars, and biomedical imaging. We also demonstrate scene adaptive imaging where different origami morphology helps to improve different aspects of imaging metrics like signal-to-noise ratio, cross-range resolution, spatial diversity, and field-of-view."
+      },
+      {
+        "paperId": "a48c32ee0f2cfe2aacc175a535272420b133d177",
+        "externalIds": {
+          "DOI": "10.1007/s10762-022-00902-1",
+          "CorpusId": 257178983
+        },
+        "title": "Terahertz Beam Steering: from Fundamentals to Applications",
+        "year": 2023,
+        "citationCount": 59,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/s10762-022-00902-1.pdf",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10762-022-00902-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10762-022-00902-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1800083",
+            "name": "Y. Monnai"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Free-space transmission of terahertz (THz) waves opens great opportunities for wireless applications including sensing and communication in the 6G era and beyond. Owing to their wider bandwidths and shorter wavelengths, the use of THz waves enhances information capacity and spatial resolution while downsizing aperture sizes compared to microwaves. On the other hand, the shorter wavelengths of THz waves can involve severe path loss. To compensate for the path loss, directional transmission based on beam steering is indispensable. In this article, we review the development of THz beam steering, which has been a longstanding challenge as well as the generation of high-power THz waves. While the use of active or passive phased arrays is the predominantly utilized approach to implement beam steering, other approaches based on variable diffractive structures and frequency dispersive structures offer low-cost alternatives. We also emphasize that application-driven system design approaches, in which THz beam steering is tightly coupled to signal processing, have been emerging to overcome hardware limitations."
+      },
+      {
+        "paperId": "a961fe32a0f2b2fd32e249668f8894a8947416aa",
+        "externalIds": {
+          "DOI": "10.1109/WAMICON57636.2023.10124895",
+          "CorpusId": 258788949
+        },
+        "title": "Active and Passive Reconfigurable Intelligent Surfaces at mm-Wave and THz bands enabled by CMOS Integrated Chips",
+        "year": 2023,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WAMICON57636.2023.10124895?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WAMICON57636.2023.10124895, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          }
+        ],
+        "abstract": "Though the initial deployment of 5G millimeter-Wave (mmWave) networks has demonstrated multi-Gb/s wireless links, they are often highly susceptible to blockages, channel disruptions, and fading due to the nature of their directive beams. To overcome this major impediment, the next generation of communication systems will have to be resilient, which encompasses security, adaptability, and autonomy. Reconfigurable Intelligent Surfaces (RISs) have emerged as a potential candidate to address these challenges and have the capability to dynamically reconfigure the radio propagation channels on-the-fly. In this invited article, we present two reconfigurable intelligent electromagnetic surface designs enabled through CMOS ICs namely, a) mm-Wave 57–64 GHz active reconfigurable reflector array b) THz dynamically programmable passive holographic metasurface enabled through CMOS IC tiling approach."
+      },
+      {
+        "paperId": "1a02b95e5ba2d0ba4240917db19fdb268e989e90",
+        "externalIds": {
+          "DOI": "10.1109/map.2022.3176588",
+          "CorpusId": 249686482
+        },
+        "title": "A Programmable Terahertz Metasurface With Circuit-Coupled Meta-Elements in Silicon Chips: Creating Low-Cost, Large-Scale, Reconfigurable Terahertz Metasurfaces",
+        "year": 2022,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/map.2022.3176588?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/map.2022.3176588, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "As we step into a world of ubiquitous connectivity, a spectral regime-spanning, 30−300+-GHz resource is opening up that will serve as the fabric for wireless sensing and communication coexistence, allowing high-resolution sensing (imaging, gesture recognition, and localization) and enabling a network of unmanned and autonomous systems to understand and interact with our environment. This pushes the need for low-profile, low-cost, low-power, high-performance, secure, multifunctional electromagnetic (EM) platforms that can enable such wireless systems. In this article, we present a new circuit-coupled active meta-element design to demonstrate reconfigurable, multifunctional terahertz (THz) holographic metasurfaces with tiled silicon chips. Each such chip consists of a ${12}\\,{\\times}\\,{12}$ array of meta-elements that are individually addressable and reconfigurable at gigahertz (GHz) speed."
+      },
+      {
+        "paperId": "2a68cc2ba3b6401491a5818fbc7e3cf2428de2bb",
+        "externalIds": {
+          "DBLP": "journals/ojcs/GaoHLC24",
+          "ArXiv": "2201.06253",
+          "DOI": "10.1109/OJCOMS.2024.3398511",
+          "CorpusId": 251041113
+        },
+        "title": "On Multiple-Antenna Techniques for Physical-Layer Range Security in the Terahertz Band",
+        "year": 2022,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/8782661/8901158/10525190.pdf",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.06253, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1516194146",
+            "name": "Weijun Gao"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "144009212",
+            "name": "Chong Han"
+          },
+          {
+            "authorId": "144874590",
+            "name": "Zhi Chen"
+          }
+        ],
+        "abstract": "Terahertz (THz) communications have naturally promising physical layer security (PLS) performance since narrow beams created by antenna arrays can effectively prevent eavesdroppers outside the beam from overhearing legitimate messages. However, eavesdroppers residing in the THz beam sector are still threatening even with the equipment of traditional multi-antenna techniques. This security challenge is referred to range security, since the range of the legitimate receiver and the eavesdropper differs. To address this problem, in this paper, a fundamental theoretical analysis on multiple-antenna techniques to provide range security is studied. Based on this, the frequency diverse array, as a candidate multiple-antenna technique, is proven ineffective in addressing the range security problem. Moreover, a widely-spaced array and beamforming design for THz range security is demonstrated. A non-constrained optimum approaching (NCOA) algorithm is proposed to achieve sub-optimal performance based on a THz-specific multiple-antenna array structure. Simulation results illustrate that our proposed widely-spaced antenna communication scheme can ensure a 6 bps/Hz secrecy rate when the transmit power is 10 dBm and the propagation distance is 10 m."
+      },
+      {
+        "paperId": "2c2c885d62ecaccd79b4cf7fd0ab8491c598772e",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2201-06253",
+          "CorpusId": 246016327
+        },
+        "title": "WASABI: Widely-Spaced Array and Beamforming Design for Terahertz Range-Angle Secure Communications",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1516194146",
+            "name": "Weijun Gao"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "144009212",
+            "name": "Chong Han"
+          },
+          {
+            "authorId": "144874590",
+            "name": "Zhi Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "472779f92703c0e0fbf63435ee613330a777d9f7",
+        "externalIds": {
+          "DOI": "10.1049/cje.2021.00.324",
+          "CorpusId": 249484978
+        },
+        "title": "Integrated Intelligent Electromagnetic Radiator Design for Future THz Communication: A Review",
+        "year": 2022,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cje.2021.00.324",
+          "status": "HYBRID",
+          "license": "CCBYNCSA",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1049/cje.2021.00.324?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1049/cje.2021.00.324, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ae46c647d67547295424442a5687a94caaaec4b",
+        "externalIds": {
+          "PubMedCentral": "9534951",
+          "DOI": "10.1002/advs.202270177",
+          "CorpusId": 267874670
+        },
+        "title": "Origami Microwave Imaging Array: Metasurface Tiles on a Shape‐Morphing Surface for Reconfigurable Computational Imaging (Adv. Sci. 28/2022)",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202270177",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9534951, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "2238466460",
+            "name": "Daniel Sturm"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "2238467377",
+            "name": "Robert J. Lang"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Origami Microwave Imaging Arrays Shape morphing architectures when combined with antenna/radiating elements lead to dynamically reconfigurable platforms which could potentially enable joint communication‐sensing radio frequency (RF) applications. In article number 2105016, Suresh Venkatesh and co‐workers combine origami approaches along with broadband metasurfaces to demonstrate a scene adaptive microwave computational imaging system. Such electromagnetic‐origami RF cameras open new avenues in intelligent and robust sensing and imaging systems."
+      },
+      {
+        "paperId": "c636e5f9e02993c493953a137b5edd745f7f3b10",
+        "externalIds": {
+          "DOI": "10.1109/RFIC54546.2022.9863076",
+          "CorpusId": 251847950
+        },
+        "title": "Active Tunable Millimeter-wave Reflective Surface across 57-64 GHz for Blockage Mitigation and Physical Layer Security",
+        "year": 2022,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/RFIC54546.2022.9863076?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/RFIC54546.2022.9863076, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Millimeter-wave wireless networks allow for spatial multiplexing and high throughput. However, they are critically susceptible to blockages, channel propagation variations, and fading. To incorporate resilience in such networks, a class of reconfigurable surfaces realized with reflect-arrays have shown theoretical promise in reconfiguring the channel on demand, creating programmable non-line-of-sight (NLOS) paths, and providing a scalable solution compared to densification of base stations and access points. In this paper, we present a scalable approach towards realizing active surfaces with the ability to simultaneously receive, amplify, beamform, and re-transmit to the intended receiver (Rx) in a secure fashion. We demonstrate with the proof-of-concept 2D and 1D arrays realized with custom silicon ICs in a 65-nm CMOS process while the reception and re-transmission is achieved through off-chip packaged dual-feed probe-fed patch antenna. Each chip incorporates two independent transceiver (TxRx) chains, with two-stage LNA and a 5-bit controlled 360° IQ phase shifter, collectively providing controllable gain of up to 15.2dB, Psat of 4.2dBm at 60GHz, noise figure ≈ 5–6dB, and supporting up to 20Gbps with 32-QAM constellation. With packaged 1D and 2D arrays, we demonstrate ±45° beamforming capability for various Tx positions closing links where simple reflective surfaces tend to fail. In addition, with spatio-temporal control over the surface, we also demonstrate physical layer security."
+      },
+      {
+        "paperId": "cb066f7adbb03f228251f3bbb48256e9927b5151",
+        "externalIds": {
+          "DBLP": "conf/esscirc/SenguptaVSL22",
+          "DOI": "10.1109/ESSCIRC55480.2022.9911320",
+          "CorpusId": 253047224
+        },
+        "title": "Reconfigurable Intelligent Surfaces Enabled by Silicon Chips for Secure and Robust mmWave and THz Wireless Communication",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ESSCIRC55480.2022.9911320?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ESSCIRC55480.2022.9911320, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          }
+        ],
+        "abstract": "The initial deployment of 5G millimeter-Wave (mmWave) networks have shown that while they can sustain Gb/s wireless links with spatial multiplexing at low latencies, they are also highly susceptible to blockages, channel disruptions, and fading due to the nature of their directive beams. Robust mmWave coverage requires high densification of base stations that is prohibitively expensive and complex. Reconfigurable intelligent surfaces (RISs) have emerged as a technology to allow smart reconfiguration of the radio propagation environment by creating more favorable transmission characteristics. Constituted as an array of reconfigurable scattering or antenna elements, such passive surface (with near zero DC power consumption) are scalable and widely deployable. Traditionally referred to as reflect/transmit arrays in the microwave community, these arrays, when combined with silicon ICs in their new avatar, can now allow frequency scaling into the mmWave/THz, rapid programmability, scalability, amplification on-demand (for active surfaces), and sensing. Here, we present the case for such surfaces, design challenges, recent state-of-the-art work, and their impact for future wireless networks."
+      },
+      {
+        "paperId": "d529788c6b063d194c0690033cbceb36dcbde3e8",
+        "externalIds": {
+          "PubMedCentral": "9534976",
+          "DOI": "10.1002/advs.202105016",
+          "CorpusId": 251131730,
+          "PubMed": "35896946"
+        },
+        "title": "Origami Microwave Imaging Array: Metasurface Tiles on a Shape‐Morphing Surface for Reconfigurable Computational Imaging",
+        "year": 2022,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/175096/3/advs4271_am.pdf",
+          "status": "GREEN",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9534976, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "153277111",
+            "name": "Dan Sturm"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "34733870",
+            "name": "R. Lang"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Origami is the art of paper folding that allows a single flat piece of paper to assume different 3D shapes depending on the fold patterns and the sequence of folding. Using the principles of origami along with computation imaging technique the authors demonstrate a versatile shape‐morphing microwave imaging array with reconfigurable field‐of‐view and scene‐adaptive imaging capability. Microwave/millimeter‐wave based array imaging systems are expected to be the workhorse for sensory perception of future autonomous intelligent systems. The imaging capability of a planar array‐based systems operating in complex scattering conditions have limited field‐of‐view and lack the ability to adaptively reconfigure resolution. To overcome this, here, deviations from planarity and isometry are allowed, and a shape‐morphing computational imaging system is demonstrated. Implemented on a reconfigurable Waterbomb origami surface with 22 active metasurface panels that radiate near‐orthogonal modes across 17–27 GHz, capability to image complex 3D objects in full details minimizing the effects of specular reflections in diffraction‐limited sparse imaging with scene adaptability, reconfigurable cross‐range resolution, and field‐of‐view is demonstrated. Such electromagnetic origami surfaces, through simultaneous surface shape‐morphing ability (potentially with shape‐shifting electronic materials) and electromagnetic field programmability, opens up new avenues for intelligent and robust sensing and imaging systems for a wide range of applications."
+      },
+      {
+        "paperId": "e27f5883e939b7ea7eb716041cb20646976992a2",
+        "externalIds": {
+          "DOI": "10.1109/WAMICON53991.2022.9786152",
+          "CorpusId": 249475723
+        },
+        "title": "Millimeter-Wave Physical Layer Security through Space-Time Modulated Transmitter Arrays",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WAMICON53991.2022.9786152?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WAMICON53991.2022.9786152, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "03c650662da5cb61dd6a7445367b829c8b1e9f4e",
+        "externalIds": {
+          "MAG": "3192191700",
+          "DOI": "10.1364/cleo_si.2021.sth2f.6",
+          "CorpusId": 238795154
+        },
+        "title": "Integrated Terahertz Transceivers for Multi-node Link Discovery and Localization",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/cleo_si.2021.sth2f.6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/cleo_si.2021.sth2f.6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In this work, frequency-to-space mapping principle is exploited to demonstrate the simultaneous localization of multiple wireless nodes in 2D angular space in a single- shot fashion. This is achieved through on-chip, dual-port, frequency dispersive leaky-wave antennas operating in the frequency range of 360-400 GHz. The on-chip transceiver is fabricated on industry standard 65 nm CMOS process. We demonstrate 2D localization of wireless nodes with an accuracy of 1.95◦ at a resolution bandwidth of 20 Hz using cross- correlation based technique."
+      },
+      {
+        "paperId": "19f3d710bd00e636b7ef22717bc85b8212261f20",
+        "externalIds": {
+          "DOI": "10.1109/APS/URSI47566.2021.9703702",
+          "CorpusId": 246872119
+        },
+        "title": "Design and Modeling of a 77 GHz Time-Modulated Transmitter Array for Enhanced Backoff Efficiency",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/APS/URSI47566.2021.9703702?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/APS/URSI47566.2021.9703702, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154450952",
+            "name": "Zhehao Yu"
+          },
+          {
+            "authorId": "144009212",
+            "name": "Chong Han"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          }
+        ],
+        "abstract": "This paper presents a time-modulated array architecture for enhanced power backoff efficiency. This technique can be combined with conventional power backoff enhancement methods such as Doherty amplifiers. With the proposed time-modulated array PBO technique, we demonstrate in simulation a power drain efficiency enhancement of 70% times larger compared with a typical class A/B amplifier operating at 77 GHz at −3dB backoff region and 90% times larger at −6dB backoff region."
+      },
+      {
+        "paperId": "201e4edd116c9e096f75bb822880923da2476c29",
+        "externalIds": {
+          "DBLP": "journals/jssc/SaeidiVLS21",
+          "DOI": "10.1109/jssc.2021.3115407",
+          "CorpusId": 242736250
+        },
+        "title": "THz Prism: One-Shot Simultaneous Localization of Multiple Wireless Nodes With Leaky-Wave THz Antennas and Transceivers in CMOS",
+        "year": 2021,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/4/9625642/09568636.pdf",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/jssc.2021.3115407?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/jssc.2021.3115407, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In this article, we propose and demonstrate a spectrum-to-space mapping principle for localizing multiple wireless nodes in a simultaneous and single-shot fashion at terahertz (THz) frequencies. Spectrum-to-space mapping is achieved through two dual-port chip integrated waveguide (CIW)-based leaky-wave antennas (LWAs). Interfacing with the two LWAs, we integrate two transmitting and receiving chains operating between 360- and 400-GHz range in a single chip realized in a 65-nm bulk CMOS process. Utilizing the carefully engineered dispersive nature of the LWA and its frequency-dependent radiation patterns, we create unique spectrum-to-space calibration maps for both 1-D and 2-D angular localizations. The measured one-shot localization error variance is less than 1° in 1-D space with 200-Hz-resolution bandwidth (BW) and less than 2° in 2-D space for a 20-Hz-resolution BW. The high-resolution nature of the localization principle in a single-shot fashion makes this approach attractive for multi-wireless node localization, link discovery, beam-forming, beam-management, and beam-optimization methods."
+      },
+      {
+        "paperId": "510ebd4b2f8328a12fc1c0e0e565df1fd064f4c5",
+        "externalIds": {
+          "MAG": "3193500766",
+          "DOI": "10.1364/cleo_at.2021.atu2t.4",
+          "CorpusId": 238791495
+        },
+        "title": "On-Chip Multi-Layer THz Power Generation with Beamforming Capability",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/cleo_at.2021.atu2t.4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/cleo_at.2021.atu2t.4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In this article, we propose a novel on-chip multi-layer coupled oscillator scheme to generate THz power using industry standard 65-nm CMOS process. The scalable architecture enables to generate 14 dBm effective isotropic radiated power (EIRP) in a lensless setup with beamforming capability of ±30 degrees in both E and H planes at 416 GHz. The generated coherent power is radiated through on-chip 4×4 array of patch antennas."
+      },
+      {
+        "paperId": "54cd8d041c4349bfd46864947fa2621a9b02fb2f",
+        "externalIds": {
+          "DOI": "10.1109/ANTEM51107.2021.9518737",
+          "CorpusId": 237296843
+        },
+        "title": "Reconfigurable Multifunctional Terahertz Holographic Metasurface using CMOS Chip Tiling",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ANTEM51107.2021.9518737?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ANTEM51107.2021.9518737, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In this article, we exploit electromagnetic-circuit co-design approach to demonstrate a digitally reconfigurable metasurface at 0.3 THz. Realized on an industry standard 65-nm CMOS process, each metasurface CMOS chip consists 12×12 array of reconfigurable split-ring unit cells. Reconfiguration of each unit cell happens through EM-circuit co-designed CMOS transistor switches. Each unit-cell is individually addressable and controllable with on-chip high-speed digital back-end. Scalability of this approach is demonstrated by tiling such CMOS chips to form a larger aperture of 2×2 array. We experimentally demonstrate multi-functional applications namely, arbitrary amplitude and phase control, high-speed beam modulation with switching ON/OFF ratio of ~25 dB at a maximum clock speed of 5 GHz, beamforming capability of ± 30°, and spatial wavefront manipulation using binary-amplitude-only holography technique at 0.3 THz. Each metasurface consumes a total DC power of (240 µW) consumption and operates at 1.2V."
+      },
+      {
+        "paperId": "64b3ad2cb70476850049fc7cf1ab2dbf4ada70e8",
+        "externalIds": {
+          "DOI": "10.1109/apmc52720.2021.9661936",
+          "CorpusId": 245686584
+        },
+        "title": "Location and Angular Velocity Detection using a Circular Frequency Diverse Array Radar",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/apmc52720.2021.9661936?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/apmc52720.2021.9661936, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154450952",
+            "name": "Zhehao Yu"
+          },
+          {
+            "authorId": "2154407258",
+            "name": "Chong Han"
+          },
+          {
+            "authorId": "2153727669",
+            "name": "Yingtao Zou"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          }
+        ],
+        "abstract": "In this paper, a novel OAM-based radar taking advantage of the circular frequency diverse arrays (CFDA) is proposed for both object’s angular velocity and range measurement. In particular, the OAM beam generated by the CFDA is used for angular velocity measurement, and the beam’s time-dependent property is utilized to achieve range detection. The lower system complexity of CFDA demonstrates the feasibility for implementations on an integrated platform."
+      },
+      {
+        "paperId": "7f12a5c84248644fc523b9aa1a1ee56d8217b14f",
+        "externalIds": {
+          "DOI": "10.1109/ANTEM51107.2021.9518484",
+          "CorpusId": 237296983
+        },
+        "title": "Chip-Scale THz System for Single-Shot Angular Localization",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ANTEM51107.2021.9518484?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ANTEM51107.2021.9518484, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In this article, we demonstrate a scalable chip-scale Terahertz system that can serve as a spectrum-to-space mapping source for single-shot angular localization. The source, by using frequency dispersive antennas emits different frequencies towards different locations in the space and therefore by utilizing this principle and the uniqueness of the received broadband spectrum at different locations, multiple nodes can simultaneously localize themselves in a single-shot manner. The chip-scale system includes two dual-port on-chip periodic leaky wave antennas (LWAs) for single dimension full hemispherical coverage along with two broadband transmitting and receiving chain operating within the frequency range of 360-400 GHz. The dual-port periodic LWAs have a spatial coverage capability of broadside to +40° and using two antennas fed from two opposite ports, we have a spatial coverage of ±40°. By cross correlation of the received power from an unknown angular location with the apriori determined calibration map, 1D angular estimation accuracy of less that 1° at the resolution bandwidth of 20 Hz is achieved. The chip in the transmitting mode consumes 138 mW while in the receiving mode, each of the chains consume 163 mW. The system is implemented on an industry-standard 65-nm CMOS process with a total occupied area of 3mm2."
+      },
+      {
+        "paperId": "7fca3fe7f8cb1aab6a3804b7503fa75ff9ba2abd",
+        "externalIds": {
+          "DOI": "10.1109/apmc52720.2021.9661847",
+          "CorpusId": 245693367
+        },
+        "title": "Spatial-temporal Programmable Metasurface for Single Channel Radiation",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/apmc52720.2021.9661847?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/apmc52720.2021.9661847, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2393242287",
+            "name": "Chengfan Li"
+          },
+          {
+            "authorId": "2154450952",
+            "name": "Zhehao Yu"
+          },
+          {
+            "authorId": "26901492",
+            "name": "Yan-Yu Shen"
+          },
+          {
+            "authorId": "2148650011",
+            "name": "Runqing Cai"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          }
+        ],
+        "abstract": "Exploiting the spatial-temporal relationship, a novel programmable metasurface architecture is proposed to suppress undesired harmonics for spectrally efficient communication. A single-bit metasurface array with four-element unit cells is proposed to allow dynamic beamforming of the information metasurface without the use of phase shifters. The proposed method achieves an array factor with a harmonic suppression ratio of more than 15 dB. The meta-element design operates at a center frequency of 4.3 GHz with a bandwidth of 200 MHz, which can be exploited further to suppress higher-order harmonics. Using a carrier frequency of 4.2 GHz with a 100 MHz modulation signal, the proposed metasurface transmitting a signal with 50 MHz bandwidth can achieve an adjacent channel power ratio of -14.38 dB, indicating the feasibility of spatial-temporal programmable metasurface in practical communication applications."
+      },
+      {
+        "paperId": "911f5fff86d0ef9139ded7096fb39d4359875450",
+        "externalIds": {
+          "DOI": "10.1109/IRMMW-THz50926.2021.9567454",
+          "CorpusId": 239038173
+        },
+        "title": "Spectrum-to-space mapping with 0.36 – 0.4 THz on-chip transceiver for one-shot localization",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IRMMW-THz50926.2021.9567454?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IRMMW-THz50926.2021.9567454, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In this article, we demonstrated the single-shot 1D and 2D localization of wireless nodes using spectrum to space mapping principle by utilizing dual-port frequency dispersive antennas. The system is realized on an industry-standard 65-nm CMOS platform. The integrated chip operates within the frequency range of 360-400 GHz consisting of on-chip transceiver back-end. Using this implemented system, the angular localization accuracy of less than 2 degrees in 1D and 2D space is achieved. This approach significantly reduces the link discovery complexity in comparison with other existing iterative methods that involve time-consuming beam-scanning techniques."
+      },
+      {
+        "paperId": "9323b4857e44b2ea4f100dc930a64ccf2a937dd9",
+        "externalIds": {
+          "MAG": "3193450669",
+          "DOI": "10.1364/cleo_qels.2021.fth4k.7",
+          "CorpusId": 238821323
+        },
+        "title": "Dynamically Programmable Terahertz Holographic Metasurface using CMOS IC Tiling",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/cleo_qels.2021.fth4k.7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/cleo_qels.2021.fth4k.7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In this article, we design and demonstrate a multi-functional, digitally programmable metasurface at 0.3 THz fabricated using industry standard 65 nm CMOS (complementary metal oxide semiconductor) process. Each metasurface tile consists of 12×12 periodic array of unit cells and is later tiled to create a 2×2 array. This scalable approach helps to create larger programmable apertures without any overhead on cost and performance. Each unit cell in the metasurface is a programmable multi-split-ring resonator consisting of eight MOSFETs at the capacitive gaps. These transistors act as dynamically programmable digital switches which alter both amplitude and phase transmission properties of the metasurface independently. We experimentally demonstrate multi-functional applications namely, high-speed beam modulation with a switching ON/OFF ratio of ~25 dB at a maximum clock speed of 5 GHz and beamforming capability of ± 30°. In addition, we also simulate and experimentally verify spatial wavefront manipulation using binary-amplitude-only holography technique at 0.3 THz."
+      },
+      {
+        "paperId": "9b22f3502394556bc5cd656e4fa715e57d7ef98b",
+        "externalIds": {
+          "DOI": "10.1038/s41928-021-00664-z",
+          "CorpusId": 244521893
+        },
+        "title": "Secure space–time-modulated millimetre-wave wireless links that are resilient to distributed eavesdropper attacks",
+        "year": 2021,
+        "citationCount": 56,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s41928-021-00664-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s41928-021-00664-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "50981870",
+            "name": "Bingjun Tang"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c269b7d961465d8ab39704c999495ea23db6c721",
+        "externalIds": {
+          "DBLP": "conf/mobicom/VenkateshLS21",
+          "DOI": "10.1145/3477081.3481673",
+          "CorpusId": 237402291
+        },
+        "title": "Spatio-temporal modulated mm-Wave arrays for physical layer security and resiliency against distributed eavesdropper attacks",
+        "year": 2021,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3477081.3481673?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3477081.3481673, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Ensuring security for the next-generation of millimeter-Wave and Terahertz networks, while simultaneously ensuring multi-Gbps data rates and ultra-low latency (sub-millisecond) is becoming increasingly challenging. Physical layer security that exploits the physics of wireless propagation to incorporate security features into the signal is becoming increasingly popular as a component for a holistic approach towards ensuring security. In this regard, there are prior works that have exposed severe vulnerabilities in the well-established principle of security that involve directional narrow beams. In this article we highlight security features using mm-Wave interface design, and present a generalized approach towards physical-layer security. Security in our approach is ensured by enforcing fundamental loss of information by selective spectral aliasing towards the direction of eavesdroppers while maintaining robust, high fidelity wireless link towards the intended receiver. In a custom-designed integrated transmitter array, spectral aliasing is achieved by dynamically reconfigurable symbol-to-antenna mapping principle that can synthesize a fast time-varying channel towards the direction of the eavesdroppers. We demonstrate this principle experimentally for the first time with mm-Wave directional links (71-76 GHz unlicensed spectrum). We also experimentally show the resilience of such links against distributed and synchronized eavesdropper attacks for the first time in the mm-Wave bands."
+      },
+      {
+        "paperId": "d9aedde2c42a5a0a748faddaa2755e887580f013",
+        "externalIds": {
+          "DOI": "10.1109/ojsscs.2021.3116563",
+          "CorpusId": 240196728
+        },
+        "title": "Visible and Near-IR Nano-Optical Components and Systems in CMOS",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/8782712/9530264/09552953.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ojsscs.2021.3116563?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ojsscs.2021.3116563, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "33753634",
+            "name": "Lingyu Hong"
+          },
+          {
+            "authorId": "145611623",
+            "name": "Chengjie Zhu"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          }
+        ],
+        "abstract": "Integration of complex optical systems operating in the visible and near-IR range (VIS/NIR), realized in a CMOS fabrication process in an absolutely ‘no change’ approach, can have a transformative impact in enabling a new class of miniaturized, low-cost, smart optical sensors and imagers for emerging applications. While ‘silicon photonics’ has demonstrated the path towards such advancements in the IR range, the field of VIS/NIR integrated optics has seen less progress. Therefore, while currently ultra high-density and higher performance image sensors are commonplace in CMOS, all passive optical components (such as lenses, filters, gratings, collimators) that typically constitute a high-performance sensing or imaging system, are non-integrated, bulky and expensive, severely limiting their application domains. Here, we present an approach to utilize the embedded copper-based metal interconnect layers in modern CMOS processes with sub-wavelength feature sizes to realize multi-functional nano-optical structures and components. Based on our prior works, we illustrate this electronic-photonic co-design approach exploiting metal/light interactions and integrated electronics in the 400nm-900 nm wavelengths with three design examples. Realized in 65-nm CMOS, these demonstrate for the first time: fully integrated multiplexed fluorescence based biosensors with integrated filters, optical spectrometer, and CMOS optical physically unclonable function (PUF). These examples cover a range of optical processing elements in silicon, from deep sub-wavelength nano-optics to diffractive structures. We will demonstrate that when co-designed with embedded photo-detection and signal processing circuitry, this approach can lead to a new class of millimeter-scale, intelligent optical sensors for a wide range of emerging applications in healthcare, diagnostics, smart sensing, food, air quality, environment monitoring and others."
+      },
+      {
+        "paperId": "e00da167d958be88d8f75eb5654bd46e7ef82763",
+        "externalIds": {
+          "DBLP": "conf/isscc/SaeidiVLS21",
+          "DOI": "10.1109/ISSCC42613.2021.9366041",
+          "CorpusId": 232150922
+        },
+        "title": "22.1 THz Prism: One-Shot Simultaneous Multi-Node Angular Localization Using Spectrum-to-Space Mapping with 360-to-400GHz Broadband Transceiver and Dual-Port Integrated Leaky-Wave Antennas",
+        "year": 2021,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISSCC42613.2021.9366041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISSCC42613.2021.9366041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "The spectrum above 100GHz is expected to spawn a generation of ultra-high-speed wireless links and intelligent sensing and imaging applications. They are meant to be supported through a heterogeneous and dynamically reconfigurable wireless network fabric in 5G and beyond. Such wireless communication and sensing applications require rapid localization and direction finding of mobile nodes [1]. This functionality is paramount for communications-on-the-move applications, wireless link discovery, and rapid beam alignment/tracking at mm-wave and THz frequencies [2]–[9]. The current protocols for direction finding and beam alignment in 5G mm-wave systems are based on iterative algorithms that are often non-scalable, time-consuming, and computationally expensive, posing serious challenges for low-latency applications. Thus there is a need to process such direction-finding methods at the ‘edge nodes’, to enable secure scalable networks with very low latencies [10]. In this article, we present a spectrum-to-space mapping principle, where localization information can be processed at the edge ‘sensor node’ through the spectrum sensing. The conceptual idea is presented in Fig. 22.1.1, which shows an access point (transmitter/receiver) that acts as a THz prism casting different spectral portions of a broadband THz signal across space. If the mapping is unique, multiple edge nodes can simultaneously localize themselves in a single-shot fashion through localized spectrum sensing, avoiding the use of the slow iterative process and bi-directional communication. In this paper, we present a scalable 360-to-400GHz transceiver architecture in 65nm CMOS with frequency-dependent beam synthesis using two dual-port integrated frequency-dispersive leaky-wave antennas. The two antennas when excited/sensed across the two opposite end-ports, cover a 1D spatial angle $across \\pm 40^{\\circ}$, and enable 2D localization with two such ICs covering both orthogonal basis vectors with a frequency-offset radiation (Fig. 22.1.1). Exploiting the cross-correlation of the spectrum-to-space mapping (Fig. 22.1.1), the system achieves 2D localization accuracy of $\\sigma_{\\varphi},= 1.9$ ° and $\\sigma_{theta}= 1.95^{\\circ}$ for a measurement resolution bandwidth (RBW) of 20Hz."
+      },
+      {
+        "paperId": "e9525aad60c3dd634487b465ad8246b2ebf50b66",
+        "externalIds": {
+          "ArXiv": "2106.16127",
+          "DOI": "10.1109/TAP.2022.3177551",
+          "CorpusId": 235683034
+        },
+        "title": "mmWave Spatial-Temporal Single Harmonic Switching Transmitter Arrays for High back-off Beamforming Efficiency",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2106.16127",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2106.16127, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116733052",
+            "name": "Zhe Yu"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1870979",
+            "name": "Changzhan Gu"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "143744555",
+            "name": "Junfa Mao"
+          }
+        ],
+        "abstract": "This paper presents a spatial-temporal single harmonic switching (STHS) transmitter array architecture with enhanced efficiency in the power back-off (PBO) region. STHS is an electromagnetic and circuit co-designed and jointly optimized transmitter array that realizes beamforming and back-off power generation at the same time. The temporal dimension is originally added in STHS to achieve back-off efficiency enhancement, which can be combined with conventional PBO enhancement methods such as Doherty amplifiers and envelope tracking. The design is validated through a simulation of a two-stage power amplifier in 65-nm CMOS at 77 GHz, which achieves a peak drain efficiency (DE) of 24.2%, a 22% DE at 3-dB PBO, 16% DE at 6-dB PBO, and 10.2% at 9-dB PBO. The efficiency exhibits a 57% improvement at 3-dB PBO, 100% improvement at 6-dB PBO, and 190% improvement at 9-dB PBO compared with class A/B amplifiers."
+      },
+      {
+        "paperId": "f15860e3faa7d6bce459756ae587790f6546f381",
+        "externalIds": {
+          "DOI": "10.23919/JCC.2021.05.011",
+          "CorpusId": 235235523
+        },
+        "title": "A review on applications of integrated terahertz systems",
+        "year": 2021,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23919/JCC.2021.05.011?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23919/JCC.2021.05.011, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          }
+        ],
+        "abstract": "A review on Terahertz end-to-end systems with an emphasis on integrated approaches is presented. Four major catalogs of THz integrated systems, including THz communication systems, THz imaging systems, THz radars, and THz spectroscopy systems, are reviewed in this article. The performance of integrated systems is compared with non-integrated solutions, followed by a discussion on the trend in future research avenues and applications."
+      },
+      {
+        "paperId": "22643b7dd73619a43ee090b457dc161fd6bd8de3",
+        "externalIds": {
+          "DBLP": "conf/icc/SenguptaLVT20",
+          "MAG": "3044096823",
+          "DOI": "10.1109/ICCWorkshops49005.2020.9145177",
+          "CorpusId": 220734315
+        },
+        "title": "Physically Secure Sub-THz Wireless Links",
+        "year": 2020,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCWorkshops49005.2020.9145177?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCWorkshops49005.2020.9145177, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "50981870",
+            "name": "Bingjun Tang"
+          }
+        ],
+        "abstract": "Ensuring security is emerging as one of the grand challenges towards realization of a large-scale and high-speed wireless network fabric for 5G and beyond. In particular, enabling security at the network layer and application layers becomes computationally very challenging in multi-Gbps sub-THz and THz wireless links operating under strict energy constraints and latency requirements. To address this, there has been renewed interest in physical layer security techniques that attempt to exploit the physics of propagation in the channel to incorporate security features. Phased arrays, that are expected to be the foundational building blocks behind such sub-THz links, attempt to address such physical layer security by creating directive links and minimizing leakage power to undesired directions. However, the spectrum and constellation transmitted by such arrays at these off-axis angles are fully preserved allowing eavesdroppers with sensitive enough receivers to compromise the communication channel. In this paper, we demonstrate incorporation of physical layer security in sub-THz wireless links through spatio-temporal array architectures. Unlike phased arrays, these architectures enforce spectral aliasing, loss of information and constellation scrambling at undesired directions to mitigate eavesdropper attacks. We present the fundamental operation principle of such architectures and discuss various modulation techniques and their intended security features. We also demonstrate them experimentally with fully integrated sub-THz arrays in custom designed silicon ICs and packaged antennas operating at 76 GHz. The presented architectures can enable future large-scale deployment of multi-Gbps wireless networks with physically secure links operating at sub-THz frequencies for future 5G and beyond."
+      },
+      {
+        "paperId": "37e0a8c5bb746ac4eab94aa08635cd4fd9c7488b",
+        "externalIds": {
+          "MAG": "3070988064",
+          "DOI": "10.1109/IWMTS49292.2020.9166445",
+          "CorpusId": 221161757
+        },
+        "title": "Physically Secure mm-Wave Wireless Links with Spatio-temporal Modulated Arrays",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWMTS49292.2020.9166445?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWMTS49292.2020.9166445, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "50981870",
+            "name": "Bingjun Tang"
+          }
+        ],
+        "abstract": "Security is emerging as one of the grand challenges for future wireless networks for 5G and beyond, particularly for applications demanding multi-Gbps mm-Wave links with low latency and high energy efficiency. To address these challenges of security when implemented at the network and applications layers, there has been renewed interest in physical layer security techniques that exploit channel propagation characteristics to impart security features. Phased arrays incorporate some amount of physical layer security through directive links. However, it also transmits the indentical constellation outside the main beam, opening itself to potential eavesdropper attacks. In this paper, we will discuss out recent works on spatio-temporal modulated arrays that forces spectral aliasing, constellation scrambling and loss of information outside the main beam to mitigate eavesdropper attacks. We will discuss silicon integrated architectures and show experimental results of these security features with fully integrated spatio-temporal modulated arrays in 65 nm CMOS operating at 76 GHz in 2-element and 4-element array configuration and packaged antennas. Such architectures can enable future deployment of large-scale mmWave wireless networks establishing dynamically reconfigurable physically secure links."
+      },
+      {
+        "paperId": "57c298e7d629a1e4d4d2a2b29b147283115342c8",
+        "externalIds": {
+          "MAG": "3010700488",
+          "DBLP": "journals/jssc/LuCWS20",
+          "DOI": "10.1109/JSSC.2020.2967544",
+          "CorpusId": 216437488
+        },
+        "title": "Antenna Preprocessing and Element-Pattern Shaping for Multi-Band mmWave Arrays: Multi-Port Receivers and Antennas",
+        "year": 2020,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JSSC.2020.2967544?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JSSC.2020.2967544, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "2495541",
+            "name": "C. R. Chappidi"
+          },
+          {
+            "authorId": "145625409",
+            "name": "Xue Wu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "The ability to pre-process incident RF signals on a single-antenna aperture in a multi-port antenna/receiver architecture with reconfigurable element patterns can allow unique functionalities, that are distinct from traditional transceivers with single-port antennas. The multiple ports allow reconfigurable passive spatial signal processing before the transceiver through element-pattern synthesis including element maxima and notch control. In this article, we show that when combined in an MIMO array, tailoring of element patterns through such multi-port receiver-antenna architectures can allow periodic arrays to operate over a wide frequency range, even at element spacings approaching one wavelength long. Such a frequency-reconfigurable operation of scalable arrays is important for future multi-band 5G systems and beyond. When operated at high frequencies in the spatially undersampled regime, array grating lobes can be suppressed by orienting the element-pattern notches toward the grating maxima in a reconfigurable fashion. In addition, the multi-port electromagnetic (EM)–circuit interface can allow spatial signal processing before the transceivers including the passive suppression of a spatial interferer at the antenna interface. Through a codesign methodology between the EM interface and the multi-port receiver architecture, we present an architecture with a bandwidth across 37–73 GHz for broadside incidence, reconfigurable element patterns that allow antenna-level signal processing, spatial, frequency, and partial polarization diversity."
+      },
+      {
+        "paperId": "61df8764b4e21b290fe6c84950d8abdf8495c127",
+        "externalIds": {
+          "MAG": "3113108189",
+          "DOI": "10.1038/s41928-020-00497-2",
+          "CorpusId": 230597774
+        },
+        "title": "A high-speed programmable and scalable terahertz holographic metasurface based on tiled CMOS chips",
+        "year": 2020,
+        "citationCount": 286,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s41928-020-00497-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s41928-020-00497-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6cfd09e9af3294153f5f4f6462c2048ab82e4db1",
+        "externalIds": {
+          "DBLP": "journals/jssc/ChappidiLWS20",
+          "DOI": "10.1109/JSSC.2020.2967545",
+          "CorpusId": 218973452
+        },
+        "title": "Antenna Preprocessing and Element-Pattern Shaping for Multi-Band mmWave Arrays: Multi-Port Transmitters and Antennas",
+        "year": 2020,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JSSC.2020.2967545?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JSSC.2020.2967545, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2495541",
+            "name": "C. R. Chappidi"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "145625409",
+            "name": "Xue Wu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Classical MIMO arrays employ a series of identical transceiver elements with periodically spaced identical and static antenna elements at a given frequency. The fixed antenna spacing limits the frequency of operation of the array due to the appearance of severe grating lobes at frequencies where the spacing approaches one wavelength. In this article, we propose element-level programmability, where each element in an array can be independently reconfigured to synthesize a set of element patterns. Through the control of element lobe and notch, new array patterns can be synthesized with strict control of side and grating lobes over a wide spectral range for multi-band arrays. In addition, we present the co-design methodology between the unit transmitter element and the integrated electromagnetic (EM) interface that allows broadband operation and unique antenna-level processing of signals that are distinct from classical arrays. This includes signal combination through the antenna, thus creating reconfigurable element patterns, dual beams for supporting wide angles of arrival and departure, and processing of more than one independent data stream in a single radiating surface (and reciprocal properties in a receiver). As a proof of concept, we present a four-port transmitter and EM interface implemented in a 65-nm bulk CMOS process. The chip demonstrates a wide effective isotropic radiated power (EIRP) bandwidth approximately across 40–70 GHz at the broadside and a peak EIRP of 25.6 dBm at 60 GHz with the ability to create a wide array of transmitter element patterns in a single aperture. The multi-functional EM interface and the broadband transmitters can enable future efficient and compact MIMO arrays for reliable links exploiting frequency and pattern diversities."
+      },
+      {
+        "paperId": "6e248f35e1840056f2cd520fbda2ce002da5ffae",
+        "externalIds": {
+          "DOI": "10.1109/IEEECONF35879.2020.9330046",
+          "CorpusId": 231972146
+        },
+        "title": "Spatio-Temporal Modulated Millimeter-wave Antenna Arrays for Secure Wireless Links",
+        "year": 2020,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IEEECONF35879.2020.9330046?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IEEECONF35879.2020.9330046, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "50981870",
+            "name": "Bingjun Tang"
+          }
+        ],
+        "abstract": "We present the first CMOS integrated circuit implementation of the spatio-temporal modulated millimeter wave transmitter array architecture across 71- 76 GHz. We demonstrate physical layer security wherein, we preserve the signal fidelity in an intended secure cone and scramble the digital data stream elsewhere. The physical layer security using space-time modulation principle is demonstrated for both 2-element and 4-element series-fed patch antenna array."
+      },
+      {
+        "paperId": "a0c42824719fbdb724eb666f769822b6277b8f4c",
+        "externalIds": {
+          "DBLP": "conf/nanocom/SenguptaLV020",
+          "MAG": "3092527383",
+          "DOI": "10.1145/3411295.3411319",
+          "CorpusId": 222178531
+        },
+        "title": "Terahertz to bits and bits to terahertz: universally programmable chip-scale terahertz systems",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1145/3411295.3411319",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3411295.3411319?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3411295.3411319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "145625409",
+            "name": "Xue Wu"
+          }
+        ],
+        "abstract": "The high millimeter-Wave and Terahertz spectrum above 100 GHz will form the underpinning of a broad set of game-changing future technology including high resolution sensing, imaging, robotics, autonomous systems, and wireless communication. In the last decade, we have seen a tremendous surge in efforts towards enabling chip-scale technology to address signal generation and detection in the THz spectrum. However, there lie several fundamental challenges to translate these efforts into versatile technology that can operate in complex environments that requires properties such as dynamic reconfigurability and rapid adaptability. In this paper, we highlight a new design space that emerges by eliminating the classical block-by-bock design approach. The fundamental principle behind this approach is that the unique wavelength scale at THz (of the order of millimeter/sub-millimeter) is comparable to a typical chip dimension. This wavelength/chip dimension equivalence allows the chip to operate in a new electromagnetic (EM) regime with novel scattering and radiating properties, while the integrated active devices have the ability to actively synthesize, manipulate and sense THz EM fields at sub-wavelength scales. This approach opens up the a new design space that can break many of the trade-offs in the classical design regime. In this paper, we provide design examples that aims towards the ultimate programmable THz sensor/source in silicon-based chips that range from fully integrated chip-scale THz spectroscopes to programmable THz sensors, sources and spatio-temporal modulated arrays for physical layer security. These design examples serve to illustrate the unique opportunities enabled through such a holistic design approach."
+      },
+      {
+        "paperId": "f76901f79b42962663b2038e692324089eee77ad",
+        "externalIds": {
+          "DBLP": "conf/ecoc/SenguptaSLV020",
+          "DOI": "10.1109/ECOC48923.2020.9333156",
+          "CorpusId": 231850790
+        },
+        "title": "Terahertz Chip-scale Systems",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ECOC48923.2020.9333156?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ECOC48923.2020.9333156, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "145625409",
+            "name": "Xue Wu"
+          }
+        ],
+        "abstract": "In this paper, we highlight the advances in chip-scale technologies in the terahertz spectrum between 100 GHz and 10 THz, particularly focusing on silicon-based integrated chip technology that can have a transformative impact in wireless communication, sensing and imaging."
+      },
+      {
+        "paperId": "fd12e733c55110155e6afe2ca36904e76f59fe81",
+        "externalIds": {
+          "MAG": "3015855422",
+          "DBLP": "conf/isscc/LuVTS20",
+          "DOI": "10.1109/ISSCC19947.2020.9062929",
+          "CorpusId": 215799883
+        },
+        "title": "4.6 Space-Time Modulated 71-to-76GHz mm-Wave Transmitter Array for Physically Secure Directional Wireless Links",
+        "year": 2020,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISSCC19947.2020.9062929?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISSCC19947.2020.9062929, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "50981870",
+            "name": "Bingjun Tang"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Security in wireless networks has traditionally been addressed above the physical layer. With the expected proliferation of applications in 5G, the mm-wave spectrum and new network architectures, traditional methods of data encryption may not be scalable for energy-constrained applications. Thus, there has been a surge of interest in physical layer security that aims to impart confidentiality by exploiting the physics of the wireless communication channel without the need for exchanging secret cryptographic keys [1], [2]. The idea of a secure directional wireless link between a TX/RX pair is to preserve the signal information within a secure cone where the intended receiver is located while scrambling signals everywhere else to prevent eavesdropping. In a phased array, the same temporal digital information is fed to all the TX elements, transmitting the same information to all directions albeit at different power levels. This information can be recovered (especially at the side lobes) with a sensitive enough receiver. Spatial modulation with I, Q radiated out through separate antennas, and modulation of parasitic elements can distort the constellation in other directions [3], [4]. However, this one-to-one (bijective) mapping allows potential decoding by the eavesdropper, particularly using various signal processing and machine-learning-based classification techniques. Time modulation in an antenna array can incorporate such physical layer security through careful mapping of symbols to antennas in a time-modulated fashion."
+      },
+      {
+        "paperId": "5b5ea8e889e90ae757e14daa8bd37a76b793fa42",
+        "externalIds": {
+          "MAG": "2965311803",
+          "DBLP": "conf/cicc/Lu0SS19",
+          "DOI": "10.1109/CICC.2019.8780229",
+          "CorpusId": 199439665
+        },
+        "title": "A Multi-Port Dual Polarized Antenna Coupled mm-Wave CMOS Receiver with Element-level Pattern and Notch Programmability and Passive Interferer Rejection Capability",
+        "year": 2019,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CICC.2019.8780229?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CICC.2019.8780229, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "145625409",
+            "name": "Xue Wu"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "Millimeter-wave based wireless communication and sensing systems for future 5G applications are expected to operate in a complex electromagnetic environment with dynamically changing near-field conditions. This is particularly true for user equipment where presence of near-field blockages and scatterers can significantly affect the front-end antenna and therefore the system performance. Classical beamforming architectures that rely on identical patterns on all elements can be extremely energy inefficient in such cases. Element-level pattern shaping that can dynamically reconfigure the properties of a single antenna can not only allow mitigation of such complex electromagnetic environment, but incorporate system properties that are distinct from classical arrays. In this work, we present a multi-port on-chip dual polarized antenna and a multi-port receiver co-design approach that allows dynamic pattern reconfiguration and element notch control that can reject interferers directly at the antenna surface before beamforming. We demonstrate this in state of the art receiver performance in a 65-nm CMOS process at 70 GHz with element maxima and notch tuning capability of more than 90° while allowing high sensitivity and minimizing impedance mismatches and power losses."
+      },
+      {
+        "paperId": "5e04032776a8846c3d7383ff115805010ea6a587",
+        "externalIds": {
+          "MAG": "2965578098",
+          "DBLP": "conf/cicc/TangVLLSRBLJS19",
+          "DOI": "10.1109/CICC.2019.8780363",
+          "CorpusId": 199439132
+        },
+        "title": "2D Magnetic Sensor Array for Real-time Cell Tracking and Multi-site Detection with Increased Robustness and Flow-rate",
+        "year": 2019,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CICC.2019.8780363?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CICC.2019.8780363, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112389405",
+            "name": "Hao Tang"
+          },
+          {
+            "authorId": "1903637",
+            "name": "S. Venkatesh"
+          },
+          {
+            "authorId": "14628820",
+            "name": "Zhongtian Lin"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "151474607",
+            "name": "H. Saeidi"
+          },
+          {
+            "authorId": "49410711",
+            "name": "G. Rather"
+          },
+          {
+            "authorId": "3920283",
+            "name": "J. Bertino"
+          },
+          {
+            "authorId": "5860885",
+            "name": "Chen-Yong Lin"
+          },
+          {
+            "authorId": "143774759",
+            "name": "M. Javanmard"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "In this article, we present a 2D oscillator array-based magnetic sensor CMOS IC for flow cytometry. The CMOS IC packaged with a microfluidic channel eliminates the need for hydro-focusing by allowing uninhibited flow over the 2D chip surface. The chip exploits multi-site detection capability allowing simultaneously high flow rate for trace cell detection, reduced false positives, and real-time cell tracking. We demonstrate these functionalities with a $7 \\times 7$ array in 65-nm CMOS with lymphoma cancer cells."
+      },
+      {
+        "paperId": "54cfa4475399f65252ca65ab5677fc11e21f401d",
+        "externalIds": {
+          "MAG": "2886973718",
+          "DOI": "10.1109/MWSYM.2018.8439481",
+          "CorpusId": 52052297
+        },
+        "title": "A Programmable Active THz Electromagnetic Surface on-Chip for Multi-functional Imaging",
+        "year": 2018,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2018.8439481?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2018.8439481, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145625409",
+            "name": "Xue Wu"
+          },
+          {
+            "authorId": "51185296",
+            "name": "Huaixi Lu"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "An integrated THz imager is proposed with an actively reconfigurable electromagnetic interface that can engineer the surface reception properties to reconfigure its sensitivity and aperture for three incident field properties, namely frequency, polarization and incident angle. The chip realized in a 65 nm CMOS process achieves upto 15x enhancement in responsivity and NEP across 0.1-0.99 THz and enables a programmable and versatile THz interface for hyperspectral, multi-angle and multi-polarization imaging."
+      },
+      {
+        "paperId": "ee92dff97ec4d765c55eb7f646431d36f24cf38a",
+        "externalIds": {
+          "DBLP": "journals/jssc/LuHS18",
+          "MAG": "2885770283",
+          "DOI": "10.1109/JSSC.2018.2850941",
+          "CorpusId": 52149664
+        },
+        "title": "CMOS Optical PUFs Using Noise-Immune Process-Sensitive Photonic Crystals Incorporating Passive Variations for Robustness",
+        "year": 2018,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/jssc.2018.2850941",
+          "status": "HYBRID",
+          "license": "publisher-specific, author manuscript",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JSSC.2018.2850941?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JSSC.2018.2850941, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "33753634",
+            "name": "Lingyu Hong"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": "This paper introduces a new design methodology for incorporating process-sensitive optical nanostructures in standard CMOS processes to create robust optical physically unclonable functions (PUFs) realized through an electrical-photonic co-design approach. The passive lithographic variations of lower level metal interconnects are exploited to realize resonant photonic crystals on an array of photodetectors to include variations that are robust to noise processes. The chip is realized in a standard 65-nm CMOS process with no additional post-processing. The addition of the structures increases the coefficient of variation by a factor of 3.5<inline-formula> <tex-math notation=\"LaTeX\">$\\times $ </tex-math></inline-formula> compared to only active device variations. This creates extremely robust PUF responses with a native inter-chip Hamming distance (HD) of 49.81% and intra-chip HD of 0.251% with an inter-HD/ intra-HD ratio of 198<inline-formula> <tex-math notation=\"LaTeX\">$\\times $ </tex-math></inline-formula> illustrating the reliability of the design. The native intra-HD can be reduced to 0.06% with 17 mV of thresholding with only 4% of the total combinations discarded. To the best our knowledge, this is also the first demonstration of photonic crystals and an optical PUF in CMOS."
+      },
+      {
+        "paperId": "79101b417b5928c7eda4ca4208a8d89551d3f9bc",
+        "externalIds": {
+          "MAG": "2759992691",
+          "DBLP": "conf/mwscas/HongLS17",
+          "DOI": "10.1109/MWSCAS.2017.8053071",
+          "CorpusId": 21125879
+        },
+        "title": "Nano-optical systems in CMOS",
+        "year": 2017,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSCAS.2017.8053071?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSCAS.2017.8053071, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33753634",
+            "name": "Lingyu Hong"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "de5019d5c2f62d88665eebf339d2fa7e59a71cc8",
+        "externalIds": {
+          "MAG": "2593805380",
+          "DBLP": "conf/isscc/LuHS17",
+          "DOI": "10.1109/ISSCC.2017.7870366",
+          "CorpusId": 33102725
+        },
+        "title": "15.9 An integrated optical physically unclonable function using process-sensitive sub-wavelength photonic crystals in 65nm CMOS",
+        "year": 2017,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISSCC.2017.7870366?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISSCC.2017.7870366, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "33753634",
+            "name": "Lingyu Hong"
+          },
+          {
+            "authorId": "1868129",
+            "name": "K. Sengupta"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "15660e18195a93132fcd3e7c07b808cf7f923a32",
+        "externalIds": {
+          "MAG": "2026945390",
+          "DBLP": "conf/date/SonghoriMLK15",
+          "DOI": "10.7873/DATE.2015.0348",
+          "CorpusId": 15554829
+        },
+        "title": "AHEAD: Automated framework for hardware accelerated iterative data analysis",
+        "year": 2015,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7873/DATE.2015.0348?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7873/DATE.2015.0348, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2714003",
+            "name": "Ebrahim M. Songhori"
+          },
+          {
+            "authorId": "1861312",
+            "name": "Azalia Mirhoseini"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "3018662",
+            "name": "F. Koushanfar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4bb7986fd5ce60ac3af50950c2a14f6380243b4a",
+        "externalIds": {
+          "MAG": "2145734634",
+          "DOI": "10.1109/LPT.2014.2316802",
+          "CorpusId": 1413870
+        },
+        "title": "A Free-Space Optically Locked VCO With Picosecond Timing Jitter in 0.18- \\(\\mu \\) m CMOS",
+        "year": 2014,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LPT.2014.2316802?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LPT.2014.2316802, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1679268",
+            "name": "Xuebei Yang"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "7714843",
+            "name": "A. Babakhani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f4df2a5504f23e4243fb81acdc83041264c7c847",
+        "externalIds": {
+          "MAG": "2058771770",
+          "DOI": "10.1109/MWSYM.2014.6848566",
+          "CorpusId": 15499794
+        },
+        "title": "Picosecond wireless synchronization using an Optically Locked Voltage Controlled Oscillator (OL-VCO)",
+        "year": 2014,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "http://www.ece.rice.edu/%7Eab28/papers/OLVCO_IMS2014.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2014.6848566?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2014.6848566, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1679268",
+            "name": "Xuebei Yang"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "7714843",
+            "name": "A. Babakhani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "50023e50e69d22d41707909861ead2022da80436",
+        "externalIds": {
+          "MAG": "1969989410",
+          "DOI": "10.1109/IPCON.2013.6656430",
+          "CorpusId": 17919880
+        },
+        "title": "Impact of layout on the performance of photodiodes in 0.18µm CMOS SOI",
+        "year": 2013,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IPCON.2013.6656430?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IPCON.2013.6656430, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1679268",
+            "name": "Xuebei Yang"
+          },
+          {
+            "authorId": "47062859",
+            "name": "Xuyang Lu"
+          },
+          {
+            "authorId": "7714843",
+            "name": "A. Babakhani"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

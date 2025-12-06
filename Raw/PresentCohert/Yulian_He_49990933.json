@@ -1,0 +1,1652 @@
+{
+  "name": "Yulian He",
+  "author_ids": [
+    "49990933"
+  ],
+  "author_data": {
+    "authorId": "49990933",
+    "name": "Yulian He",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "133faf0a3625e4ac9786d5d0086976116f52191b",
+        "externalIds": {
+          "DOI": "10.1016/j.jes.2023.08.028",
+          "CorpusId": 261503550,
+          "PubMed": "38331507"
+        },
+        "title": "Revealing the anti-sintering phenomenon on silica-supported nickel catalysts during CO2 hydrogenation.",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jes.2023.08.028?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jes.2023.08.028, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49576068",
+            "name": "Liu Yang"
+          },
+          {
+            "authorId": "35527394",
+            "name": "Tiancheng Pu"
+          },
+          {
+            "authorId": "2237501226",
+            "name": "Feixiang Tian"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2237478024",
+            "name": "Minghui Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1a6411e1a4a44f1bb7dfb9171ab1980c1b853f49",
+        "externalIds": {
+          "PubMedCentral": "9969118",
+          "DOI": "10.3389/fchem.2023.1158203",
+          "CorpusId": 256866483,
+          "PubMed": "36860642"
+        },
+        "title": "Editorial: Catalysis rising stars in China",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.frontiersin.org/articles/10.3389/fchem.2023.1158203/pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9969118, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49576068",
+            "name": "Liu Yang"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "7744416",
+            "name": "Haifeng Xiong"
+          }
+        ],
+        "abstract": "Catalysis Rising Stars in China is devoted to bringing together high-quality works from outstanding Chinese researchers in the early stages of their independent careers in order to advance our understanding of the design, synthesis, characterization, and application of catalysts. Indeed, catalysts are applied in various situations, from industrial chemical processes to biochemical reactions in the human body, to facilitate the important chemical transformation of one set of molecules into another. In this sense, catalysts play important roles in both our lives and our lifestyles. Over the decades, researchers in the catalysis field have been actively designing and synthesizing novel catalytic systems and exploring the role of catalysis in many different sectors of industry, energy, health, the environment, etc. Therefore, this Research Topic highlights the latest progress in the research field of catalysis, working across China. Widely found in the natural environment and food, BaP is regulated as a Group I human carcinogen, and its degradation is of great importance. Long et al. discovered that the degradation of BaP to hydroxybenzo [a]pyrene by Mn-corrolazine can be simplified from a three-step process to one step with the aid of the oriented external electronic field via DFT calculations. In this way, the production of toxic epoxide intermediates in the conventional three-step process can be avoided. Metal-support interaction (MSI) has been a research hotspot since it was first discovered in 1978. This interaction was found to be central to governing the catalytic performance of supported systems. Through systematic investigations on CuXO/ZnO catalysts, Lyu et al. were able to regulate the MSI and reveal that the electron transfer from ZnO to CuO leads to the formation of an electron-rich interface, which is favorable for the adsorption of oxygen and CO oxidation reaction. Electrocatalytic alkaline water splitting is considered an environmentally friendly technology for the production of green hydrogen. To overcome energy barriers and accelerate reaction kinetics, Li et al. have successfully developed the Ru-doped CoS2 catalyst for highly efficient HER. The high crystallinity of Ru-doped CoS2 materials was obtained with rich heterogeneous interfaces between Ru-CoS2 and Ru-doped MoS2-X. Characterization results show that this synthesized strategy could regulate the concentration of S-vacancy (CS-vacancy) precisely by the synergistic engineering of Ru doping and compositing with CoS2. Overall, the typical sample, which has 17.1% CSOPEN ACCESS"
+      },
+      {
+        "paperId": "476507f868b4dae4341ff9de1c0d67abaf1cfc94",
+        "externalIds": {
+          "DOI": "10.1016/j.est.2023.107827",
+          "CorpusId": 259032650
+        },
+        "title": "Facile in-suit solid-phase synthesis of carbon-coated Ni2P nanospheres decorated on carbon nanotubes with high performance in both supercapacitors and lithium-ion batteries",
+        "year": 2023,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.est.2023.107827?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.est.2023.107827, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30551024",
+            "name": "Xuedong Xia"
+          },
+          {
+            "authorId": "46334765",
+            "name": "Deyi Zhang"
+          },
+          {
+            "authorId": "2112313669",
+            "name": "Shiyao Gao"
+          },
+          {
+            "authorId": "2152229101",
+            "name": "Biao Yang"
+          },
+          {
+            "authorId": "2150590645",
+            "name": "Xianxin Meng"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2023701957",
+            "name": "Bing Wang"
+          },
+          {
+            "authorId": "114687744",
+            "name": "Z. Han"
+          },
+          {
+            "authorId": "47372996",
+            "name": "Kunjie Wang"
+          },
+          {
+            "authorId": "46393411",
+            "name": "Yi Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "87adc27f364b37fc418972ce8a986421c9f8d0b7",
+        "externalIds": {
+          "DOI": "10.1002/adom.202202851",
+          "CorpusId": 258243481
+        },
+        "title": "Unveiling the Transformation from Aggregation‐Caused Quenching to Encapsulation‐Induced Emission Enhancement for Improving the Photoluminescence Properties and Detection Performance of Conjugated Polymer Material in Multiple States",
+        "year": 2023,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adom.202202851?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adom.202202851, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39919100",
+            "name": "Sameer Hussain"
+          },
+          {
+            "authorId": "2145309505",
+            "name": "Xi Chen"
+          },
+          {
+            "authorId": "2145960054",
+            "name": "Yingying Gao"
+          },
+          {
+            "authorId": "151029007",
+            "name": "Huijia Song"
+          },
+          {
+            "authorId": "2088598275",
+            "name": "Xuemeng Tian"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "1499274305",
+            "name": "A. Abbas"
+          },
+          {
+            "authorId": "3960069",
+            "name": "Mohammad Adil Afroz"
+          },
+          {
+            "authorId": "49897395",
+            "name": "Yi Hao"
+          },
+          {
+            "authorId": "6010741",
+            "name": "Ruixia Gao"
+          }
+        ],
+        "abstract": "High hydrophobicity of π‐extended conjugated polymers (CPs) adversely affects their photoluminescence quantum yield (PLQY) in water and hydrogel/solid state via an unsolicited aggregation‐caused quenching (ACQ) process which ultimately hampers their sensing and imaging performance. Herein, an efficient strategy is presented to suppress and transform such ACQ process into an encapsulation‐induced emission enhancement (EIEE) effect through facile preparation of CP/Pluronic F‐127 fluorescent hybrid micelles and hydrogel. As a proof‐of‐concept, successful encapsulation of polyfluorene derivative PF‐DBT‐Im into F‐127 micelles not only displays an improved PLQY (≈200% increment) in water/hydrogel state but also delivers unique and augmented sensing responses toward the emerging pollutants tetracyclines taken as model analyte, validating the superiority of EIEE‐active hybrid micellar systems over ACQ suffering PF‐DBT‐Im aggregates. The established method not only provides a facile solution to circumvent ACQ problem existing in low water dispersible CPs but also endorses an enhanced, simplified sensing system for visual and on‐site detection of analytes with likely futuristic applications in biomedicine and solid‐state optoelectronics."
+      },
+      {
+        "paperId": "923be634451ace2b49f24a037516c3dbb555841a",
+        "externalIds": {
+          "DOI": "10.1016/j.est.2022.106345",
+          "CorpusId": 254624741
+        },
+        "title": "Biomass-derived phosphorus-doped hierarchical porous carbon fabricated by microwave irritation under ambient atmosphere with high supercapacitance performance in trifluoroacetic acid electrolyte",
+        "year": 2023,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.est.2022.106345?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.est.2022.106345, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2150590645",
+            "name": "Xianxin Meng"
+          },
+          {
+            "authorId": "1633087614",
+            "name": "Deyi Zhang"
+          },
+          {
+            "authorId": "2023701957",
+            "name": "Bing Wang"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "30551024",
+            "name": "Xuedong Xia"
+          },
+          {
+            "authorId": "2152229101",
+            "name": "Biao Yang"
+          },
+          {
+            "authorId": "114687744",
+            "name": "Z. Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a8cb7bd237453f4f0548ad04ed4e891df576609d",
+        "externalIds": {
+          "DOI": "10.2139/ssrn.4378254",
+          "CorpusId": 257357547
+        },
+        "title": "Porous Corallite-Like Nise2/Cnts Nanocomposite Fabricated by a Convenient One-Step In-Suit Solid-Phase Synthesis Method with High Performance in Both Supercapacitor and Sodium-Ion Battery",
+        "year": 2023,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2139/ssrn.4378254?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/ssrn.4378254, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30551024",
+            "name": "Xuedong Xia"
+          },
+          {
+            "authorId": "1633087614",
+            "name": "Deyi Zhang"
+          },
+          {
+            "authorId": "2112313669",
+            "name": "Shiyao Gao"
+          },
+          {
+            "authorId": "2152229101",
+            "name": "Biao Yang"
+          },
+          {
+            "authorId": "2150590645",
+            "name": "Xianxin Meng"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2023701957",
+            "name": "Bing Wang"
+          },
+          {
+            "authorId": "114687744",
+            "name": "Z. Han"
+          },
+          {
+            "authorId": "47372996",
+            "name": "Kunjie Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d86d9d2ea0fe2483e153057e19c81c0cb98d05fc",
+        "externalIds": {
+          "DOI": "10.2139/ssrn.4294012",
+          "CorpusId": 254391376
+        },
+        "title": "Boosting Energy Density of the Aqueous Supercapacitors by Employing Trifluoroacetic Acid as a Novel High Voltage Electrolyte",
+        "year": 2023,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2139/ssrn.4294012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/ssrn.4294012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152229101",
+            "name": "Biao Yang"
+          },
+          {
+            "authorId": "46334765",
+            "name": "Deyi Zhang"
+          },
+          {
+            "authorId": "30551024",
+            "name": "Xuedong Xia"
+          },
+          {
+            "authorId": "2150590645",
+            "name": "Xianxin Meng"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2023701957",
+            "name": "Bing Wang"
+          },
+          {
+            "authorId": "114687744",
+            "name": "Z. Han"
+          },
+          {
+            "authorId": "47372996",
+            "name": "Kunjie Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1b4fb84a8e699e0f0efae5526a84bb39ab5eca2c",
+        "externalIds": {
+          "DOI": "10.1039/d2nr03356a",
+          "CorpusId": 250652914,
+          "PubMed": "35894543"
+        },
+        "title": "Spatially-directed magnetic molecularly imprinted polymers with good anti-interference for simultaneous enrichment and detection of dual disease-related bio-indicators.",
+        "year": 2022,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/d2nr03356a?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/d2nr03356a, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "151029007",
+            "name": "Huijia Song"
+          },
+          {
+            "authorId": "2177348930",
+            "name": "Feng Wang"
+          },
+          {
+            "authorId": "2350763627",
+            "name": "Yayun Zhao"
+          },
+          {
+            "authorId": "6010741",
+            "name": "Ruixia Gao"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2176967625",
+            "name": "Qing Yan"
+          },
+          {
+            "authorId": "2109386095",
+            "name": "Xiaoyi Chen"
+          },
+          {
+            "authorId": "2105819041",
+            "name": "Lisa Pfefferle"
+          },
+          {
+            "authorId": "8668594",
+            "name": "Silong Xu"
+          },
+          {
+            "authorId": "2176901784",
+            "name": "Ying Sheng"
+          }
+        ],
+        "abstract": "As the changes of biomarkers directly reflect the occurrence of degenerative diseases, accurate detection of biomarkers is of great significance for disease diagnosis and control. However, single index detection has high uncertainties to accurately reflect the pathological characteristics because of the complexity of the human internal environment and the extremely trace concentration of indicators. To this end, a method for simultaneous detection of dual-biomarkers based on anti-interference magnetic molecularly imprinted polymers (D-mag-MIPs) is thereby proposed, and successfully applied in human urine analysis for the detection of Parkinson's disease bio-indicators 4-dihydroxyphenylacetic acid (DOPAC) and dopamine (DA). In this work, carboxyl functionalized ferric oxide served as a magnetic core, laying a solid foundation for batch detection. Hyperbranched polyethylenimine, whose abundant amino groups can provide multiple interaction forces to templates with high affinity, is employed as a functional monomer. Relative to single-template MIPs, D-mag-MIPs achieve the detection of dual bio-indicators in a one-time test, reducing the false positive result probability and enhancing the detection accuracy. The proposed methodology has been evaluated to exhibit good anti-interference, satisfactory precision, low detection limits, wide linear ranges and fast batch detection for DA and DOPAC. This work thus offers an alternative and efficient pathway for convenient batch detection of dual bio-indicators from biofluids at once."
+      },
+      {
+        "paperId": "44c7e952cc5763670da4da6b2ea3dcc65ad72a97",
+        "externalIds": {
+          "PubMedCentral": "9393236",
+          "DOI": "10.3389/fchem.2022.959422",
+          "CorpusId": 251372992,
+          "PubMed": "36003612"
+        },
+        "title": "Recent progress of catalytic methane combustion over transition metal oxide catalysts",
+        "year": 2022,
+        "citationCount": 33,
+        "openAccessPdf": {
+          "url": "https://www.frontiersin.org/articles/10.3389/fchem.2022.959422/pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9393236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "120625039",
+            "name": "Yuan Gao"
+          },
+          {
+            "authorId": "2100423003",
+            "name": "MingXin Jiang"
+          },
+          {
+            "authorId": "49576068",
+            "name": "Liu Yang"
+          },
+          {
+            "authorId": "2118395021",
+            "name": "Zhuo Li"
+          },
+          {
+            "authorId": "2075303949",
+            "name": "F. Tian"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          }
+        ],
+        "abstract": "Methane (CH4) is one of the cleanest fossil fuel resources and is playing an increasingly indispensable role in our way to carbon neutrality, by providing less carbon-intensive heat and electricity worldwide. On the other hand, the atmospheric concentration of CH4 has raced past 1,900 ppb in 2021, almost triple its pre-industrial levels. As a greenhouse gas at least 86 times as potent as carbon dioxide (CO2) over 20 years, CH4 is becoming a major threat to the global goal of deviating Earth temperature from the +2°C scenario. Consequently, all CH4-powered facilities must be strictly coupled with remediation plans for unburned CH4 in the exhaust to avoid further exacerbating the environmental stress, among which catalytic CH4 combustion (CMC) is one of the most effective strategies to solve this issue. Most current CMC catalysts are noble-metal-based owing to their outstanding C–H bond activation capability, while their high cost and poor thermal stability have driven the search for alternative options, among which transition metal oxide (TMO) catalysts have attracted extensive attention due to their Earth abundance, high thermal stability, variable oxidation states, rich acidic and basic sites, etc. To date, many TMO catalysts have shown comparable catalytic performance with that of noble metals, while their fundamental reaction mechanisms are explored to a much less extent and remain to be controversial, which hinders the further optimization of the TMO catalytic systems. Therefore, in this review, we provide a systematic compilation of the recent research advances in TMO-based CMC reactions, together with their detailed reaction mechanisms. We start with introducing the scientific fundamentals of the CMC reaction itself as well as the unique and desirable features of TMOs applied in CMC, followed by a detailed introduction of four different kinetic reaction models proposed for the reactions. Next, we categorize the TMOs of interests into single and hybrid systems, summarizing their specific morphology characterization, catalytic performance, kinetic properties, with special emphasis on the reaction mechanisms and interfacial properties. Finally, we conclude the review with a summary and outlook on the TMOs for practical CMC applications. In addition, we also further prospect the enormous potentials of TMOs in producing value-added chemicals beyond combustion, such as direct partial oxidation to methanol."
+      },
+      {
+        "paperId": "51bd8246c8a3285fc1a41d621f8057f4f6085385",
+        "externalIds": {
+          "DOI": "10.1016/j.fuel.2022.124706",
+          "CorpusId": 249303800
+        },
+        "title": "Emerging Dual-Functional 2D transition metal oxides for carbon capture and Utilization: A review",
+        "year": 2022,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.fuel.2022.124706?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.fuel.2022.124706, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "102438386",
+            "name": "Liuqingqing Yang"
+          },
+          {
+            "authorId": "1395795709",
+            "name": "Jake Heinlein"
+          },
+          {
+            "authorId": "2057560439",
+            "name": "C. Hua"
+          },
+          {
+            "authorId": "2057939053",
+            "name": "Ruixia Gao"
+          },
+          {
+            "authorId": "2122825489",
+            "name": "Shu Hu"
+          },
+          {
+            "authorId": "2105819041",
+            "name": "Lisa Pfefferle"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ab17f665a92725c9cd7b875686a49133c723b44f",
+        "externalIds": {
+          "DOI": "10.1021/acs.analchem.2c00984",
+          "CorpusId": 250643457,
+          "PubMed": "35849826"
+        },
+        "title": "Aggregation and Binding-Directed FRET Modulation of Conjugated Polymer Materials for Selective and Point-of-Care Monitoring of Serum Albumins.",
+        "year": 2022,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.analchem.2c00984?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.analchem.2c00984, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39919100",
+            "name": "Sameer Hussain"
+          },
+          {
+            "authorId": "2145309505",
+            "name": "Xi Chen"
+          },
+          {
+            "authorId": "2135747857",
+            "name": "Chaofeng Wang"
+          },
+          {
+            "authorId": "49897395",
+            "name": "Yi Hao"
+          },
+          {
+            "authorId": "2088598275",
+            "name": "Xuemeng Tian"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2152908587",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "40602326",
+            "name": "M. Shahid"
+          },
+          {
+            "authorId": "2988706",
+            "name": "P. Iyer"
+          },
+          {
+            "authorId": "6010741",
+            "name": "Ruixia Gao"
+          }
+        ],
+        "abstract": "Nonspecific interactions of conjugated polymers (CPs) with various proteins prove to be a major impediment for researchers when designing a suitable CP-based probe for the amplified and selective recognition of particular proteins in complex body fluids. Herein, a new strategy is presented for the precise and specific monitoring of clinically important serum albumin (SA) proteins at the nanomolar level using fluorescence resonance energy transfer (FRET)-modulated CP-surfactant ensembles as superior sensing materials. In brief, the newly designed color-tunable CP PF-DBT-Im undergoes intense aggregation with the surfactant sodium dodecyl sulfate (SDS), enabling drastic change in the emission color from violet to deep red due to intermolecular FRET. The emission of PF-DBT-Im/SDS ensembles then changed from deep red to magenta specifically on addition of SAs owing to the exclusive reverse FRET facilitated by synergistic effects of electrostatic interactions, hydrophobic forces, and the comparatively high intrinsic quantum yield of SAs. Interestingly, PF-DBT-Im itself could not differentiate SAs from other proteins, demonstrating the superiority of the PF-DBT-Im/SDS self-assembly over PF-DBT-Im. Finally, an affordable smartphone-integrated point-of-care (PoC) device is also fabricated as a proof-of-concept for the on-site and rapid monitoring of SAs, validating the potential of the system in long-term clinical applications."
+      },
+      {
+        "paperId": "d92940e26cc9e77971a559e2cf704d2c627bb775",
+        "externalIds": {
+          "DOI": "10.1021/acs.chemmater.2c01840",
+          "CorpusId": 252153807
+        },
+        "title": "Engineering the Surface Chemistry of Colloidal InP Quantum Dots for Charge Transport",
+        "year": 2022,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.chemmater.2c01840?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.chemmater.2c01840, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8200910",
+            "name": "T. Zhao"
+          },
+          {
+            "authorId": "145005714",
+            "name": "Qinghua Zhao"
+          },
+          {
+            "authorId": "2108382680",
+            "name": "Jaeyoung Lee"
+          },
+          {
+            "authorId": "50591754",
+            "name": "Shengsong Yang"
+          },
+          {
+            "authorId": "2113289426",
+            "name": "Han Wang"
+          },
+          {
+            "authorId": "114097703",
+            "name": "M. Chuang"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2071714450",
+            "name": "Sarah M Thompson"
+          },
+          {
+            "authorId": "2152756351",
+            "name": "Guannan Liu"
+          },
+          {
+            "authorId": "1796869",
+            "name": "Nuri Oh"
+          },
+          {
+            "authorId": "2945568",
+            "name": "C. Murray"
+          },
+          {
+            "authorId": "2455079",
+            "name": "C. Kagan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "213360d3a1d0e10fa167bef221e552abcb2ae9d9",
+        "externalIds": {
+          "DOI": "10.1073/pnas.2023552118",
+          "CorpusId": 231872657,
+          "PubMed": "33558245"
+        },
+        "title": "A coating strategy to achieve effective local charge separation for photocatalytic coevolution",
+        "year": 2021,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2023552118",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1073/pnas.2023552118?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1073/pnas.2023552118, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8200910",
+            "name": "T. Zhao"
+          },
+          {
+            "authorId": "2050667439",
+            "name": "Rito Yanagi"
+          },
+          {
+            "authorId": "47104004",
+            "name": "Yijie Xu"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2048055755",
+            "name": "Yuqi Song"
+          },
+          {
+            "authorId": "21231194",
+            "name": "Meiqi Yang"
+          },
+          {
+            "authorId": "1705609648",
+            "name": "Shu Hu"
+          }
+        ],
+        "abstract": "Significance Particulate photocatalysis is a promising approach to solar fuels production at scale. Herein, we present a general design by using conformal coatings and attaching nanoscale cocatalysts to achieve local charge separation and, at the same time, to stabilize photocatalysts that are easily photocorroded otherwise. With spatial charge separation, the nanometer-spaced reductive and oxidative surface sites can coevolve to produce H2 and O2, or to produce H2 and oxidize redox mediators, or to produce O2 and reduce redox mediators. This work investigates the charge separation strategy for the semiconductor/coating/cocatalyst structure both by tuning barrier height energetics and by building numerical models. Semiconductors of narrow bandgaps and high quantum efficiency have not been broadly utilized for photocatalytic coevolution of H2 and O2 via water splitting. One prominent issue is to develop effective protection strategies, which not only mitigate photocorrosion in an aqueous environment but also facilitate charge separation. Achieving local charge separation is especially challenging when these reductive and oxidative sites are placed only nanometers apart compared to two macroscopically separated electrodes in a photoelectrochemical cell. Additionally, the driving force of charge separation, namely the energetic difference in the barrier heights across the two type of sites, is small. Herein, we used conformal coatings attached by nanoscale cocatalysts to transform two classes of tunable bandgap semiconductors, i.e., CdS and GaInP2, into stable and efficient photocatalysts. We used hydrogen evolution and redox-mediator oxidation for model study, and further constructed a two-compartment solar fuel generator that separated stoichiometric H2 and O2 products. Distinct from the single charge-transfer direction reported for conventional protective coatings, the coating herein allows for concurrent injection of photoexcited electrons and holes through the coating. The energetic difference between reductive and oxidative catalytic sites was regulated by selectivity and local kinetics. Accordingly, the charge separation behavior was validated using numerical simulations. Following this design principle, the CdS/TiO2/Rh@CrOx photocatalysts evolved H2 while oxidizing reversible polysulfide redox mediators at a maximum rate of 90.6 μmol⋅h−1⋅cm−2 by stacking three panels. Powered by a solar cell, the redox-mediated solar water-splitting reactor regenerated the polysulfide repeatedly and achieved solar-to-hydrogen efficiency of 1.7%."
+      },
+      {
+        "paperId": "7c0994124ad47b6f492504bed127e82a8b7dfaac",
+        "externalIds": {
+          "MAG": "3154830895",
+          "DOI": "10.1016/J.CEJ.2021.129817",
+          "CorpusId": 234825085
+        },
+        "title": "Amphiphilic core-shell magnetic adsorbents for efficient removal and detection of phthalate esters",
+        "year": 2021,
+        "citationCount": 40,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.CEJ.2021.129817?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.CEJ.2021.129817, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49897395",
+            "name": "Yi Hao"
+          },
+          {
+            "authorId": "145684145",
+            "name": "G. Yuan"
+          },
+          {
+            "authorId": "32815270",
+            "name": "Luyao Gao"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2099648851",
+            "name": "N. Yingying"
+          },
+          {
+            "authorId": "39919100",
+            "name": "Sameer Hussain"
+          },
+          {
+            "authorId": "6010741",
+            "name": "Ruixia Gao"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          },
+          {
+            "authorId": "145222874",
+            "name": "M. Shahid"
+          },
+          {
+            "authorId": "153925759",
+            "name": "Sicen Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a2a8fb48655728f19970b4c1ccccd83be7b3433",
+        "externalIds": {
+          "MAG": "3155009867",
+          "DOI": "10.1039/D1GC00675D",
+          "CorpusId": 234864367
+        },
+        "title": "Layer-by-layer assembled magnetic molecularly imprinted nanoparticles for the highly specific recovery of luteolin from honeysuckle leaves",
+        "year": 2021,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/D1GC00675D?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/D1GC00675D, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2088598275",
+            "name": "Xuemeng Tian"
+          },
+          {
+            "authorId": "6010741",
+            "name": "Ruixia Gao"
+          },
+          {
+            "authorId": "2144333922",
+            "name": "Yue Wang"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "39919100",
+            "name": "Sameer Hussain"
+          },
+          {
+            "authorId": "1395795709",
+            "name": "Jake Heinlein"
+          },
+          {
+            "authorId": "2089056146",
+            "name": "Jiahao Tian"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          },
+          {
+            "authorId": "4373739",
+            "name": "Xiaoshuang Tang"
+          },
+          {
+            "authorId": "66033981",
+            "name": "Yuhai Tang"
+          }
+        ],
+        "abstract": "Nowadays, recovery of added-value compounds by pre-treatment and extraction has become imperative in the recycling and transformation of bio-waste. Hence, to achieve efficient bio-waste recycling and avoid the drawbacks of solvent and time consumption in traditional pre-treatment, a green and facile method of efficient separation and enrichment of luteolin (LTL) from honeysuckle leaves has been developed by green synthesis of novel magnetic molecularly imprinted polymers (Fe3O4-LTL-MIPs). The Fe3O4-LTL-MIPs were prepared in aqueous solution using polyethylenimine and dopamine as eco-friendly bifunctional monomers via layer-by-layer assembly onto the amino-modified Fe3O4 carriers. The thin sandwich-biscuit-like imprinting layer in Fe3O4-LTL-MIPs provides sufficient binding sites with enhanced uniformity and accessibility for the template molecules, thus, facilitating excellent recognition ability and rapid mass transfer. The obtained nanomaterials show homogeneous morphology, good crystallinity, satisfactory superparamagnetism, ultra-fast adsorption kinetics, high recognition ability, and excellent reusability. Meanwhile, the Fe3O4-LTL-MIPs as solid phase extraction adsorbents exhibit high efficiency for the separation and enrichment of LTL from the honeysuckle leaves combined with HPLC analyses. Therefore, the Fe3O4-LTL-MIPs could be potentially exploited as a feasible and efficient way to meet the goals of green chemistry for selectively recycling and enriching target compounds from complicated bio-waste matrices."
+      },
+      {
+        "paperId": "c91e710175458a4e81836991ad9c63d144bf6cb3",
+        "externalIds": {
+          "MAG": "3129390806",
+          "DOI": "10.1021/ACSANM.0C03215",
+          "CorpusId": 233943207
+        },
+        "title": "Multiwall Carbon Nanotubes Non-covalently Functionalized by Porphyrin–Sn Networks for Protein Adsorption",
+        "year": 2021,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACSANM.0C03215?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACSANM.0C03215, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2135747857",
+            "name": "Chaofeng Wang"
+          },
+          {
+            "authorId": "49897395",
+            "name": "Yi Hao"
+          },
+          {
+            "authorId": "2144333922",
+            "name": "Yue Wang"
+          },
+          {
+            "authorId": "151029007",
+            "name": "Huijia Song"
+          },
+          {
+            "authorId": "39919100",
+            "name": "Sameer Hussain"
+          },
+          {
+            "authorId": "6010741",
+            "name": "Ruixia Gao"
+          },
+          {
+            "authorId": "32815270",
+            "name": "Luyao Gao"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "47245588",
+            "name": "Guodong Zheng"
+          },
+          {
+            "authorId": "66033981",
+            "name": "Yuhai Tang"
+          }
+        ],
+        "abstract": "Multiwall carbon nanotubes (MWCNTs) were non-covalently functionalized by a uniform layer of a porphyrin–Sn network (denoted as MPT) via a facile one-pot solvothermal synthesis for enhancing protei..."
+      },
+      {
+        "paperId": "f6059eb845f4338499e6c216b9fe864650565708",
+        "externalIds": {
+          "DOI": "10.1016/j.foodchem.2021.129722",
+          "CorpusId": 233201470,
+          "PubMed": "33836357"
+        },
+        "title": "Novel bayberry-and-honeycomb-like magnetic surface molecularly imprinted polymers for the selective enrichment of rutin from Sophora japonica.",
+        "year": 2021,
+        "citationCount": 50,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.foodchem.2021.129722?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.foodchem.2021.129722, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "151029007",
+            "name": "Huijia Song"
+          },
+          {
+            "authorId": "151495733",
+            "name": "Haipin Zhang"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "6010741",
+            "name": "Ruixia Gao"
+          },
+          {
+            "authorId": "2144333922",
+            "name": "Yue Wang"
+          },
+          {
+            "authorId": "2142146683",
+            "name": "Wenting Wang"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          },
+          {
+            "authorId": "4373739",
+            "name": "Xiaoshuang Tang"
+          },
+          {
+            "authorId": "66033981",
+            "name": "Yuhai Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "02270a5a36388e0de01d951406a7657a40d7b2e2",
+        "externalIds": {
+          "MAG": "3087217186",
+          "DOI": "10.1021/jacs.0c07179",
+          "CorpusId": 221745617,
+          "PubMed": "32935987"
+        },
+        "title": "In situ Identification of Reaction Intermediates and Mechanistic Understandings of Methane Oxidation over Hematite: A Combined Experimental and Theoretical Study.",
+        "year": 2020,
+        "citationCount": 102,
+        "openAccessPdf": {
+          "url": "https://www.osti.gov/biblio/1838009",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jacs.0c07179?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jacs.0c07179, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "144644735",
+            "name": "Facheng Guo"
+          },
+          {
+            "authorId": "31436874",
+            "name": "Ke R. Yang"
+          },
+          {
+            "authorId": "1395795709",
+            "name": "Jake Heinlein"
+          },
+          {
+            "authorId": "93944902",
+            "name": "S. Bamonte"
+          },
+          {
+            "authorId": "114549981",
+            "name": "Jared Fee"
+          },
+          {
+            "authorId": "1705609648",
+            "name": "Shu Hu"
+          },
+          {
+            "authorId": "3027406",
+            "name": "S. Suib"
+          },
+          {
+            "authorId": "6144723",
+            "name": "G. L. Haller"
+          },
+          {
+            "authorId": "2114268342",
+            "name": "Victor S. Batista"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          }
+        ],
+        "abstract": "Effective methane utilization for either clean power generation or value-added chemical production has been a subject of growing attention worldwide for decades, yet challenges persist mostly in relation to methane activation under mild conditions. Here, we report hematite, an earth-abundant material, to be highly effective and thermally stable to catalyze methane combustion at low temperatures (< 500°C) with a low light-off temperature of 230°C and 100% selectivity to CO2. The reported performance is impressive and comparable to those of precious-metal-based catalysts, with a low apparent activation energy of 17.60 kcal·mol-1. Our theoretical analysis shows that such superior activity stems from a tetra-iron center with an antiferromagnetically coupled iron dimer on the hematite (110) surface, analogous to that of the methanotroph enzyme methane monooxygenase that activates methane at ambient conditions in nature. Isotopic oxygen tracer experiments support a Mars van Krevelen redox mechanism where CH4 is activated by reaction with a hematite surface oxygen first, followed by a catalytic cycle through a molecular-dioxygen-assisted pathway. Surface studies with in situ diffuse reflectance infrared Fourier transform spectroscopy (DRIFTS) and density functional theory (DFT) calculations reveal the evolution of reaction intermediates from a methoxy CH3-O-Fe, to a bridging bidentate formate b-HCOO-Fe, to a monodentate formate m-HCOO-Fe, before CO2 is eventually formed via a combination of thermal hydrogen-atom transfer (HAT) and proton-coupled electron transfer (PCET) processes. The elucidation of the reaction mechanism and the intermediate evolutionary profile may allow future development of catalytic syntheses of oxygenated products from CH4 in gas-phase heterogeneous catalysis."
+      },
+      {
+        "paperId": "74796a83e69fd911ff9eabd762a0c09d58e28a41",
+        "externalIds": {
+          "MAG": "3112638766",
+          "DOI": "10.1021/acsenergylett.0c02521",
+          "CorpusId": 230589234
+        },
+        "title": "Defect-Tolerant TiO2-Coated and Discretized Photoanodes for >600 h of Stable Photoelectrochemical Water Oxidation",
+        "year": 2020,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "https://authors.library.caltech.edu/records/zaj0j-qem58/files/nz0c02521_si_001.pdf?download=1",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsenergylett.0c02521?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsenergylett.0c02521, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2012173667",
+            "name": "Xin Shen"
+          },
+          {
+            "authorId": "3962227",
+            "name": "Maoqing Yao"
+          },
+          {
+            "authorId": "121253150",
+            "name": "K. Sun"
+          },
+          {
+            "authorId": "8200910",
+            "name": "T. Zhao"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "3738202",
+            "name": "Chunyung Chi"
+          },
+          {
+            "authorId": "145791740",
+            "name": "Chongwu Zhou"
+          },
+          {
+            "authorId": "35214244",
+            "name": "P. Dapkus"
+          },
+          {
+            "authorId": "144276623",
+            "name": "N. Lewis"
+          },
+          {
+            "authorId": "1705609648",
+            "name": "Shu Hu"
+          }
+        ],
+        "abstract": "Arrays of GaAs nanowires have been grown by selective-area metal–organic chemical-vapor deposition (MOCVD) onto photoactive planar Si substrates. This tandem, vertical-wire-array-on-planar absorber..."
+      },
+      {
+        "paperId": "b9e56ceb1b0f1d0eb85dd237b4390ca6c4ce1e60",
+        "externalIds": {
+          "MAG": "3162063013",
+          "DOI": "10.21203/rs.3.rs-78917/v1",
+          "CorpusId": 236843581
+        },
+        "title": "A Coating Strategy for Coevolving Photocatalysis to Stabilise Visible-Light Absorbing Semiconductors",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.21203/rs.3.rs-78917/v1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21203/rs.3.rs-78917/v1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8200910",
+            "name": "T. Zhao"
+          },
+          {
+            "authorId": "2050667439",
+            "name": "Rito Yanagi"
+          },
+          {
+            "authorId": "47104004",
+            "name": "Yijie Xu"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2048055755",
+            "name": "Yuqi Song"
+          },
+          {
+            "authorId": "21231194",
+            "name": "Meiqi Yang"
+          },
+          {
+            "authorId": "1705609648",
+            "name": "Shu Hu"
+          }
+        ],
+        "abstract": "\n Semiconductors of narrow bandgaps and high quantum efficiency have not been successfully utilised for coevolving photocatalysis despite the widely demonstrated protective coating schemes. Herein, we showcase a general strategy of using conformal coatings and cocatalysts energetic properties to transform CdS powders and GaInP2 films into stable and efficient photocatalysts for coevolution of H2 and reversible redox couples. A scalable redox-mediated solar water-splitting reactor was constructed, regenerating the redox mediators while evolving O2 in a separate compartment. Distinct from the single direction of charge transfer found with conventional photoelectrode stabilisation, the coating herein allows both photo-excited electrons and holes to spatially separate and inject simultaneously to the respective reductive and oxidative sites. With TiO2 stabilisation, CdS particles produced H2 continuously for 150 hours. Under simulated sunlight, solar-to-hydrogen (STH) efficiency of 5.9% and 9.4% can be achieved for the CdS and GaInP2 panels, respectively, by stacking multiple panels and matching the rate of redox regeneration to that of H2 production."
+      },
+      {
+        "paperId": "3191b271f1e4ca41bb61468d4453e884265fff57",
+        "externalIds": {
+          "MAG": "2968669801",
+          "DOI": "10.1039/c9nr06078b",
+          "CorpusId": 201662035,
+          "PubMed": "31461104"
+        },
+        "title": "Catalytic manganese oxide nanostructures for the reverse water gas shift reaction.",
+        "year": 2019,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://www.osti.gov/biblio/1598231",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c9nr06078b?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c9nr06078b, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "31436874",
+            "name": "Ke R. Yang"
+          },
+          {
+            "authorId": "2112220730",
+            "name": "Ziwei Yu"
+          },
+          {
+            "authorId": "15093340",
+            "name": "Z. Fishman"
+          },
+          {
+            "authorId": "35384102",
+            "name": "Laura Achola"
+          },
+          {
+            "authorId": "92929552",
+            "name": "Zachary M. Tobin"
+          },
+          {
+            "authorId": "1395795709",
+            "name": "Jake Heinlein"
+          },
+          {
+            "authorId": "1705609648",
+            "name": "Shu Hu"
+          },
+          {
+            "authorId": "3027406",
+            "name": "S. Suib"
+          },
+          {
+            "authorId": "2370351128",
+            "name": "Victor S. Batista"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          }
+        ],
+        "abstract": "Understanding the fundamental structure-property relationships of nanomaterials is critical for many catalytic applications as they comprise of the catalyst designing principles. Here, we develop efficient synthetic methods to prepare various MnO2 structures and investigate their catalytic performance as applied to the reverse Water Gas Shift (rWGS) reaction. We show that the support-free MnO derived from MnO2 1D, 2D and 3D nanostructures are highly selective (100% CO2 to CO), thermally stable catalysts (850 °C) and differently effective in the rWGS. Up to 50% conversion is observed, with a H2/CO2 feed-in ratio of 1 : 1. From both experiments and DFT calculations, we find the MnO2 morphology plays a critical role in governing the catalytic behaviors since it affects the predominant facets exposed under reaction conditions as well as the intercalation of K+ as a structural building block, substantially affecting the gas-solid interactions. The relative adsorption energy of reactant (CO2) and product (CO), ΔE = Eads(CO2) - Eads(CO), is found to correlate linearly with the catalytic activity, implying a structure-function relationship. The strong correlation found between Eads(CO2) - Eads(CO), or more generally, Eads(R) - Eads(P), and catalytic activity makes ΔE a useful descriptor for characterization of efficient catalysts involving gas-solid interactions beyond the rWGS."
+      },
+      {
+        "paperId": "3c509a69617953d32d9763349cf08f8b2e3f4324",
+        "externalIds": {
+          "MAG": "2978480485",
+          "DOI": "10.1021/acs.langmuir.9b02428",
+          "CorpusId": 203624281,
+          "PubMed": "31573209"
+        },
+        "title": "Shape-Dependent Interactions of Manganese Oxide Nanomaterials with Lipid Bilayer Vesicles.",
+        "year": 2019,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1021/acs.langmuir.9b02428.s001",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.langmuir.9b02428?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.langmuir.9b02428, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31705211",
+            "name": "I. Zucker"
+          },
+          {
+            "authorId": "89111446",
+            "name": "S. Hashmi"
+          },
+          {
+            "authorId": "46478366",
+            "name": "Jason Yang"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          },
+          {
+            "authorId": "2896168",
+            "name": "M. Elimelech"
+          }
+        ],
+        "abstract": "Interactions of transition-metal-oxide nanomaterials with biological membranes have important environmental implications and applications in ecotoxicity and life-cycle assessment analysis. In this study, we quantitatively assess the impact of MnO2 nanomaterial morphology-1-dimentional (1D) nanowires, 2D nanosheets, and 3D nanoflowers-on their interaction with phospholipid vesicles as a model for biological membranes. Confocal microscopy suggests visual evidence for the interaction of undisrupted vesicles with dispersed MnO2 nanomaterials of different morphologies, and it further supports the observation that minimal dye leakage of the vesicle inner solution was detected during the interaction with MnO2 nanomaterials during the dye leakage assay. Upon titration of vesicles to dispersions of MnO2 nanowires, nanosheets, and nanoflowers, each roughly 10 times larger than the vesicles, dynamic light scattering reveals two diffusive time scales associated with aggregates in the mixture. While the longer time scale corresponds to the dispersed MnO2 control population, the appearance of a shorter timescale with vesicle addition indicates interaction between the dispersed metal oxide nanomaterials and the vesicles. The interaction is shape-dependent, being more pronounced for MnO2 nanowires than for nanosheets and nanoflowers. Furthermore, the shorter diffusive time scale is intermediate between the vesicle and nanomaterial controls, which may suggest a degree of metal oxide aggregate breakup. Vesicle adsorption isotherms and zeta potential measurements during titration corroborate vesicle attachment on the nanomaterials. Our results suggest that dispersed nanomaterial shape plays an important role in mediating non-destructive vesicle-nanomaterial interactions and that lipid vesicles act as efficient surfactants for MnO2 nanomaterials."
+      },
+      {
+        "paperId": "4b036a5a5e18e24245efd11fe34b181ba6b646da",
+        "externalIds": {
+          "MAG": "2899405871",
+          "DOI": "10.1021/ACS.IECR.8B04141",
+          "CorpusId": 104744126
+        },
+        "title": "Catalytic Hydrogenation of Octanoic Acid in the Gaseous Phase on Ni Catalysts: The Effect of Support Species and Structure",
+        "year": 2018,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACS.IECR.8B04141?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACS.IECR.8B04141, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149050838",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "98344678",
+            "name": "W. Bai"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          },
+          {
+            "authorId": "9355343",
+            "name": "Suitao Qi"
+          },
+          {
+            "authorId": "7861220",
+            "name": "Yulong Wu"
+          }
+        ],
+        "abstract": "Octanoic acid was chosen as the biomass model for studying the catalytic hydrogenation reaction. The effect of support species and structure on catalytic activity was studied in this work. Ni nanoparticles supported on metal oxide supports (ZrO2, SiO2, Al2O3, and TiO2) were characterized and examined for their catalytic properties. Ni/ZrO2 exhibited high catalytic activity with 68.7% octanoic acid conversion owing to favorable hydrogen dissociation and spillover on Ni/ZrO2. Upon further study, Ni/ZrO2 with a three-dimensional ordered microporous structure (3DOM-ZrO2) and a hollow spherical structure (HS-ZrO2) has been prepared for octanoic acid catalytic hydrogenation. Compared to traditional structures, a catalyst with the 3DOM structure is beneficial for efficient contact of reactants and catalysts in heterogeneous catalysis. The reactant fluids efficiently contacted with the catalytic active center in the 3DOM structure catalyst promoting the catalytic activity, which was simulated by computational flu..."
+      },
+      {
+        "paperId": "6bf51c876912458e5ffb7d992f3f8ff1e899ea28",
+        "externalIds": {
+          "DOI": "10.1002/cctc.201800907",
+          "CorpusId": 242072339
+        },
+        "title": "Phenol Catalytic Hydrogenation over Palladium Nanoparticles Supported on Metal-Organic Frameworks in the Aqueous Phase",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cctc.201800907",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/cctc.201800907?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/cctc.201800907, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149050838",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          },
+          {
+            "authorId": "33844308",
+            "name": "W. Pu"
+          },
+          {
+            "authorId": "7861220",
+            "name": "Yulong Wu"
+          },
+          {
+            "authorId": "9355343",
+            "name": "Suitao Qi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7a1fae08db9ec6fd0dc18e86bb9888f80c8a9c0f",
+        "externalIds": {
+          "MAG": "2886209502",
+          "DOI": "10.1016/J.APCATA.2018.07.013",
+          "CorpusId": 105481475
+        },
+        "title": "Improvement of furanic diether selectivity by adjusting Brønsted and Lewis acidity",
+        "year": 2018,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APCATA.2018.07.013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APCATA.2018.07.013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2117162113",
+            "name": "Wenting Fang"
+          },
+          {
+            "authorId": "14724026",
+            "name": "Hualei Hu"
+          },
+          {
+            "authorId": "2052289820",
+            "name": "P. Dong"
+          },
+          {
+            "authorId": "7724367",
+            "name": "Zhongsen Ma"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "2152508089",
+            "name": "Lei Wang"
+          },
+          {
+            "authorId": "2108065337",
+            "name": "Yajie Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b36ab9604804d99d3dceb51a053fd99fe3c9c944",
+        "externalIds": {
+          "MAG": "2796880553",
+          "DOI": "10.1002/cctc.201800211",
+          "CorpusId": 103022637
+        },
+        "title": "Phenol Catalytic Hydrogenation over Palladium Nanoparticles Supported on Metal‐Organic Frameworks in the Aqueous Phase",
+        "year": 2018,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/cctc.201800211?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/cctc.201800211, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149050838",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          },
+          {
+            "authorId": "33844308",
+            "name": "W. Pu"
+          },
+          {
+            "authorId": "7861220",
+            "name": "Yulong Wu"
+          },
+          {
+            "authorId": "9355343",
+            "name": "Suitao Qi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d2fc31838441accb21af4c7c3539eba143308a36",
+        "externalIds": {
+          "MAG": "2808930704",
+          "DOI": "10.1002/CCTC.201800904",
+          "CorpusId": 103770104
+        },
+        "title": "Front Cover: Phenol Catalytic Hydrogenation over Palladium Nanoparticles Supported on Metal-Organic Frameworks in the Aqueous Phase (ChemCatChem 12/2018)",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cctc.201800904",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/CCTC.201800904?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/CCTC.201800904, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149050838",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          },
+          {
+            "authorId": "33844308",
+            "name": "W. Pu"
+          },
+          {
+            "authorId": "7861220",
+            "name": "Yulong Wu"
+          },
+          {
+            "authorId": "9355343",
+            "name": "Suitao Qi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f2573b30935020bc21d415badd4084de8eee93a6",
+        "externalIds": {
+          "MAG": "2781936087",
+          "DOI": "10.1021/jacs.7b11654",
+          "CorpusId": 207187863,
+          "PubMed": "29298055"
+        },
+        "title": "Hydrophobic CuO Nanosheets Functionalized with Organic Adsorbates.",
+        "year": 2018,
+        "citationCount": 62,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jacs.7b11654?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jacs.7b11654, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "15093340",
+            "name": "Z. Fishman"
+          },
+          {
+            "authorId": "31436874",
+            "name": "Ke R. Yang"
+          },
+          {
+            "authorId": "2073402151",
+            "name": "Brandon Ortiz"
+          },
+          {
+            "authorId": "150952511",
+            "name": "Chaolun Liu"
+          },
+          {
+            "authorId": "32873682",
+            "name": "Julia Goldsamt"
+          },
+          {
+            "authorId": "2114268342",
+            "name": "Victor S. Batista"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "77118d032369a80ebc13c36ebced463607cd237c",
+        "externalIds": {
+          "MAG": "2749984922",
+          "DOI": "10.1039/c7nr03522e",
+          "CorpusId": 206102580,
+          "PubMed": "28832044"
+        },
+        "title": "Hard templating ultrathin polycrystalline hematite nanosheets: effect of nano-dimension on CO2 to CO conversion via the reverse water-gas shift reaction.",
+        "year": 2017,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c7nr03522e?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c7nr03522e, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "15093340",
+            "name": "Z. Fishman"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "31436874",
+            "name": "Ke R. Yang"
+          },
+          {
+            "authorId": "15295671",
+            "name": "A. Lounsbury"
+          },
+          {
+            "authorId": "1410028058",
+            "name": "Junqing Zhu"
+          },
+          {
+            "authorId": "2072582424",
+            "name": "Thanh Minh Tran"
+          },
+          {
+            "authorId": "5474667",
+            "name": "J. Zimmerman"
+          },
+          {
+            "authorId": "2370351128",
+            "name": "Victor S. Batista"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c349688dbc0538ccea32278f80656f109c2dfeff",
+        "externalIds": {
+          "MAG": "2500806747",
+          "DOI": "10.1021/jacs.6b05332",
+          "CorpusId": 303308,
+          "PubMed": "27454546"
+        },
+        "title": "Fundamental Role of Oxygen Stoichiometry in Controlling the Band Gap and Reactivity of Cupric Oxide Nanosheets.",
+        "year": 2016,
+        "citationCount": 40,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/jacs.6b05332?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/jacs.6b05332, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "15093340",
+            "name": "Z. Fishman"
+          },
+          {
+            "authorId": "10684257",
+            "name": "Benjamin Rudshteyn"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "49167242",
+            "name": "Bolun Liu"
+          },
+          {
+            "authorId": "39484804",
+            "name": "Subhajyoti Chaudhuri"
+          },
+          {
+            "authorId": "8067750",
+            "name": "M. Askerka"
+          },
+          {
+            "authorId": "6144723",
+            "name": "G. L. Haller"
+          },
+          {
+            "authorId": "2370351128",
+            "name": "Victor S. Batista"
+          },
+          {
+            "authorId": "5198588",
+            "name": "L. Pfefferle"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f59aa7416afae15856d43cffe8b476849c23239c",
+        "externalIds": {
+          "DOI": "10.1016/j.cej.2022.139429",
+          "CorpusId": 252558349
+        },
+        "title": "In-situ construction of carbon cloth-supported amorphous/crystalline hybrid NiCo-sulfide with permeable concrete-like morphology for high-performance solid-state hybrid supercapacitors",
+        "year": null,
+        "citationCount": 56,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.cej.2022.139429?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.cej.2022.139429, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "116636240",
+            "name": "Xingchang Tang"
+          },
+          {
+            "authorId": "2109767980",
+            "name": "Jingruo Wang"
+          },
+          {
+            "authorId": "1633087614",
+            "name": "Deyi Zhang"
+          },
+          {
+            "authorId": "2023701957",
+            "name": "Bing Wang"
+          },
+          {
+            "authorId": "30551024",
+            "name": "Xuedong Xia"
+          },
+          {
+            "authorId": "2150590645",
+            "name": "Xianxin Meng"
+          },
+          {
+            "authorId": "2152229101",
+            "name": "Biao Yang"
+          },
+          {
+            "authorId": "2236889",
+            "name": "Jianpeng Chen"
+          },
+          {
+            "authorId": "49990933",
+            "name": "Yulian He"
+          },
+          {
+            "authorId": "114687744",
+            "name": "Z. Han"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

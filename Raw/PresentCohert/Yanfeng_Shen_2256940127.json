@@ -1,0 +1,625 @@
+{
+  "name": "Yanfeng Shen",
+  "author_ids": [
+    "2256940127",
+    "2335549686"
+  ],
+  "author_data": {
+    "authorId": "2256940127",
+    "name": "Yanfeng Shen",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "176eac28790934246924a3f2240301ab2df60264",
+        "externalIds": {
+          "DOI": "10.1016/j.ultras.2025.107604",
+          "CorpusId": 276518840,
+          "PubMed": "40007346"
+        },
+        "title": "Zero group velocity mode nonlinear ultrasonics for fatigue crack detection.",
+        "year": 2025,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ultras.2025.107604?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ultras.2025.107604, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "51b759bc525b4176951032555993228960b54ffd",
+        "externalIds": {
+          "DOI": "10.1088/1361-665X/ade91f",
+          "CorpusId": 282480316
+        },
+        "title": "Self-sensing piezoelectric composite structures leveraging dispersed electro–mechanical impedance spectral measurements",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1361-665X/ade91f?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1361-665X/ade91f, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2205071685",
+            "name": "Shulong Zhou"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2256939395",
+            "name": "Chunquan Wang"
+          },
+          {
+            "authorId": "2256937916",
+            "name": "Bao Wang"
+          },
+          {
+            "authorId": "2257354757",
+            "name": "Yuan Tian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cc52ef52982411e9deb6baf25f7aac67744b0371",
+        "externalIds": {
+          "DOI": "10.1177/14759217251343880",
+          "CorpusId": 280139750
+        },
+        "title": "Piezoelectric composite frequency steerable acoustic transducers for impact monitoring",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/14759217251343880?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/14759217251343880, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2205071685",
+            "name": "Shulong Zhou"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2256939395",
+            "name": "Chunquan Wang"
+          },
+          {
+            "authorId": "2256937916",
+            "name": "Bao Wang"
+          },
+          {
+            "authorId": "2257354757",
+            "name": "Yuan Tian"
+          }
+        ],
+        "abstract": "This paper presents a novel piezoelectric composite frequency steerable acoustic transducers (PC-FSATs) for impact monitoring. Unlike conventional impact monitoring systems, which generally demand dense sensor networks and complex detection algorithms, PC-FSATs utilize merely two channels for achieving large-area monitoring, rendering significant system simplification and cost reduction. The PC-FSATs leverage the frequency-dependent spatial filtering mechanism, establishing a direct correlation between the elastic wave propagation direction and the frequency content of the received signal. By identifying the frequency components of the incident wave, the impact orientation can be accurately evaluated. The proposed PC-FSAT is comprised of flexible printed circuits with embedded, radially oriented piezoceramic fibers sandwiched within the central layers, which augments the transducer’s directional sensitivity while imparting favorable sensor flexibility. This research initiates with the analytical formulation of the frequency-wavenumber beam steering mechanism for the transducer design. Subsequently, finite element simulations are carried out to demonstrate the impact detection principle. Furthermore, impact monitoring and localization experiments are performed on a drop-ball platform. The results demonstrate that the proposed system can accurately locate the impact event with only a pair of transducers. This novel transducer offers a promising solution for the development of cost-effective, reliable, and versatile impact monitoring systems, with potential applications in industries such as aerospace, automotive, and civil engineering. The paper finishes with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "da8df334108fd552a722bb731bdf9919da875ae3",
+        "externalIds": {
+          "DOI": "10.12783/shm2025/37431",
+          "CorpusId": 282199291
+        },
+        "title": "Distinctive Features of Zero Group Velocity Guided Waves for Damage Detection",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.12783/shm2025/37431?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.12783/shm2025/37431, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          }
+        ],
+        "abstract": "This paper presents the recent progress from Active Materials and Intelligent Structures (AMIS) lab at Shanghai Jiao Tong University on utilizing special features of ZGV guided waves for damage detection. As the first part of this investigation, the Electro-Mechanical Impedance (EMI) method is studied, focusing on a special “trembling” phenomenon in the spectrum at the ZGV resonance. Finite Element Modeling (FEM) is performed to showcase such an interesting feature. It is found that the trembling feature following the resonance peak can serve as a special signature for ZGV modes identification and damage evaluation. Experiments on delamination detection is performed to demonstrate the superb sensitivity of the ZGV impedance technique. As the second part of this investigation, the nonlinear ZGV waves for fatigue damage detection is studied. The nonlinear interactions between guided waves and the fatigue crack generate second higher harmonics. Residing the second harmonics at the ZGV mode allows the nonlinear wave features to accumulate in the vicinity of the cracks. FEM simulations are carried out to demonstrate and analyze the special phenomenon. It is found that the second harmonic ZGV renders a much stronger nonlinear signature, which considerably enhances the damage detection sensitivity. The paper finishes with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "070ce5421b1e61b8d90ad4006cf2e598e6429dab",
+        "externalIds": {
+          "DOI": "10.1115/imece2024-143153",
+          "CorpusId": 275874400
+        },
+        "title": "Structural Health Monitoring of Wind Turbine Blades Utilizing Guided Waves",
+        "year": 2024,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2024-143153?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2024-143153, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "\n Wind turbine blades (WTBs), as crucial components of wind turbine generators, are susceptible to structural damage due to severe weather conditions during operation periods. This paper proposes an active structural health monitoring (SHM) system, leveraging guided waves for the WTBs diagnosis. It comprises electro-magnetic actuators, piezoelectric sensing units, and data acquisition and signal processing modules. An algorithm incorporating spectral wave energy and cross-correlation is developed for precise damage detection. To validate the system and algorithm, a simplified SHM system is implemented on a laboratory-scale WTB prototype. Artificial damage simulated by the bonded mass block can be accurately detected and located. For the subsequent phase, a full-scale test is conducted on a XX-192 WTB (anonymity of XX for confidential purpose), exceeding 90 meters in length and fixed on a foundation tower as a cantilever beam under fatigue tests. The practical durability and stability of the system is demonstrated, subjected to over 500,000 flapping and edging cyclic loadings. The system precisely detects the artificial delamination in the fashion of a bonded composite sample on the WTB, achieving the detection of a small delamination area of 80 mm* 30 mm. The paper culminates in summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "5b1b447617ebe2a12fc13d088348af84de9eb0a3",
+        "externalIds": {
+          "DOI": "10.1088/1361-665X/ad9715",
+          "CorpusId": 274295160
+        },
+        "title": "Active sensing of industrial fluid degradation via electro-mechanical impedance of a submerged piezoelectric wafer",
+        "year": 2024,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1361-665X/ad9715?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1361-665X/ad9715, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "Industrial fluids, such as lubricants and cutting compounds, are ubiquitous in diverse mechanical transmission systems and manufacturing scenarios. Throughout the operational lifespan, these fluids are vulnerable to degradation and contamination, rendering change of mechanical properties and loss of performance, therefore causing detrimental effects on subordinate machineries and product quality. To address such a concern, this article proposes an electro-mechanical impedance spectroscopy for the real-time monitoring of industrial fluids via a structure-fluid interactive piezoelectric sensor. To unravel the intricacies of the interactive mechanism between industrial fluids and the piezoelectric sensory device, an analytical model was established, with the influence of the fluid processed as an additional inertial load and dissipative viscosity. Meanwhile, finite element analysis was performed to scrutinize the nuanced influence of the fluid with fluid-structural interaction boundary condition and spring–damper dissipative elements. Parametric studies were conducted to evaluate the impedance spectral features arising from the fluid properties alterations. A damage index based on the amplitude and frequency shift of the impedance spectra can readily serve as a robust quantifier of fluid degradation severity. Ultimately, experimental tests were performed to validate against the analytical and finite element models. The glycerol–water-mixed fluid was utilized to verify the sensor’s sensitivity on density and viscosity alteration of the fluid. Two industrial fluids, gearbox lubricant and cutting fluid under various service periods, were employed to demonstrate the practical monitoring capability. This article culminates with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "63ef6dc0fcb3cefdc94308d40397b0793973ce2d",
+        "externalIds": {
+          "DOI": "10.1177/14759217241289872",
+          "CorpusId": 273623183
+        },
+        "title": "Entire loosening stage monitoring of bolted joints via nonlinear electro-mechanical impedance spectroscopy",
+        "year": 2024,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/14759217241289872?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/14759217241289872, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "This article proposes a nonlinear electro-mechanical impedance spectroscopy (NEMIS) methodology for the entire loosening stage monitoring of bolted joints. Unlike the conventional electro-mechanical impedance spectroscopy (EMIS) implemented in the frequency domain, NEMIS utilizes a temporal interrogating signal to procure the developed nonlinear impedance spectrum. It can harness the structural resonance information akin to the conventional EMIS, while concurrently capturing the contact acoustic nonlinearity (CAN) features with only one solitary Piezoelectric Wafer Active Sensor (PWAS). To elucidate the underlying principles of NEMIS, a comparative analysis juxtaposing the conventional EMIS, nonlinear ultrasonic techniques, and the proposed NEMIS was conducted. Subsequently, a reduced-order analytical model was established to simulate the rough contact interfaces of the bolted joints under various looseness states. Parametric studies were carried out to demonstrate the resonance deviation and nonlinear features resulting from the bolt looseness. Ultimately, the experimental implementation of NEMIS for the entire loosening stage monitoring of the bolted joint was performed compared with the conventional EMIS method. It was proved that NEMIS could detect both the incipient bolt loosening at an embryo stage and severe loosening of the bolted joint at the terminal period, integrating the continuous monitoring capability of conventional EMIS and the sensitivity of nonlinear ultrasonic methodology. The quantification on the severity of bolt loosening was accomplished via both linear and nonlinear damage indices, exhibiting a consistent trend with the gradations of bolt looseness. The article culminates in a summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "6899da6d64da48adbd71547da499eacaa9ca1bf5",
+        "externalIds": {
+          "DOI": "10.1117/12.3010690",
+          "CorpusId": 269684797
+        },
+        "title": "Distinctive trembling features following resonance peaks at zero group velocity frequencies in harmonic analysis",
+        "year": 2024,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.3010690?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.3010690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "The fascinating non-propagating lamb wave modes, Zero-Group-Velocity (ZGV) modes, have ignited profound research curiosity. ZGV modes possess the distinctive attribute of an elapsed group velocity with a finite nonzero wavenumber, indicating a spatially propagating wave package under a motionless envelope. This stationary mode engenders a localized resonance, confining the wave energy in the vicinity. These captivating phenomena have been scrutinized by researchers from the perspective of temporal and spatial domains. Nevertheless, it remains an uncharted frontier that how ZGV modes manifest their peculiarity for steady-state responses in harmonic analysis. Inspired by the unique trembling phenomenon following the appearance of ZGV resonance peaks, this paper aims at revealing the underlying mechanism and fundamental nature of the ZGV trembling phenomena in harmonic analysis, developing a deeper insight into lamb wave modes generation and propagation. The paper commences with the identification and extraction of ZGV modes under the frameworks of analytical analysis, serving as a reference for the subsequent analysis. This is followed by the construction of a finite element model for the implementation of harmonic analysis. Through the meticulous examination of displacement frequency spectra and dispersion curves, the trembling phenomenon following the ZGV resonances is visualized and evaluated. Ultimately, Electro-Mechanical Impedance Spectroscopy (EMIS) is employed to conduct the harmonic tests experimentally to validate the distinct trembling features. The distinct trembling features are attributed to the drastic fluctuations of participation factor for the emerging modes. This paper culminates with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "7c03465da0a6437766838fd1b8089c2cbf6735a0",
+        "externalIds": {
+          "DOI": "10.1115/imece2024-145303",
+          "CorpusId": 275877131
+        },
+        "title": "Damage Detection and Imaging for Composite Storage Tanks Utilizing Ultrasonic Guided Waves",
+        "year": 2024,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2024-145303?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2024-145303, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283100301",
+            "name": "Houfu Jiang"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2342076514",
+            "name": "Yegao Qu"
+          }
+        ],
+        "abstract": "\n Storage tanks, widely used for containing hazardous or high-pressure gases, are susceptible to damage due to factors like corrosion, cyclic inflations, and external impacts. The failure to promptly and accurately detect such damage can lead to catastrophic events, including leaks, explosions, and environmental contamination, posing severe risks to public health and safety. Moreover, timely detection plays a crucial role in maintaining the operational efficiency of storage facilities, avoiding costly downtime and ensuring compliance with strict safety regulations. Therefore, the detection of damage in storage tanks holds paramount importance in the realm of industrial safety and environmental conservation. Thus, this paper proposes the advancement of damage detection technology, utilizing the guided waves by detecting the variation of ultrasonic features for different damage conditions.\n By carrying out an in-depth theoretical analysis via Finite Element Modeling (FEM), the sensitivity of the probing ultrasonic wave characteristics is studied systematically. The effective generation of guided wave modes is investigated, where the pure wave mode excitation is accomplished through a tuning procedure. To realize the damage localization, a three-dimensional numerical model is established by considering random defects placed on the surface. Two arrays of active sensors are placed on the tank, in order to record and evaluate the signal amplitude variation, while the propagating waves are travelling along the composite structure. Consequently, via the comprehensive consideration of transducer dimensions, center frequency, and propagating wave modes, the most effective damage detection setup is achieved and the sensing signals are recorded by the piezoelectric wafer active sensors (PWAS). Simulation results show that significant features such as the variation of the signal amplitude are fully captured, which are related to the presence of the damage along the wave path. Additionally, the Time of Flight (TOF) of sensing signals could further provide indicative information for localizing the particular defect on the tank. By changing the size, location, and quantities of defects, the feasibility and accuracy of this damage detection method is verified through the numerical analysis. The characteristic features extracted from multiple received signals are combined to reconstruct a color map of the damage condition on the storage tank. Finally, based on the quantification algorithm, damage can be imaged, utilizing crossing propagation paths of guided waves. The findings of this research possess superb application potential for the damage detection in composite tanks for enhancing the safety of storage systems. This paper finishes with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "ea437747cf25df7ad4cfdd51104e4ff804e1628d",
+        "externalIds": {
+          "DOI": "10.1115/imece2024-145368",
+          "CorpusId": 275865311
+        },
+        "title": "Dense Spray-Coating Active Sensing Arrays for Health Monitoring of Composite Structures",
+        "year": 2024,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2024-145368?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2024-145368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2205071685",
+            "name": "Shulong Zhou"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2256939395",
+            "name": "Chunquan Wang"
+          },
+          {
+            "authorId": "2257354757",
+            "name": "Yuan Tian"
+          }
+        ],
+        "abstract": "\n This paper proposes a dense spray-coating active sensing arrays for composite structural health monitoring via the guided wave control. The actuation-sensing capability is realized by integrating piezoelectric nano-powder into a hosting matrix, followed by the formation of an active material layer on the composite surface through a spraying process. The actuation and sensing of guided wave mode can be achieved through the optimization of electrode configuration, in conjunction with dispersion effect. This research initiates with the analysis of the dispersion curves of composites to determine electrode parameters. Subsequently, three-dimensional numerical models in several array patterns, such as inter-digital type, comb types and irregular annular array, are meticulously constructed. Single-mode generation at one direction is achieved through the spatial distribution of array electrodes coupled with wavelength modulations in inter-digital array and comb array. At the same time, omnidirectional single-mode generation of irregular annular array is conducted through the electrode spatial distribution coupled with all direction wavelength modulations. Ultimately, the guided wave control performance is numerically investigated through exciting an anti-symmetric and a symmetric type guided wave mode in a multilayer composite plate. The numerical simulation shows that the proposed spray-coating system possesses great potential for future composite damage detection applications. The paper finishes with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "271ad92600629fd4685e40d38dc52c0de2c601b2",
+        "externalIds": {
+          "DOI": "10.12783/shm2023/36783",
+          "CorpusId": 266243440
+        },
+        "title": "ELECTRO-MECHANICAL IMPEDANCE SPECTROSCOPY LEVERAGING ZERO GROUP VELOCITY MODES FOR STRUCTURAL SENSING",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.12783/shm2023/36783?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.12783/shm2023/36783, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "This paper presents an Electro-Mechanical Impedance Spectroscopy (EMIS) leveraging zero group velocity (ZGV) modes for active structural sensing. EMIS employs a piezoelectric wafer active sensor (PWAS) as both the actuator and the receiver to achieve structural damage evaluation via structural resonances. Distinctive from the conventional EMIS methodology, this research exploits the ZGV modes originated from localized resonance in thickness direction. The ZGV modes possess the unique property of an elapsed group velocity with a finite nonzero wavenumber and can confine the wave energy within the vicinity of the excitation source. To develop an insight into the mechanism behind the ZGV modes, semianalytical finite element (SAFE) method is implemented to extract and identify the ZGV frequencies and wave modes. Parametric case studies are performed to examine the influence of geometric and material properties change. Subsequently, fully discretized finite element (FDFE) model considering the PWAS is established to conduct coupled-filed harmonic analysis. The obtained EMI spectra verify the capability of PWAS for exciting and identifying the ZGV modes. Ultimately, the experimental validations on aluminum plates bonded with PWAS transducers are carried out to demonstrate the practical feasibility to extract the ZGV modes. The ZGV frequencies are mutually verified in comparison with the SAFE and FDFE results and are in consistency with each other. This study excavates the potential of EMIS method exploiting ZGV resonance modes for the damage characterization."
+      },
+      {
+        "paperId": "3104dbb18ccb8a0a2c500ac8eea25e23571d512c",
+        "externalIds": {
+          "DOI": "10.1115/imece2023-112726",
+          "CorpusId": 267504049
+        },
+        "title": "Self-Sensing Piezoelectric Composite Structures via Generation and Reception of Ultrasonic Guided Waves",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2023-112726?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2023-112726, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2205071685",
+            "name": "Shulong Zhou"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "\n This paper proposes a novel family of intelligent piezoelectric composite structures for the purpose of establishing structural self-awareness via integrating the function of load bearing with the capability of transmitting and receiving high frequency mechanical waves. To develop a deep insight into the mechanism of the intelligent structure, coupled-field Finite Element Models (FEM) are constructed to conduct the transient dynamic analysis for understanding the wave propagation characteristics in piezoelectric composite beams. In particular, the model employs the Equivalent Average Parameter (EAP) method, utilizing overall and nominal quantities, in order to simulate the self-sensing composites. The guided wave generation and tuning characteristics are investigated utilizing the harmonic analysis model with absorbing boundary conditions. Furthermore, meticulously crafted through a continuous process of material ratio optimization and process step refinement, sample piezoelectric composite plates are fabricated to ensure the highest degree of sensitivity and reliability during experimental demonstration. A pitch-catch active sensing setup is utilized to verify the capability of the piezoelectric composites for generating and receiving ultrasonic guided wave. Moreover, a Scanning Laser Doppler Vibrometer (SLDV) is applied to visualize the waves generated in the structure for analyzing the propagation modes of ultrasonic guided waves in the piezoelectric composite material. The numerical simulations and experimental demonstrations showcase that the proposed piezoelectric composite system possesses great potential for realizing self-awareness for future intelligent structures. The paper finished with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "366a6f8f1fd0328f02b83815d9166f658b8b8e60",
+        "externalIds": {
+          "DOI": "10.1115/imece2023-112944",
+          "CorpusId": 267513765
+        },
+        "title": "Nonreciprocal Transmission of Lamb Waves via Surface-Bonded Elastic Metamaterial Diode",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2023-112944?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2023-112944, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283094277",
+            "name": "Hexuan Xu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "\n This paper presents two types of elastic meta-structural functional units with symmetric and antisymmetric layouts, synthetically collaborating for realizing one-way, nonreciprocal transmission of Lamb waves. The elastic meta-structural functional unit cells are comprised of Locally Resonant (LR) cylinders arranged in a periodic pattern bonded on an aluminum plate. The mechanism behind the metamaterial guided wave diode resides in the wave mode manipulation, including mode conversion and selective mode transmission. This study explores with a systematic parametric study on the antisymmetric elastic meta-structural unit cell with various shapes. The optimal configuration is determined from the parametric study to identify the most effective mode conversion performance. Highly effective mode conversion from S0 mode into A0 mode can be achieved by the antisymmetric units. The height of the unit cell stub and the amount of unit cells are respectively explored with a finite element model (FEM) using harmonic analysis. The performance of the proposed ultrasound mode convertor is further substantiated via the harmonic analysis of a metamaterial chain model, via showcasing the frequency spectrum of the transmitted wave modes. Subsequently, filtering of symmetric Lamb modes can be achieved by symmetric resonant elastic metamaterial. Modal analysis with Bloch-Floquet boundary condition is performed to obtain the dispersion features of the metamaterial system. By investigating the band structure and the resonant motions, a complete antisymmetric Lamb modes transmission band within the symmetric Lamb modes bandgap can be established in a wide frequency range. Afterwards, an elastic wave diode is constructed by combining the proposed unit cells for the nonreciprocal transmission manipulation of symmetric Lamb waves. The proposed nonreciprocal transmission capability may possess great potential for the purpose of one-way wave control and manipulation."
+      },
+      {
+        "paperId": "67f132e2047dc8df9123764504caf1015c38717f",
+        "externalIds": {
+          "DOI": "10.1115/imece2023-111669",
+          "CorpusId": 267503972
+        },
+        "title": "Industrial Fluid Degradation Monitoring With an Electromechanical Impedance Active Sensor",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2023-111669?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2023-111669, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "\n Industrial fluids, such as lubricant oil and cutting fluid, are ubiquitous in various manufacturing situations. During the service period, the industrial fluids are vulnerable to degradation and contamination, rendering the abnormal function of the subordinate machine and product quality. This paper proposes an Electro-Mechanical Impedance Spectroscopy (EMIS) for the real-time monitoring of industrial fluids degradation. To develop a profound understanding on the interaction mechanism between the industrial fluids and the piezoelectric sensory device, a three-dimensional analytical model is established. The influence of the fluid is processed as the additional inertial load and the dissipative viscosity. Meanwhile, Finite Element (FE) analysis is performed to examine the influence of the fluid and verify the analytical model. Fluid-Structural Interaction (FSI) is utilized to introduce the interaction at the interfaces, while the spring-damper element (COMBIN 14) is employed to simulate the viscosity of the fluid. Ultimately, the experimental assessment is performed to mutually validate the analytical and FE model, and to practically demonstrate the feasibility of the EMIS methodology for the real-time monitoring of fluid degradations. EMI index is exploited to quantify the severity of the degradation."
+      },
+      {
+        "paperId": "705fdc61e49395ee3dbd1a585d9cf4b41a6b3aad",
+        "externalIds": {
+          "DOI": "10.1115/qnde2023-118316",
+          "CorpusId": 263819489
+        },
+        "title": "Self-Sensing Piezoelectric Composite Structures using Disperse Electro-Mechanical Impedance Measurements",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/qnde2023-118316?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/qnde2023-118316, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2205071685",
+            "name": "Shulong Zhou"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2257354757",
+            "name": "Yuan Tian"
+          },
+          {
+            "authorId": "2256937916",
+            "name": "Bao Wang"
+          },
+          {
+            "authorId": "2256939395",
+            "name": "Chunquan Wang"
+          }
+        ],
+        "abstract": "\n This paper proposes a novel family of intelligent piezoelectric composite structures for the purpose of establishing structural self-awareness via disperse measurements of Electro-mechanical Impedance Spectroscopy (EMIS) methodology. The target of the current study aims at developing a functional composite material that embraces both load bearing and self-sensing capabilities at the same time. This is achieved by incorporating active material components, such as piezoelectric ingredients, in the structural component, forming a disperse and dense sensing grid, combined with active sensing methodologies. To develop a deep insight into the mechanism of the intelligent structure, coupled-field finite element models are constructed for verifying the feasibility of the EMIS for damage detection. In particular, the model employs the Equivalent Average Parameter (EAP) method, utilizing overall and nominal parameters, in order to simulate the self-sensing composites. A Root Mean Square Deviation (RMSD) damage metric is subsequently applied to determine the position of the structural damage. Furthermore, the manufacturing process of a piezoelectric composite beam structure is introduced in detail. meticulously crafted through a continuous process of material ratio optimization and process step refinement. Careful manufacturing parameters are explored to ensure the highest extent of sensitivity and reliability. Finally, experimental validation of the EMIS method is performed, showcasing the feasibility and accuracy of the impedance spectra for the damage location and quantification. The paper finished with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "d460680132acc8311d85aff57bedb72d797b7c69",
+        "externalIds": {
+          "DOI": "10.1115/imece2023-112029",
+          "CorpusId": 267504126
+        },
+        "title": "Residual Stress Evaluation of Multilayer Viscoelastic Composites Using Ultrasonic Acoustoelastic Effects",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2023-112029?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2023-112029, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283100301",
+            "name": "Houfu Jiang"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2283138703",
+            "name": "Tao Zhang"
+          }
+        ],
+        "abstract": "\n This paper proposes the advancement of residual stress evaluation technology, utilizing the ultrasonic acoustoelastic theory by detecting the variation of wave speed under different stress conditions. The target structure for nondestructive evaluation task is a typical multilayer, viscoelastic composite shell of a solid rocket motor. By carrying out an in-depth theoretical analysis with Finite Element Modeling (FEM), the sensing sensitivity of the probing ultrasonic wave characteristics are studied systematically. The effective generation of interface guided wave modes is investigated, where the pure wave mode excitation is accomplished. To monitor the residual stress state, a theoretical model is established by considering the stress gradient in each layer, indicating the current stress condition inside the testing object. Consequently, via the comprehensive consideration of transducer dimensions, center frequency, and the signal attenuation, the most effective residual stress monitoring setup is established and the sensing signals are recorded by piezoelectric wafer active sensors (PWAS) placing on the object. Finally, different values of prestress are applied to the object, while the nonlinear constitutive law of the layered materials is implemented. The pattern between the sensing signal and the residual stress state is identified. The amplitude and the Time of Flight (TOF) of sensing signals could provide indicative information for evaluating the residual stress state based on the acoustoelastic effects, including the change of wave speed under various prestress loading conditions. The findings of this research possess superb application potential for the evaluation of residual stresses in multilayer composites for enhancing manufacturing quality and avoiding unexpected failures in solid rocket motor industry. This paper finishes with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "d5810bae2c8b1a18f7dc996cadcbdf8ebb52e6e7",
+        "externalIds": {
+          "DOI": "10.1016/j.ymssp.2022.109749",
+          "CorpusId": 263462164
+        },
+        "title": "Nonlinear Electro-Mechanical Impedance Spectroscopy for fatigue crack monitoring",
+        "year": 2023,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.ymssp.2022.109749?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.ymssp.2022.109749, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2141918642",
+            "name": "Bo Zhang"
+          },
+          {
+            "authorId": "2268375348",
+            "name": "Wu Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d68c18127b4788eb942d0fcda99d0e7bca312ad4",
+        "externalIds": {
+          "DOI": "10.1115/qnde2023-108287",
+          "CorpusId": 263813955
+        },
+        "title": "Entire Torque Range Monitoring of Bolted Joints Via Nonlinear Electromechanical Impedance Spectroscopy (NEMIS)",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/qnde2023-108287?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/qnde2023-108287, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": "\n This paper proposes a Nonlinear Electro-mechanical Impedance Spectroscopy (NEMIS) methodology for the entire torque range monitoring of bolted joints. NEMIS utilizes a temporal interrogative signal to obtain the nonlinear impedance spectrum. It is capable of evaluating the structural resonance information as the conventional EMIS does and capturing the Contact Acoustic Nonlinearity (CAN) features simultaneously with only a single Piezoelectric Wafer Active Sensor (PWAS). A comparative illustration of the underlying mechanism behind the conventional EMIS, nonlinear ultrasonic techniques, and the proposed NEMIS was conducted. Subsequently, a reduced-order analytical model was established to simulate the variable rough interfaces of the bolted joints at different looseness stages. Parametric studies were carried out on the model to demonstrate the higher harmonics and vibro-acoustic modulation features from the bolt looseness. Ultimately, the experimental implementation of NEMIS for the entire torque range monitoring of a bolted joint was performed and compared with the conventional EMIS method. It was proved that NEMIS could detect both the incipient bolt loosening at an embryo stage and severe loosening of the bolted joints at the terminal period, combining the merits of the conventional EMIS and the nonlinear ultrasonic methodology. The paper finishes with summary, concluding remarks, and suggestions for future work."
+      },
+      {
+        "paperId": "efef24a207dc0d9ca6c95a6ed67ae6eede2b4fc1",
+        "externalIds": {
+          "DOI": "10.1115/qnde2023-118540",
+          "CorpusId": 263809781
+        },
+        "title": "Battery Health Monitoring using Guided Wave Signal Features",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/qnde2023-118540?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/qnde2023-118540, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2256848705",
+            "name": "Dongjing Lao"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          },
+          {
+            "authorId": "2256860577",
+            "name": "Shaoteng Ren"
+          },
+          {
+            "authorId": "2256946811",
+            "name": "Si Lin"
+          },
+          {
+            "authorId": "2257103163",
+            "name": "Fenglin Zhang"
+          }
+        ],
+        "abstract": "\n The high-speed development of the new energy industry and the renewable energy facilities have made battery energy storage critical for Electric Vehicles (EVs) and large-scale Energy Storage Systems (ESSs). However, the complexity of the internal chemical reactions and the uncertainty of the external service environment seriously affect the reliability of batteries. Therefore, Battery Management Systems (BMS) have become essential to monitor battery health and performance, detect potential issues at an early stage, improve safety, and reduce costs associated with battery maintenance and replacement. This paper proposes a Battery Health Monitoring (BHM) system based on guided wave signal features to monitor and predict State of Charge (SOC), State of Health (SOH), and Remaining Useful Life (RUL) of batteries. A data collection system is developed to realize the integration of wave generation and reception, with subsequent feature extraction of the recorded ultrasound signals and characterization in different forms, enabling the prediction of battery health status and early alert of rapid battery capacity deterioration. The proposed method is based on time-frequency analysis of ultrasonic responses and weighted averaging algorithms for signal feature extraction, which facilitates the acquisition of indicative trends corresponding to battery SOC, SOH, and RUL variations. Experimental results indicate that the system can achieve real-time monitoring of battery SOC cycles, obtain battery SOH trends and health warnings of severe battery aging, and accurately predict the decay rate of the standard battery capacity to achieve RUL estimation, thus demonstrating the excellent evaluating capability of the active sensing method in battery health monitoring."
+      },
+      {
+        "paperId": "41dfba88fdb20f8f4bca65b8c956f0e8a824760f",
+        "externalIds": {
+          "CorpusId": 266565524
+        },
+        "title": "FULLY DISCRETIZED FINITE ELEMENT ANALYSIS",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2152278783",
+            "name": "Runye Lu"
+          },
+          {
+            "authorId": "2256940127",
+            "name": "Yanfeng Shen"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

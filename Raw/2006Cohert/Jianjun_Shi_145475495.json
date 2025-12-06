@@ -1,0 +1,4127 @@
+{
+  "name": "Jianjun Shi",
+  "author_ids": [
+    "145475495"
+  ],
+  "author_data": {
+    "authorId": "145475495",
+    "name": "Jianjun Shi",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "7f67115d69727d2d2ea0aff306195bdd1b92923c",
+        "externalIds": {
+          "DOI": "10.1115/1.4053501",
+          "CorpusId": 245890581
+        },
+        "title": "FEA model based cautious automatic optimal shape control for fuselage assembly",
+        "year": 2022,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4053501?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4053501, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2131627597",
+            "name": "Zhen Zhong"
+          },
+          {
+            "authorId": "122883681",
+            "name": "Shancong Mou"
+          },
+          {
+            "authorId": "2067716908",
+            "name": "J. Hunt"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "\n In a half fuselage assembly process, shape control is vital for achieving ultra-high precision assembly. To achieve better shape adjustment, we need to determine the optimal location and force of each actuator to push and pull a fuselage to compensate for its initial shape distortion. The current practice achieves this goal by solving a surrogate model based optimization problem. However, there are two limitations of this surrogate model based method: (1) Low efficiency: Collecting training data for surrogate modeling from many FEA replications is time-consuming. (2) Non-optimality: The required number of FEA replications for building an accurate surrogate model will increase as the potential number of actuator locations increases. Therefore, the surrogate model can only be built on a limited number of prespecified potential actuator locations, which will lead to sub-optimal control results. To address these issues, this paper proposes an FEA model based automatic optimal shape control (AOSC) framework. This method directly loads the system equation from the FEA simulation platform to determine the optimal location and force of each actuator. Moreover, the proposed method further integrates the cautious control concept into the AOSC system to address model uncertainties in practice. The case study with industrial settings shows that the proposed Cautious AOSC method achieves higher control accuracy compared to the current industrial practice."
+      },
+      {
+        "paperId": "dbf920377683a8c4dd7acae0599d808d5521ac7e",
+        "externalIds": {
+          "DOI": "10.11159/icsta22.002",
+          "CorpusId": 251849328
+        },
+        "title": "Machine Learning Enabled Quality Improvement in Smart\nManufacturing Systems",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.11159/icsta22.002",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.11159/icsta22.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.11159/icsta22.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "In a smart manufacturing system, a large number of sensors are installed to monitor machine status, process variables, product quality, and the overall system performance. It is always a challenging problem on how to analyze those massive amounts of data effectively for cost reduction and quality improvements in all manufacturing companies. This presentation will discuss research opportunities, challenges, and advancements in this important research area, especially how machine learning concepts and algorithms can be used to solve challenging quality improvement problems. Examples of ongoing research projects will be used to articulate the frontiers of this research area. All examples come from real data and problem in industrial production systems. This presentation will emphasize the motivations of these research undertakings: challenges to be overcome, new methods that were developed, validation/implementation undertook, as well as the potential impacts."
+      },
+      {
+        "paperId": "8a131002fcc0273d5dc516d2e983b5116409589b",
+        "externalIds": {
+          "MAG": "3127932732",
+          "DOI": "10.1088/1755-1315/643/1/012089",
+          "CorpusId": 234121566
+        },
+        "title": "The nonlinear dynamic analysis of sediment particles near river bed",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://iopscience.iop.org/article/10.1088/1755-1315/643/1/012089/pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1755-1315/643/1/012089?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1755-1315/643/1/012089, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145832036",
+            "name": "F. Ma"
+          },
+          {
+            "authorId": "2200140046",
+            "name": "Chengjun Zhang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "According to the equation of discrete solid particles’ motion in arbitrary flow field, the dynamic characteristics and trajectories of sediment particles are discussed. The small disturbance method is used to analyze the stability of sediment particles at the equilibrium point, it is shown that the change of turbulence frequency will lead to the sudden change of sediment particles, under the condition of a certain periodic excitation amplitude; and under the condition of certain periodic excitation amplitude, the change of sediment particle size will also lead to the sudden change of sediment particle movement, All of the above prove that the movement of sediment particles near the river bed surface has a catastrophe."
+      },
+      {
+        "paperId": "865f5e1a8a3a23513a44021d3c68de00948052c3",
+        "externalIds": {
+          "MAG": "2792405342",
+          "DBLP": "journals/ivs/ShiJZGWS19",
+          "DOI": "10.1177/1473871617743239",
+          "CorpusId": 67222975
+        },
+        "title": "KernelGraph: Understanding the kernel in a graph",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1473871617743239?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1473871617743239, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2728980",
+            "name": "Weixing Ji"
+          },
+          {
+            "authorId": "2108088027",
+            "name": "Jingjing Zhang"
+          },
+          {
+            "authorId": "2116491600",
+            "name": "Zhiwei Gao"
+          },
+          {
+            "authorId": "2107970775",
+            "name": "Yizhuo Wang"
+          },
+          {
+            "authorId": "145327729",
+            "name": "Feng Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "40675fe57314df256006b6b0b5063857eaea7a11",
+        "externalIds": {
+          "DBLP": "journals/jaihc/ShiJGGWLS19",
+          "MAG": "2793667851",
+          "DOI": "10.1007/s12652-018-0701-y",
+          "CorpusId": 67252743
+        },
+        "title": "Ontology-based code snippets management in a cloud environment",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12652-018-0701-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12652-018-0701-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2728980",
+            "name": "Weixing Ji"
+          },
+          {
+            "authorId": "2116491600",
+            "name": "Zhiwei Gao"
+          },
+          {
+            "authorId": "2109998986",
+            "name": "Yujin Gao"
+          },
+          {
+            "authorId": "2107970775",
+            "name": "Yizhuo Wang"
+          },
+          {
+            "authorId": "2490341",
+            "name": "Xinyi Liao"
+          },
+          {
+            "authorId": "145327729",
+            "name": "Feng Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e02998daca72d74d3cd0f4600b4e8f7f279c8fae",
+        "externalIds": {
+          "MAG": "2807254136",
+          "DOI": "10.1049/cje.2018.03.015",
+          "CorpusId": 67067659
+        },
+        "title": "Linux Kernel Data Races in Recent 5 Years",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1049/cje.2018.03.015",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1049/cje.2018.03.015?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1049/cje.2018.03.015, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2728980",
+            "name": "Weixing Ji"
+          },
+          {
+            "authorId": "2107970775",
+            "name": "Yizhuo Wang"
+          },
+          {
+            "authorId": "2110790035",
+            "name": "Lifu Huang"
+          },
+          {
+            "authorId": "71950383",
+            "name": "Y. Guo"
+          },
+          {
+            "authorId": "145327729",
+            "name": "Feng Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fe6d1893aee14f8c44547bdc9df2141ccd070bcb",
+        "externalIds": {
+          "MAG": "2575477269",
+          "DOI": "10.1177/0954410016687597",
+          "CorpusId": 125232222
+        },
+        "title": "Optimal sliding model error feedback control for relative motion of Lorentz-augmented spacecraft",
+        "year": 2018,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/0954410016687597?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/0954410016687597, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144610709",
+            "name": "Lu Cao"
+          },
+          {
+            "authorId": "2109517339",
+            "name": "Zhidong Zhang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2136911420",
+            "name": "Yanrong Wang"
+          },
+          {
+            "authorId": "11307265",
+            "name": "Hengnian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "41f38f933d733872e7ccf46b424b2c82ae85a451",
+        "externalIds": {
+          "CorpusId": 28060046
+        },
+        "title": "Lithium-Ion Battery Internal Resistance Measurement Application in State-of-Charge Estimation Using the Extended Kalman Filter",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2119264704",
+            "name": "Dian Wang"
+          },
+          {
+            "authorId": "46933237",
+            "name": "Yun Bao"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5daae48693a19ea195c62fbcb6637a46fc9a4ea5",
+        "externalIds": {
+          "MAG": "2598223601",
+          "DOI": "10.1016/J.ASR.2017.03.014",
+          "CorpusId": 84181347
+        },
+        "title": "Robust double gain unscented Kalman filter for small satellite attitude estimation",
+        "year": 2017,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ASR.2017.03.014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ASR.2017.03.014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144610709",
+            "name": "Lu Cao"
+          },
+          {
+            "authorId": "2117131302",
+            "name": "Weiwei Yang"
+          },
+          {
+            "authorId": "11307265",
+            "name": "Hengnian Li"
+          },
+          {
+            "authorId": "2109517339",
+            "name": "Zhidong Zhang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d4dc9638ac32978cc83cc2202892112914cf3eb5",
+        "externalIds": {
+          "MAG": "2626557227",
+          "DOI": "10.1142/S0217984917400838",
+          "CorpusId": 126026453
+        },
+        "title": "Prediction study on the degeneration of lithium-ion battery based on fuzzy inference system",
+        "year": 2017,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1142/S0217984917400838?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/S0217984917400838, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e0215681b5f128cb5f78ba97711db7c3c3be5865",
+        "externalIds": {
+          "MAG": "2752686884",
+          "DOI": "10.3390/EN10091284",
+          "CorpusId": 117214253
+        },
+        "title": "Online Lithium-Ion Battery Internal Resistance Measurement Application in State-of-Charge Estimation Using the Extended Kalman Filter",
+        "year": 2017,
+        "citationCount": 92,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/1996-1073/10/9/1284/pdf?version=1504001316",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/EN10091284?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/EN10091284, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2119264704",
+            "name": "Dian Wang"
+          },
+          {
+            "authorId": "46933237",
+            "name": "Yun Bao"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "The lithium-ion battery is a viable power source for hybrid electric vehicles (HEVs) and, more recently, electric vehicles (EVs). Its performance, especially in terms of state of charge (SOC), plays a significant role in the energy management of these vehicles. The extended Kalman filter (EKF) is widely used to estimate online SOC as an efficient estimation algorithm. However, conventional EKF algorithms cannot accurately estimate the difference between individual batteries, which should not be ignored. However, the internal resistance of a battery can represent this difference. Therefore, this work proposes using an EKF with internal resistance measurement based on the conventional algorithm. Lithium-ion battery real-time resistances can help the Kalman filter overcome defects from simplistic battery models. In addition, experimental results show that it is useful to introduce online internal resistance to the estimation of SOC."
+      },
+      {
+        "paperId": "f4e151fa5675f841ccadd72524ff206d90b707ea",
+        "externalIds": {
+          "DOI": "10.1080/24725854.2017.1392784",
+          "CorpusId": 218577955
+        },
+        "title": "EOV Focus Area Editorial Boards",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/24725854.2017.1392784?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/24725854.2017.1392784, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "118701674",
+            "name": "H. M. Stewart"
+          },
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "35dcb29ad22432d0472d54f3529bfc732714cd20",
+        "externalIds": {
+          "DOI": "10.1115/1.4033282",
+          "CorpusId": 195210543
+        },
+        "title": "Stream of Variation Modeling and Analysis for Compliant Composite Part Assembly — Part II : Multistation Processes",
+        "year": 2016,
+        "citationCount": 47,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4033282?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4033282, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145617233",
+            "name": "Ting-Yu Zhang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b9eb2cda14ed4ff2878e8dc0e0f7ce65169f3c66",
+        "externalIds": {
+          "DBLP": "conf/snpd/ShiJZGZQ16",
+          "MAG": "2483502840",
+          "DOI": "10.1109/SNPD.2016.7515964",
+          "CorpusId": 14743632
+        },
+        "title": "Profiling and analysis of object lazy allocation in Java programs",
+        "year": 2016,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SNPD.2016.7515964?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SNPD.2016.7515964, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2728980",
+            "name": "Weixing Ji"
+          },
+          {
+            "authorId": "2156145978",
+            "name": "Lulu Zhang"
+          },
+          {
+            "authorId": "2109998986",
+            "name": "Yujin Gao"
+          },
+          {
+            "authorId": "48213346",
+            "name": "Han Zhang"
+          },
+          {
+            "authorId": "3085905",
+            "name": "Duzheng Qing"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1477d972e52fb33d3b27fe6d3e6abbcba8afd15f",
+        "externalIds": {
+          "MAG": "1939958457",
+          "DOI": "10.2991/lemcs-15.2015.208",
+          "CorpusId": 140617751
+        },
+        "title": "Research on Constraints of Fresh Fruit Logistics Development Based on Structural Equation Model Taking Xinjiang as an example",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://download.atlantis-press.com/article/25838258.pdf",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2991/lemcs-15.2015.208?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2991/lemcs-15.2015.208, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "122929565",
+            "name": "ChaoXi Zhang"
+          },
+          {
+            "authorId": "2108729286",
+            "name": "Xiaqing Liu"
+          },
+          {
+            "authorId": "40125034",
+            "name": "N. Zhang"
+          }
+        ],
+        "abstract": "Xinjiang, as one of six biggest fresh fruit production areas in the world, is recognized as a major fresh fruit production base in China and honored as “home of melon and fruit”. With its suitable ecological environment, unique climate conditions, and good location, Xinjiang sells its fruits well all over the world. However, with the development of fruit market outside the autonomous region, the advantages of fruit in Xinjiang nowadays are not so obvious than before. From the perspective of fruit logistics, this paper, based on the data collected and organized from questionnaires and related researches on modern fruit logistics, builds a evaluation indicator system for the constraints of fruit logistics development in Xinjiang, determines the critical factors, and develops structural equation path diagrams. It was found that 9 constraint factors are ranked in the following sequence in view of their influencing power on the development of fruit logistics in Xinjiang, that is, transportation time, transportation cost, preservation technology, storage cost, squeeze and decay loss, handling loss, packing technology, and packing cost. Finally, scientific and reasonable suggestions and recommendations are put forwards to help realize the efficient development of modern fruit logistics in Xinjiang. Keywords-modern fruit logistics; structural equation model (SEM); constraint; evaluation indicator system; Xinjiang"
+      },
+      {
+        "paperId": "9ecacfa18020ca3e8e41536eb6898d6319c1fafd",
+        "externalIds": {
+          "MAG": "2294484623",
+          "DBLP": "reference/sc/Shi15",
+          "DOI": "10.1007/978-1-4471-5102-9_259-1",
+          "CorpusId": 25123026
+        },
+        "title": "Stream of Variations Analysis",
+        "year": 2015,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-4471-5102-9_259-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-4471-5102-9_259-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e028c038385164db7e633be42a8d835d332d4e7e",
+        "externalIds": {
+          "MAG": "589382977",
+          "DOI": "10.2991/ETMHS-15.2015.198",
+          "CorpusId": 106869561
+        },
+        "title": "Integrated management system of Electronic safety based on Gray correlation",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.atlantis-press.com/article/19394.pdf",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2991/ETMHS-15.2015.198?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2991/ETMHS-15.2015.198, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": null,
+            "name": "Chao Zhang"
+          },
+          {
+            "authorId": "2108729286",
+            "name": "Xiaqing Liu"
+          }
+        ],
+        "abstract": "The coming of information age makes the integrated electronic system in industrial field face new challenges. This paper takes the security management system of electronic railway industry the industrial area as the researching object, discussing the architecture of ASAAC standard system, by means of gray correlation analysis method, it puts forward ideas of assessment on the system safety."
+      },
+      {
+        "paperId": "459e447013c5b26bec8cdb0693fe042785880446",
+        "externalIds": {
+          "MAG": "2326023132",
+          "DOI": "10.2495/SMTA141282",
+          "CorpusId": 61249564
+        },
+        "title": "Dynamic control of motor speed during the shifting process in PMSM-AMT system",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2495/SMTA141282?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2495/SMTA141282, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4429539",
+            "name": "Zhifu Wang"
+          },
+          {
+            "authorId": "13044866",
+            "name": "Yunzhao Wang"
+          },
+          {
+            "authorId": "2145499135",
+            "name": "Yang Zhou"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7074182bb3d207be10393ba3cd05a526f0a5c2a6",
+        "externalIds": {
+          "MAG": "2312750133",
+          "DOI": "10.2495/SMTA141292",
+          "CorpusId": 61197095
+        },
+        "title": "Design of vehicle control unit and research on control strategy for FSAE electric vehicle",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2495/SMTA141292?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2495/SMTA141292, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4429539",
+            "name": "Zhifu Wang"
+          },
+          {
+            "authorId": "11411544",
+            "name": "Jingzhe Yang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a94ec0cc5aebd4fce37097d02299cbb9177503b",
+        "externalIds": {
+          "MAG": "2320819841",
+          "DOI": "10.2495/SMTA141302",
+          "CorpusId": 62123115
+        },
+        "title": "Simulation modeling and parameter design of phase-shifted full-bridge ZVS DC/DC",
+        "year": 2014,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2495/SMTA141302?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2495/SMTA141302, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4429539",
+            "name": "Zhifu Wang"
+          },
+          {
+            "authorId": "27836084",
+            "name": "Yupu Wang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "92790adfca3e6dd1625cc66e58b1b3f2b83cd15e",
+        "externalIds": {
+          "MAG": "2043067963",
+          "DOI": "10.1109/ITEC-AP.2014.6940642",
+          "CorpusId": 37237065
+        },
+        "title": "Motion simulation and optimization design of double-front axle steering system based on ADAMS",
+        "year": 2014,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ITEC-AP.2014.6940642?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ITEC-AP.2014.6940642, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37498905",
+            "name": "L. Li"
+          },
+          {
+            "authorId": "2355822",
+            "name": "Chengning Zhang"
+          },
+          {
+            "authorId": "4429539",
+            "name": "Zhifu Wang"
+          },
+          {
+            "authorId": "2387339670",
+            "name": "Mingchun Liu"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "18f3f6822f15a856fea06ca267b793b80db8df3d",
+        "externalIds": {
+          "MAG": "1998908316",
+          "DOI": "10.1115/imece2003-42627",
+          "CorpusId": 1447018
+        },
+        "title": "Gpc-Based Stable Reconfigurable Control",
+        "year": 2013,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "http://hdl.handle.net/2060/20040081114",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2003-42627?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2003-42627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143676613",
+            "name": "A. Kelkar"
+          },
+          {
+            "authorId": "30943499",
+            "name": "D. Soloway"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce738f239ab2dfa8565240ad91246bf461f4cf6b",
+        "externalIds": {
+          "MAG": "2046069842",
+          "DOI": "10.1080/1097198X.2012.11082755",
+          "CorpusId": 154324086
+        },
+        "title": "Customer Interactions in Virtual Brand Communities: Evidence from China",
+        "year": 2012,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/1097198X.2012.11082755?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/1097198X.2012.11082755, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47904660",
+            "name": "Yonggui Wang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "40633017",
+            "name": "Shuang Ma"
+          },
+          {
+            "authorId": "29437040",
+            "name": "Guicheng Shi"
+          },
+          {
+            "authorId": "2110297355",
+            "name": "Lili Yan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "367af0804a906e5ad958ac6d865c3f03dc8b8b71",
+        "externalIds": {
+          "MAG": "2041191556",
+          "DOI": "10.1080/07408170802108526",
+          "CorpusId": 7308231
+        },
+        "title": "Quality-assured setup planning based on the stream-of-variation model for multi-stage machining processes",
+        "year": 2009,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/07408170802108526?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/07408170802108526, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2150167635",
+            "name": "Jian Liu"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2271861547",
+            "name": "HU S.JACK"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "481ee07b145621c907f3b2929880ae1527ee3ccf",
+        "externalIds": {
+          "DOI": "10.1198/TECH.2009.BR514",
+          "CorpusId": 219596549
+        },
+        "title": "Book Reviews",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1198/TECH.2009.BR514?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1198/TECH.2009.BR514, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145993579",
+            "name": "Ejaz Ahmed"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "1791328",
+            "name": "S. Bukkapatnam"
+          },
+          {
+            "authorId": "1913400",
+            "name": "P. Kroonenberg"
+          },
+          {
+            "authorId": "3444457",
+            "name": "A. Esmaili"
+          },
+          {
+            "authorId": "35046585",
+            "name": "B. Flannery"
+          },
+          {
+            "authorId": "1803921",
+            "name": "S. Lipovetsky"
+          },
+          {
+            "authorId": "2958585",
+            "name": "M. Hamada"
+          },
+          {
+            "authorId": "144850096",
+            "name": "Alyson G. Wilson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4b6dde960f2afa2a833fb30098eb89adbae687d1",
+        "externalIds": {
+          "MAG": "2015956864",
+          "DBLP": "journals/qre/YePS09",
+          "DOI": "10.1002/qre.1017",
+          "CorpusId": 8573936
+        },
+        "title": "Design of regression model‐based automatic process control with reduced adjustment frequency",
+        "year": 2009,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/qre.1017?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/qre.1017, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111919946",
+            "name": "Liang Ye"
+          },
+          {
+            "authorId": "2353708",
+            "name": "E. Pan"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4bcc6cfe95e71757fdd5e3ee5990c7c2b17fa736",
+        "externalIds": {
+          "MAG": "2043474649",
+          "DOI": "10.1115/1.3023129",
+          "CorpusId": 120687413
+        },
+        "title": "Feedback Linearization Based Generalized Predictive Control of Jupiter Icy Moons Orbiter",
+        "year": 2009,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.3023129?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.3023129, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143676613",
+            "name": "A. Kelkar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4e1af7c22de0a29b7f52dca381b320e2999ec846",
+        "externalIds": {
+          "CorpusId": 6933554
+        },
+        "title": "Quality control and improvement for multistage systems : A survey 745",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a5bb37a9766805d52c5d72d401aea7cc2e5ee6df",
+        "externalIds": {
+          "MAG": "1541679039",
+          "DOI": "10.2172/948550",
+          "CorpusId": 109621074
+        },
+        "title": "SQA(TM): Surface Quality Assured Steel Bar Program",
+        "year": 2009,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.osti.gov/servlets/purl/948550",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2172/948550?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2172/948550, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2134373269",
+            "name": "Tzyy-Shuh Chang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e1654e184c92526533fb8358641e79dd8e8eac23",
+        "externalIds": {
+          "MAG": "2801401734",
+          "DOI": "10.1115/MSEC2006-21082",
+          "CorpusId": 5995003
+        },
+        "title": "Robust Fixture Layout Design for a Product Family Assembled in a Multistage Reconfigurable Line",
+        "year": 2009,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/MSEC2006-21082?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/MSEC2006-21082, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2272976211",
+            "name": "L. Eduardo Izquierdo"
+          },
+          {
+            "authorId": "2239055787",
+            "name": "S. Jack Hu"
+          },
+          {
+            "authorId": "2065003893",
+            "name": "H. Du"
+          },
+          {
+            "authorId": "31840472",
+            "name": "R. Jin"
+          },
+          {
+            "authorId": "2283976",
+            "name": "H. Jee"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "29b0206a2c284cefcf57738b71ecc0660d68f043",
+        "externalIds": {
+          "MAG": "588549958",
+          "DOI": "10.1080/00224065.2008.11917712",
+          "CorpusId": 117332515
+        },
+        "title": "Causation-Based T2 Decomposition for Multivariate Process Monitoring and Diagnosis",
+        "year": 2008,
+        "citationCount": 85,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00224065.2008.11917712?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00224065.2008.11917712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152912432",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3dc7c7dd5c63702fc71b50f676809ff778736524",
+        "externalIds": {
+          "DBLP": "journals/qre/LiSS08",
+          "MAG": "2075940779",
+          "DOI": "10.1002/qre.893",
+          "CorpusId": 15744287
+        },
+        "title": "Modeling and analysis of disease and risk factors through learning Bayesian networks from observational data",
+        "year": 2008,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/58076/1/893_ftp.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/qre.893?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/qre.893, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152912432",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "32468842",
+            "name": "D. Satz"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "669620cfaa0953d87ebd9616be4fe406a9505eb8",
+        "externalIds": {
+          "MAG": "7946343",
+          "DBLP": "journals/ijnsec/ShiLS08",
+          "DOI": "10.6633/IJNS.200801.6(1).04",
+          "CorpusId": 18771214
+        },
+        "title": "Constructing Efficient Certificateless Public Key Encryption with Pairing",
+        "year": 2008,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.6633/IJNS.200801.6(1).04?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.6633/IJNS.200801.6(1).04, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2202456709",
+            "name": "Yijuan Shi"
+          },
+          {
+            "authorId": "49298335",
+            "name": "Jianhua Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cda00faffc0fb0551dbd3356e535807faf668b2a",
+        "externalIds": {
+          "MAG": "2071855775",
+          "DOI": "10.1007/S10729-007-9045-4",
+          "CorpusId": 16184706,
+          "PubMed": "18826005"
+        },
+        "title": "A survey on statistical methods for health care fraud detection",
+        "year": 2008,
+        "citationCount": 182,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S10729-007-9045-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S10729-007-9045-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152912432",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "5115974",
+            "name": "Kuei-Ying Huang"
+          },
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "003d9331a0029793388a1f48d5970645155cccb0",
+        "externalIds": {
+          "MAG": "2010454528",
+          "DOI": "10.1016/J.JMSY.2007.12.001",
+          "CorpusId": 7104720
+        },
+        "title": "Latent variable based key process variable identification and process monitoring for forging",
+        "year": 2007,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JMSY.2007.12.001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JMSY.2007.12.001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2117129145",
+            "name": "Jihyun Kim"
+          },
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "089bb4e2dc17f02bdc29dbf2810ff01db6b5a8fe",
+        "externalIds": {
+          "MAG": "1484730969",
+          "CorpusId": 2654377
+        },
+        "title": "FEEDFORWARD CONTROL OF MULTISTAGE ASSEMBLY PROCESSES USING PROGRAMMABLE TOOLING",
+        "year": 2007,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "47608565",
+            "name": "L. E. Izquierdo"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "1400335765",
+            "name": "S. Hu"
+          },
+          {
+            "authorId": "144666901",
+            "name": "C. Wampler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21951328f6a5e8489961b9cf73d80b8e45aaaa08",
+        "externalIds": {
+          "MAG": "2069636077",
+          "DOI": "10.1115/1.2752519",
+          "CorpusId": 18817469
+        },
+        "title": "On-Line Seam Detection in Rolling Processes Using Snake Projection and Discrete Wavelet Transform",
+        "year": 2007,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2752519?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2752519, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152912432",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2134373269",
+            "name": "Tzyy-Shuh Chang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "31d5904bd338624f06f2ec21532c2f0caa7b769a",
+        "externalIds": {
+          "MAG": "2168935573",
+          "DOI": "10.1080/07408170600899532",
+          "CorpusId": 16204608
+        },
+        "title": "Knowledge discovery from observational data for process control using causal Bayesian networks",
+        "year": 2007,
+        "citationCount": 102,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/07408170600899532?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/07408170600899532, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152912432",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "67a5e0621aadbb2aec1d9fc2c6814d9236a3a1c4",
+        "externalIds": {
+          "MAG": "155877443",
+          "CorpusId": 17343484
+        },
+        "title": "Quality prediction and control in rolling processes using logistic regression",
+        "year": 2007,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "31840472",
+            "name": "R. Jin"
+          },
+          {
+            "authorId": "2152912432",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "96b81f9aa30e22c1d6ef582e0ca3e2813e8b42af",
+        "externalIds": {
+          "MAG": "2093937052",
+          "DOI": "10.1115/1.2745888",
+          "CorpusId": 122539934
+        },
+        "title": "A Dissipative Control Design for Jupiter Icy Moons Orbiter",
+        "year": 2007,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2745888?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2745888, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143676613",
+            "name": "A. Kelkar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d0a531184f4f48a2979a42d8eec75efaea3233df",
+        "externalIds": {
+          "MAG": "2729670186",
+          "CorpusId": 168752792
+        },
+        "title": "Optimal selection of maintenance strategies considering variation of operation availability",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "101611079",
+            "name": "Pornpen Chaipradubkiat"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "10709926",
+            "name": "L. Chan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "01581cc687ecb894671e1add67c13dd8ce17e54a",
+        "externalIds": {
+          "MAG": "2490917466",
+          "DOI": "10.1201/9781420003901.CH7",
+          "CorpusId": 64435144
+        },
+        "title": "State Space Modeling for Machining Processes",
+        "year": 2006,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.CH7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.CH7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0f3cc1a1c116d9da9906d8368091c815dabfbb1f",
+        "externalIds": {
+          "MAG": "2482185809",
+          "DOI": "10.1201/9781420003901-20",
+          "CorpusId": 214806444
+        },
+        "title": "Optimal Sensor Placement and Distribution",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901-20?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901-20, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "330a62d66624ff31a760dadc73426cc17bb65248",
+        "externalIds": {
+          "MAG": "2503838295",
+          "DOI": "10.1201/9781420003901.ch5",
+          "CorpusId": 114295230
+        },
+        "title": "Principal Component Analysis and Factory Analysis",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.ch5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.ch5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4b3871281d0801b756794f50146ba640c653f086",
+        "externalIds": {
+          "MAG": "27108036",
+          "DOI": "10.1115/MSEC2006-21088",
+          "CorpusId": 126226903
+        },
+        "title": "On-Line Seam Detection in Rolling Processes Using Snake Projection and Discrete Wavelet",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/MSEC2006-21088?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/MSEC2006-21088, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152912432",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2134373269",
+            "name": "Tzyy-Shuh Chang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4ebbe548a33a84d131d8ba565e77ea6d6688b42d",
+        "externalIds": {
+          "MAG": "2479846256",
+          "DOI": "10.1201/9781420003901.pt1",
+          "CorpusId": 124539724
+        },
+        "title": "Basics of Matrix Theory",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.pt1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.pt1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "530d657bb06767556bc9ab52c95c2dc4baf17f37",
+        "externalIds": {
+          "MAG": "2496182682",
+          "DOI": "10.1201/9781420003901.pt2",
+          "CorpusId": 124833531
+        },
+        "title": "State Space Modeling for Assembly Processes",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.pt2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.pt2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "57995cabe39d62a96f9b572d057b2efdacd01ade",
+        "externalIds": {
+          "MAG": "2139131832",
+          "DOI": "10.1109/WCICA.2006.1713284",
+          "CorpusId": 14232897
+        },
+        "title": "A Novel Approach to Cyberspace Security Situation Based on the Vulnerabilities Analysis",
+        "year": 2006,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WCICA.2006.1713284?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WCICA.2006.1713284, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146241478",
+            "name": "Wei Hu"
+          },
+          {
+            "authorId": "2116452626",
+            "name": "Jianhua Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "60d0d9c9702d6529c08a7ff898bdc90564329787",
+        "externalIds": {
+          "MAG": "2491581178",
+          "DOI": "10.1201/9781420003901.ch8",
+          "CorpusId": 183276289
+        },
+        "title": "A Factor Analysis Method for Variability Modeling",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.ch8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.ch8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6134512b826d69197341ecc76ec0ae995e7999b4",
+        "externalIds": {
+          "MAG": "2049345432",
+          "DOI": "10.1142/S0218539306002343",
+          "CorpusId": 62631963
+        },
+        "title": "MODELING AND CONTROL OF DIMENSIONAL QUALITY OF A SERIAL MULTI-STATION MACHINING SYSTEM",
+        "year": 2006,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1142/S0218539306002343?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/S0218539306002343, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1757133",
+            "name": "Shichang Du"
+          },
+          {
+            "authorId": "1809860",
+            "name": "L. Xi"
+          },
+          {
+            "authorId": "2353708",
+            "name": "E. Pan"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2173437510",
+            "name": "C. Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "61451f306f112ddafebb060c989b1eb9d614721c",
+        "externalIds": {
+          "MAG": "2500128779",
+          "DOI": "10.1201/9781420003901.ch1",
+          "CorpusId": 183832005
+        },
+        "title": "What Is Stream of Variation for Multistage Manufacturing Processes",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.ch1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.ch1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "70622c9a7d157e642657897e75e58d4f7fcbf096",
+        "externalIds": {
+          "MAG": "2507112092",
+          "DOI": "10.1201/9781420003901-23",
+          "CorpusId": 214804775
+        },
+        "title": "Process-Oriented Tolerance Synthesis*",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901-23?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901-23, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "731a053004e5f95a25f3d1391d87c22cffbbfca3",
+        "externalIds": {
+          "MAG": "2481668718",
+          "DOI": "10.1201/9781420003901.ch11",
+          "CorpusId": 184442652
+        },
+        "title": "Estimation-Based Diagnosis",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.ch11?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.ch11, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7646cb6acf21acc00db89fc941c0b3cd16ef4b22",
+        "externalIds": {
+          "MAG": "2097846407",
+          "DOI": "10.1109/WCICA.2006.1714214",
+          "CorpusId": 13943102
+        },
+        "title": "Optimal Evaluation of Feature Selection in Intrusion Detection Modeling",
+        "year": 2006,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WCICA.2006.1714214?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WCICA.2006.1714214, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146241478",
+            "name": "Wei Hu"
+          },
+          {
+            "authorId": "2116452626",
+            "name": "Jianhua Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7a8f21b8c6089ed96a6c31a8816bca399644e650",
+        "externalIds": {
+          "MAG": "2019427480",
+          "DOI": "10.1115/1.2193552",
+          "CorpusId": 36710296
+        },
+        "title": "Online Multichannel Forging Tonnage Monitoring and Fault Pattern Discrimination Using Principal Curve",
+        "year": 2006,
+        "citationCount": 38,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2193552?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2193552, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2117129145",
+            "name": "Jihyun Kim"
+          },
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2134373269",
+            "name": "Tzyy-Shuh Chang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "886d88a41ebd3c54c73b390dda13d30159c3246c",
+        "externalIds": {
+          "DOI": "10.1201/9781420003901.ch17",
+          "CorpusId": 184180328
+        },
+        "title": "Quality-Oriented Maintenance for Multiple Interactive System Components",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.ch17?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.ch17, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8880f323777c089690b5f91e13aea32dff52dcd1",
+        "externalIds": {
+          "MAG": "2493578335",
+          "DOI": "10.1201/9781420003901-17",
+          "CorpusId": 214803564
+        },
+        "title": "Diagnosis through Variation Pattern Matching",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901-17?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901-17, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "93ef7fd01e61d2619bbf26d3f051c01c8d057ae8",
+        "externalIds": {
+          "MAG": "2485441077",
+          "DOI": "10.1201/9781420003901-21",
+          "CorpusId": 214804030
+        },
+        "title": "Design Evaluation and Process Capability Analysis",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901-21?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901-21, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a17e9b0ec43a2f011ef4ae4e616b8784ce52910d",
+        "externalIds": {
+          "MAG": "2495055721",
+          "DOI": "10.1201/9781420003901-26",
+          "CorpusId": 214805709
+        },
+        "title": "Quality-Oriented Maintenance for Multiple Interactive System Components*",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901-26?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901-26, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a4165f06923312d5f6b1c1c2bac36bc4bee382db",
+        "externalIds": {
+          "MAG": "2488832222",
+          "DOI": "10.1201/9781420003901.ch3",
+          "CorpusId": 123877047
+        },
+        "title": "Basics of Multivariate Statistical Analysis",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.ch3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.ch3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b2b8c4a77ae5b2cd462f6ad7607bccc79745ad97",
+        "externalIds": {
+          "MAG": "2500268002",
+          "DOI": "10.1201/9781420003901-22",
+          "CorpusId": 214804718
+        },
+        "title": "Optimal Fixture Layout Design",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901-22?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901-22, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b41c3d908c2a019af6b4d19aeb2e63a4262f078b",
+        "externalIds": {
+          "MAG": "2505587447",
+          "DOI": "10.1201/9781420003901.CH18",
+          "CorpusId": 185461978
+        },
+        "title": "Additional Topics on Stream of Variation",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.CH18?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.CH18, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bd353622ec48203c0f0955ca834541ea95e32988",
+        "externalIds": {
+          "DOI": "10.1201/9781420003901.ch15",
+          "CorpusId": 185877072
+        },
+        "title": "Process-Oriented Tolerance Synthesis",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.ch15?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.ch15, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ccc1cb54378a6b3b7508d2d97db6b52f77fc532b",
+        "externalIds": {
+          "MAG": "2486800503",
+          "DOI": "10.1201/9781420003901-16",
+          "CorpusId": 214804127
+        },
+        "title": "Diagnosability Analysis for Variation Source Identification",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901-16?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901-16, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cdec2f65d63bc9fb4ab10663f39daa49e7315e11",
+        "externalIds": {
+          "MAG": "2495483092",
+          "DOI": "10.1201/9781420003901.pt5",
+          "CorpusId": 183966294
+        },
+        "title": "Quality and Reliability Chain Modeling and Analysis",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.pt5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.pt5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d1b0bfff260672503a9e975b648c9507add2bd0f",
+        "externalIds": {
+          "MAG": "2481122297",
+          "DOI": "10.1201/9781420003901.CH4",
+          "CorpusId": 124823348
+        },
+        "title": "Statistical Inferences on Mean Vectors and Linear Models",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901.CH4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901.CH4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d9574f7b624bae2cb40fde2c2f7e5e3b94416c11",
+        "externalIds": {
+          "MAG": "2497388551",
+          "DOI": "10.1201/9781420003901",
+          "CorpusId": 57940497
+        },
+        "title": "Stream of Variation Modeling and Analysis for Multistage Manufacturing Processes",
+        "year": 2006,
+        "citationCount": 274,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/9781420003901?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/9781420003901, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f0793f4bf4a74f63c32db8cb991dce2191edb3bf",
+        "externalIds": {
+          "MAG": "2058749714",
+          "DOI": "10.1115/MSEC2006-21065",
+          "CorpusId": 111017850
+        },
+        "title": "Quality Assured Setup Planning Based on the Stream-of-Variation Model for Multi-Stage Machining Processes",
+        "year": 2006,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/MSEC2006-21065?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/MSEC2006-21065, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2150167635",
+            "name": "Jian Liu"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2246712678",
+            "name": "S. Jack Hu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fa1ae0403527fc896d95f87bef19db9657a68382",
+        "externalIds": {
+          "MAG": "2016788227",
+          "DOI": "10.1115/1.2194076",
+          "CorpusId": 121481984
+        },
+        "title": "Stable Reconfigurable Generalized Predictive Control With Application to Flight Control",
+        "year": 2006,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2194076?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2194076, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143676613",
+            "name": "A. Kelkar"
+          },
+          {
+            "authorId": "30943499",
+            "name": "D. Soloway"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0bc39b786d682b9402b94880e823694b2ee11ea6",
+        "externalIds": {
+          "DBLP": "conf/amcc/ShiKS05",
+          "MAG": "2160445390",
+          "DOI": "10.1109/ACC.2005.1470283",
+          "CorpusId": 40001149
+        },
+        "title": "Reconfigurable GPC with application to flight control",
+        "year": 2005,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACC.2005.1470283?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACC.2005.1470283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143676613",
+            "name": "A. Kelkar"
+          },
+          {
+            "authorId": "30943499",
+            "name": "D. Soloway"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "28a71b27a8b95b403d16aa9d3242a785bb1835ac",
+        "externalIds": {
+          "MAG": "2097250798",
+          "DOI": "10.1080/07408170490507774",
+          "CorpusId": 17408623
+        },
+        "title": "Process-oriented tolerancing for multi-station assembly systems",
+        "year": 2005,
+        "citationCount": 110,
+        "openAccessPdf": {
+          "url": "https://minds.wisconsin.edu/bitstream/1793/69305/1/r181.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/07408170490507774?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/07408170490507774, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144481328",
+            "name": "Yu Ding"
+          },
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3c7b8b221be4a18f4524d91ea2b9801e1a9ddf71",
+        "externalIds": {
+          "MAG": "1984357380",
+          "DOI": "10.1115/1.1831287",
+          "CorpusId": 15336423
+        },
+        "title": "Press Tonnage Signal Decomposition and Validation Analysis for Transfer or Progressive Die Processes",
+        "year": 2005,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1831287?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1831287, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "98c2659f7b5f8e873716478eec1f55a50e1ec700",
+        "externalIds": {
+          "MAG": "2601599827",
+          "CorpusId": 2201360
+        },
+        "title": "Engineering driven cause-effect modeling and statistical analysis for multi-operational machining process diagnosis",
+        "year": 2005,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2150167635",
+            "name": "Jian Liu"
+          },
+          {
+            "authorId": "2152912432",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0dd7b6bb6197e8b5845065c454e22314a0308547",
+        "externalIds": {
+          "MAG": "2132655725",
+          "DOI": "10.1080/07408170490472999",
+          "CorpusId": 40841126
+        },
+        "title": "Variation transmission analysis and diagnosis of multi-operational machining processes",
+        "year": 2004,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/07408170490472999?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/07408170490472999, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1566ada3a329ab0076b580d0260d55a33c7c5ea8",
+        "externalIds": {
+          "MAG": "2028044154",
+          "DOI": "10.1016/S0022-460X(03)00480-2",
+          "CorpusId": 18284929
+        },
+        "title": "Identification of non-linear effects in rotor systems using recursive QR factorization method",
+        "year": 2004,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0022-460X(03)00480-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0022-460X(03)00480-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6d6a1ff69a6a7450f7176cfb02df0c9012cca088",
+        "externalIds": {
+          "MAG": "2039101573",
+          "DOI": "10.1080/07408170490473015",
+          "CorpusId": 13978134
+        },
+        "title": "Integration of dimensional quality and locator reliability in design and evaluation of multi-station body-in-white assembly processes",
+        "year": 2004,
+        "citationCount": 38,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/07408170490473015?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/07408170490473015, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115840239",
+            "name": "Yong Chen"
+          },
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c0b38a6dd078cafe6727a19c51e9e391638a7798",
+        "externalIds": {
+          "MAG": "2044754585",
+          "DOI": "10.1115/IMECE2004-59191",
+          "CorpusId": 111178033
+        },
+        "title": "Online Multi-Channel Forging Tonnage Monitoring and Fault Pattern Discrimination Using Principal Curve",
+        "year": 2004,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IMECE2004-59191?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IMECE2004-59191, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2117129145",
+            "name": "Jihyun Kim"
+          },
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2134373269",
+            "name": "Tzyy-Shuh Chang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e8b6a077cdfa998831d5f2ffacbf436cddd52930",
+        "externalIds": {
+          "MAG": "2042216530",
+          "DOI": "10.1115/1.1651533",
+          "CorpusId": 14279173
+        },
+        "title": "Extended Influence Coefficient Method for Rotor Active Balancing During Acceleration",
+        "year": 2004,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1651533?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1651533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          },
+          {
+            "authorId": "72085008",
+            "name": "S. W. Dyer"
+          },
+          {
+            "authorId": "143808963",
+            "name": "K. Shin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ea081de34b94bacfe82025047420a7d59a6d299a",
+        "externalIds": {
+          "MAG": "2337161494",
+          "DOI": "10.1115/1.1765149",
+          "CorpusId": 14993621
+        },
+        "title": "Stream of Variation Modeling and Analysis of Serial-Parallel",
+        "year": 2004,
+        "citationCount": 57,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1765149?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1765149, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8d89f57f5d4b0abfb609146ebbb38a26ad65282a",
+        "externalIds": {
+          "MAG": "2055921252",
+          "DBLP": "journals/technometrics/ZhouDCS03",
+          "DOI": "10.1198/004017003000000131",
+          "CorpusId": 1842795
+        },
+        "title": "Diagnosability Study of Multistage Manufacturing Processes Based on Linear Mixed-Effects Models",
+        "year": 2003,
+        "citationCount": 131,
+        "openAccessPdf": {
+          "url": "http://mpac.engr.wisc.edu/pdf/paper09.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1198/004017003000000131?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1198/004017003000000131, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          },
+          {
+            "authorId": "144481328",
+            "name": "Yu Ding"
+          },
+          {
+            "authorId": "2115840332",
+            "name": "Yong Chen"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bd60315310804e2046fc81ce34bc2504bc145a87",
+        "externalIds": {
+          "DBLP": "journals/trob/ZhouHS03",
+          "MAG": "2148980845",
+          "DOI": "10.1109/TRA.2003.808852",
+          "CorpusId": 9814316
+        },
+        "title": "State space modeling of dimensional variation propagation in multistage machining process using differential motion vectors",
+        "year": 2003,
+        "citationCount": 266,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TRA.2003.808852?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TRA.2003.808852, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          },
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e5b2f77c993857010ade7b2746ad6fe4bad7bce7",
+        "externalIds": {
+          "MAG": "2029024674",
+          "DOI": "10.1115/1.1532007",
+          "CorpusId": 35284280
+        },
+        "title": "Part Dimensional Error and Its Propagation Modeling in Multi-Operational Machining",
+        "year": 2003,
+        "citationCount": 97,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1532007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1532007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "71751836",
+            "name": "Jingxia Yuan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "00d14ae23ac6cbaf504bc64e75cde6d4a8461409",
+        "externalIds": {
+          "MAG": "2155867868",
+          "DOI": "10.1115/1.1445155",
+          "CorpusId": 2849858
+        },
+        "title": "Fault Diagnosis of Multistage Manufacturing Processes by Using State Space Approach",
+        "year": 2002,
+        "citationCount": 230,
+        "openAccessPdf": {
+          "url": "https://minds.wisconsin.edu/bitstream/1793/69307/1/r182.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1445155?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1445155, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144481328",
+            "name": "Yu Ding"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "04f3fdd9ed0f7c291dfe29fb8e545d74607f0365",
+        "externalIds": {
+          "MAG": "2728906988",
+          "CorpusId": 115768972
+        },
+        "title": "Quality and reliability integration in multiple station autobody assembly processes",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2115840239",
+            "name": "Yong Chen"
+          },
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "197b48e5fd817e74b7a8abf066837520096557b9",
+        "externalIds": {
+          "MAG": "2182960590",
+          "CorpusId": 62283056
+        },
+        "title": "Diagnosability Analysis of Multi-Station Manufacturing",
+        "year": 2002,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "692abbca8bcebe46a05c2483cf54099fa959772c",
+        "externalIds": {
+          "MAG": "2071309271",
+          "DOI": "10.1115/IMECE2002-32343",
+          "CorpusId": 17764716
+        },
+        "title": "Diagnosability Analysis of Multi-Station Manufacturing Processes",
+        "year": 2002,
+        "citationCount": 155,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/IMECE2002-32343?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/IMECE2002-32343, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144481328",
+            "name": "Yu Ding"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9032141f14f68d5427aa8c8f57c4fe88993ae324",
+        "externalIds": {
+          "CorpusId": 1474313
+        },
+        "title": "PROCESS NAVIGATOR FOR AUTOMOTIVE BODY ASSEMBLY PROCESS",
+        "year": 2002,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "1400335765",
+            "name": "S. Hu"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9e442b4ed9e81799f7f4a77902a5782ede587a3d",
+        "externalIds": {
+          "MAG": "2010549398",
+          "DOI": "10.1115/1.1406953",
+          "CorpusId": 15393461
+        },
+        "title": "A Dexterous Part-Holding Model for Handling Compliant Sheet Metal Parts",
+        "year": 2002,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1406953?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1406953, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154355456",
+            "name": "H. F. Li"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bc4cd28c4899613d4f24cd02d93f966f67b40b28",
+        "externalIds": {
+          "MAG": "2179664795",
+          "DOI": "10.1115/1.1485744",
+          "CorpusId": 13327391
+        },
+        "title": "Design Evaluation of Multi-station Assembly Processes by Using State Space Approach",
+        "year": 2002,
+        "citationCount": 86,
+        "openAccessPdf": {
+          "url": "https://minds.wisconsin.edu/bitstream/1793/69309/1/r183.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1485744?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1485744, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144481328",
+            "name": "Yu Ding"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cc8516c671644573b1a0b4d62d3bf4dafa08ea9f",
+        "externalIds": {
+          "MAG": "2080563679",
+          "DOI": "10.1115/1.1435622",
+          "CorpusId": 122599393
+        },
+        "title": "Robust Optimal Influence-Coefficient Control of Multiple-Plane Active Rotor Balancing Systems",
+        "year": 2002,
+        "citationCount": 33,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1435622?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1435622, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "72085008",
+            "name": "S. W. Dyer"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          },
+          {
+            "authorId": "143808963",
+            "name": "K. Shin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d7b1a70334deeb913ab824716ed92f9d4bcd62a2",
+        "externalIds": {
+          "MAG": "2161807118",
+          "DOI": "10.1016/S0736-5845(02)00014-5",
+          "CorpusId": 7651064
+        },
+        "title": "Diagnosis of multi-operational machining processes through variation propagation analysis",
+        "year": 2002,
+        "citationCount": 72,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0736-5845(02)00014-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0736-5845(02)00014-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "083497a8f887588b038a18aced7182284d0b77fb",
+        "externalIds": {
+          "MAG": "2037607832",
+          "DOI": "10.1115/1.1365116",
+          "CorpusId": 16317050
+        },
+        "title": "Adjusted Least Squares Approach for Diagnosis of Ill-Conditioned Compliant Assemblies",
+        "year": 2001,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1365116?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1365116, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30615361",
+            "name": "Q. Rong"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "405d02a903d8550e538c6743a2c4fc5d139e6e8e",
+        "externalIds": {
+          "MAG": "2163296703",
+          "DOI": "10.1115/1.1409935",
+          "CorpusId": 40783069
+        },
+        "title": "Imbalance Estimation for Speed-Varying Rigid Rotors Using Time-Varying Observer",
+        "year": 2001,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1409935?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1409935, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "80c497b3dad8b9e093931288da3cb85f245ae6a8",
+        "externalIds": {
+          "MAG": "1495789518",
+          "DBLP": "conf/smc/ChenJS01",
+          "DOI": "10.1109/ICSMC.2001.972864",
+          "CorpusId": 25437629
+        },
+        "title": "Reliability modeling and analysis of multi-station manufacturing processes considering the quality and reliability interaction",
+        "year": 2001,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.2001.972864?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.2001.972864, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115840239",
+            "name": "Yong Chen"
+          },
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cf98edbeb6f1ae89696622bbbb787314fa9ebe1e",
+        "externalIds": {
+          "MAG": "1991296187",
+          "DBLP": "journals/technometrics/ApleyS01",
+          "DOI": "10.1198/00401700152404354",
+          "CorpusId": 16105590
+        },
+        "title": "A Factor-Analysis Method for Diagnosing Variability in Mulitvariate Manufacturing Processes",
+        "year": 2001,
+        "citationCount": 110,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1198/00401700152404354?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1198/00401700152404354, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2325468",
+            "name": "D. Apley"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f8dbd7a49b85827a1e3b4165def33b16a1b625fb",
+        "externalIds": {
+          "MAG": "2132866457",
+          "DOI": "10.1115/1.1352021",
+          "CorpusId": 33846858
+        },
+        "title": "The Analytical Imbalance Response of Jeffcott Rotor During Acceleration",
+        "year": 2001,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1352021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1352021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fcad376ce2c121a3f63b0ad179af3c8d1e1d02a0",
+        "externalIds": {
+          "MAG": "2729426049",
+          "DOI": "10.1115/imece2001/dsc-24558",
+          "CorpusId": 125544707
+        },
+        "title": "Active Balancing and Optimal Balancing Plane Selection of Rotors During Acceleration",
+        "year": 2001,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2001/dsc-24558?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2001/dsc-24558, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1824554",
+            "name": "Shiyu Zhou"
+          },
+          {
+            "authorId": "72085008",
+            "name": "S. W. Dyer"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143808963",
+            "name": "K. Shin"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          }
+        ],
+        "abstract": "\n This paper presents an active balancing method to reduce the imbalance-induced vibration of rotating machinery. In this method, the rotor was modeled by influence coefficient and a gain scheduling strategy was proposed to suppress the imbalance-induced vibration during acceleration. Besides the theoretical derivation of this active balancing algorithm, a comprehensive testbed was built to validate this scheme. The validation results were presented. To apply an active balancing scheme, the axial position of the actuator needs to be determined. This paper also presents an optimal balance plane selection procedure. A numerical study shows the effectiveness of this selection method."
+      },
+      {
+        "paperId": "0b9d0edd732ce4a81a0813dd04bb391498ce3df3",
+        "externalIds": {
+          "MAG": "2337922008",
+          "CorpusId": 12065955
+        },
+        "title": "MODELING AND DIAGNOSIS OF MULTISTAGE MANUFACTURING PROCESSES: PART I - STATE SPACE MODEL",
+        "year": 2000,
+        "citationCount": 147,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144481328",
+            "name": "Yu Ding"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "36b377c6c07e0c62cf4dac4b4883f2f151892014",
+        "externalIds": {
+          "MAG": "2551906531",
+          "CorpusId": 63432950
+        },
+        "title": "Dimensional Fault Diagnosis for Compliant Beam Structure",
+        "year": 2000,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "63d50f5d069fb529240f88d0902ac1e0085b1b09",
+        "externalIds": {
+          "MAG": "2728953498",
+          "DOI": "10.1115/imece2000-1785",
+          "CorpusId": 168695381
+        },
+        "title": "Process-Oriented Tolerance Synthesis for Multistage Manufacturing Systems",
+        "year": 2000,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2000-1785?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2000-1785, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30533893",
+            "name": "Yukui Ding"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "\n In multistage manufacturing systems, quality of final products is strongly affected not only by product design characteristics but also by key process design characteristics. However, historically, tolerance research has primarily focused on allocating tolerances based on product design characteristics for each component. Currently, there is no analytical approach for multistage manufacturing processes to optimally allocate tolerances to integrate product and process characteristics at minimum cost. One of the major obstacles is that the relationship between tolerances of process and product characteristics is not well understood and modeled. Under this motivation, this paper aims at presenting a framework addressing the process-oriented (rather than product-oriented) tolerancing technique for multistage manufacturing processes. Based on a developed state space model, tolerances of process design characteristics at each fabrication stage are related to the quality of final product. All key elements in the framework are described and then derived for a multistage assembly process. An industrial case study is used to illustrate the proposed approach."
+      },
+      {
+        "paperId": "b3b2ebb4bccbc6ccdb8004fa27b7ca3d33348de5",
+        "externalIds": {
+          "MAG": "2115827012",
+          "DOI": "10.1115/1.538926",
+          "CorpusId": 421432
+        },
+        "title": "Diagnostic Feature Extraction From Stamping Tonnage Signals Based on Design of Experiments",
+        "year": 2000,
+        "citationCount": 99,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.538926?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.538926, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ea6cadce6fd3a3faf7a6d66ecd6880c0a1438ac3",
+        "externalIds": {
+          "DOI": "10.1115/imece2000-1793",
+          "CorpusId": 44395410
+        },
+        "title": "Stream of Variation Modeling and Diagnosis of Multi-Station Machining Processes",
+        "year": 2000,
+        "citationCount": 61,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2000-1793?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2000-1793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144938776",
+            "name": "Qiang Huang"
+          },
+          {
+            "authorId": "48282778",
+            "name": "Nairong Zhou"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "\n Product dimensional quality is one of the most important topics in machining processes. However, limited research has been done on the dimensional control and root cause identification methodologies in multi-station machining processes. This paper will study the stream of variation (SOV) problem by developing a new type of model — State Space Model — to describe the dimensional deviation of the multistation machining processes. A process level diagnostic methodology is also developed. A case study is presented to illustrate the developed modeling and diagnostics methodology."
+      },
+      {
+        "paperId": "2f81fcce5ccacd1d9b6055bf814c118d6c4951d4",
+        "externalIds": {
+          "MAG": "1964269369",
+          "DOI": "10.1115/1.2831219",
+          "CorpusId": 108498168
+        },
+        "title": "Multiple Fault Detection and Isolation Using the Haar Transform, Part 2: Application to the Stamping Process",
+        "year": 1999,
+        "citationCount": 38,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2831219?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2831219, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153870271",
+            "name": "C. K. Koh"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143639022",
+            "name": "W. J. Williams"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "312073e34467e452868f9ce8cd3a454c1235420d",
+        "externalIds": {
+          "MAG": "2154983631",
+          "DOI": "10.1115/1.2833137",
+          "CorpusId": 110147124
+        },
+        "title": "State Space Modeling of Sheet Metal Assembly for Dimensional Control",
+        "year": 1999,
+        "citationCount": 418,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2833137?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2833137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "331d6e11745cb5a5349c498d54141ffbf7ed0a0e",
+        "externalIds": {
+          "MAG": "2024069485",
+          "DOI": "10.1115/1.2831218",
+          "CorpusId": 109285332
+        },
+        "title": "Multiple Fault Detection and Isolation Using the Haar Transform, Part 1: Theory",
+        "year": 1999,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2831218?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2831218, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153870271",
+            "name": "C. K. Koh"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143639022",
+            "name": "W. J. Williams"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "760c0c4739b724c9f5aea111d17177c7895a43e7",
+        "externalIds": {
+          "MAG": "2040534306",
+          "DOI": "10.1115/1.2830562",
+          "CorpusId": 14964223
+        },
+        "title": "Sensor optimization for fault diagnosis in single fixture systems : A methodology",
+        "year": 1999,
+        "citationCount": 67,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2830562?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2830562, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2118539523",
+            "name": "A. Khan"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          },
+          {
+            "authorId": "1778658",
+            "name": "T. Woo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8137cdae4aa6f855d12af9549180a010da64ae3f",
+        "externalIds": {
+          "MAG": "2545896281",
+          "DOI": "10.1109/APCC.1999.824481",
+          "CorpusId": 12101261
+        },
+        "title": "Merging and splitting self-similar traffic",
+        "year": 1999,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/APCC.1999.824481?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/APCC.1999.824481, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2149671275",
+            "name": "Hongwen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cfa4efcb28150656ed2dabde01f088948af36823",
+        "externalIds": {
+          "MAG": "179919884",
+          "DOI": "10.1080/00224065.1999.11979926",
+          "CorpusId": 118847171
+        },
+        "title": "Joint Monitoring of PID-Controlled Processes",
+        "year": 1999,
+        "citationCount": 75,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00224065.1999.11979926?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00224065.1999.11979926, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2173360",
+            "name": "F. Tsung"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2115397813",
+            "name": "C. Wu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "df3281357fad8c38de544daa5d237992c8c4bfff",
+        "externalIds": {
+          "MAG": "2163674730",
+          "DOI": "10.1115/1.2833142",
+          "CorpusId": 110530322
+        },
+        "title": "Fixture Failure Diagnosis for Sheet Metal Assembly with Consideration of Measurement Noise",
+        "year": 1999,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2833142?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2833142, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e464655bb299e7d09f95119f48b1c2920212ff0a",
+        "externalIds": {
+          "DBLP": "journals/technometrics/JinS99",
+          "MAG": "2017334578",
+          "DOI": "10.1080/00401706.1999.10485932",
+          "CorpusId": 121952481
+        },
+        "title": "Feature-Preserving Data Compression of Stamping Tonnage Information Using Wavelets",
+        "year": 1999,
+        "citationCount": 238,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00401706.1999.10485932?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00401706.1999.10485932, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "efb3e60876455e394bc1fafc785d1ace7622e3d4",
+        "externalIds": {
+          "MAG": "2170204123",
+          "DOI": "10.1023/A:1007698222427",
+          "CorpusId": 55031327
+        },
+        "title": "Integrated design of run-to-run PID controller and SPC monitoring for process disturbance rejection",
+        "year": 1999,
+        "citationCount": 77,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1023/A:1007698222427?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1023/A:1007698222427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2173360",
+            "name": "F. Tsung"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f66517ea66fa58178361a9640fff23ebb24a84f7",
+        "externalIds": {
+          "MAG": "2143003731",
+          "DOI": "10.1080/07408179908969913",
+          "CorpusId": 11321168
+        },
+        "title": "The GLRT for statistical process control of autocorrelated processes",
+        "year": 1999,
+        "citationCount": 156,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/45916/1/10756_2004_Article_242664.pdf",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/07408179908969913?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/07408179908969913, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2325468",
+            "name": "D. Apley"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2adb3c3ded4664c19839471f1b9c5c83e0450c39",
+        "externalIds": {
+          "MAG": "2077662036",
+          "DOI": "10.1115/1.2830146",
+          "CorpusId": 17454690
+        },
+        "title": "Design Evaluation of Sheet Metal Joints for Dimensional Integrity",
+        "year": 1998,
+        "citationCount": 49,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2830146?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2830146, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ae004fddc3129fca33dad939bd14db46f4759594",
+        "externalIds": {
+          "MAG": "1995312708",
+          "DOI": "10.1115/1.2805420",
+          "CorpusId": 12340235
+        },
+        "title": "A Suboptimal N-Step-Ahead Cautious Controller for Adaptive Control Applications",
+        "year": 1998,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "http://users.iems.northwestern.edu/~apley/papers/1998 Suboptimal N-Step-Ahead Cautious Controller.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2805420?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2805420, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2325468",
+            "name": "D. Apley"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "aea82216386ad975fa07ec205eb0792c4f02cc2d",
+        "externalIds": {
+          "MAG": "1480172939",
+          "DOI": "10.1023/A:1008089230047",
+          "CorpusId": 17950622
+        },
+        "title": "Diagnostics in Disassembly Unscrewing Operations",
+        "year": 1998,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1023/A:1008089230047?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1023/A:1008089230047, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2325468",
+            "name": "D. Apley"
+          },
+          {
+            "authorId": "2825940",
+            "name": "G. Seliger"
+          },
+          {
+            "authorId": "115762844",
+            "name": "Lorenz Voit"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ea482ca1a66cfd48c854b9e849434a7a55d512f1",
+        "externalIds": {
+          "MAG": "3037248615",
+          "DBLP": "journals/jim/JinS01",
+          "DOI": "10.1109/ICSMC.1998.727597",
+          "CorpusId": 15654047
+        },
+        "title": "Automatic feature extraction of waveform signals for in-process diagnostic performance improvement",
+        "year": 1998,
+        "citationCount": 200,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/46524/1/10845_2004_Article_337289.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSMC.1998.727597?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSMC.1998.727597, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f45b68d5e147a7ad64183bc915f6e20810ff63bd",
+        "externalIds": {
+          "MAG": "2063218394",
+          "DOI": "10.1115/1.1285917",
+          "CorpusId": 14504010
+        },
+        "title": "Dimensional Fault Diagnosis for Compliant Beam Structure Assemblies",
+        "year": 1998,
+        "citationCount": 79,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.1285917?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.1285917, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30615361",
+            "name": "Q. Rong"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "\n A model-based diagnostic methodology is proposed for the dimensional fault diagnosis of compliant beam-type assemblies in automotive or aerospace assembly processes. This method uses the measurement data to detect and isolate dimensional faults of compliant beam assemblies caused by part fabrication error and part-to-part interferences. The proposed method includes a predetermined fault patterns model and a fault mapping procedure. The fault patterns are modeled by the diagnostic vectors derived from the inversed stiffness matrix of the beam structure. The fault mapping procedure combines Principal Component Analysis (PCA) of measurement data and fault pattern recognition using statistical hypothesis tests. Verification of the proposed method is presented through simulations and one case study."
+      },
+      {
+        "paperId": "056ab2b8df41b83b6c1dfe9de74f98f12376f3cf",
+        "externalIds": {
+          "MAG": "2619779763",
+          "DOI": "10.1016/S1474-6670(17)42701-7",
+          "CorpusId": 114649197
+        },
+        "title": "Research Challenges and Opportunities in Remote Diagnosis and System Performance Assessment",
+        "year": 1997,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S1474-6670(17)42701-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S1474-6670(17)42701-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "1766997",
+            "name": "J. Ni"
+          },
+          {
+            "authorId": "15073531",
+            "name": "J. Lee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "170fb07ef46d82023c65b9066f126e5491b43787",
+        "externalIds": {
+          "DOI": "10.1115/imece1997-0015",
+          "CorpusId": 247269511
+        },
+        "title": "Tolerance Analysis for Sheet Metal Assembly Using a Beam-Based Model",
+        "year": 1997,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece1997-0015?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece1997-0015, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "\n The tolerance study is one of the most critical and neglected issues in sheet metal assembly manufacturing research. The fundamental shortcoming of currently existing tolerancing methods is the lack of physical significance of the model. This paper presents a new tolerance analysis methodology for sheet metal assembly based on physical/functional modeling of the fabrication error using the developed beam-based model. The modeling method includes principles of decoupling automotive parts into beam members, modeling of beam-to-beam joint geometry, and identification of part locating points. Tolerance analysis is conducted in three steps: (1) input of part and assembly tooling variability based on the statistical distribution; (2) calculation of accumulated tolerances for key process characteristics using statistical models; and (3) calculation of resultant tolerances based on the flexible beam-based model."
+      },
+      {
+        "paperId": "bafe5b8ae5f1952e1c6241baaa9a7bf4adc38307",
+        "externalIds": {
+          "MAG": "2153521163",
+          "CorpusId": 16479490
+        },
+        "title": "Flexible beam-based modeling of sheet metal assembly for dimensional control",
+        "year": 1997,
+        "citationCount": 58,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1869057",
+            "name": "B. W. Shiu"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e55a79903c72442e6a481d7a24eab7e209d9596f",
+        "externalIds": {
+          "MAG": "2619992195",
+          "DOI": "10.1016/S1474-6670(17)42697-8",
+          "CorpusId": 115127721
+        },
+        "title": "Automotive Body Assembly Modeling for Dimensional Control Using State Spaee Models",
+        "year": 1997,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S1474-6670(17)42697-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S1474-6670(17)42697-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "8642366",
+            "name": "Jionghua Jin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2008e20ffdab4975373893642020167da4920feb",
+        "externalIds": {
+          "DOI": "10.1115/imece1996-0833",
+          "CorpusId": 260258849
+        },
+        "title": "Detection and Isolation of Faults in the Stamping Process",
+        "year": 1996,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece1996-0833?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece1996-0833, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153870271",
+            "name": "C. K. Koh"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "143639022",
+            "name": "W. J. Williams"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          }
+        ],
+        "abstract": "\n The sheet metal drawing operation is a complex manufacturing process involving more than forty process variables. A fault is said to occur when any of these process variables deviate beyond their specified limits. Current detection schemes based on this principle have exceptionally high false alarms rates. They are also unable to detect frequency or phase shifted fault signals whose amplitudes remain within specifications; nor do they provide information about the multiplicity1 or location2 of the faults. A method of overcoming these limitations is proposed in this paper. It is based on the orthogonal Haar transform which is used to generate a set of detection signals for the different fault conditions."
+      },
+      {
+        "paperId": "3d00c256c695e282b8f2672b96034e7c23aea429",
+        "externalIds": {
+          "MAG": "2144673559",
+          "DOI": "10.1007/BF01351281",
+          "CorpusId": 45166525
+        },
+        "title": "Supervisory adaptive control for the structural vibration of a coordinate-measuring machine",
+        "year": 1996,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/45882/1/170_2005_Article_BF01351281.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF01351281?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF01351281, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6b20743250f07d5a2adb58d7993a9d91a49cc9fa",
+        "externalIds": {
+          "MAG": "2053039449",
+          "DOI": "10.1115/1.2830222",
+          "CorpusId": 2285274
+        },
+        "title": "Diagnosis of Multiple Fixture Faults in Panel Assembly",
+        "year": 1996,
+        "citationCount": 147,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2830222?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2830222, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2325468",
+            "name": "D. Apley"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "\n This paper presents a modeling procedure and diagnostic algorithm for fixture related faults in panel assembly. From geometric information about the panel and fixture, a fixture fault model can be constructed off-line. Combining the fault model with in-line panel dimensional measurements, the algorithm is capable of detecting and classifying multiple fixture faults. The algorithm, which relies heavily on the fault model, is based on least squares estimation. Consequently, the test is of relatively simple form and is easily implemented and analyzed. A theoretical analysis demonstrates the performance of the test, in terms of probability of detecting faults and probability of false alarms."
+      },
+      {
+        "paperId": "ff930a71cfa0a05ddbdbf2b2c34eecff9cf201b9",
+        "externalIds": {
+          "MAG": "2124985353",
+          "CorpusId": 15142621
+        },
+        "title": "Multi-stations sheet metal assembly modeling and diagnostics",
+        "year": 1996,
+        "citationCount": 54,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1869057",
+            "name": "B. W. Shiu"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5a91d55ceda002bfe85c165d44d6c08f786f3878",
+        "externalIds": {
+          "MAG": "1679976337",
+          "DOI": "10.1109/ACC.1995.529308",
+          "CorpusId": 120096039
+        },
+        "title": "The inverse QR decomposition in order recursive calculation of least squares coefficients",
+        "year": 1995,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACC.1995.529308?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACC.1995.529308, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2325468",
+            "name": "D. Apley"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "79dcfb13c932cc55001eea8d9af331803d875e29",
+        "externalIds": {
+          "MAG": "2625611658",
+          "CorpusId": 195964903
+        },
+        "title": "Optimal sensor location methodology for fixture fault diagnosis",
+        "year": 1995,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2118539523",
+            "name": "A. Khan"
+          },
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2054555661",
+            "name": "J. Ni"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fa538aa34b5f8bcdeae6ee83dc104385da89163a",
+        "externalIds": {
+          "MAG": "2784218380",
+          "CorpusId": 140089513
+        },
+        "title": "Dimensional measurement and control for sheet metal forming and assembly",
+        "year": 1995,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1400335765",
+            "name": "S. Hu"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "058b16de4427d506a8a50c050d9e89afe6cd9a0e",
+        "externalIds": {
+          "MAG": "2614146751",
+          "CorpusId": 64535756
+        },
+        "title": "Adaptive cautious predictive controller for real-time implementation",
+        "year": 1994,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2325468",
+            "name": "D. Apley"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21d4cac9d9cdb447c0759e1abee9ca999937d213",
+        "externalIds": {
+          "MAG": "2043510650",
+          "DOI": "10.1115/1.2803648",
+          "CorpusId": 110598140
+        },
+        "title": "Fixture Failure Diagnosis for Autobody Assembly Using Pattern Recognition",
+        "year": 1994,
+        "citationCount": 237,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2803648?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2803648, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": "\n In this paper, a fault diagnostic method is proposed for autobody assembly fixtures. This method uses measurement data to detect and isolate dimensional faults of part caused by fixture. The proposed method includes a pre-determined variation pattern model and a fault mapping procedure. The variation pattern model is based on CAD information about the fixture geometry and location of the measurement points. This fault mapping procedure combines Principal Component Analysis with pattern recognition approach. Simulations and one case study illustrate the proposed method."
+      },
+      {
+        "paperId": "ade758071c8e0391faebd010b954695d76259b9b",
+        "externalIds": {
+          "MAG": "1991946390",
+          "DOI": "10.1115/1.2902133",
+          "CorpusId": 2085006
+        },
+        "title": "A Knowledge-Based Diagnostic Approach for the Launch of the Auto-Body Assembly Process",
+        "year": 1994,
+        "citationCount": 124,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.2902133?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.2902133, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "30386371",
+            "name": "D. Ceglarek"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "2157836126",
+            "name": "S. M. Wu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "deafe826e0923955ed2548fbead23abc0373d098",
+        "externalIds": {
+          "MAG": "2740535777",
+          "CorpusId": 64712617
+        },
+        "title": "A Statistical Process Control Method for Autocorrelated Data Using a GLRT",
+        "year": 1994,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2325468",
+            "name": "D. Apley"
+          },
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2ad8a78860ed4d93c6183cfca0cb0ec858770d15",
+        "externalIds": {
+          "MAG": "2723375014",
+          "CorpusId": 56809814
+        },
+        "title": "Supervisory adaptive control for dynamic systems with time varying model order and parameters",
+        "year": 1993,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "145475495",
+            "name": "Jianjun Shi"
+          },
+          {
+            "authorId": "49313805",
+            "name": "J. Ni"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

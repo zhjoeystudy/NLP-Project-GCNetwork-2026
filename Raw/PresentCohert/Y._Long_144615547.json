@@ -1,0 +1,2093 @@
+{
+  "name": "Y. Long",
+  "author_ids": [
+    "144615547"
+  ],
+  "author_data": {
+    "authorId": "144615547",
+    "name": "Y. Long",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "04b79564d5016192be5f9e98e2ed40da859c8020",
+        "externalIds": {
+          "DOI": "10.1002/mp.16392",
+          "CorpusId": 257757873,
+          "PubMed": "36965109"
+        },
+        "title": "Beam angle optimization for proton therapy via group-sparsity based angle generation method.",
+        "year": 2023,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/mp.16392?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/mp.16392, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2176768999",
+            "name": "H. Shen"
+          },
+          {
+            "authorId": "2170970070",
+            "name": "Gezhi Zhang"
+          },
+          {
+            "authorId": "47906534",
+            "name": "Yuting Lin"
+          },
+          {
+            "authorId": "2470796",
+            "name": "R. Rotondo"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2149066595",
+            "name": "Hao Gao"
+          }
+        ],
+        "abstract": "BACKGROUND\nIn treatment planning, beam angle optimization (BAO) refers to the selection of a subset with a given number of beam angles from all available angles that provides the best plan quality. BAO is a NP-hard combinatorial problem. Although exhaustive search (ES) can exactly solve BAO by exploring all possible combinations, ES is very time-consuming and practically infeasible.\n\n\nPURPOSE\nTo the best of our knowledge, (1) no optimization method has been demonstrated that can provide the exact solution to BAO, and (2) no study has validated an optimization method for solving BAO by benchmarking with the optimal BAO solution (e.g., via ES), both of which will be addressed by this work.\n\n\nMETHODS\nThis work considers BAO for proton therapy, e.g., the selection of 2 to 4 beam angles for IMPT. The optimal BAO solution is obtained via ES and serves as the ground truth. A new BAO algorithm, namely angle generation (AG) method, is proposed, and demonstrated to provide nearly-exact solutions for BAO in reference to the ES solution. AG iteratively optimizes the angular set via group-sparsity (GS) regularization, until the planning objective does not decrease further.\n\n\nRESULTS\nSince GS alone can also solve BAO, AG was validated and compared with GS for 2-angle brain, 3-angle lung, and 4-angle brain cases, in reference to the optimal BAO solutions obtained by ES: the AG solution had the rank (1/276, 1/2024, 4/10626), while the GS solution had the rank (42/276, 279/2024, 4328/10626).\n\n\nCONCLUSIONS\nA new BAO algorithm called AG is proposed and shown to provide substantially improved accuracy for BAO from current methods with nearly-exact solutions to BAO, in reference to the ground truth of optimal BAO solution via ES. This article is protected by copyright. All rights reserved."
+      },
+      {
+        "paperId": "34bcd331723d229aed7e1ad46567cf1ce02cb8af",
+        "externalIds": {
+          "DOI": "10.1088/1361-6560/acc4a7",
+          "CorpusId": 257563080,
+          "PubMed": "36921353"
+        },
+        "title": "A treatment plan optimization method with direct minimization of number of energy jumps for proton arc therapy",
+        "year": 2023,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10112536",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1361-6560/acc4a7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1361-6560/acc4a7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2170970070",
+            "name": "Gezhi Zhang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "47906534",
+            "name": "Yuting Lin"
+          },
+          {
+            "authorId": "2122822547",
+            "name": "Ronald C. Chen"
+          },
+          {
+            "authorId": "2149066595",
+            "name": "Hao Gao"
+          }
+        ],
+        "abstract": "Objective. The optimization of energy layer distributions is crucial to proton arc therapy: on one hand, a sufficient number of energy layers is needed to ensure the plan quality; on the other hand, an excess number of energy jumps (NEJ) can substantially slow down the treatment delivery. This work will develop a new treatment plan optimization method with direct minimization of (NEJ), which will be shown to outperform state-of-the-art methods in both plan quality and delivery efficiency. Approach. The proposed method jointly optimizes the plan quality and minimizes the NEJ. To minimize NEJ, (1) the proton spots x is summed per energy layer to form the energy vector y; (2) y is binarized via sigmoid transform into y 1 ; (3) y 1 is multiplied with a predefined energy order vector via dot product into y 2; (4) y 2 is filtered through the finite-differencing kernel into y 3 in order to identify NEJ; (5) only the NEJ of y 3 is penalized, while x is optimized for plan quality. The solution algorithm to this new method is based on iterative convex relaxation. Main results. The new method is validated in comparison with state-of-the-art methods called energy sequencing (ES) method and energy matrix (EM) method. In terms of delivery efficiency, the new method had fewer NEJ, less energy switching time, and generally less total delivery time. In terms of plan quality, the new method had smaller optimization objective values, lower normal tissue dose, and generally better target coverage. Significance. We have developed a new treatment plan optimization method with direct minimization of NEJ, and demonstrated that this new method outperformed state-of-the-art methods (ES and EM) in both plan quality and delivery efficiency."
+      },
+      {
+        "paperId": "6e858b383445e83bd6d9d2ee619a212f585d47da",
+        "externalIds": {
+          "DBLP": "conf/miip/LiCGL23",
+          "DOI": "10.1117/12.2651336",
+          "CorpusId": 257988801
+        },
+        "title": "Supervised transform learning for limited angle tomographic reconstruction",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2651336?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2651336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109679916",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "46207988",
+            "name": "Gaoyu Chen"
+          },
+          {
+            "authorId": "2149066595",
+            "name": "Hao Gao"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          }
+        ],
+        "abstract": "Computed tomography (CT) reconstruction from X-ray projections acquired within a limited angle range is challenging. Both analytical and conventional iterative methods suffer from severe artifacts due to the incompleteness of sinogram. To obtain high-quality reconstructions from limited angle CT, it is crucial to integrate model-based methods with better learned priors from existing big databases of CT images. Transform learning is an unsupervised data-driven model that has recently shown promise in several medical imaging applications. However, its performance is limited due to the use of hand-crafted penalty terms on the learned transform and sparse coefficients. Inspired by the great success of convolutional neural network, we propose a supervised transform learning method for limited angle CT image reconstruction, where we redesign the conventional unsupervised iterative transform learning algorithm and learn the priors for both sparse coefficients and transform in a supervised manner. Clinical patient data results show that the proposed method significantly improves image quality of reconstructions, compared to a denoising deep convolutional neural network method, FBPConvNet, and a representative iterative neural network method, LEARN."
+      },
+      {
+        "paperId": "787af3b02cbd55010025431b56722c24f4e27e0f",
+        "externalIds": {
+          "DOI": "10.1002/mp.16645",
+          "CorpusId": 260649577,
+          "PubMed": "37535932"
+        },
+        "title": "Multi-layer clustering-based residual sparsifying transform for low-dose CT image reconstruction.",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2203.11565",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/mp.16645?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/mp.16645, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2230125180",
+            "name": "Ling Chen"
+          },
+          {
+            "authorId": "1686376629",
+            "name": "Xikai Yang"
+          },
+          {
+            "authorId": "2318717",
+            "name": "Zhishen Huang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "PURPOSE\nThe recently proposed sparsifying transform (ST) models incur low computational cost and have been applied to medical imaging. Meanwhile, deep models with nested network structure reveal great potential for learning features in different layers. In this study, we propose a network-structured ST learning approach for X-ray computed tomography (CT), which we refer to as multi-layer clustering-based residual sparsifying transform (MCST) learning. The proposed MCST scheme learns multiple different unitary transforms in each layer by dividing each layer's input into several classes. We apply the MCST model to low-dose CT (LDCT) reconstruction by deploying the learned MCST model into the regularizer in penalized weighted least squares (PWLS) reconstruction.\n\n\nMETHODS\nThe proposed MCST model combines a multi-layer sparse representation structure with multiple clusters for the features in each layer that are modeled by a rich collection of transforms. We train the MCST model in an unsupervised manner via a block coordinate descent (BCD) algorithm. Since our method is patch-based, the training can be performed with a limited set of images. For CT image reconstruction, we devise a novel algorithm called PWLS-MCST by integrating the pre-learned MCST signal model with PWLS optimization.\n\n\nRESULTS\nWe conducted LDCT reconstruction experiments on XCAT phantom data, Numerical Mayo Clinical CT dataset and \"LDCT image and projection dataset\" (Clinical LDCT dataset). We trained the MCST model with two (or three) layers and with five clusters in each layer. The learned transforms in the same layer showed rich features while additional information is extracted from representation residuals. Our simulation results and clinical results demonstrate that PWLS-MCST achieves better image reconstruction quality than the conventional filtered back-projection (FBP) method and PWLS with edge-preserving (EP) regularizer. It also outperformed recent advanced methods like PWLS with a learned multi-layer residual sparsifying transform (MARS) prior and PWLS with a union of learned transforms (ULTRA), especially for displaying clear edges and preserving subtle details.\n\n\nCONCLUSIONS\nIn this work, a multi-layer sparse signal model with a nested network structure is proposed. We refer this novel model as the MCST model that exploits multi-layer residual maps to sparsify the underlying image and clusters the inputs in each layer for accurate sparsification. We presented a new PWLS framework with a learned MCST regularizer for LDCT reconstruction. Experimental results show that the proposed PWLS-MCST provides clearer reconstructions than several baseline methods. The code for PWLS-MCST is released at https://github.com/Xikai97/PWLS-MCST."
+      },
+      {
+        "paperId": "f05b8d4ddca731ae8a970cea2f13ff0d5250d815",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2311-12071",
+          "ArXiv": "2311.12071",
+          "DOI": "10.48550/arXiv.2311.12071",
+          "CorpusId": 265309106
+        },
+        "title": "Enhancing Low-dose CT Image Reconstruction by Integrating Supervised and Unsupervised Learning",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2311.12071, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2230125180",
+            "name": "Ling Chen"
+          },
+          {
+            "authorId": "2318717",
+            "name": "Zhishen Huang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "Traditional model-based image reconstruction (MBIR) methods combine forward and noise models with simple object priors. Recent application of deep learning methods for image reconstruction provides a successful data-driven approach to addressing the challenges when reconstructing images with undersampled measurements or various types of noise. In this work, we propose a hybrid supervised-unsupervised learning framework for X-ray computed tomography (CT) image reconstruction. The proposed learning formulation leverages both sparsity or unsupervised learning-based priors and neural network reconstructors to simulate a fixed-point iteration process. Each proposed trained block consists of a deterministic MBIR solver and a neural network. The information flows in parallel through these two reconstructors and is then optimally combined. Multiple such blocks are cascaded to form a reconstruction pipeline. We demonstrate the efficacy of this learned hybrid model for low-dose CT image reconstruction with limited training data, where we use the NIH AAPM Mayo Clinic Low Dose CT Grand Challenge dataset for training and testing. In our experiments, we study combinations of supervised deep network reconstructors and MBIR solver with learned sparse representation-based priors or analytical priors. Our results demonstrate the promising performance of the proposed framework compared to recent low-dose CT reconstruction methods."
+      },
+      {
+        "paperId": "1a57a0482f0637e54898491ccc5ec5057511d85c",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2203-11565",
+          "ArXiv": "2203.11565",
+          "DOI": "10.48550/arXiv.2203.11565",
+          "CorpusId": 247597274
+        },
+        "title": "Multi-layer Clustering-based Residual Sparsifying Transform for Low-dose CT Image Reconstruction",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2203.11565",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.11565, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1686376629",
+            "name": "Xikai Yang"
+          },
+          {
+            "authorId": "2318717",
+            "name": "Zhishen Huang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "The recently proposed sparsifying transform models incur low computational cost and have been applied to medical imaging. Meanwhile, deep models with nested network structure reveal great potential for learning features in different layers. In this study, we propose a network-structured sparsifying transform learning approach for X-ray computed tomography (CT), which we refer to as multi-layer clustering-based residual sparsifying transform (MCST) learning. The proposed MCST scheme learns multiple different unitary transforms in each layer by dividing each layer's input into several classes. We apply the MCST model to low-dose CT (LDCT) reconstruction by deploying the learned MCST model into the regularizer in penalized weighted least squares (PWLS) reconstruction. We conducted LDCT reconstruction experiments on XCAT phantom data and Mayo Clinic data and trained the MCST model with 2 (or 3) layers and with 5 clusters in each layer. The learned transforms in the same layer showed rich features while additional information is extracted from representation residuals. Our simulation results demonstrate that PWLS-MCST achieves better image reconstruction quality than the conventional FBP method and PWLS with edge-preserving (EP) regularizer. It also outperformed recent advanced methods like PWLS with a learned multi-layer residual sparsifying transform prior (MARS) and PWLS with a union of learned transforms (ULTRA), especially for displaying clear edges and preserving subtle details."
+      },
+      {
+        "paperId": "26296811ece61173749a4680a95b711b405fb4f7",
+        "externalIds": {
+          "ArXiv": "2205.04821",
+          "DBLP": "journals/corr/abs-2205-04821",
+          "DOI": "10.48550/arXiv.2205.04821",
+          "CorpusId": 248666000
+        },
+        "title": "Self-supervised regression learning using domain knowledge: Applications to improving self-supervised denoising in imaging",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2205.04821",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.04821, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2961933",
+            "name": "Il Yong Chun"
+          },
+          {
+            "authorId": "46755494",
+            "name": "Dongwon Park"
+          },
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "34971370",
+            "name": "S. Chun"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          }
+        ],
+        "abstract": "Regression that predicts continuous quantity is a central part of applications using computational imaging and computer vision technologies. Yet, studying and understanding self-supervised learning for regression tasks - except for a particular regression task, image denoising - have lagged behind. This paper proposes a general self-supervised regression learning (SSRL) framework that enables learning regression neural networks with only input data (but without ground-truth target data), by using a designable pseudo-predictor that encapsulates domain knowledge of a specific application. The paper underlines the importance of using domain knowledge by showing that under different settings, the better pseudo-predictor can lead properties of SSRL closer to those of ordinary supervised learning. Numerical experiments for low-dose computational tomography denoising and camera image denoising demonstrate that proposed SSRL significantly improves the denoising quality over several existing self-supervised denoising methods."
+      },
+      {
+        "paperId": "4986bd0e9ed6e28c0e6ffcc8e09c27d0259fe15c",
+        "externalIds": {
+          "ArXiv": "2205.09587",
+          "DOI": "10.1117/12.2647190",
+          "CorpusId": 248887818
+        },
+        "title": "Combining deep learning and adaptive sparse modeling for low-dose CT reconstruction",
+        "year": 2022,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12304/123041S/Combining-deep-learning-and-adaptive-sparse-modeling-for-low-dose/10.1117/12.2647190.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.09587, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145141706",
+            "name": "Ling Chen"
+          },
+          {
+            "authorId": "2318717",
+            "name": "Zhishen Huang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "Traditional model-based image reconstruction (MBIR) methods combine forward and noise models with simple object priors. Recent application of deep learning methods for image reconstruction provides a successful data-driven approach to addressing the challenges when reconstructing images with measurement undersampling or various types of noise. In this work, we propose a hybrid supervised-unsupervised learning framework for X-ray computed tomography (CT) image reconstruction. The proposed learning formulation leverages both sparsity or unsupervised learning-based priors and neural network reconstructors to simulate a fixed-point iteration process. Each proposed trained block consists of a deterministic MBIR solver and a neural network. The information flows in parallel through these two reconstructors and is then optimally combined, and multiple such blocks are cascaded to form a reconstruction pipeline. We demonstrate the efficacy of this learned hybrid model for low-dose CT image reconstruction with limited training data, where we use the NIH AAPM Mayo Clinic Low Dose CT Grand Challenge dataset for training and testing. In our experiments, we study combinations of supervised deep network reconstructors and sparse representations-based (unsupervised) learned or analytical priors. Our results demonstrate the promising performance of the proposed framework compared to recent reconstruction methods."
+      },
+      {
+        "paperId": "eab60205a2edc442255fc2fc04a60642775243cb",
+        "externalIds": {
+          "DOI": "10.1002/mp.15836",
+          "CorpusId": 250621714,
+          "PubMed": "35848227"
+        },
+        "title": "Energy layer optimization via energy matrix regularization for proton spot-scanning arc therapy.",
+        "year": 2022,
+        "citationCount": 33,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/174927/2/mp15836.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/mp.15836?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/mp.15836, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2170970070",
+            "name": "Gezhi Zhang"
+          },
+          {
+            "authorId": "2176768999",
+            "name": "H. Shen"
+          },
+          {
+            "authorId": "47906534",
+            "name": "Yuting Lin"
+          },
+          {
+            "authorId": "2122822547",
+            "name": "Ronald C. Chen"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2149066595",
+            "name": "Hao Gao"
+          }
+        ],
+        "abstract": "PURPOSE\nSpot-scanning arc therapy (SPArc) is an emerging proton modality that can potentially offer a combination of advantages in plan quality and delivery efficiency, compared to traditional IMPT of a few beam angles. Unlike IMPT, frequent low-to-high energy layer switching (so called switch-up (SU)) can degrade delivery efficiency for SPArc. However, it is a tradeoff between the minimization of SU times and the optimization of plan quality. This work will consider the energy layer optimization (ELO) problem for SPArc and develop a new ELO method via energy matrix (EM) regularization to improve plan quality and delivery efficiency.\n\n\nMETHODS\nThe major innovation of EM method for ELO is to design an energy matrix that encourages desirable energy-layer map with minimal SU during SPArc, and then incorporate this energy matrix into the SPArc treatment planning to simultaneously minimize the number of SU and optimize plan quality. The EM method is solved by the fast iterative shrinkage-thresholding algorithm and validated in comparison with a state-of-the-art method, so-called energy sequencing (ES).\n\n\nRESULTS\nEM is validated and compared with ES using representative clinical cases. In terms of delivery efficiency, EM had fewer SU than ES with an average of 35% reduction of SU. In terms of plan quality, compared to ES, EM had smaller optimization objective values and better target dose conformality, and generally lower dose to organs-at-risk and lower integral dose to body. In terms of computational efficiency, EM was substantially more efficient than ES by at least ten-fold.\n\n\nCONCLUSION\nWe have developed a new ELO method for SPArc using energy matrix regularization, and shown that this new method EM can improve both delivery efficiency and plan quality, with substantially reduced computational time, compared to ES. This article is protected by copyright. All rights reserved."
+      },
+      {
+        "paperId": "1731353387e6686adf34de455e4aae881d0e0b6a",
+        "externalIds": {
+          "MAG": "3112110366",
+          "DOI": "10.1016/j.optcom.2020.126682",
+          "CorpusId": 230528647
+        },
+        "title": "Image enhancement in lensless inline holographic microscope by inter-modality learning with denoising convolutional neural network",
+        "year": 2021,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.optcom.2020.126682?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.optcom.2020.126682, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2119324361",
+            "name": "Ling Chen"
+          },
+          {
+            "authorId": "2145230362",
+            "name": "Xin Chen"
+          },
+          {
+            "authorId": "2044509297",
+            "name": "Hanchen Cui"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2389412196",
+            "name": "Jigang Wu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8f5132b2a12c6b86cd0ce6c3e1eb532ccff326b8",
+        "externalIds": {
+          "MAG": "3174430830",
+          "DOI": "10.1016/J.OPTCOM.2021.127220",
+          "CorpusId": 237668512
+        },
+        "title": "Digital inline holographic reconstruction with learned sparsifying transform",
+        "year": 2021,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.OPTCOM.2021.127220?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.OPTCOM.2021.127220, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145968252",
+            "name": "Shuai Yuan"
+          },
+          {
+            "authorId": "2044509297",
+            "name": "Hanchen Cui"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2389412196",
+            "name": "Jigang Wu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2d0d73a3ceeb24c972164619eccb3fbc6359e613",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2010-06144",
+          "MAG": "3093332348",
+          "ArXiv": "2010.06144",
+          "DOI": "10.1002/mp.15013",
+          "CorpusId": 222310723,
+          "PubMed": "34514587"
+        },
+        "title": "Multilayer residual sparsifying transform (MARS) model for low‐dose CT image reconstruction",
+        "year": 2020,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/170957/5/mp15013.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2010.06144, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1686376629",
+            "name": "Xikai Yang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "Signal models based on sparse representations have received considerable attention in recent years. On the other hand, deep models consisting of a cascade of functional layers, commonly known as deep neural networks, have been highly successful for the task of object classification and have been recently introduced to image reconstruction. In this work, we develop a new image reconstruction approach based on a novel multilayer model learned in an unsupervised manner by combining both sparse representations and deep models. The proposed framework extends the classical sparsifying transform model for images to a Multilayer residual sparsifying transform (MARS) model, wherein the transform domain data are jointly sparsified over layers. We investigate the application of MARS models learned from limited regular‐dose images for low‐dose CT reconstruction using penalized weighted least squares (PWLS) optimization."
+      },
+      {
+        "paperId": "44cded5bdec34c4bcdfe4ad21f24dc4c5bc80903",
+        "externalIds": {
+          "DBLP": "conf/isbi/LiCL20",
+          "MAG": "3027902877",
+          "DOI": "10.1109/ISBI45749.2020.9098590",
+          "CorpusId": 218895205
+        },
+        "title": "Image-Domain Material Decomposition Using an Iterative Neural Network for Dual-Energy CT",
+        "year": 2020,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISBI45749.2020.9098590?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISBI45749.2020.9098590, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130343972",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "2961933",
+            "name": "Il Yong Chun"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          }
+        ],
+        "abstract": "Image-domain material decomposition is susceptible to noise and artifacts in dual-energy CT (DECT) attenuation images. To obtain high quality material images from DECT, data-driven methods are attracting widespread attention. Iterative neural network (INN) approaches achieved high image reconstruction quality and low generalization error in several inverse imaging problems. BCD-Net is an INN of which architecture is constructed by generalizing a block coordinate descent (BCD) algorithm that solves model-based image reconstruction using learned convolutional regularizers. We propose a new INN architecture for DECT material decomposition by replacing a model-based image reconstruction module of BCD-Net with a model-based image decomposition (MBID) module. Experiments with the extended cardiactorso (XCAT) phantom and patient data show that the proposed method greatly improves image decomposition quality compared to a conventional MBID method using an edge-preserving hyperbola regularizer and a state-of-the-art learned MBID method that uses different pre-learned sparsifying transforms for different materials."
+      },
+      {
+        "paperId": "5ba0a9cee759b64cc9d5d0b4b04e929d013cdd5c",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2012-01986",
+          "MAG": "3108042139",
+          "ArXiv": "2012.01986",
+          "DOI": "10.1002/mp.15817",
+          "CorpusId": 227254786,
+          "PubMed": "35735056"
+        },
+        "title": "An improved iterative neural network for high‐quality image‐domain material decomposition in dual‐energy CT",
+        "year": 2020,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2012.01986",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2012.01986, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130343972",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2961933",
+            "name": "Il Yong Chun"
+          }
+        ],
+        "abstract": "Dual‐energy computed tomography (DECT) has widely been used in many applications that need material decomposition. Image‐domain methods directly decompose material images from high‐ and low‐energy attenuation images, and thus, are susceptible to noise and artifacts on attenuation images. The purpose of this study is to develop an improved iterative neural network (INN) for high‐quality image‐domain material decomposition in DECT, and to study its properties."
+      },
+      {
+        "paperId": "79752aaa7d53501adacecaafabf949fbe3d2d7bc",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2011-00428",
+          "ArXiv": "2011.00428",
+          "MAG": "3096163749",
+          "CorpusId": 226226620
+        },
+        "title": "Two-layer clustering-based sparsifying transform learning for low-dose CT reconstruction",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2011.00428, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1686376629",
+            "name": "Xikai Yang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "Achieving high-quality reconstructions from low-dose computed tomography (LDCT) measurements is of much importance in clinical settings. Model-based image reconstruction methods have been proven to be effective in removing artifacts in LDCT. In this work, we propose an approach to learn a rich two-layer clustering-based sparsifying transform model (MCST2), where image patches and their subsequent feature maps (filter residuals) are clustered into groups with different learned sparsifying filters per group. We investigate a penalized weighted least squares (PWLS) approach for LDCT reconstruction incorporating learned MCST2 priors. Experimental results show the superior performance of the proposed PWLS-MCST2 approach compared to other related recent schemes."
+      },
+      {
+        "paperId": "a398246bedd09a77ae4230d7b795d59dab0232d4",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2005-03825",
+          "MAG": "3023349302",
+          "ArXiv": "2005.03825",
+          "CorpusId": 218571215
+        },
+        "title": "Learned Multi-layer Residual Sparsifying Transform Model for Low-dose CT Reconstruction",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.03825, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1686376629",
+            "name": "Xikai Yang"
+          },
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "Signal models based on sparse representation have received considerable attention in recent years. Compared to synthesis dictionary learning, sparsifying transform learning involves highly efficient sparse coding and operator update steps. In this work, we propose a Multi-layer Residual Sparsifying Transform (MRST) learning model wherein the transform domain residuals are jointly sparsified over layers. In particular, the transforms for the deeper layers exploit the more intricate properties of the residual maps. We investigate the application of the learned MRST model for low-dose CT reconstruction using Penalized Weighted Least Squares (PWLS) optimization. Experimental results on Mayo Clinic data show that the MRST model outperforms conventional methods such as FBP and PWLS methods based on edge-preserving (EP) regularizer and single-layer transform (ST) model, especially for maintaining some subtle details."
+      },
+      {
+        "paperId": "bfd63b6629840a60ff0b45d09a576b2bc49b8bdc",
+        "externalIds": {
+          "MAG": "3008130821",
+          "DBLP": "journals/corr/abs-2002-12018",
+          "ArXiv": "2002.12018",
+          "DOI": "10.1109/IEEECONF51394.2020.9443547",
+          "CorpusId": 211532594
+        },
+        "title": "Momentum-Net for Low-Dose CT Image Reconstruction",
+        "year": 2020,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2002.12018",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2002.12018, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "34938816",
+            "name": "Siqi Ye"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2961933",
+            "name": "Il Yong Chun"
+          }
+        ],
+        "abstract": "This paper applies the recent fast iterative neural network framework, Momentum-Net, using appropriate models to low-dose X-ray computed tomography (LDCT) image reconstruction. At each layer of the proposed Momentum-Net, the model-based image reconstruction module solves the majorized penalized weighted least-square problem, and the image refining module uses a four-layer convolutional neural network (CNN). Experimental results with the NIH AAPM-Mayo Clinic Low Dose CT Grand Challenge dataset show that the proposed Momentum-Net architecture significantly improves image reconstruction accuracy, compared to a state-of-the-art noniterative image denoising deep neural network (NN), WavResNet (in LDCT). We also investigated the spectral normalization technique that applies to image refining NN learning to satisfy the nonexpansive NN property; however, experimental results show that this does not improve the image reconstruction performance of Momentum-Net."
+      },
+      {
+        "paperId": "f00f97a14469caf17e4600577600b4d2deabe707",
+        "externalIds": {
+          "ArXiv": "2010.02761",
+          "DBLP": "journals/tmi/YeLMLR21",
+          "MAG": "3091968840",
+          "DOI": "10.1109/TMI.2021.3095310",
+          "CorpusId": 222142257,
+          "PubMed": "34232871"
+        },
+        "title": "Unified Supervised-Unsupervised (SUPER) Learning for X-Ray CT Image Reconstruction",
+        "year": 2020,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2010.02761",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2010.02761, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "34938816",
+            "name": "Siqi Ye"
+          },
+          {
+            "authorId": "2130343972",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "2179304",
+            "name": "Michael T. McCann"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "Traditional model-based image reconstruction (MBIR) methods combine forward and noise models with simple object priors. Recent machine learning methods for image reconstruction typically involve supervised learning or unsupervised learning, both of which have their advantages and disadvantages. In this work, we propose a unified supervised-unsupervised (SUPER) learning framework for X-ray computed tomography (CT) image reconstruction. The proposed learning formulation combines both unsupervised learning-based priors (or even simple analytical priors) together with (supervised) deep network-based priors in a unified MBIR framework based on a fixed point iteration analysis. The proposed training algorithm is also an approximate scheme for a bilevel supervised training optimization problem, wherein the network-based regularizer in the lower-level MBIR problem is optimized using an upper-level reconstruction loss. The training problem is optimized by alternating between updating the network weights and iteratively updating the reconstructions based on those weights. We demonstrate the learned SUPER models’ efficacy for low-dose CT image reconstruction, for which we use the NIH AAPM Mayo Clinic Low Dose CT Grand Challenge dataset for training and testing. In our experiments, we studied different combinations of supervised deep network priors and unsupervised learning-based or analytical priors. Both numerical and visual results show the superiority of the proposed unified SUPER methods over standalone supervised learning-based methods, iterative MBIR methods, and variations of SUPER obtained via ablation studies. We also show that the proposed algorithm converges rapidly in practice."
+      },
+      {
+        "paperId": "07355e91fe18031d160dedbe69b0860e19b8524a",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-1908-01287",
+          "MAG": "2979294594",
+          "ArXiv": "1908.01287",
+          "DOI": "10.1007/978-3-030-32226-7_4",
+          "CorpusId": 199442031
+        },
+        "title": "BCD-Net for Low-dose CT Reconstruction: Acceleration, Convergence, and Generalization",
+        "year": 2019,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1908.01287",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1908.01287, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2961933",
+            "name": "Il Yong Chun"
+          },
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": "Obtaining accurate and reliable images from low-dose computed tomography (CT) is challenging. Regression convolutional neural network (CNN) models that are learned from training data are increasingly gaining attention in low-dose CT reconstruction. This paper modifies the architecture of an iterative regression CNN, BCD-Net, for fast, stable, and accurate low-dose CT reconstruction, and presents the convergence property of the modified BCD-Net. Numerical results with phantom data show that applying faster numerical solvers to model-based image reconstruction (MBIR) modules of BCD-Net leads to faster and more accurate BCD-Net; BCD-Net significantly improves the reconstruction accuracy, compared to the state-of-the-art MBIR method using learned transforms; BCD-Net achieves better image quality, compared to a state-of-the-art iterative NN architecture, ADMM-Net. Numerical results with clinical data show that BCD-Net generalizes significantly better than a state-of-the-art deep (non-iterative) regression NN, FBPConvNet, that lacks MBIR modules."
+      },
+      {
+        "paperId": "7c2adeca0538573dd1755ff09880a6c3746a0edb",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-1906-00165",
+          "CorpusId": 173991013
+        },
+        "title": "Multi-layer Residual Sparsifying Transform Learning for Image Reconstruction",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "83695651",
+            "name": "M. Klasky"
+          },
+          {
+            "authorId": "1691985",
+            "name": "B. Wohlberg"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8ab8aa0190434c6ba43c62b208aacddfc0b27093",
+        "externalIds": {
+          "DBLP": "conf/iccvw/LiYLR19",
+          "ArXiv": "1910.12024",
+          "MAG": "2994402878",
+          "DOI": "10.1109/ICCVW.2019.00490",
+          "CorpusId": 204904797
+        },
+        "title": "SUPER Learning: A Supervised-Unsupervised Framework for Low-Dose CT Image Reconstruction",
+        "year": 2019,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1910.12024",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1910.12024, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130343972",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "34938816",
+            "name": "Siqi Ye"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          }
+        ],
+        "abstract": "Recent years have witnessed growing interest in machine learning-based models and techniques for low-dose X-ray CT (LDCT) imaging tasks. The methods can typically be categorized into supervised learning methods and unsupervised or model-based learning methods. Supervised learning methods have recently shown success in image restoration tasks. However, they often rely on large training sets. Model-based learning methods such as dictionary or transform learning do not require large or paired training sets and often have good generalization properties, since they learn general properties of CT image sets. Recent works have shown the promising reconstruction performance of methods such as PWLS-ULTRA that rely on clustering the underlying (reconstructed) image patches into a learned union of transforms. In this paper, we propose a new Supervised-UnsuPERvised (SUPER) reconstruction framework for LDCT image reconstruction that combines the benefits of supervised learning methods and (unsupervised) transform learning-based methods such as PWLS-ULTRA that involve highly image-adaptive clustering. The SUPER model consists of several layers, each of which includes a deep network learned in a supervised manner and an unsupervised iterative method that involves image-adaptive components. The SUPER reconstruction algorithms are learned in a greedy manner from training data. The proposed SUPER learning methods dramatically outperform both the constituent supervised learning-based networks and iterative algorithms for LDCT, and use much fewer iterations in the iterative reconstruction modules."
+      },
+      {
+        "paperId": "d0ddf1df042745f99426ef625594a85b65ccb629",
+        "externalIds": {
+          "MAG": "2947424165",
+          "DOI": "10.1117/12.2533622",
+          "CorpusId": 192588164
+        },
+        "title": "Image-domain multi-material decomposition using a union of cross-material models",
+        "year": 2019,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2533622?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2533622, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2109679916",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d573af3d16f518a8c2612ca584a5a50cefbb4710",
+        "externalIds": {
+          "MAG": "3026121657",
+          "DBLP": "conf/isbi/ZhengRLKW20",
+          "ArXiv": "1906.00165",
+          "DOI": "10.1109/ISBI45749.2020.9098653",
+          "CorpusId": 210699205
+        },
+        "title": "Two-Layer Residual Sparsifying Transform Learning for Image Reconstruction",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1906.00165",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1906.00165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "83695651",
+            "name": "M. Klasky"
+          },
+          {
+            "authorId": "1691985",
+            "name": "B. Wohlberg"
+          }
+        ],
+        "abstract": "Signal models based on sparsity, low-rank and other properties have been exploited for image reconstruction from limited and corrupted data in medical imaging and other computational imaging applications. In particular, sparsifying transform models have shown promise in various applications, and offer numerous advantages such as efficiencies in sparse coding and learning. This work investigates pre-learning a two-layer extension of the transform model for image reconstruction, wherein the transform domain or filtering residuals of the image are further sparsified in the second layer. The proposed block coordinate descent optimization algorithms involve highly efficient updates. Preliminary numerical experiments demonstrate the usefulness of a two-layer model over the previous related schemes for CT image reconstruction from low-dose measurements."
+      },
+      {
+        "paperId": "f908e35fea8e29c5f79a90d2f7221506c6d0096d",
+        "externalIds": {
+          "MAG": "2908205310",
+          "DBLP": "journals/tmi/LiRLF20",
+          "ArXiv": "1901.00106",
+          "DOI": "10.1109/TMI.2019.2946177",
+          "CorpusId": 57373764,
+          "PubMed": "31603815"
+        },
+        "title": "DECT-MULTRA: Dual-Energy CT Image Decomposition With Learned Mixed Material Models and Efficient Clustering",
+        "year": 2019,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7263375",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1901.00106, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130343972",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": "Dual-energy computed tomography (DECT) imaging plays an important role in advanced imaging applications due to its material decomposition capability. Image-domain decomposition operates directly on CT images using linear matrix inversion, but the decomposed material images can be severely degraded by noise and artifacts. This paper proposes a new method dubbed DECT-MULTRA for image-domain DECT material decomposition that combines conventional penalized weighted-least squares (PWLS) estimation with regularization based on a mixed union of learned transforms (MULTRA) model. Our proposed approach pre-learns a union of common-material sparsifying transforms from patches extracted from all the basis materials, and a union of cross-material sparsifying transforms from multi-material patches. The common-material transforms capture the common properties among different material images, while the cross-material transforms capture the cross-dependencies. The proposed PWLS formulation is optimized efficiently by alternating between an image update step and a sparse coding and clustering step, with both of these steps having closed-form solutions. The effectiveness of our method is validated with both XCAT phantom and clinical head data. The results demonstrate that our proposed method provides superior material image quality and decomposition accuracy compared to other competing methods."
+      },
+      {
+        "paperId": "8b3d3169cc945b7e4f22e7c4fe4957e01fdb9055",
+        "externalIds": {
+          "MAG": "2785579339",
+          "ArXiv": "1801.09533",
+          "CorpusId": 62823548
+        },
+        "title": "Statistical Image Reconstruction Using Mixed Poisson-Gaussian Noise Model for X-Ray CT",
+        "year": 2018,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1801.09533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50532851",
+            "name": "Qiaoqiao Ding"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2108113022",
+            "name": "Xiaoqun Zhang"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": "Statistical image reconstruction (SIR) methods for X-ray CT produce high-quality and accurate images, while greatly reducing patient exposure to radiation. When further reducing X-ray dose to an ultra-low level by lowering the tube current, photon starvation happens and electronic noise starts to dominate, which introduces negative or zero values into the raw measurements. These non-positive values pose challenges to post-log SIR methods that require taking the logarithm of the raw data, and causes artifacts in the reconstructed images if simple correction methods are used to process these non-positive raw measurements. The raw data at ultra-low dose deviates significantly from Poisson or shifted Poisson statistics for pre-log data and from Gaussian statistics for post-log data. This paper proposes a novel SIR method called MPG (mixed Poisson-Gaussian). MPG models the raw noisy measurements using a mixed Poisson-Gaussian distribution that accounts for both the quantum noise and electronic noise. MPG is able to directly use the negative and zero values in raw data without any pre-processing. MPG cost function contains a reweighted least square data-fit term, an edge preserving regularization term and a non-negativity constraint term. We use Alternating Direction Method of Multipliers (ADMM) to separate the MPG optimization problem into several sub-problems that are easier to solve. Our results on 3D simulated cone-beam data set and synthetic helical data set generated from clinical data indicate that the proposed MPG method reduces noise and decreases bias in the reconstructed images, comparing with the conventional filtered back projection (FBP), penalized weighted least-square (PWLS) and shift Poisson (SP) method for ultra-low dose CT (ULDCT) imaging."
+      },
+      {
+        "paperId": "b26c231cb586a4132dc317482999c761d403b42b",
+        "externalIds": {
+          "MAG": "2900892878",
+          "DBLP": "conf/globalsip/LiRLF18",
+          "DOI": "10.1109/GlobalSIP.2018.8646635",
+          "CorpusId": 67872140
+        },
+        "title": "LEARNED MIXED MATERIAL MODELS FOR EFFICIENT CLUSTERING BASED DUAL-ENERGY CT IMAGE DECOMPOSITION",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GlobalSIP.2018.8646635?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GlobalSIP.2018.8646635, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130343972",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": "Penalized weight-least squares (PWLS) with basis material priors is a promising way to achieve high quality material decompositions for Dual-energy CT (DECT). This paper proposes a new method dubbed DECT-MULTRA for image domain DECT material decomposition that combines conventional PWLS estimation with regular-ization based on a mixed union of learned transforms (MULTRA) model. Our approach pre-learns from training data a common union of unitary transforms for all the basis materials’ patches, as well as a cross-material union of unitary transforms that captures relationships between the different basis material images. The proposed DECT-MULTRA algorithm efficiently obtains material decompositions by alternating between updating the material images and performing clustering of patches in the MULTRA model. Both these steps of the alternating algorithm have closed-form updates. Numerical experiments with the XCAT phantom show that the proposed method significantly improves image quality compared to the recent DECT-ST method that learns different sparsifying transforms for different basis materials and the DECT-EP approach that uses a non-adaptive edge-preserving hyperbola regularizer."
+      },
+      {
+        "paperId": "ed4e3e4f2a0c88b8c66da71c7ad234640233fbbc",
+        "externalIds": {
+          "DBLP": "journals/tmi/YeRLF20",
+          "MAG": "2888176933",
+          "ArXiv": "1808.08791",
+          "DOI": "10.1109/TMI.2019.2934933",
+          "CorpusId": 125101228,
+          "PubMed": "31425021"
+        },
+        "title": "SPULTRA: Low-Dose CT Image Reconstruction With Joint Statistical and Learned Image Models",
+        "year": 2018,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7170173",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1808.08791, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "34938816",
+            "name": "Siqi Ye"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": "Low-dose CT image reconstruction has been a popular research topic in recent years. A typical reconstruction method based on post-log measurements is called penalized weighted-least squares (PWLS). Due to the underlying limitations of the post-log statistical model, the PWLS reconstruction quality is often degraded in low-dose scans. This paper investigates a shifted-Poisson (SP) model based likelihood function that uses the pre-log raw measurements that better represents the measurement statistics, together with a data-driven regularizer exploiting a Union of Learned TRAnsforms (SPULTRA). Both the SP induced data-fidelity term and the regularizer in the proposed framework are nonconvex. The proposed SPULTRA algorithm uses quadratic surrogate functions for the SP induced data-fidelity term. Each iteration involves a quadratic subproblem for updating the image, and a sparse coding and clustering subproblem that has a closed-form solution. The SPULTRA algorithm has a similar computational cost per iteration as its recent counterpart PWLS-ULTRA that uses post-log measurements, and it provides better image reconstruction quality than PWLS-ULTRA, especially in low-dose scans."
+      },
+      {
+        "paperId": "ef7fdf578ab7d7418a018951325b8144fa8e7b2e",
+        "externalIds": {
+          "MAG": "2807406232",
+          "DBLP": "conf/isbi/LiRLF18",
+          "DOI": "10.1109/ISBI.2018.8363521",
+          "CorpusId": 44115010
+        },
+        "title": "Image-domain material decomposition using data-driven sparsity models for dual-energy CT",
+        "year": 2018,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISBI.2018.8363521?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISBI.2018.8363521, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130343972",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0e4784b84e0c17d6e3b12889df251aee1939bd48",
+        "externalIds": {
+          "MAG": "2594906840",
+          "DOI": "10.1117/12.2252010",
+          "CorpusId": 63864613
+        },
+        "title": "Accelerating separable footprint (SF) forward and back projection on GPU",
+        "year": 2017,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2252010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2252010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111366230",
+            "name": "Xiaobin Xie"
+          },
+          {
+            "authorId": "3064734",
+            "name": "Madison G. McGaffin"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          },
+          {
+            "authorId": "35542273",
+            "name": "Minhua Wen"
+          },
+          {
+            "authorId": "1701697",
+            "name": "James Lin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8268475e2d16e516da2cd7803320e14c16051ab6",
+        "externalIds": {
+          "MAG": "2951680804",
+          "ArXiv": "1703.09165",
+          "DBLP": "journals/tmi/ZhengRLF18",
+          "DOI": "10.1109/TMI.2018.2832007",
+          "CorpusId": 46931719,
+          "PubMed": "29870377"
+        },
+        "title": "PWLS-ULTRA: An Efficient Clustering and Learning-Based Approach for Low-Dose 3D CT Image Reconstruction",
+        "year": 2017,
+        "citationCount": 87,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc6034686?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1703.09165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": "The development of computed tomography (CT) image reconstruction methods that significantly reduce patient radiation exposure, while maintaining high image quality is an important area of research in low-dose CT imaging. We propose a new penalized weighted least squares (PWLS) reconstruction method that exploits regularization based on an efficient Union of Learned TRAnsforms (PWLS-ULTRA). The union of square transforms is pre-learned from numerous image patches extracted from a dataset of CT images or volumes. The proposed PWLS-based cost function is optimized by alternating between a CT image reconstruction step, and a sparse coding and clustering step. The CT image reconstruction step is accelerated by a relaxed linearized augmented Lagrangian method with ordered-subsets that reduces the number of forward and back projections. Simulations with 2-D and 3-D axial CT scans of the extended cardiac-torso phantom and 3-D helical chest and abdomen scans show that for both normal-dose and low-dose levels, the proposed method significantly improves the quality of reconstructed images compared to PWLS reconstruction with a nonadaptive edge-preserving regularizer. PWLS with regularization based on a union of learned transforms leads to better image reconstructions than using a single learned square transform. We also incorporate patch-based weights in PWLS-ULTRA that enhance image quality and help improve image resolution uniformity. The proposed approach achieves comparable or better image quality compared to learned overcomplete synthesis dictionaries, but importantly, is much faster (computationally more efficient)."
+      },
+      {
+        "paperId": "93e8ed56f90ce3a229b50e45660f3ae339c9f076",
+        "externalIds": {
+          "DBLP": "conf/mlsp/YeRLF17",
+          "MAG": "2774326656",
+          "DOI": "10.1109/MLSP.2017.8168124",
+          "CorpusId": 6829822
+        },
+        "title": "Adaptive sparse modeling and shifted-poisson likelihood based approach for low-dosect image reconstruction",
+        "year": 2017,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MLSP.2017.8168124?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MLSP.2017.8168124, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "34938816",
+            "name": "Siqi Ye"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "95ddb105c9eb4c4b44866302abec748bc2a54dd7",
+        "externalIds": {
+          "CorpusId": 221792416
+        },
+        "title": "Sparse-View X-Ray CT Reconstruction Using (cid:96) 1 Regularization with Learned Sparsifying Transform",
+        "year": 2017,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2961933",
+            "name": "Il Yong Chun"
+          },
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          },
+          {
+            "authorId": "2287620219",
+            "name": "Il Yong"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "964f2eb44e44c1abe90f1d1d55d23dcbff64b88c",
+        "externalIds": {
+          "CorpusId": 53123476
+        },
+        "title": "Union of Learned Sparsifying Transforms Based Low-Dose 3 D CT Image Reconstruction",
+        "year": 2017,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9df88a00321021ff8863e2ccf350317359bc163e",
+        "externalIds": {
+          "MAG": "2766669015",
+          "DBLP": "journals/corr/abs-1711-00905",
+          "ArXiv": "1711.00905",
+          "CorpusId": 44253835
+        },
+        "title": "Sparse-View X-Ray CT Reconstruction Using 𝓵1 Prior with Learned Transform",
+        "year": 2017,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1711.00905, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "2961933",
+            "name": "Il Yong Chun"
+          },
+          {
+            "authorId": "2130343972",
+            "name": "Zhipeng Li"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": "A major challenge in X-ray computed tomography (CT) is reducing radiation dose while maintaining high quality of reconstructed images. To reduce the radiation dose, one can reduce the number of projection views (sparse-view CT); however, it becomes difficult to achieve high-quality image reconstruction as the number of projection views decreases. Researchers have applied the concept of learning sparse representations from (high-quality) CT image dataset to the sparse-view CT reconstruction. We propose a new statistical CT reconstruction model that combines penalized weighted-least squares (PWLS) and $\\ell_1$ prior with learned sparsifying transform (PWLS-ST-$\\ell_1$), and a corresponding efficient algorithm based on Alternating Direction Method of Multipliers (ADMM). To moderate the difficulty of tuning ADMM parameters, we propose a new ADMM parameter selection scheme based on approximated condition numbers. We interpret the proposed model by analyzing the minimum mean square error of its ($\\ell_2$-norm relaxed) image update estimator. Our results with the extended cardiac-torso (XCAT) phantom data and clinical chest data show that, for sparse-view 2D fan-beam CT and 3D axial cone-beam CT, PWLS-ST-$\\ell_1$ improves the quality of reconstructed images compared to the CT reconstruction methods using edge-preserving regularizer and $\\ell_2$ prior with learned ST. These results also show that, for sparse-view 2D fan-beam CT, PWLS-ST-$\\ell_1$ achieves comparable or better image quality and requires much shorter runtime than PWLS-DL using a learned overcomplete dictionary. Our results with clinical chest data show that, methods using the unsupervised learned prior generalize better than a state-of-the-art deep \"denoising\" neural network that does not use a physical imaging model."
+      },
+      {
+        "paperId": "a2cd3bb905ebf63a22330bf17413c1463c5ed881",
+        "externalIds": {
+          "MAG": "2569379566",
+          "DOI": "10.1002/mp.12096",
+          "CorpusId": 3621211,
+          "PubMed": "28060999"
+        },
+        "title": "Statistical image‐domain multimaterial decomposition for dual‐energy CT",
+        "year": 2017,
+        "citationCount": 59,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/136366/2/mp12096_am.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/mp.12096?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/mp.12096, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2114920722",
+            "name": "Yi Xue"
+          },
+          {
+            "authorId": "39865914",
+            "name": "Ruoshui Ruan"
+          },
+          {
+            "authorId": "47027575",
+            "name": "Xiuhua Hu"
+          },
+          {
+            "authorId": "145978261",
+            "name": "Y. Kuang"
+          },
+          {
+            "authorId": "2152441008",
+            "name": "Jing Wang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "144670025",
+            "name": "T. Niu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b3bceb371f6dcd378866dc6ec980309f7416772d",
+        "externalIds": {
+          "MAG": "2606935382",
+          "DOI": "10.1002/mp.12288",
+          "CorpusId": 24159044,
+          "PubMed": "28429371"
+        },
+        "title": "Design of a short nonuniform acquisition protocol for quantitative analysis in dynamic cardiac SPECT imaging — a retrospective 123I‐MIBG animal study",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/mp.12288?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/mp.12288, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5301815",
+            "name": "Yunlong Zan"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1752005",
+            "name": "Kewei Chen"
+          },
+          {
+            "authorId": "2145533369",
+            "name": "Biao Li"
+          },
+          {
+            "authorId": "144094289",
+            "name": "Qiu Huang"
+          },
+          {
+            "authorId": "2943797",
+            "name": "G. Gullberg"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e105d85591eccad0460f10d358f28aad6a8bff1e",
+        "externalIds": {
+          "MAG": "3106030233",
+          "ArXiv": "1710.07028",
+          "DOI": "10.1002/mp.13001",
+          "CorpusId": 44155632,
+          "PubMed": "29807395"
+        },
+        "title": "Image‐domain multimaterial decomposition for dual‐energy CT based on prior information of material images",
+        "year": 2017,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1710.07028",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1710.07028, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50532851",
+            "name": "Qiaoqiao Ding"
+          },
+          {
+            "authorId": "144670025",
+            "name": "T. Niu"
+          },
+          {
+            "authorId": "2108113022",
+            "name": "Xiaoqun Zhang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          }
+        ],
+        "abstract": "PURPOSE\nDual-Energy Computed Tomography (DECT) is of great interest in medical imaging, security inspection, and nondestructive testing. Most DECT reconstruction methods focus on producing two material images with different linear attenuation coefficients. However, the ability to reconstruct three or more basis materials is clinically and industrially important. Under the assumption that there are at most three materials in each pixel, there are a few methods that estimate multiple material images from DECT measurements by enforcing sum-to-one and a box constraint ([0 1]) derived from both the volume and mass conservation assumption. The recently proposed image-domain multimaterial decomposition (MMD) method introduces edge-preserving regularization for each material image. It enforces the assumption that there are at most three materials in each pixel using a time-consuming loop over all possible material triplets. However, this method neglects relations among material images. We propose a new image-domain MMD model for DECT that considers the prior information that different material images have common or complementary edges and encourages sparsity of material composition in each pixel using regularization.\n\n\nMETHOD\nThe proposed PWLS-TNV-ℓ0 method uses penalized weighted least-square (PWLS) reconstruction with three regularization terms. The first term is total nuclear variation (TNV) that accounts for the image property that basis material images share common or complementary boundaries and each material image is piecewise constant. The second term is an ℓ0 norm that encourages each pixel containing a small subset of material types out of several possible materials. The third term is a characteristic function based on sum-to-one and a box constraint derived from the volume and mass conservation assumption. We apply the Alternating Direction Method of Multipliers (ADMM) to optimize the cost function of the PWLS-TNV-ℓ0 method.\n\n\nRESULT\nWe evaluated the proposed method on a simulated digital phantom, Catphan©600 phantom and patient's pelvis data. We implemented two existing image-domain MMD methods for DECT, the Direct Inversion and the PWLS-EP-LOOP method. We initialized the PWLS-TNV-ℓ0 method and the PWLS-EP-LOOP method with the results of the Direct Inversion method and compared performance of the proposed method with that of the PWLS-EP-LOOP method. The proposed method lowers the bias of decomposed material fractions by 84.47% in the digital phantom study, by 99.50% in the Catphan©600 phantom study, and by 99.64% in the pelvis patient study, respectively, compared to the PWLS-EP-LOOP method. The proposed method reduces noise standard deviation (STD) by 52.21% in the Catphan©600 phantom study, and by 16.74% in the patient's pelvis study, compared to the PWLS-EP-LOOP method. The proposed method increases volume fraction accuracy by 6.04%,20.55%, and 13.46% for the digital phantom, the Catphan©600 phantom, and the patient's pelvis study, respectively, compared to the PWLS-EP-LOOP method. Compared with the PWLS-EP-LOOP method, the root mean square percentage error [RMSE(%)] of electron densities in the Catphan©600 phantom is decreased by about 7.39%.\n\n\nCONCLUSIONS\nWe proposed an image-domain MMD method, PWLS-TNV-ℓ0 , for DECT. The PWLS-TNV-ℓ0 method takes low rank property of material image gradients, sparsity of material composition and mass and volume conservation into consideration. The proposed method suppresses noise, reduces cross contamination, and improves accuracy in the decomposed material images, compared to the PWLS-EP-LOOP method."
+      },
+      {
+        "paperId": "0dd8d61b4d9a89ae006be9d5e782d3ba2588e786",
+        "externalIds": {
+          "DBLP": "journals/corr/ZhengLRLF17",
+          "ArXiv": "1707.02914",
+          "MAG": "3104923318",
+          "DOI": "10.1109/IVMSPW.2016.7528219",
+          "CorpusId": 18754796
+        },
+        "title": "Low dose CT image reconstruction with learned sparsifying transform",
+        "year": 2016,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1707.02914",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1707.02914, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9769428",
+            "name": "Xuehang Zheng"
+          },
+          {
+            "authorId": "9761371",
+            "name": "Zening Lu"
+          },
+          {
+            "authorId": "145233481",
+            "name": "S. Ravishankar"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": "A major challenge in computed tomography (CT) is to reduce X-ray dose to a low or even ultra-low level while maintaining the high quality of reconstructed images. We propose a new method for CT reconstruction that combines penalized weighted-least squares reconstruction (PWLS) with regularization based on a sparsifying transform (PWLS-ST) learned from a dataset of numerous CT images. We adopt an alternating algorithm to optimize the PWLS-ST cost function that alternates between a CT image update step and a sparse coding step. We adopt a relaxed linearized augmented Lagrangian method with ordered-subsets (relaxed OS-LALM) to accelerate the CT image update step by reducing the number of forward and backward projections. Numerical experiments on the XCAT phantom show that for low dose levels, the proposed PWLS-ST method dramatically improves the quality of reconstructed images compared to PWLS reconstruction with a nonadaptive edge-preserving regularizer (PWLS-EP)."
+      },
+      {
+        "paperId": "9e78684852c3ab8ccb12978018e1394e19ec1afb",
+        "externalIds": {
+          "CorpusId": 9870966
+        },
+        "title": "Modeling Mixed Poisson-Gaussian Noise in Statistical Image Reconstruction for X-Ray CT",
+        "year": 2016,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "50532851",
+            "name": "Qiaoqiao Ding"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2108113022",
+            "name": "Xiaoqun Zhang"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9303a4d0123b60c6b37e6418f681123dd80be25b",
+        "externalIds": {
+          "MAG": "1644004607",
+          "DOI": "10.1088/0031-9155/60/19/7437",
+          "CorpusId": 44657132,
+          "PubMed": "26352168"
+        },
+        "title": "Ultra-low dose CT attenuation correction for PET/CT: analysis of sparse view data acquisition and reconstruction algorithms",
+        "year": 2015,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc5260824?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0031-9155/60/19/7437?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0031-9155/60/19/7437, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2056920280",
+            "name": "Xue Rui"
+          },
+          {
+            "authorId": "1714967",
+            "name": "Lishui Cheng"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2087112456",
+            "name": "Lin Fu"
+          },
+          {
+            "authorId": "2543110",
+            "name": "A. Alessio"
+          },
+          {
+            "authorId": "1726434",
+            "name": "E. Asma"
+          },
+          {
+            "authorId": "2132638",
+            "name": "Paul Kinahan"
+          },
+          {
+            "authorId": "123681155",
+            "name": "B. De Man"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a806c547cae25fba0d0244621f8d5a71ef92e4c4",
+        "externalIds": {
+          "CorpusId": 16078372
+        },
+        "title": "Ultra-Low Dose CT Image Reconstruction Based on Big Data Priors",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2998254a039e2b86a940519622c89f1ccfb600d7",
+        "externalIds": {
+          "MAG": "2057216020",
+          "DOI": "10.1117/12.2043144",
+          "CorpusId": 121454332
+        },
+        "title": "Physics-based modeling of X-ray CT measurements with energy-integrating detectors",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2043144?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2043144, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "48690449",
+            "name": "Hewei Gao"
+          },
+          {
+            "authorId": "16281203",
+            "name": "Mingye Wu"
+          },
+          {
+            "authorId": "30935126",
+            "name": "J. Pack"
+          },
+          {
+            "authorId": "2108836139",
+            "name": "Hao Xu"
+          },
+          {
+            "authorId": "2066202282",
+            "name": "Kun Tao"
+          },
+          {
+            "authorId": "30396228",
+            "name": "P. Fitzgerald"
+          },
+          {
+            "authorId": "123681155",
+            "name": "B. De Man"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "497f0bdff2a57d2a4853a323c702a8cac0432809",
+        "externalIds": {
+          "MAG": "2011877522",
+          "DOI": "10.1117/12.2042914",
+          "CorpusId": 62716386
+        },
+        "title": "Sinogram rebinning and frequency boosting for high resolution iterative CT reconstruction with focal spot deflection",
+        "year": 2014,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2042914?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2042914, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2110156652",
+            "name": "Jiao Wang"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2087112456",
+            "name": "Lin Fu"
+          },
+          {
+            "authorId": "2056920280",
+            "name": "Xue Rui"
+          },
+          {
+            "authorId": "3044705",
+            "name": "E. Kazerooni"
+          },
+          {
+            "authorId": "123681155",
+            "name": "B. De Man"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a95eeacdf481fecbe9ef2cc0db52b88232535f66",
+        "externalIds": {
+          "MAG": "2110652437",
+          "DBLP": "journals/tmi/LongF14",
+          "DOI": "10.1109/TMI.2014.2320284",
+          "CorpusId": 1659073,
+          "PubMed": "24801550"
+        },
+        "title": "Multi-Material Decomposition Using Statistical Image Reconstruction for Spectral CT",
+        "year": 2014,
+        "citationCount": 221,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc4125500?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMI.2014.2320284?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMI.2014.2320284, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "be902b7a508748592e4fb9016a7d2ff0c3d3152b",
+        "externalIds": {
+          "MAG": "2051990124",
+          "DOI": "10.1117/12.2043235",
+          "CorpusId": 121984036
+        },
+        "title": "Hybrid-model for computed tomography simulations and post-patient collimator design",
+        "year": 2014,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2043235?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2043235, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146236818",
+            "name": "Horace Xu"
+          },
+          {
+            "authorId": "2066202282",
+            "name": "Kun Tao"
+          },
+          {
+            "authorId": "134577292",
+            "name": "Padmashree Gk"
+          },
+          {
+            "authorId": "16281203",
+            "name": "Mingye Wu"
+          },
+          {
+            "authorId": "30726686",
+            "name": "Ximiao Cao"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "2114007196",
+            "name": "Ming Yan"
+          },
+          {
+            "authorId": "93058245",
+            "name": "Yangyang Yao"
+          },
+          {
+            "authorId": "123681155",
+            "name": "B. De Man"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f1a5ca4ee9f890273e50e1907f35d22372a8e521",
+        "externalIds": {
+          "MAG": "2541039978",
+          "DOI": "10.1109/NSSMIC.2013.6829122",
+          "CorpusId": 8464661
+        },
+        "title": "Analysis of optimal CT spectrum for PET attenuation correction",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/NSSMIC.2013.6829122?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/NSSMIC.2013.6829122, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2056920280",
+            "name": "Xue Rui"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1726434",
+            "name": "E. Asma"
+          },
+          {
+            "authorId": "2543110",
+            "name": "A. Alessio"
+          },
+          {
+            "authorId": "2132638",
+            "name": "Paul Kinahan"
+          },
+          {
+            "authorId": "123681155",
+            "name": "B. De Man"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9adcba1d4a2b40d156f47cb05167411f7c67ac12",
+        "externalIds": {
+          "CorpusId": 35489532
+        },
+        "title": "Multi-Material Decomposition Using Statistical Image Reconstruction in X-Ray CT",
+        "year": 2012,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2db17895075bf774597f59fb00026f9c63570cdf",
+        "externalIds": {
+          "MAG": "68209090",
+          "CorpusId": 8698740
+        },
+        "title": "Statistical Image Reconstruction and Motion Estimation for Image-Guided Radiotherapy",
+        "year": 2011,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ad5db6de5790923ed123baec9cafaf46c54d08de",
+        "externalIds": {
+          "MAG": "2034229079",
+          "DOI": "10.1118/1.3613345",
+          "CorpusId": 121488063
+        },
+        "title": "WE-C-110-06: Two-Material Decomposition from a Single CT Scan Using Statistical Image Reconstruction",
+        "year": 2011,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1118/1.3613345?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1118/1.3613345, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          },
+          {
+            "authorId": "1843091",
+            "name": "J. Balter"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fed6881815bba9201e7d3d1afc5c4ff567cb54c3",
+        "externalIds": {
+          "MAG": "2003907663",
+          "DOI": "10.1118/1.3611805",
+          "CorpusId": 120667265
+        },
+        "title": "SU‐E‐J‐37: An Open Platform for 2D‐3D Image Registration Experiments",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1118/1.3611805?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1118/1.3611805, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1843091",
+            "name": "J. Balter"
+          },
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "144844104",
+            "name": "M. Folkerts"
+          },
+          {
+            "authorId": "2763914",
+            "name": "G. Sharp"
+          },
+          {
+            "authorId": "2083558",
+            "name": "T. Bortfeld"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0de63dfa5e6c557da4b30f6c0dc76c91564a4dfa",
+        "externalIds": {
+          "MAG": "2086291156",
+          "DOI": "10.1118/1.3425998",
+          "CorpusId": 36354436,
+          "PubMed": "28512939"
+        },
+        "title": "Accuracy estimation for projection-to-volume targeting during rotational therapy: A feasibility study.",
+        "year": 2010,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc2881923?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1118/1.3425998?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1118/1.3425998, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          },
+          {
+            "authorId": "1843091",
+            "name": "J. Balter"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "28d7f809389a63cdadea80c8a9499da814d0a70c",
+        "externalIds": {
+          "MAG": "2029305971",
+          "DOI": "10.1118/1.3468264",
+          "CorpusId": 121753304
+        },
+        "title": "SU-GG-J-40: Accuracy Limits for Projection-To-Volume Targeting during Arc Therapy",
+        "year": 2010,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1118/1.3468264?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1118/1.3468264, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "32293389",
+            "name": "J. Fessier"
+          },
+          {
+            "authorId": "1843091",
+            "name": "J. Balter"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4e4ab58773f1621906232431045e3f0bf67dd142",
+        "externalIds": {
+          "MAG": "2169010307",
+          "DBLP": "journals/tmi/LongFB10",
+          "DOI": "10.1109/TMI.2010.2050898",
+          "CorpusId": 2065808,
+          "PubMed": "20529732"
+        },
+        "title": "3D Forward and Back-Projection for X-Ray CT Using Separable Footprints",
+        "year": 2010,
+        "citationCount": 256,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/85876/1/Fessler5.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMI.2010.2050898?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMI.2010.2050898, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          },
+          {
+            "authorId": "1843091",
+            "name": "J. Balter"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b23ae8e2012012964b0b5da6f08de6095847a4d1",
+        "externalIds": {
+          "CorpusId": 8211767,
+          "PubMed": "20632559"
+        },
+        "title": "Accuracy estimation for projection-to-volume targeting during rotational therapy: a feasibility study.",
+        "year": 2010,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          },
+          {
+            "authorId": "1843091",
+            "name": "J. Balter"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "168bd37d7027767fba2a7659edfa6ef07c10a843",
+        "externalIds": {
+          "CorpusId": 9190624
+        },
+        "title": "A 3 D Forward and Back-Projection Method for X-Ray CT Using Separable Footprint",
+        "year": 2009,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144615547",
+            "name": "Y. Long"
+          },
+          {
+            "authorId": "1711572",
+            "name": "J. Fessler"
+          },
+          {
+            "authorId": "1843091",
+            "name": "J. Balter"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

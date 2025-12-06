@@ -1,0 +1,1383 @@
+{
+  "name": "Alfred Zhu",
+  "author_ids": [
+    "2703098"
+  ],
+  "author_data": {
+    "authorId": "2703098",
+    "name": "Xinen Zhu",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "2c1d996d932437097604593f47505c0890a0161f",
+        "externalIds": {
+          "MAG": "2766652749",
+          "DOI": "10.1109/TPEL.2017.2762924",
+          "CorpusId": 22323982
+        },
+        "title": "Tunable Class $E^2$ DC–DC Converter With High Efficiency and Stable Output Power for 6.78-MHz Wireless Power Transfer",
+        "year": 2018,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TPEL.2017.2762924?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TPEL.2017.2762924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47130671",
+            "name": "Shuangke Liu"
+          },
+          {
+            "authorId": "144542415",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "3408700",
+            "name": "Songyang Han"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          }
+        ],
+        "abstract": "Class <inline-formula><tex-math notation=\"LaTeX\">$E^2$</tex-math></inline-formula> DC–DC converter composed of Class <inline-formula><tex-math notation=\"LaTeX\">$E$</tex-math></inline-formula> power amplifier (PA) and rectifier is a promising candidate for MHz wireless power transfer. It is soft-switching based and able to achieve high efficiency at MHz frequency. However, the converter implemented through traditional static design is sensitive to the variations of operation condition. Its performance gets deteriorated when DC load and coil coupling deviate from their respective optimum values. This paper demonstrates that the degradation of system efficiency is mostly due to the mismatch of PA load, and the efficiency drop can be efficiently improved by adding an L-type impedance matching network (IMN) after PA. A fixed IMN is sufficient to maintain a high efficiency, while a tunable IMN is required to ensure stable output power when operation condition dramatically changes. Key techniques, particularly system-level optimization, are discussed in this paper that ensure high efficiency over a wide range of variation in operation condition and also with reduced capacitor/inductor tuning ranges in the IMN. The 6.78-MHz Class <inline-formula> <tex-math notation=\"LaTeX\">$E^2$</tex-math></inline-formula> DC–DC converters with and without the fixed/tunable IMN are fabricated and measured for validation purposes. The experimental results show that both high efficiency ( <inline-formula><tex-math notation=\"LaTeX\">$>$</tex-math></inline-formula>66%) and stable output power (around 9 W) are maintained for the tunable converter when there are variations in the DC load and coil coupling."
+      },
+      {
+        "paperId": "e863c3566cb53912b4efcd99d55e35f10d433238",
+        "externalIds": {
+          "MAG": "2796976708",
+          "DOI": "10.1109/LMWC.2018.2813884",
+          "CorpusId": 13707685
+        },
+        "title": "RF Characteristics of Two Generations of RFeSI HR-SOI Substrates Over Temperature",
+        "year": 2018,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LMWC.2018.2813884?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LMWC.2018.2813884, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2117007450",
+            "name": "Lei Zhu"
+          },
+          {
+            "authorId": "47130671",
+            "name": "Shuangke Liu"
+          },
+          {
+            "authorId": "9132676",
+            "name": "F. Allibert"
+          },
+          {
+            "authorId": "144853218",
+            "name": "I. Radu"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "48518159",
+            "name": "Yumin Lu"
+          },
+          {
+            "authorId": "2118693112",
+            "name": "Xi Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5364472acd8102ded07496e1aabfb946136c30b7",
+        "externalIds": {
+          "MAG": "2620516189",
+          "DOI": "10.1109/TED.2017.2700022",
+          "CorpusId": 23329556
+        },
+        "title": "Physical Models of Planar Spiral Inductor Integrated on the High-Resistivity and Trap-Rich Silicon-on-Insulator Substrates",
+        "year": 2017,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TED.2017.2700022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TED.2017.2700022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47130671",
+            "name": "Shuangke Liu"
+          },
+          {
+            "authorId": "2112583320",
+            "name": "Lei Zhu"
+          },
+          {
+            "authorId": "9132676",
+            "name": "F. Allibert"
+          },
+          {
+            "authorId": "144853218",
+            "name": "I. Radu"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "48518159",
+            "name": "Yumin Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5670785be9b6ef5d3e8394d1a683b7511b3d8383",
+        "externalIds": {
+          "MAG": "2515599201",
+          "DOI": "10.1109/TPEL.2016.2600268",
+          "CorpusId": 31205565
+        },
+        "title": "A Novel Design Methodology for High-Efficiency Current-Mode and Voltage-Mode Class-E Power Amplifiers in Wireless Power Transfer systems",
+        "year": 2017,
+        "citationCount": 120,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TPEL.2016.2600268?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TPEL.2016.2600268, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47130671",
+            "name": "Shuangke Liu"
+          },
+          {
+            "authorId": "144542415",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "16111191",
+            "name": "Songnan Yang"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "42512bd89e5cccba940bd546ba908ab14ef52290",
+        "externalIds": {
+          "MAG": "2415084855",
+          "DOI": "10.1109/VLSI-TSA.2016.7480530",
+          "CorpusId": 8880151
+        },
+        "title": "RF performance of passive components on state-of-art trap rich silicon-on-insulator substrates",
+        "year": 2016,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/VLSI-TSA.2016.7480530?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/VLSI-TSA.2016.7480530, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112583320",
+            "name": "Lei Zhu"
+          },
+          {
+            "authorId": "47130671",
+            "name": "Shuangke Liu"
+          },
+          {
+            "authorId": "9132676",
+            "name": "F. Allibert"
+          },
+          {
+            "authorId": "3169561",
+            "name": "E. Desbonnets"
+          },
+          {
+            "authorId": "144853218",
+            "name": "I. Radu"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "48518159",
+            "name": "Yumin Lu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9cab8498a130b117a44ead5b7c86b3d5ec592338",
+        "externalIds": {
+          "MAG": "2330325282",
+          "DBLP": "journals/tii/FuZZLM16",
+          "DOI": "10.1109/TII.2016.2516906",
+          "CorpusId": 18704320
+        },
+        "title": "Compensation of Cross Coupling in Multiple-Receiver Wireless Power Transfer Systems",
+        "year": 2016,
+        "citationCount": 162,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TII.2016.2516906?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TII.2016.2516906, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "38144094",
+            "name": "T. Zhang"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "2413116",
+            "name": "P. Luk"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "071617f9aee6309173eb4ed4b92c50b781993262",
+        "externalIds": {
+          "MAG": "1600652968",
+          "DOI": "10.1109/WOW.2015.7132854",
+          "CorpusId": 1777837
+        },
+        "title": "Full-bridge rectifier input reactance compensation in Megahertz wireless power transfer systems",
+        "year": 2015,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WOW.2015.7132854?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WOW.2015.7132854, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "41067868",
+            "name": "Zefan Tang"
+          },
+          {
+            "authorId": "144542415",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0dd4abc8be2ae342821fefced2cddb45ab076615",
+        "externalIds": {
+          "MAG": "1989566060",
+          "DOI": "10.1109/TPEL.2014.2347071",
+          "CorpusId": 44239453
+        },
+        "title": "Analysis and Tracking of Optimal Load in Wireless Power Transfer Systems",
+        "year": 2015,
+        "citationCount": 286,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TPEL.2014.2347071?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TPEL.2014.2347071, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "144841627",
+            "name": "H. Yin"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5f6d397b05c0fd901f56b7e438f9b94d5352b8a6",
+        "externalIds": {
+          "CorpusId": 161053422
+        },
+        "title": "Output Power Improvement by Impedance Matching Networks for a Class E Power Amplifier Driven Wireless Power Transfer Systems",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "41067868",
+            "name": "Zefan Tang"
+          },
+          {
+            "authorId": "144542415",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "47130671",
+            "name": "Shuangke Liu"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9d075b6e4d1e6fb9ef8a3801972ad6052fd5e269",
+        "externalIds": {
+          "MAG": "1515151141",
+          "DOI": "10.1109/WPT.2015.7140140",
+          "CorpusId": 28344515
+        },
+        "title": "A high-efficiency Class-E power amplifier with wide-range load in WPT systems",
+        "year": 2015,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WPT.2015.7140140?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WPT.2015.7140140, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47130671",
+            "name": "Shuangke Liu"
+          },
+          {
+            "authorId": "144542415",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a29c1289a51760910b853f7dbc718f94590484f3",
+        "externalIds": {
+          "MAG": "2043698236",
+          "DOI": "10.1109/TMTT.2015.2398422",
+          "CorpusId": 13730176
+        },
+        "title": "Efficiency and Optimal Loads Analysis for Multiple-Receiver Wireless Power Transfer Systems",
+        "year": 2015,
+        "citationCount": 204,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMTT.2015.2398422?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMTT.2015.2398422, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "2117882107",
+            "name": "Tong Zhang"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "19af5c67e0fffa4aad53964e70b4d5ce29ab1904",
+        "externalIds": {
+          "MAG": "2103154960",
+          "DOI": "10.1109/TMTT.2014.2298368",
+          "CorpusId": 15155642
+        },
+        "title": "Theoretical Analysis of RF-DC Conversion Efficiency for Class-F Rectifiers",
+        "year": 2014,
+        "citationCount": 198,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMTT.2014.2298368?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMTT.2014.2298368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9286809",
+            "name": "J. Guo"
+          },
+          {
+            "authorId": "2108986922",
+            "name": "Hongxian Zhang"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "42bdcb1a754add0d5b65e9707de9b91ef3bac089",
+        "externalIds": {
+          "MAG": "2088517673",
+          "DBLP": "journals/tii/FuMZ14",
+          "DOI": "10.1109/TII.2013.2291682",
+          "CorpusId": 17811204
+        },
+        "title": "A Cascaded Boost–Buck Converter for High-Efficiency Wireless Power Transfer Systems",
+        "year": 2014,
+        "citationCount": 241,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TII.2013.2291682?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TII.2013.2291682, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4fa524e2b5b423ead55d970b177da7ff998f5751",
+        "externalIds": {
+          "MAG": "1987346655",
+          "DOI": "10.1109/WPT.2014.6839600",
+          "CorpusId": 24644806
+        },
+        "title": "Optimal load analysis for a two-receiver wireless power transfer system",
+        "year": 2014,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WPT.2014.6839600?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WPT.2014.6839600, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2117882107",
+            "name": "Tong Zhang"
+          },
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "519b59512b9fde6e0c4edb3dd87e1dbd51f5eab8",
+        "externalIds": {
+          "MAG": "2081974816",
+          "DOI": "10.1109/WPT.2014.6839593",
+          "CorpusId": 11774432
+        },
+        "title": "Subsystem-level efficiency analysis of a wireless power transfer system",
+        "year": 2014,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WPT.2014.6839593?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WPT.2014.6839593, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "2117882107",
+            "name": "Tong Zhang"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "74ecbfb3f8f4194a5c47c6c57a7cb83a9acbe390",
+        "externalIds": {
+          "MAG": "2054028623",
+          "DOI": "10.1109/MWSYM.2014.6848461",
+          "CorpusId": 36056924
+        },
+        "title": "A broadband high efficiency rectifier for ambient RF energy harvesting",
+        "year": 2014,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2014.6848461?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2014.6848461, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108986922",
+            "name": "Hongxian Zhang"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "33c64a68a084bbdaea5e70670f73114590c25b1e",
+        "externalIds": {
+          "CorpusId": 47525223
+        },
+        "title": "Lateral mode intrinsically switchable barium titanate film bulk acoustic wave resonators",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2719981",
+            "name": "V. Lee"
+          },
+          {
+            "authorId": "9342613",
+            "name": "S. A. Sis"
+          },
+          {
+            "authorId": "3904943",
+            "name": "Seungku Lee"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "38757724fe585f910b51a59bd04da448c7fafc4d",
+        "externalIds": {
+          "MAG": "1990408173",
+          "DOI": "10.1115/DETC2013-12530",
+          "CorpusId": 10153084
+        },
+        "title": "Wireless Charging of a Supercapacitor Model Vehicle Using Magnetic Resonance Coupling",
+        "year": 2013,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2013-12530?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2013-12530, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "2117882107",
+            "name": "Tong Zhang"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ff7320147c5942592bd00ccd5977c5aadb07de9",
+        "externalIds": {
+          "MAG": "2131119705",
+          "DOI": "10.1109/MWSYM.2013.6697776",
+          "CorpusId": 19498628
+        },
+        "title": "Class F rectifier RF-DC conversion efficiency analysis",
+        "year": 2013,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2013.6697776?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2013.6697776, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9286809",
+            "name": "J. Guo"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b9f90547a435316845806827468dbfad5f396997",
+        "externalIds": {
+          "MAG": "1572949688",
+          "CorpusId": 16929334
+        },
+        "title": "Lateral mode intrinsically switchable barium titanate film bulk acoustic wave resonators",
+        "year": 2013,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2719981",
+            "name": "V. Lee"
+          },
+          {
+            "authorId": "9342613",
+            "name": "S. A. Sis"
+          },
+          {
+            "authorId": "3904943",
+            "name": "Seungku Lee"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed8afd105b9672a7e0c6b4f98aa3fe2cf79310af",
+        "externalIds": {
+          "MAG": "2066181272",
+          "DOI": "10.1109/WPT.2013.6556923",
+          "CorpusId": 27269107
+        },
+        "title": "A 13.56 MHz wireless power transfer system without impedance matching networks",
+        "year": 2013,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WPT.2013.6556923?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WPT.2013.6556923, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "2117882107",
+            "name": "Tong Zhang"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2f58633702cf30a549a543cb8d04ba7560039526",
+        "externalIds": {
+          "MAG": "2056500632",
+          "DOI": "10.1109/ICMMT.2012.6230448",
+          "CorpusId": 38963297
+        },
+        "title": "Demonstration of a highly efficient RF energy harvester for Wi-Fi signals",
+        "year": 2012,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICMMT.2012.6230448?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICMMT.2012.6230448, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9432391",
+            "name": "Haocheng Hong"
+          },
+          {
+            "authorId": "30726297",
+            "name": "Xiuzhang Cai"
+          },
+          {
+            "authorId": "2110157083",
+            "name": "Xu Shi"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "900766ed3610c027a10711e1e05f46d08b4bdc32",
+        "externalIds": {
+          "MAG": "2101481747",
+          "DOI": "10.1109/MWSYM.2012.6259492",
+          "CorpusId": 25448655
+        },
+        "title": "An improved analytical model for RF-DC conversion efficiency in microwave rectifiers",
+        "year": 2012,
+        "citationCount": 122,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2012.6259492?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2012.6259492, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9286809",
+            "name": "J. Guo"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "93e84f83be20629b70ef808ea5c6a913a715b5a7",
+        "externalIds": {
+          "MAG": "2058056550",
+          "DOI": "10.1109/IMWS.2012.6215778",
+          "CorpusId": 17108951
+        },
+        "title": "Automatic load control for highly efficient microwave rectifiers",
+        "year": 2012,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IMWS.2012.6215778?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IMWS.2012.6215778, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9286809",
+            "name": "J. Guo"
+          },
+          {
+            "authorId": "9432391",
+            "name": "Haocheng Hong"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "abeb0d82f225696f2688c393a0c3faf317fba700",
+        "externalIds": {
+          "MAG": "2542501028",
+          "CorpusId": 16151239
+        },
+        "title": "Enabling multi-angle wireless power transmission via magnetic resonant coupling",
+        "year": 2012,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2140157415",
+            "name": "Dongyang Wang"
+          },
+          {
+            "authorId": "2116511169",
+            "name": "Yongxin Zhu"
+          },
+          {
+            "authorId": "2111303793",
+            "name": "Hongliang Guo"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "38883746",
+            "name": "Tingting Mo"
+          },
+          {
+            "authorId": "2323555713",
+            "name": "Qiyu Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b25ae992a8339e10809a637e4b7d1fc7004f5792",
+        "externalIds": {
+          "MAG": "1978469436",
+          "DOI": "10.1109/ULTSYM.2012.0382",
+          "CorpusId": 42957691
+        },
+        "title": "A fully integrated UHF SAW based RFID",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ULTSYM.2012.0382?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ULTSYM.2012.0382, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112290907",
+            "name": "Duo Liu"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "145421608",
+            "name": "Tao Han"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3c4b0fd624616d5dd9cdc55a36c7580d1f446eb3",
+        "externalIds": {
+          "MAG": "2044893044",
+          "DOI": "10.1115/DETC2011-48942",
+          "CorpusId": 40606712
+        },
+        "title": "Wireless Charging of Electric Vehicles: A Review and Experiments",
+        "year": 2011,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2011-48942?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2011-48942, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1948073",
+            "name": "Chengbin Ma"
+          },
+          {
+            "authorId": "37383087",
+            "name": "Minfan Fu"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "08f29f0b0164469db985efe9b4b2692335027cbc",
+        "externalIds": {
+          "MAG": "1522531213",
+          "DOI": "10.23919/eumc.2010.5616160",
+          "CorpusId": 42911056
+        },
+        "title": "Intrinsically switchable ferroelectric BAW resonators and filters",
+        "year": 2010,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23919/eumc.2010.5616160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23919/eumc.2010.5616160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2719981",
+            "name": "V. Lee"
+          },
+          {
+            "authorId": "9342613",
+            "name": "S. A. Sis"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          }
+        ],
+        "abstract": "In this paper, intrinsically switchable radio frequency (RF) resonators and bandpass filters using ferroelectric thin film technology are presented. Ferroelectrics materials exhibit electrostriction and dc electric field induced piezoelectricity. This paper discusses the design and fabrication of intrinsically switchable film bulk acoustic resonators (FBARs), FBAR filters, and contour mode resonators by employing the dc electric field induced piezoelectricity of the ferroelectric BaxSr(1−x)TiO3. Such resonators and filters have the ability to decrease the complexity, power consumption, and cost of frequency agile radios while improving their performance and reliability."
+      },
+      {
+        "paperId": "54e1751a6e60c032b0bbf93f54bfc9b85f811521",
+        "externalIds": {
+          "MAG": "2071095891",
+          "DOI": "10.1109/MWSYM.2010.5517816",
+          "CorpusId": 6684727
+        },
+        "title": "Intrinsically switchable interdigitated barium titanate thin film contour mode resonators",
+        "year": 2010,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2010.5517816?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2010.5517816, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2719981",
+            "name": "V. Lee"
+          },
+          {
+            "authorId": "9342613",
+            "name": "S. A. Sis"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "08a3ff6418da0885c64aff5382569219c5467120",
+        "externalIds": {
+          "MAG": "22756313",
+          "CorpusId": 107380989
+        },
+        "title": "Switchable and Tunable Ferroelectric Thin Film Radio Frequency Components.",
+        "year": 2009,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "18fbfe432ff7a55f33372fccb3658852235c9905",
+        "externalIds": {
+          "MAG": "2128766248",
+          "DOI": "10.1109/LMWC.2009.2020013",
+          "CorpusId": 45528894
+        },
+        "title": "An Intrinsically Switchable FBAR Filter Based on Barium Titanate Thin Films",
+        "year": 2009,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LMWC.2009.2020013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LMWC.2009.2020013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "2719981",
+            "name": "V. Lee"
+          },
+          {
+            "authorId": "49168645",
+            "name": "J. Phillips"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b239e60d3f09a9f03dc984c9046ed95b968ece5a",
+        "externalIds": {
+          "MAG": "2154939492",
+          "DOI": "10.1109/MWSYM.2009.5165640",
+          "CorpusId": 10114889
+        },
+        "title": "Intrinsically switchable contour mode acoustic wave resonators based on barium titanate thin films",
+        "year": 2009,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2009.5165640?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2009.5165640, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "2719981",
+            "name": "V. Lee"
+          },
+          {
+            "authorId": "49168645",
+            "name": "J. Phillips"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "375751dce8d7791af4468e5a4d17d6ea821e836c",
+        "externalIds": {
+          "MAG": "145460325",
+          "CorpusId": 29600644
+        },
+        "title": "Thin Film Ferroelectric Tunable Devices for Reconfigurable Radios",
+        "year": 2008,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "9003581",
+            "name": "Jia‐Shiang Fu"
+          },
+          {
+            "authorId": "2719981",
+            "name": "V. Lee"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "55450082ea58fcc17f1d85ad4db0bf0acbc26c3d",
+        "externalIds": {
+          "MAG": "2109795035",
+          "DOI": "10.1109/MWSYM.2008.4632992",
+          "CorpusId": 36110788
+        },
+        "title": "A ferroelectric-based impedance tuner for adaptive matching applications",
+        "year": 2008,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2008.4632992?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2008.4632992, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1448010397",
+            "name": "Jia-Shiang Fu"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "49168645",
+            "name": "J. Phillips"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d9b0a725c68d6897656c6c0562f7e69736ef9786",
+        "externalIds": {
+          "MAG": "2044358828",
+          "DOI": "10.1109/MWSYM.2007.380009",
+          "CorpusId": 21896053
+        },
+        "title": "A DC Voltage Dependant Switchable Thin Film Bulk Wave Acoustic Resonator Using Ferroelectric Thin Film",
+        "year": 2007,
+        "citationCount": 86,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2007.380009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2007.380009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "49168645",
+            "name": "J. Phillips"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4f33f1d3096d495ee641d44d5bb62b1cba5c71f8",
+        "externalIds": {
+          "MAG": "2108216828",
+          "DOI": "10.1109/MWSYM.2005.1516674",
+          "CorpusId": 39606563
+        },
+        "title": "Characterization of thin film BST tunable capacitors using a simple two port measurement technique",
+        "year": 2005,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSYM.2005.1516674?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSYM.2005.1516674, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "50536056",
+            "name": "Ding-Yuan Chen"
+          },
+          {
+            "authorId": "2111472438",
+            "name": "Zhang Jin"
+          },
+          {
+            "authorId": "49168645",
+            "name": "J. Phillips"
+          },
+          {
+            "authorId": "9306757",
+            "name": "A. Mortazawi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "44ef1fea07969f31d6da6f4af80bfc2b63001f8e",
+        "externalIds": {
+          "MAG": "1774236266",
+          "DOI": "10.1109/APS.2003.1219334",
+          "CorpusId": 32803516
+        },
+        "title": "A novel H-shaped active integrated antenna",
+        "year": 2003,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/APS.2003.1219334?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/APS.2003.1219334, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144510925",
+            "name": "T. Y. Yum"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          },
+          {
+            "authorId": "143612963",
+            "name": "Q. Chu"
+          },
+          {
+            "authorId": "143928387",
+            "name": "C. Chan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c8ca75ec291c6be7f9a4d63225af467bc7efc534",
+        "externalIds": {
+          "MAG": "884108656",
+          "CorpusId": 60033724
+        },
+        "title": "School Announcement System (SAS)",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2118897482",
+            "name": "Yingxi Shi"
+          },
+          {
+            "authorId": "2109109315",
+            "name": "Steven Yang"
+          },
+          {
+            "authorId": "2703098",
+            "name": "Xinen Zhu"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

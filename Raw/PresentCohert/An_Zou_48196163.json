@@ -1,0 +1,548 @@
+{
+  "name": "An Zou",
+  "author_ids": [
+    "48196163"
+  ],
+  "author_data": {
+    "authorId": "48196163",
+    "name": "An Zou",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "1391a02fbc8fbc9e0a56630d5b8fb750328bc71e",
+        "externalIds": {
+          "DBLP": "journals/tcad/ZouMGLGZ23",
+          "DOI": "10.1109/TCAD.2022.3176219",
+          "CorpusId": 233227074
+        },
+        "title": "F-LEMMA: Fast Learning-Based Energy Management for Multi-/Many-Core Processors",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TCAD.2022.3176219?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TCAD.2022.3176219, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "3408557",
+            "name": "Yehan Ma"
+          },
+          {
+            "authorId": "2321631801",
+            "name": "Karthik Garimella"
+          },
+          {
+            "authorId": "2110173602",
+            "name": "Benjamin C. Lee"
+          },
+          {
+            "authorId": "143693790",
+            "name": "C. Gill"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          }
+        ],
+        "abstract": "Over the last two decades, as microprocessors have evolved to achieve higher computational performance, their power density has also increased at an accelerated rate. Improving energy efficiency and reducing power consumption are therefore critically important to modern computing systems. One effective technique for improving energy efficiency is dynamic voltage and frequency scaling (DVFS). With the emergence of integrated voltage regulators (IVRs), the speed of DVFS can reach microsecond ( $\\mu \\text{s}$ ) timescales. However, a practical and effective strategy to guide fast DVFS remains a challenge. In this article, we propose F-LEMMA: a fast, learning-based, hierarchical DVFS framework consisting of a global power allocator in the kernel space, a reinforcement learning-based power management scheme at the architecture level, and a swift controller at the digital circuit level. This hierarchical approach leverages computation at the system and architecture levels with the short response time of the swift controller to achieve effective and rapid $\\mu \\text{s}$ -level power management supported by the IVR. Our experimental results demonstrate that F-LEMMA can achieve significant energy savings (35.2%) across a broad range of workloads. Conservatively compared with existing state-of-the-art DVFS-based power management schemes that can only operate at millisecond timescales, F-LEMMA can provide notable (up to 11%) energy-delay product (EDP) improvements across benchmarks. Compared with state-of-the-art nonlearning-based power management, our method has a universally positive effect on evaluated benchmarks, proving its adaptability."
+      },
+      {
+        "paperId": "45238ccf3a66715f5c4a4fbbf680730652d79f39",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2305-14405",
+          "DOI": "10.48550/arXiv.2305.14405",
+          "CorpusId": 258865562
+        },
+        "title": "NeuralMatrix: Moving Entire Neural Networks to General Matrix Multiplication for Efficient Inference",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2305.14405",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.48550/arXiv.2305.14405?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48550/arXiv.2305.14405, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2197952758",
+            "name": "Ruiqi Sun"
+          },
+          {
+            "authorId": "2110117983",
+            "name": "Jie Zhao"
+          },
+          {
+            "authorId": "50045544",
+            "name": "Xin He"
+          },
+          {
+            "authorId": "2257096528",
+            "name": "Yiran Li"
+          },
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a52a9b493909cf91a1b51ff7b18a810ac282a089",
+        "externalIds": {
+          "DBLP": "conf/islped/XuZXLMJGZZ23",
+          "DOI": "10.1109/ISLPED58423.2023.10244490",
+          "CorpusId": 262077366
+        },
+        "title": "Energy Efficient Real-Time Scheduling on Heterogeneous Architectures with Self-Suspension",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISLPED58423.2023.10244490?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISLPED58423.2023.10244490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2244587739",
+            "name": "Wenwen Xu"
+          },
+          {
+            "authorId": "2243359820",
+            "name": "Zheyu Zhang"
+          },
+          {
+            "authorId": "2110165116",
+            "name": "Yuankai Xu"
+          },
+          {
+            "authorId": "2256795678",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "2241959926",
+            "name": "Yehan Ma"
+          },
+          {
+            "authorId": "33178200",
+            "name": "Yier Jin"
+          },
+          {
+            "authorId": "2244980380",
+            "name": "Christopher D. Gill"
+          },
+          {
+            "authorId": "2282950466",
+            "name": "Xuan Zhang"
+          },
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          }
+        ],
+        "abstract": "It is witnessed that heterogeneous architectures, such as GPUs, TPUs, and FPGAs, have made complex algorithms practical in the last decade. Despite multiple efforts to study the scheduling of these parallel and complex tasks on heterogeneous architectures, the power and energy consumption of the platforms have yet to be well managed under real-time task deadlines. To establish high schedulability in heterogeneous architectures, many scheduling strategies and models, such as multi-segment selfsuspension (MSSS), have been proposed by pioneer researchers. However, directly applying this model to heterogeneous architectures with multiple CPUs and many processing elements (PEs) suffers aggravated power consumption due to the pessimism in the scheduling algorithm and the tolerance margin in the worst-case execution time (WCET) model. Therefore, this paper presents an energy-efficient real-time scheduling approach called EESchedule, which works on heterogeneous architectures with guaranteed schedulability and improved power efficiency. In EESchedule, we build a general task execution model for the general heterogeneous architectures integrating multiple CPUs and many PEs. Then, an energy-efficient real-time scheduling strategy is introduced. Next, the response time and corresponding schedulability analysis are presented for EESchedule. Finally, extensive experiments on heterogeneous NVIDIA Jetson TX2 embedded systems and GPU servers with the Intel i9-10900x CPU and RTX 3080 GPU demonstrate that the EESchedule could achieve the same schedulability with 16.8%-40.7% and 39.0%-48.2% reduced power and energy consumption in comparison with state-of-the-art scheduling algorithms."
+      },
+      {
+        "paperId": "81cf53377205bf06e830d69b27c64f8430d2916d",
+        "externalIds": {
+          "DBLP": "journals/taco/ZouZLHRGZ21",
+          "DOI": "10.1145/3468145",
+          "CorpusId": 238206604
+        },
+        "title": "System-level Early-stage Modeling and Evaluation of IVR-assisted Processor Power Delivery System",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1145/3468145",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3468145?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3468145, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "153056881",
+            "name": "Huifeng Zhu"
+          },
+          {
+            "authorId": "1831521",
+            "name": "Jingwen Leng"
+          },
+          {
+            "authorId": "50045544",
+            "name": "Xin He"
+          },
+          {
+            "authorId": "1805668",
+            "name": "V. Reddi"
+          },
+          {
+            "authorId": "143693790",
+            "name": "C. Gill"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          }
+        ],
+        "abstract": "Despite being employed in numerous efforts to improve power delivery efficiency, the integrated voltage regulator (IVR) approach has yet to be evaluated rigorously and quantitatively in a full power delivery system (PDS) setting. To fulfill this need, we present a system-level modeling and design space exploration framework called Ivory for IVR-assisted power delivery systems. Using a novel modeling methodology, it can accurately estimate power delivery efficiency, static performance characteristics, and dynamic transient responses under different load variations and external voltage/frequency scaling conditions. We validate the model over a wide range of IVR topologies with silicon measurement and SPICE simulation. Finally, we present two case studies using architecture-level performance and power simulators. The first case study focuses on optimal PDS design for multi-core systems, which achieves 8.6% power efficiency improvement over conventional off-chip voltage regulator module– (VRM) based PDS. The second case study explores the design tradeoffs for IVR-assisted PDSs in CPU and GPU systems with fast per-core dynamic voltage and frequency scaling (DVFS). We find 2 μs to be the optimal DVFS timescale, which not only reaps energy benefits (12.5% improvement in CPU and 50.0% improvement in GPU) but also avoids costly IVR overheads."
+      },
+      {
+        "paperId": "b0f93913424df624a1fcb81192e095803292764d",
+        "externalIds": {
+          "MAG": "3207440786",
+          "DOI": "10.7936/7AMJ-9J19",
+          "CorpusId": 244613602
+        },
+        "title": "Efficient and Scalable Computing for Resource-Constrained Cyber-Physical Systems: A Layered Approach",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7936/7AMJ-9J19?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7936/7AMJ-9J19, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "edc9918c56f389a5d4c2f26c79d7a55b4916a8af",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2101-10463",
+          "ArXiv": "2101.10463",
+          "DOI": "10.1109/TPDS.2023.3235439",
+          "CorpusId": 231709450
+        },
+        "title": "RTGPU: Real-Time GPU Scheduling of Hard Deadline Parallel Tasks With Fine-Grain Utilization",
+        "year": 2021,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2101.10463",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2101.10463, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "46172745",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "143693790",
+            "name": "C. Gill"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          }
+        ],
+        "abstract": "Many emerging cyber-physical systems, such as autonomous vehicles and robots, rely heavily on artificial intelligence and machine learning algorithms to perform important system operations. Since these highly parallel applications are computationally intensive, they need to be accelerated by graphics processing units (GPUs) to meet stringent timing constraints. However, despite the wide adoption of GPUs, efficiently scheduling multiple GPU applications while providing rigorous real-time guarantees remains challenging. Each GPU application has multiple CPU execution and memory copy segments, with GPU kernels running on different hardware resources. Because of the complicated interactions between heterogeneous segments of parallel tasks, high schedulability is hard to achieve with conventional approaches. This paper proposes RTGPU, which combines fine-grain GPU partitioning on the system-side with a novel scheduling algorithm on the theory-side. We start by building a model for CPU and memory copy segments. Leveraging persistent threads, we then implement fine-grained GPU partitioning with improved performance through interleaved execution. To reap the benefits of fine-grained GPU partitioning and schedule multiple parallel GPU applications, we propose a novel real-time scheduling algorithm based on federated scheduling and grid search with uniprocessor fixed-priority scheduling. Our approach provides real-time guarantees to meet hard deadlines and achieves over 11% improvement in system throughput and up to 57% schedulability improvement compared with previous work. We validate and evaluate RTGPU on NVIDIA GPU systems. Our system-side techniques can be applied on mainstream GPUs, and the proposed scheduling theory can be used in general heterogeneous computing platforms which have a similar task execution pattern."
+      },
+      {
+        "paperId": "7df578e997e356a3d4747561de813d21640bf039",
+        "externalIds": {
+          "DBLP": "conf/rtas/SunLGZZAB20",
+          "MAG": "3035134004",
+          "DOI": "10.1109/RTAS48715.2020.00-17",
+          "CorpusId": 219592492
+        },
+        "title": "Real-Time Scheduling upon a Host-Centric Acceleration Architecture with Data Offloading",
+        "year": 2020,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/RTAS48715.2020.00-17?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/RTAS48715.2020.00-17, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2637134",
+            "name": "Jinghao Sun"
+          },
+          {
+            "authorId": "46172745",
+            "name": "Jing Li"
+          },
+          {
+            "authorId": "46673068",
+            "name": "Zhishan Guo"
+          },
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          },
+          {
+            "authorId": "145366935",
+            "name": "Kunal Agrawal"
+          },
+          {
+            "authorId": "144379776",
+            "name": "Sanjoy Baruah"
+          }
+        ],
+        "abstract": "Challenging scheduling problems arise in the implementation of cyber-physical systems upon heterogeneous platforms with (serial) data offloading and (parallel) computation. In this paper, we adapt techniques from scheduling theory to model, analyze, and derive scheduling algorithms for real-time workloads on such platforms. We characterize the performance of the proposed algorithms, both analytically via the approximation ratio metric and experimentally through simulation experiments upon synthetic workloads that are justified via a case study on a CPU-GPU platform. The evaluation exposes some divergence between the analytical characterization and experimental one; recommendations that seek to balance such divergent characterizations are made regarding the choice of algorithmic approaches."
+      },
+      {
+        "paperId": "b4f156232f8de3ecb798739da69dbbc2160aacd1",
+        "externalIds": {
+          "DBLP": "journals/tcad/ZouLHZGRZ20",
+          "MAG": "3004415421",
+          "DOI": "10.1109/TCAD.2020.2969607",
+          "CorpusId": 212796332
+        },
+        "title": "Voltage-Stacked Power Delivery Systems: Reliability, Efficiency, and Power Management",
+        "year": 2020,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TCAD.2020.2969607?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TCAD.2020.2969607, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "1831521",
+            "name": "Jingwen Leng"
+          },
+          {
+            "authorId": "50045544",
+            "name": "Xin He"
+          },
+          {
+            "authorId": "1909070",
+            "name": "Yazhou Zu"
+          },
+          {
+            "authorId": "143693790",
+            "name": "C. Gill"
+          },
+          {
+            "authorId": "1805668",
+            "name": "V. Reddi"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          }
+        ],
+        "abstract": "In today’s manycore processors, the energy loss of more than 20% may result from inherent inefficiencies of conventional power delivery system (PDS) design. By stacking multiple voltage domains in series to lower the step-down conversion ratio of the off-chip voltage regulator module (VRM) and reduce the energy loss along the path of the power delivery network (PDN), voltage stacking (VS) offers a novel alternative power delivery technique to fundamentally improve power delivery efficiency (PDE). However, VS suffers from aggravated supply voltage noise from the current imbalance, which hinders its adoption. In this article, we investigate practical VS implementation in manycore processors to improve PDE and achieve reliable performance, while maintaining compatibility with advanced power management techniques. We first present the system configuration of a voltage-stacked manycore processor. We then systematically characterize supply voltage noise in VS, identify global, and residual differential currents as its dominant contributors, and calculate the possible worst supply voltage noise. We next propose a hybrid voltage regulation solution, based on a charge-recycling off-chip voltage regulator and distributed integrated voltage regulators, to mitigate supply voltage noise effectively. We also study the compatibility of VS with higher-level power management techniques. Finally, the performance of a voltage-stacked GPU system is comprehensively evaluated. The simulation results show that our approach can achieve 93.5% PDE, reducing the power loss by 13.6% compared to conventional single-layer PDS."
+      },
+      {
+        "paperId": "c9bb37ac9ead2243e80abb51ab50cf4022319bd2",
+        "externalIds": {
+          "MAG": "3110006582",
+          "DBLP": "conf/mlcad/ZouGLG020",
+          "DOI": "10.1145/3380446.3430630",
+          "CorpusId": 227154730
+        },
+        "title": "F-LEMMA: Fast Learning-based Energy Management for Multi-/Many-core Processors",
+        "year": 2020,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3380446.3430630",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3380446.3430630?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3380446.3430630, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "2321631801",
+            "name": "Karthik Garimella"
+          },
+          {
+            "authorId": "2110173602",
+            "name": "Benjamin C. Lee"
+          },
+          {
+            "authorId": "143693790",
+            "name": "C. Gill"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          }
+        ],
+        "abstract": "Over the last two decades, as microprocessors have evolved to achieve higher computational performance, their power density also has increased at an accelerated rate. Improving energy efficiency and reducing power consumption is therefore of critical importance to modern computing systems. One effective technique to improve energy efficiency is dynamic voltage and frequency scaling (DVFS). In this paper, we propose F-LEMMA: a fast learning-based power management framework consisting of a global power allocator in userspace, a reinforcement learning-based power management scheme at the architecture level, and a swift controller at the digital circuit level. This hierarchical approach leverages computation at the system and architecture levels, and the short response times of the swift controllers, to achieve effective and rapid µs-level power management. Our experimental results demonstrate that F-LEMMA can achieve significant energy savings (35.2% on average) across a broad range of workload benchmarks. Compared with existing state-of-the-art DVFS-based power management strategies that can only operate at millisecond timescales, F-LEMMA is able to provide notable (up to 11 %) Energy-Delay Product improvements when evaluated across benchmarks."
+      },
+      {
+        "paperId": "f424b4485f6f22133d7c1273c49d603357c61fae",
+        "externalIds": {
+          "DBLP": "conf/dac/ZouLHZRZ18",
+          "MAG": "2808871811",
+          "DOI": "10.1145/3195970.3196037",
+          "CorpusId": 49292092
+        },
+        "title": "Efficient and Reliable Power Delivery in Voltage-Stacked Manycore System with Hybrid Charge-Recycling Regulators",
+        "year": 2018,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1145/3195970.3196037",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3195970.3196037?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3195970.3196037, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "1831521",
+            "name": "Jingwen Leng"
+          },
+          {
+            "authorId": "50045544",
+            "name": "Xin He"
+          },
+          {
+            "authorId": "1909070",
+            "name": "Yazhou Zu"
+          },
+          {
+            "authorId": "1805668",
+            "name": "V. Reddi"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          }
+        ],
+        "abstract": "Voltage stacking (VS) fundamentally improves power delivery efficiency (PDE) by series-stacking multiple voltage domains to eliminate explicit step-down voltage conversion and reduce energy loss along the power delivery path. However, it suffers from aggravated supply noise, preventing its adoption in mainstream computing systems. In this paper, we investigate a practical approach to enabling efficient and reliable power delivery in voltage-stacked manycore systems that can ensure worst-case supply noise reliability without excessive costly over-design. We start by developing an analytical model to capture the essential noise behaviors in VS. It allows us to identify dominant noise contributor and derive the worst-case conditions. With this in-depth understanding, we propose a hybrid voltage regulation solution to effectively mitigate noise with worst-case guarantees. When evaluated with real-world benchmarks, our solution can achieve 93.8% power delivery efficiency, an improvement of 13.9% over the conventional baseline."
+      },
+      {
+        "paperId": "f8962d8a53796a436d31c3cbab2c90b4dd83d559",
+        "externalIds": {
+          "DBLP": "conf/micro/ZouLHZGRZ18",
+          "MAG": "2904147273",
+          "DOI": "10.1109/MICRO.2018.00039",
+          "CorpusId": 56177936
+        },
+        "title": "Voltage-Stacked GPUs: A Control Theory Driven Cross-Layer Solution for Practical Voltage Stacking in GPUs",
+        "year": 2018,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MICRO.2018.00039?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MICRO.2018.00039, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "1831521",
+            "name": "Jingwen Leng"
+          },
+          {
+            "authorId": "50045544",
+            "name": "Xin He"
+          },
+          {
+            "authorId": "1909070",
+            "name": "Yazhou Zu"
+          },
+          {
+            "authorId": "143693790",
+            "name": "C. Gill"
+          },
+          {
+            "authorId": "1805668",
+            "name": "V. Reddi"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          }
+        ],
+        "abstract": "More than 20% of the available energy is lost in \"the last centimeter\" from the PCB board to the microprocessor chip due to inherent inefficiencies of power delivery subsystems (PDSs) in today's computing systems. By series-stacking multiple voltage domains to eliminate explicit voltage conversion and reduce loss along the power delivery path, voltage stacking (VS) is a novel configuration that can improve power delivery efficiency (PDE). However, VS suffers from aggravated levels of supply noise caused by current imbalance between the stacking layers, preventing its practical adoption in mainstream computing systems. Throughput-centric manycore architectures such as GPUs intrinsically exhibit more balanced workloads, yet suffer from lower PDE, making them ideal platforms to implement voltage stacking. In this paper, we present a cross-layer approach to practical voltage stacking implementation in GPUs. It combines circuit-level voltage regulation using distributed charge-recycling integrated voltage regulators (CR-IVRs) with architecture-level voltage smoothing guided by control theory. Our proposed voltage-stacked GPUs can eliminate 61.5% of total PDS energy loss and achieve 92.3% system-level power delivery efficiency, a 12.3% improvement over the conventional single-layer based PDS. Compared to the circuit-only solution, the cross-layer approach significantly reduces the implementation cost of voltage stacking (88% reduction in area overhead) without compromising supply reliability under worst-case scenarios and across a wide range of real-world benchmarks. In addition, we demonstrate that the cross-layer solution not only complements on-chip CR-IVRs to transparently manage current imbalance and restore stable layer voltages, but also serves as a seamless interface to accommodate higher-level power optimization techniques, traditionally thought to be incompatible with a VS configuration."
+      },
+      {
+        "paperId": "1c2b1ae099a9d97e48b911aee1a38499870fa07a",
+        "externalIds": {
+          "DBLP": "conf/dac/ZouLZTRBWZ17",
+          "MAG": "2624897894",
+          "DOI": "10.1145/3061639.3062268",
+          "CorpusId": 22963107
+        },
+        "title": "Ivory: Early-stage design space exploration tool for integrated voltage regulators",
+        "year": 2017,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1145/3061639.3062268",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3061639.3062268?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3061639.3062268, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48196163",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "1831521",
+            "name": "Jingwen Leng"
+          },
+          {
+            "authorId": "1909070",
+            "name": "Yazhou Zu"
+          },
+          {
+            "authorId": "2066969198",
+            "name": "Tao Tong"
+          },
+          {
+            "authorId": "1805668",
+            "name": "V. Reddi"
+          },
+          {
+            "authorId": "1896817",
+            "name": "D. Brooks"
+          },
+          {
+            "authorId": "2255803",
+            "name": "Gu-Yeon Wei"
+          },
+          {
+            "authorId": "1416524986",
+            "name": "Xuan Zhang"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

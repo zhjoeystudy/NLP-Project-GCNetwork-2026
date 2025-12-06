@@ -1,0 +1,520 @@
+{
+  "name": "Runze Cai",
+  "author_ids": [
+    "3398831"
+  ],
+  "author_data": {
+    "authorId": "3398831",
+    "name": "Runze Cai",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "f4adc8692ca788a7694d41eccd9fe4bbd933ff80",
+        "externalIds": {
+          "DOI": "10.1115/msec2025-155660",
+          "CorpusId": 281806529
+        },
+        "title": "Modeling Periodic Defects Under Zigzag Scanning in Roll-to-Roll Manufacturing",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/msec2025-155660?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/msec2025-155660, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2384143093",
+            "name": "Nan Wang"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2142380528",
+            "name": "Xueke Zheng"
+          },
+          {
+            "authorId": "2383801771",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": "\n Roll-to-roll (R2R) processing is a critical technique widely used in flexible electronics, sensors, solar cells, and display devices, where sheets or films are transported between rollers. A major challenge in R2R processing is maintaining the uniform thickness of the material. Roll eccentricity and back roll irregularities are factors that can lead to periodic defects in thickness, significantly degrading product performance, lifespan, and quality. Despite their importance in R2R processing, it has received limited attention in the existing literature. This paper proposes a Spatial Fourier Series Model (SFSM) designed to model periodic defects resulting from roll eccentricity and back roll irregularities under zigzag scanning, thereby addressing their impact on thickness uniformity. The model, leveraging a two-dimensional framework that integrates spatial and periodic signal components, enables the quantification of defects introduced by the back roll and characterizes their spatial distribution. The SFSM’s effectiveness is validated through a case study in an industrial setting. The proposed model approximated periodic defects across CD profiles with an accuracy of 81%, achieving a better performance among relevant studies. The simplicity and flexibility of the SFSM provide a universal solution for estimating periodic defects, reducing sensor costs, facilitating the design of subsequent controllers, and enhancing R2R manufacturing processes by improving thickness uniformity and product quality."
+      },
+      {
+        "paperId": "776c1fad1d97c6d6157533a86117a698d625dfef",
+        "externalIds": {
+          "PubMedCentral": "10299088",
+          "DOI": "10.3390/ijms241210121",
+          "CorpusId": 259269340,
+          "PubMed": "37373269"
+        },
+        "title": "Preparation of Thifluzamide Polylactic Acid Glycolic Acid Copolymer Microspheres and Its Effect on the Growth of Cucumber Seedlings",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/1422-0067/24/12/10121/pdf?version=1686739177",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10299088, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2203044204",
+            "name": "Yuanyuan Li"
+          },
+          {
+            "authorId": "2144522688",
+            "name": "Chaojie Wang"
+          },
+          {
+            "authorId": "51171654",
+            "name": "Xi-le Deng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "3270648",
+            "name": "Lidong Cao"
+          },
+          {
+            "authorId": "145913685",
+            "name": "Chong Cao"
+          },
+          {
+            "authorId": "2149968374",
+            "name": "Li Zheng"
+          },
+          {
+            "authorId": "11708599",
+            "name": "Pengyue Zhao"
+          },
+          {
+            "authorId": "145796596",
+            "name": "Qiliang Huang"
+          }
+        ],
+        "abstract": "The polylactic acid-glycolic acid copolymer (PLGA) has been proven to be applicable in medicine, but there is limited research on its application and safety in the agricultural field. In this paper, thifluzamide PLGA microspheres were prepared via phacoemulsification and solvent volatilization, using the PLGA copolymer as the carrier and thifluzamide as the active component. It was found that the microspheres had good slow-release performance and fungicidal activity against Rhizoctonia solani. A comparative study was conducted to show the effect of thifluzamide PLGA microspheres on cucumber seedlings. Physiological and biochemical indexes of cucumber seedlings, including dry weight, root length, chlorophyll, protein, flavonoids, and total phenol content, indicated that the negative effect of thifluzamide on plant growth could be mitigated when it was wrapped in PLGA microspheres. This work explores the feasibility of PLGA as carriers in fungicide applications."
+      },
+      {
+        "paperId": "55a3c52e7965e0846e828c0e488c465bd01433bf",
+        "externalIds": {
+          "DBLP": "journals/jcise/ZhengWWCLQ23",
+          "DOI": "10.1115/1.4055514",
+          "CorpusId": 252107007
+        },
+        "title": "Data-Driven Sensor Selection for Signal Estimation of Vertical Wheel Forces in Vehicles",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4055514?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4055514, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2142380528",
+            "name": "Xueke Zheng"
+          },
+          {
+            "authorId": "49416173",
+            "name": "Y. Wang"
+          },
+          {
+            "authorId": "2144668762",
+            "name": "Le Wang"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          },
+          {
+            "authorId": "2114967203",
+            "name": "Yu Qiu"
+          }
+        ],
+        "abstract": "\n Sensor selection is one of the key factors that dictate the performance of estimating vertical wheel forces in vehicle durability design. To select K most relevant sensors among S candidate ones that best fit the response of one vertical wheel force, it has S!/(K!(S-K)!) possible choices to evaluate, which is not practical unless K or S is small. In order to tackle this issue, this paper proposes a data-driven method based on maximizing the marginal likelihood of the data of the vertical wheel force without knowing the dynamics of vehicle systems. Although the resulting optimization problem is a mixed-integer programming problem, it is relaxed to a convex problem with continuous variables and linear constraints. The proposed sensor selection method is flexible and easy to implement, and no additional hyper-parameters needed to be tuned using cross-validation. The feasibility and effectiveness of the proposed method are verified using experimental data in vehicle durability design. The results show that the proposed method has good performance with different data sizes and model orders, in providing sub-optimal sensor configurations for estimating vertical wheel forces in vehicles."
+      },
+      {
+        "paperId": "8614927416a65f96e70ce962a66f055c683ae070",
+        "externalIds": {
+          "DOI": "10.1007/s12204-021-2352-y",
+          "CorpusId": 240192945
+        },
+        "title": "Stochastic Model Predictive Control Approach to Autonomous Vehicle Lane Keeping",
+        "year": 2021,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-021-2352-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-021-2352-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111574696",
+            "name": "Chen Zhang"
+          },
+          {
+            "authorId": "2274097275",
+            "name": "Zhuang Cheng"
+          },
+          {
+            "authorId": "2142380528",
+            "name": "Xueke Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "96db81f089c3a09c3f2102abc3b8fe1ce60154b9",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2107-11511",
+          "ArXiv": "2107.11511",
+          "DOI": "10.1016/j.ymssp.2022.109946",
+          "CorpusId": 236429002
+        },
+        "title": "Primary-Auxiliary Model Scheduling Based Estimation of the Vertical Wheel Force in a Full Vehicle System",
+        "year": 2021,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2107.11511",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.11511, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2142380528",
+            "name": "Xueke Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "29882571",
+            "name": "Shuixin Xiao"
+          },
+          {
+            "authorId": "2114967203",
+            "name": "Yu Qiu"
+          },
+          {
+            "authorId": "2155661232",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9d13ddb5789b82ebd7658ca025a2dfed7ed9e985",
+        "externalIds": {
+          "MAG": "3036647500",
+          "ArXiv": "2006.09575",
+          "DOI": "10.4171/EM/448",
+          "CorpusId": 219721364
+        },
+        "title": "Lobachevsky-type formulas via Fourier analysis",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://ems.press/content/serial-article-files/24816",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2006.09575, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "104096302",
+            "name": "Horst Hohberger"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": "Recently renewed interest in the Lobachevsky-type integrals and interesting identities involving the cardinal sine motivate an extension of the classical Parseval formula involving both periodic and non-periodic functions. We develop a version of the Parseval formula that is often more practical in applications and illustrate its use by extending recent results on Lobachevsky-type integrals. Some previously known, interesting identities are re-proved in a more transparent manner and new formulas for integrals involving cardinal sine and Bessel functions are given."
+      },
+      {
+        "paperId": "22b5bb470f67742e24f82af8385065b6a6fd9096",
+        "externalIds": {
+          "DBLP": "journals/tie/CaiZLL18",
+          "MAG": "2623334844",
+          "DOI": "10.1109/TIE.2017.2714140",
+          "CorpusId": 3534070
+        },
+        "title": "Robust Control of PMSM Using Geometric Model Reduction and $\\mu$-Synthesis",
+        "year": 2018,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TIE.2017.2714140?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TIE.2017.2714140, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "144542415",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c0195ab5eb4f663e4062a82dda5fa04b764b7cb9",
+        "externalIds": {
+          "DBLP": "conf/iecon/CaiZLL17",
+          "MAG": "2775205527",
+          "DOI": "10.1109/IECON.2017.8217511",
+          "CorpusId": 36114714
+        },
+        "title": "Optimal selection of PI parameters of FOC for PMSM using structured H∞-synthesis",
+        "year": 2017,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2017.8217511?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2017.8217511, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "145111960",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d9e918e1c974a0a87e8577057cb11722196d1b97",
+        "externalIds": {
+          "DBLP": "conf/iecon/ZhengCL17",
+          "MAG": "2775554688",
+          "DOI": "10.1109/IECON.2017.8216383",
+          "CorpusId": 23910764
+        },
+        "title": "Energy management of electric vehicles with permanent magnet synchronous in-wheel motors using pontryagin's minimum principle",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2017.8216383?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2017.8216383, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2bd97ec8e95810403ddc7ca67bf227d31499296c",
+        "externalIds": {
+          "MAG": "2567839668",
+          "DBLP": "conf/iecon/CaiZLL16",
+          "DOI": "10.1109/IECON.2016.7793602",
+          "CorpusId": 1261335
+        },
+        "title": "Robust control of PMSM using geometric model reduction and μ-synthesis",
+        "year": 2016,
+        "citationCount": 52,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2016.7793602?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2016.7793602, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "145111960",
+            "name": "Ming Liu"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8fdd794ef2aa91a6ec1757c71b605cbd9b77c95c",
+        "externalIds": {
+          "DBLP": "conf/iecon/ZhengCL16",
+          "MAG": "2569513301",
+          "DOI": "10.1109/IECON.2016.7793211",
+          "CorpusId": 3544938
+        },
+        "title": "An on-line active energy flow split strategy for battery-ultracapacitor energized PMSM driving system",
+        "year": 2016,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON.2016.7793211?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON.2016.7793211, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50734782",
+            "name": "Ruixiang Zheng"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2124951698",
+            "name": "Mian Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3a3b9cc380a37527ae4760c7a69e93e13f0aae6c",
+        "externalIds": {
+          "DOI": "10.1007/s11128-013-0713-7",
+          "CorpusId": 254991138
+        },
+        "title": "Quantum secret sharing with continuous variable graph state",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11128-013-0713-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11128-013-0713-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2198016345",
+            "name": "Yadong Wu"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2290424",
+            "name": "G. He"
+          },
+          {
+            "authorId": "2191213159",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e1f11a1aec6bf934c26305ce1da39a1d4668c52a",
+        "externalIds": {
+          "MAG": "2949303520",
+          "ArXiv": "1304.4477",
+          "DBLP": "journals/qip/WuCHZ14",
+          "DOI": "10.1007/s11128-013-0713-7",
+          "CorpusId": 36632011
+        },
+        "title": "Quantum secret sharing with continuous variable graph state",
+        "year": 2013,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1304.4477, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1409786580",
+            "name": "Yadong Wu"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2290424",
+            "name": "G. He"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": "In this paper, we study several physically feasible quantum secret sharing (QSS) schemes using continuous variable graph state (CVGS). Their implementation protocols are given, and the estimation error formulae are derived. Then, we present a variety of results on the theory of QSS with CVGS. Any $$(k,n)$$(k,n) threshold protocol of the three specific schemes satisfying $$\\frac{n}{2}<k\\le n$$n2<k≤n, where $$n$$n denotes the total number of players and $$k$$k denotes the minimum number of players who can collaboratively access the secret, can be implemented by certain weighted CVGS. The quantum secret is absolutely confidential to any player group with number less than threshold. Besides, the effect of finite squeezing to these results is properly considered. In the end, the duality between two specific schemes is investigated."
+      }
+    ]
+  }
+}

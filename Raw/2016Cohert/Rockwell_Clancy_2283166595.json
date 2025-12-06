@@ -1,0 +1,483 @@
+{
+  "name": "Rockwell Clancy",
+  "author_ids": [
+    "2283166595"
+  ],
+  "author_data": {
+    "authorId": "2283166595",
+    "name": "Rockwell F. Clancy",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "120f31e6f97861fb0af51ccad0868869b4f1b761",
+        "externalIds": {
+          "DBLP": "journals/see/ClancyZSGT25",
+          "PubMedCentral": "11961465",
+          "DOI": "10.1007/s11948-025-00536-1",
+          "CorpusId": 277461736,
+          "PubMed": "40167873"
+        },
+        "title": "Towards a Psychologically Realist, Culturally Responsive Approach to Engineering Ethics in Global Contexts",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1007/s11948-025-00536-1",
+          "status": "HYBRID",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11961465, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2353741827",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "3286313",
+            "name": "S. Streiner"
+          },
+          {
+            "authorId": "2256804829",
+            "name": "Andrea Gammon"
+          },
+          {
+            "authorId": "2192882334",
+            "name": "Ryan Thorpe"
+          }
+        ],
+        "abstract": "This paper describes the motivations and some directions for bringing insights and methods from moral and cultural psychology to bear on how engineering ethics is conceived, taught, and assessed. Therefore, the audience for this paper is not only engineering ethics educators and researchers but also administrators and organizations concerned with ethical behaviors. Engineering ethics has typically been conceived and taught as a branch of professional and applied ethics with pedagogical aims, where students and practitioners learn about professional codes and/or Western ethical theories and then apply these resources to address issues presented in case studies about engineering and/or technology. As a result, accreditation and professional bodies have generally adopted ethical reasoning skills and/or moral knowledge as learning outcomes. However, this paper argues that such frameworks are psychologically “irrealist” and culturally biased: it is not clear that ethical judgments or behaviors are primarily the result of applying principles, or that ethical concerns captured in professional codes or Western ethical theories do or should reflect the engineering ethical concerns of global populations. Individuals from Western educated industrialized rich democratic cultures are outliers on various psychological and social constructs, including self-concepts, thought styles, and ethical concerns. However, engineering is more cross cultural and international than ever before, with engineers and technologies spanning multiple cultures and countries. For instance, different national regulations and cultural values can come into conflict while performing engineering work. Additionally, ethical judgments may also result from intuitions, closer to emotions than reflective thought, and behaviors can be affected by unconscious, social, and environmental factors. To address these issues, this paper surveys work in engineering ethics education and assessment to date, shortcomings within these approaches, and how insights and methods from moral and cultural psychology could be used to improve engineering ethics education and assessment, making them more culturally responsive and psychologically realist at the same time."
+      },
+      {
+        "paperId": "ad49ef589d49347a4e21e5724365df21f4ec8efd",
+        "externalIds": {
+          "DBLP": "journals/aiethics/ClancyZM25",
+          "DOI": "10.1007/s43681-025-00821-6",
+          "CorpusId": 281344148
+        },
+        "title": "Exploring AI ethics in global contexts: a culturally responsive, psychologically realist approach",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s43681-025-00821-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s43681-025-00821-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2353741827",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "2380709073",
+            "name": "Subhabrata Majumdar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "57643cd5a2da97923892dccddc0b32726e4ba0f2",
+        "externalIds": {
+          "DOI": "10.1080/03043797.2024.2406446",
+          "CorpusId": 272970554
+        },
+        "title": "Exploring the relations between ethical reasoning and moral intuitions among Chinese engineering students in a course on global engineering ethics",
+        "year": 2024,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://www.researchsquare.com/article/rs-4354947/latest.pdf",
+          "status": "GREEN",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/03043797.2024.2406446?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/03043797.2024.2406446, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2210633925",
+            "name": "Qin Zhu"
+          }
+        ],
+        "abstract": "ABSTRACT Research in engineering ethics has assessed the ethical reasoning of students mostly in the US. However, it is not clear that ethical judgements are primarily the result of reasoning or that conclusions based on US samples would be true of global populations. China now graduates and employs more STEM majors than any other country, but the moral cognition and ethics education of Chinese engineers remain understudied. To address this gap, a study examined the relations between ethical reasoning, intuitions and education among engineering students in China. It found that (1) ethical reasoning is positively related to an emphasis on care and fairness and (2) global ethics education results in significantly higher levels of ethical reasoning, as well as a greater concern with fairness and loyalty. The relation between ethical reasoning and intuitions in China is like that of students in the US, but ethics education affects students in China differently."
+      },
+      {
+        "paperId": "19fee95925367c8c0d9fda66883d668662ea6822",
+        "externalIds": {
+          "DOI": "10.18260/1-2--37885",
+          "CorpusId": 243858487
+        },
+        "title": "The Relations between Ethical Reasoning and Moral Intuitions among Engineering Students in China",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://repository.tudelft.nl/file/File_b787742d-08eb-45ad-b80e-ccaf4f13381b",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--37885?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--37885, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          }
+        ],
+        "abstract": "Rockwell F. Clancy is a lecturer at TU Delft. Before joining Delft, he was an Associate Teaching Professor in engineering ethics and philosophy at the University of Michigan-Shanghai Jiao Tong University Joint Institute and Research Fellow in the Institute of Social Cognition and Decision-making, both in Shanghai Jiao Tong University. His research and teaching interests include engineering ethics, moral psychology, philosophy of technology, Chinese philosophy, and political philosophy. Rockwell completed his PhD at Purdue University, West Lafayette, MA at the Katholieke Universiteit, Leuven, Belgium, and BA at Fordham University, New York."
+      },
+      {
+        "paperId": "167b3f6c3ff0c13e9c4ac4ac3b1d0ed3dfafd98d",
+        "externalIds": {
+          "DOI": "10.18260/1-2--56189",
+          "CorpusId": 280837801
+        },
+        "title": "Curriculum Design for a Professional Development Program to Enhance STEM Researchers’ Capacity to Identify and Address the Ethical Dimensions of Their Work",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--56189?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--56189, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2210633925",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "2315449984",
+            "name": "Lisa Lee"
+          },
+          {
+            "authorId": "2377141104",
+            "name": "Iris Jenkins"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "432d3c2b6e9d9433d29663b33c3bbab0abb416e9",
+        "externalIds": {
+          "DOI": "10.18260/1-2--47338",
+          "CorpusId": 271714366
+        },
+        "title": "Ethical Reasoning, Moral Intuitions, and Foreign Language in Global Engineering Education [Global Engineering Ethics Education]",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--47338?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--47338, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2210633925",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "2283554954",
+            "name": "Scott Streiner"
+          },
+          {
+            "authorId": "2256804829",
+            "name": "Andrea Gammon"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "46097df3c6256102da511a23222f8a7d41032cd9",
+        "externalIds": {
+          "DOI": "10.18260/1-2--40810",
+          "CorpusId": 267526294
+        },
+        "title": "From Value- to Norm-sensitive Design? An Empirical and Intercultural Framework",
+        "year": null,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://peer.asee.org/40810.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--40810?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--40810, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2283261755",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "49569186",
+            "name": "D. Martin"
+          },
+          {
+            "authorId": "17706602",
+            "name": "G. Bombaerts"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7a661fa675e1556f8b6527abb93558bb2c2cedd9",
+        "externalIds": {
+          "DOI": "10.18260/1-2--42924",
+          "CorpusId": 267563245
+        },
+        "title": "Board 328: Investigating the Effects of Culture and Education on Ethical Reasoning and Dispositions of Engineering Students: Initial Results and Lessons Learned",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://peer.asee.org/42924.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--42924?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--42924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2210633925",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "3286313",
+            "name": "S. Streiner"
+          },
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2192882334",
+            "name": "Ryan Thorpe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a369695c01b0d1e379b42eeea44b6d6ad27d6897",
+        "externalIds": {
+          "DOI": "10.18260/1-2--48490",
+          "CorpusId": 271714329
+        },
+        "title": "Conceptualizing the Institutional Transformation Approach to STEM Ethics Education: An Exploratory Study of NSF-Funded Institutional Transformation Projects",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://peer.asee.org/48490.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--48490?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--48490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2210633925",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2315449984",
+            "name": "Lisa Lee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b3eed75abc9745f5f986b29a514b9a01497bb4cb",
+        "externalIds": {
+          "DOI": "10.18260/1-2--43270",
+          "CorpusId": 267569120
+        },
+        "title": "Comparing engineering ethics education across institutions using case study: Methodological and conceptual problems [Work in Progress]",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://peer.asee.org/43270.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--43270?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--43270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2210633925",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "3286313",
+            "name": "S. Streiner"
+          },
+          {
+            "authorId": "2192882334",
+            "name": "Ryan Thorpe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b6f7add87b0732641339e55da2649ce02df490ed",
+        "externalIds": {
+          "DOI": "10.18260/1-2--41487",
+          "CorpusId": 267542117
+        },
+        "title": "Exploring the Relations between Ethical Reasoning and Moral Intuitions among First-Year Engineering Students across Cultures",
+        "year": null,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://peer.asee.org/41487.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--41487?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--41487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2283261755",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "2256804829",
+            "name": "Andrea Gammon"
+          },
+          {
+            "authorId": "2192882334",
+            "name": "Ryan Thorpe"
+          }
+        ],
+        "abstract": ","
+      },
+      {
+        "paperId": "b8c5613929880c2a2fd303e37d23806ca23ff1df",
+        "externalIds": {
+          "DOI": "10.18260/1-2--42036",
+          "CorpusId": 267540811
+        },
+        "title": "Responsible Engineering Across Cultures: Investigating the Effects of Culture and Education on Ethical Reasoning and Dispositions of Engineering Students",
+        "year": null,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://peer.asee.org/42036.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--42036?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--42036, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283261755",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2256804829",
+            "name": "Andrea Gammon"
+          },
+          {
+            "authorId": "2192882334",
+            "name": "Ryan Thorpe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c6d617d17e35c18616b7c7698fc288543d01734e",
+        "externalIds": {
+          "DOI": "10.18260/1-2--37901",
+          "CorpusId": 268005859
+        },
+        "title": "The Ultimate Goal of Ethics Education Should Be More Ethical Behaviors",
+        "year": null,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://repository.tudelft.nl/file/File_01aa9754-3036-4806-b731-cef7904a5adb",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--37901?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--37901, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "2256804829",
+            "name": "Andrea Gammon"
+          }
+        ],
+        "abstract": "Ethics has been recognized as critical to engineering, although disagreement exists concerning the form engineering ethics education should take. In part, this results from disagreements about the goals of engineering ethics education, which inhibit the development of and progress in a cohesive research agenda and educational practices. To address these issues, this paper argues that the ultimate goal of engineering ethics education should be more long-term ethical behaviors. To do so, however, engineering ethics must engage with the field of empirical moral psychology. This paper begins by considering reasons for adopting ethical behaviors as the ultimate goal of ethics education, and why this would be problematic: Behaviors are what the public cares about, as well as professional organizations, and accurately assessing the effects of education on ethical behaviors is difficult if not impossible. Instead, curricula have tended to adopt ethical understanding and reasoning as the goals of ethics education, although it is unclear that these result in more ethical behaviors. The paper goes on to consider responses to these problems: Empirical moral psychology has resources for assessing the effects of education on ethical behaviors. A growing body of cross-cultural research has identified features of ethics that are and are not shared across cultural groups, as well as factors that contribute to ethical behaviors. Rather than assessing behaviors directly, proxies for behaviors can be identified and assessed. The nature of engineering itself can be used to formulate guidelines of ethical behaviors, which would transcend national and cultural groups."
+      },
+      {
+        "paperId": "c9fe2b1d29931489945d58cfe7120cd801ad9ee1",
+        "externalIds": {
+          "DOI": "10.18260/1-2--42312",
+          "CorpusId": 267564855
+        },
+        "title": "Assessing the Effects of a Short-Term Global Engineering Ethics Course on the Development of Engineering Students' Moral Reasoning and Dispositions [Traditional paper – research/evidence-based, DEI/research methods]",
+        "year": null,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://peer.asee.org/42312.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--42312?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--42312, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283166595",
+            "name": "Rockwell F. Clancy"
+          },
+          {
+            "authorId": "3286313",
+            "name": "S. Streiner"
+          },
+          {
+            "authorId": "2210633925",
+            "name": "Qin Zhu"
+          },
+          {
+            "authorId": "2256804829",
+            "name": "Andrea Gammon"
+          },
+          {
+            "authorId": "2283748236",
+            "name": "Xianghong Wu"
+          },
+          {
+            "authorId": "2192882334",
+            "name": "Ryan Thorpe"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,2593 @@
+{
+  "name": "Roberto Dugnani",
+  "author_ids": [
+    "3594776"
+  ],
+  "author_data": {
+    "authorId": "3594776",
+    "name": "R. Dugnani",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "6bc49baf8ddb60633dcfa4439abe46c914a20143",
+        "externalIds": {
+          "DOI": "10.1016/j.engfracmech.2025.111342",
+          "CorpusId": 279366303
+        },
+        "title": "Accurate fractographic strength estimates in single-crystal silicon via neural network approach",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfracmech.2025.111342?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfracmech.2025.111342, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "719448e2892e193dfd83f2c14d235c071b30e2da",
+        "externalIds": {
+          "DOI": "10.1016/j.engfracmech.2025.111555",
+          "CorpusId": 281433585
+        },
+        "title": "Brittle fracture strength prediction via XML with reliability considerations",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfracmech.2025.111555?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfracmech.2025.111555, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "102942518",
+            "name": "M. Mollaali"
+          },
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "1396814016",
+            "name": "Amir Ali Shahmansouri"
+          },
+          {
+            "authorId": "2330645872",
+            "name": "Ying Zhou"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3c4d4a4f1f37b246af9aa4691ff263e2ee2cf8a0",
+        "externalIds": {
+          "DOI": "10.1016/j.engfracmech.2023.109545",
+          "CorpusId": 261017520
+        },
+        "title": "Quantitative fractography for brittle fracture via multilayer perceptron neural network",
+        "year": 2023,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfracmech.2023.109545?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfracmech.2023.109545, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "2232514820",
+            "name": "Amir Ali Shahmansouri"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ed08ddebe86d7cab2c959bf820f3402af1a172a",
+        "externalIds": {
+          "DOI": "10.1016/j.jnoncrysol.2023.122333",
+          "CorpusId": 258315240
+        },
+        "title": "Fractographic strength estimations of 1- and 2-step, ion-exchanged glass plates fractured in bending",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jnoncrysol.2023.122333?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jnoncrysol.2023.122333, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115410577",
+            "name": "Huan Sun"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "84e4976b4ee6cbc8d84e041735f6023d4b115d4a",
+        "externalIds": {
+          "DOI": "10.1016/j.tafmec.2023.103997",
+          "CorpusId": 259603442
+        },
+        "title": "Phase–field simulation of fractographic features formation in soda–lime glass beams fractured in bending",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.tafmec.2023.103997?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.tafmec.2023.103997, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "102942518",
+            "name": "M. Mollaali"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a17e9b90ba73b4b473e2f845d6143b3ff34510aa",
+        "externalIds": {
+          "DOI": "10.1016/j.tafmec.2023.103994",
+          "CorpusId": 259256492
+        },
+        "title": "Stress intensity factor by combined perturbation method and universal weight functions",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.tafmec.2023.103994?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.tafmec.2023.103994, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cdab2bd126782c1cb2de983bf7dac3370ed4c7b0",
+        "externalIds": {
+          "DOI": "10.1016/j.jeurceramsoc.2023.10.061",
+          "CorpusId": 264829065
+        },
+        "title": "Flexural strength estimation in edge-damaged silicate glass plates by combined phase-field and visual analysis",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jeurceramsoc.2023.10.061?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jeurceramsoc.2023.10.061, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ea41af8173d900a4e32777d2d4d66c5cc65efcdd",
+        "externalIds": {
+          "DOI": "10.1016/j.engfracmech.2023.109631",
+          "CorpusId": 261845247
+        },
+        "title": "Anisotropic fracture energy and toughness of single crystal gallium arsenide by microindentation",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfracmech.2023.109631?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfracmech.2023.109631, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103595977",
+            "name": "A. Moulins"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "01f54cc6ef164225fe7fd162b073ee83bf476387",
+        "externalIds": {
+          "DOI": "10.1007/s12204-022-2429-2",
+          "CorpusId": 252081617
+        },
+        "title": "Retraction Note to: Estimation of Load-Induced Damage and Repair Cost in Post-Tensioned Concrete Rocking Walls",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/s12204-022-2429-2.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-022-2429-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-022-2429-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "38fe4a449f4cd3bafc19a813ef5e601bdcb54364",
+        "externalIds": {
+          "DOI": "10.1016/j.engfailanal.2022.106417",
+          "CorpusId": 248768798
+        },
+        "title": "Indentation Fracture Toughness of Semiconducting Gallium Arsenide at Elevated Temperatures",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://espace2.etsmtl.ca/id/eprint/24370/1/Zednik-R-2022-24370.pdf",
+          "status": "GREEN",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfailanal.2022.106417?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfailanal.2022.106417, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103595977",
+            "name": "A. Moulins"
+          },
+          {
+            "authorId": "2165173445",
+            "name": "François Andrusyszyn"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4eb78b9686fd146b4ec123a289c9624a43973cee",
+        "externalIds": {
+          "DOI": "10.1016/j.engfracmech.2022.108677",
+          "CorpusId": 251331164
+        },
+        "title": "The crack shape evolution in unstable, flexural fractures for soda-lime glass beams by phase-field analysis",
+        "year": 2022,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfracmech.2022.108677?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfracmech.2022.108677, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a09d1f964361cae635e69fd80f50772d1a25dac8",
+        "externalIds": {
+          "DOI": "10.1007/s12204-022-2429-2",
+          "CorpusId": 255539225
+        },
+        "title": "Retraction Note to: Estimation of Load-Induced Damage and Repair Cost in Post-Tensioned Concrete Rocking Walls",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/s12204-022-2429-2.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-022-2429-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-022-2429-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cac872371cc6e0f63326f7ac3c44831b45da0fd8",
+        "externalIds": {
+          "DOI": "10.1016/j.jeurceramsoc.2022.03.007",
+          "CorpusId": 247391650
+        },
+        "title": "Predicting the flexural strength of chemically strengthened aluminosilicate glass plates with fractography",
+        "year": 2022,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jeurceramsoc.2022.03.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jeurceramsoc.2022.03.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115410577",
+            "name": "Huan Sun"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f8d4c635b618d08ae77171effb33e61af0828ebb",
+        "externalIds": {
+          "DOI": "10.1007/s00419-022-02272-5",
+          "CorpusId": 252549512
+        },
+        "title": "Analytical description of unstable, rugose, circular cracks in brittle solids",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00419-022-02272-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00419-022-02272-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "56801c40f5d70597e94a200b074bbc17c223b243",
+        "externalIds": {
+          "MAG": "3130785366",
+          "DOI": "10.1016/J.ENGFAILANAL.2021.105313",
+          "CorpusId": 233939982
+        },
+        "title": "Fracture surface analysis and quantitative characterization of gallium arsenide III-V semiconductors using fractography",
+        "year": 2021,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "http://espace2.etsmtl.ca/id/eprint/22347/1/Zednik-R-2021-22347.pdf",
+          "status": "GREEN",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENGFAILANAL.2021.105313?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENGFAILANAL.2021.105313, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103595977",
+            "name": "A. Moulins"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5da5ed4db8491888a41e535f35af5e0abe1af03d",
+        "externalIds": {
+          "DOI": "10.1007/s11665-021-05697-1",
+          "CorpusId": 233176776
+        },
+        "title": "Automated Quantitative Fractography of Silicate Glasses with Visual Analysis",
+        "year": 2021,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11665-021-05697-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11665-021-05697-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2122428213",
+            "name": "Yuhang Xiao"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7641cc575d84a9ed0c0a5032f41286d18403d1a1",
+        "externalIds": {
+          "MAG": "3131845811",
+          "DOI": "10.1016/J.JEURCERAMSOC.2021.02.034",
+          "CorpusId": 233898458
+        },
+        "title": "Precise residual stress profile in ion-exchanged silicate glass by modified contour method",
+        "year": 2021,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JEURCERAMSOC.2021.02.034?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JEURCERAMSOC.2021.02.034, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115410324",
+            "name": "Huan Sun"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "872ca181debacfe09fd9ab6f945f35c1ba1528a2",
+        "externalIds": {
+          "MAG": "3163324087",
+          "DOI": "10.1617/s11527-021-01710-0",
+          "CorpusId": 236395807
+        },
+        "title": "Self-centering walls strengthening by high-performance concrete: a feasibility study",
+        "year": 2021,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1617/s11527-021-01710-0.pdf",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1617/s11527-021-01710-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1617/s11527-021-01710-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "49169586",
+            "name": "M. Preti"
+          },
+          {
+            "authorId": "2120786559",
+            "name": "Meysam Beheshti"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": "In this research, the feasibility of strengthening self-centering walls by high-performance concrete was investigated through an experimentally validated finite element model. The effects of the wall’s axial stress and tendons’ prestressing ratios on the wall’s damage, and the effectiveness of potential strengthening approaches were studied through 40 independent scenarios, and 360 different cases. Using the estimated damage from numerical results at the compression zone near the bottom corners, the maximum compressive strain of the concrete at the walls’ toe regions was estimated. Using the calibrated concrete strain, a practical approach was proposed to delimit both the walls’ damaged height and the crushed height. The heights’ information was used to investigate two potential strengthening approaches by either retrofitting (for damaged walls) or rehabilitating (for newly constructed walls). Increasing the axial stress ratio decreased the maximum developed compressive strain in the toe region, whereas the tendons’ prestressing ratio did not show significant effects. Moreover, by increasing substantially the axial stress ratio, the damaged region increased, whereas by increasing the tendons’ prestressing ratio the opposite effect was produced. Based on the findings of this research, it was concluded that for walls with lower axial stress ratio (< 0.095), both the proposed strengthening approaches resulted in similar outcomes, while for walls with higher axial stress ratio, casting the bottom portion with HPFRC led to sounder/safer designs."
+      },
+      {
+        "paperId": "c93243f98ac884460458598b2160778ef6fc989b",
+        "externalIds": {
+          "MAG": "3119923981",
+          "DOI": "10.1016/j.euromechsol.2020.104203",
+          "CorpusId": 233545474
+        },
+        "title": "Analytical description of fracture features in single crystal silicon",
+        "year": 2021,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.euromechsol.2020.104203?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.euromechsol.2020.104203, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "103595977",
+            "name": "A. Moulins"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e47f305b5243d00f8d270652645df001e3e363c3",
+        "externalIds": {
+          "DOI": "10.1007/s10518-021-01100-5",
+          "CorpusId": 233261458
+        },
+        "title": "The response of self-centering concrete walls under quasi-static loading",
+        "year": 2021,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10518-021-01100-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10518-021-01100-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "146864665",
+            "name": "Habib Akbarzadeh Bengar"
+          },
+          {
+            "authorId": "2348153061",
+            "name": "Reza Hassanli"
+          },
+          {
+            "authorId": "143794592",
+            "name": "M. Nazari"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0909faf7aa257a62a35769f9eab07a223bd9f755",
+        "externalIds": {
+          "MAG": "3040971149",
+          "DOI": "10.1016/j.engfailanal.2020.104699",
+          "CorpusId": 224900371
+        },
+        "title": "Statistical accuracy of fractographic estimation in silicate glasses with design of experiments and pairwise T-tests",
+        "year": 2020,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.engfailanal.2020.104699?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.engfailanal.2020.104699, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "2845228",
+            "name": "D. Djurdjanović"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3a9d7c1cb94e43b3d9d99f9fe4ed5a2048be9933",
+        "externalIds": {
+          "MAG": "3003519564",
+          "DOI": "10.1016/j.jeurceramsoc.2020.01.065",
+          "CorpusId": 214255475
+        },
+        "title": "Fractographic analysis of silicate glasses by computer vision",
+        "year": 2020,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jeurceramsoc.2020.01.065?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jeurceramsoc.2020.01.065, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "be06fa7a013671b8a1c4eefcc7b6f32455276ad6",
+        "externalIds": {
+          "MAG": "3042137053",
+          "DOI": "10.1016/j.tafmec.2020.102693",
+          "CorpusId": 224998448
+        },
+        "title": "Dynamic crack modeling and analytical stress field analysis in single-crystal silicon using quantitative fractography",
+        "year": 2020,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "https://espace2.etsmtl.ca/id/eprint/20898/1/Zednik%20R%202020%2020898.pdf",
+          "status": "GREEN",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.tafmec.2020.102693?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.tafmec.2020.102693, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103595977",
+            "name": "A. Moulins"
+          },
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d96df68e824d5f13d9813fbcdb797c992aaa4623",
+        "externalIds": {
+          "MAG": "3005889981",
+          "DOI": "10.1007/s11665-020-04657-5",
+          "CorpusId": 212642805
+        },
+        "title": "Shape Evolution of Unstable, Flexural Cracks in Brittle Materials",
+        "year": 2020,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11665-020-04657-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11665-020-04657-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "2115410324",
+            "name": "Huan Sun"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f37adf5150611b5319956b3121f0cd497dd13dc3",
+        "externalIds": {
+          "MAG": "3009615946",
+          "DOI": "10.1016/j.jnoncrysol.2020.120012",
+          "CorpusId": 216380247
+        },
+        "title": "Closed-form solution to the residual stresses in ion-exchanged silicate glass including concentration-dependent material properties",
+        "year": 2020,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.jnoncrysol.2020.120012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.jnoncrysol.2020.120012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "17bf0551c23c47c19dcd7c906615aaee69d042da",
+        "externalIds": {
+          "MAG": "2915699554",
+          "DOI": "10.1016/J.JNONCRYSOL.2019.01.023",
+          "CorpusId": 104332593
+        },
+        "title": "Characterization of shallow stress-profiles in chemically strengthened soda-lime glass",
+        "year": 2019,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JNONCRYSOL.2019.01.023?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JNONCRYSOL.2019.01.023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115410324",
+            "name": "Huan Sun"
+          },
+          {
+            "authorId": "96498959",
+            "name": "Siim Hödemann"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "20ac5bd35102ee755a112a1f32379d930382844a",
+        "externalIds": {
+          "MAG": "3030449688",
+          "DOI": "10.1007/s13196-020-00260-2",
+          "CorpusId": 218978604
+        },
+        "title": "Detection of wood defects using low acoustic impedance-based PZT transducers",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://engrxiv.org/preprint/download/453/1080",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s13196-020-00260-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s13196-020-00260-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2079154681",
+            "name": "Ali Mohammadabadi"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9144b0cbc3e5426e5ee33a889df62a7c8aabfe49",
+        "externalIds": {
+          "DOI": "10.31224/osf.io/muj72",
+          "CorpusId": 243081250
+        },
+        "title": "Impact damage detection in fiberglass composites using low acoustic impedance-based PZT transducers",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://ojs.imeti.org/index.php/IJETI/article/download/3980/871",
+          "status": "GREEN",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.31224/osf.io/muj72?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.31224/osf.io/muj72, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2079154681",
+            "name": "Ali Mohammadabadi"
+          },
+          {
+            "authorId": "2389291998",
+            "name": "Alireza Chamani"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": "The objective of this work is to evaluate the ability of a lead-zirconate-titanate (PZT) transducer to detect the damages caused by the impacts in fiberglass-epoxy composites. Impacts were created by a hammer (unquantified energy) and an automatic impact system (quantified energy) in multiple composite sheets. The mechanism of damage detection relies on the impedance measurement by a low acoustic impedance (LAI) transducer which resonates in the radial mode rather than the regular thickness mode. The effect of surface roughness was investigated by making specimens with different quantified surface roughness values. It was shown that the surface roughness and boundary conditions are affecting the results of the experiments in the case of very rough surface and hard boundary conditions. The main body of this study was testing the setup on the composite sheets. The specimens were tested for an energy range of 10 to 54 joules. The surface of each specimen was gridded with a step size of 5 mm and the impedance was measured for each location. The results were normalized versus to a situation that the transducer was not in contact with any load. It was shown that the proposed portable and easy-to-use LAI setup could detect the damages qualitatively. The normalized measured impedance was variable, but it showed a significant increase, in some cases as high as 100%, on the impact’s region."
+      },
+      {
+        "paperId": "c2c73b64978857bafbf9d7699aa50c23f58d5d7f",
+        "externalIds": {
+          "MAG": "2981412756",
+          "DOI": "10.1111/ijag.14077",
+          "CorpusId": 210757205
+        },
+        "title": "A study on ion‐exchanged, soda‐lime glass’s residual stress relationship with K\n +\n /Na\n +\n concentration",
+        "year": 2019,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/152723/1/ijag14077.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1111/ijag.14077?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/ijag.14077, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115410324",
+            "name": "Huan Sun"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": "In the past, studies have shown that the chemical composition within the exchanged layer could influence both the stress build‐up magnitude and the stress relaxation rate. In this work, a novel approach was proposed to estimate the relationship between the stress relaxation parameters, the dilation coefficient, and the relative K + /Na + concentration. The proposed method required knowledge of the residual stress profiles, the molten salt bath's temperature and soaking time, and the bath's composition. Based on the analyses performed on various residual stress profiles in ion‐exchanged soda‐ lime glass, both the dilation coefficient and the magnitudes of the relaxation time constants were found to consistently decrease with K 2 O concentration."
+      },
+      {
+        "paperId": "e2153eccaefda1415f157f9759d14ed4ed01ffb3",
+        "externalIds": {
+          "MAG": "2931738791",
+          "DOI": "10.1016/J.ENGFRACMECH.2019.03.044",
+          "CorpusId": 140239277
+        },
+        "title": "Energy release rate of moving circular-cracks",
+        "year": 2019,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENGFRACMECH.2019.03.044?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENGFRACMECH.2019.03.044, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e6a76fc721bb4df8edfbed01f106f713ba0d4110",
+        "externalIds": {
+          "MAG": "2954290483",
+          "DOI": "10.31224/osf.io/u7aby",
+          "CorpusId": 198482923
+        },
+        "title": "Design and Evaluation of a Novel Low Acoustic Impedance-Based PZT Transducer for Detecting the Near-Surface Defects",
+        "year": 2019,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://engrxiv.org/preprint/download/431/1046",
+          "status": "GREEN",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.31224/osf.io/u7aby?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.31224/osf.io/u7aby, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2079154681",
+            "name": "Ali Mohammadabadi"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": "Near-surface defects are one of the most common types of damage occurring in polymer composite materials. Conventional Non-Destructive Testing (NDT) techniques, especially ultrasonic testing, are not always suitable for detecting these types of defect, especially in thin plates. The proposed NDT method in this article employs Low Acoustic Impedance (LAI) characterization. The novelty of LAI technique lies in the transverse resonating of Lead-Zirconate-Titanate (PZT) transducer which shows significant lower effective acoustic impedance compared to thickness - extension mode. The LAI technique eliminates the need for the matching layers and reduces the manufacturing cost consequently. Briefly, the analytical model has been introduced and the fabrication procedure has been discussed in detail. The setup has been evaluated both numerically and experimentally to detect a debonding. The results proved the ability of LAI technique in the detection of defects and, moreover, the approximate geometry of the affected region as well."
+      },
+      {
+        "paperId": "090b0d4629ac9aeaaf5ab6d282f229ab1ace6335",
+        "externalIds": {
+          "MAG": "2787235480",
+          "DOI": "10.1115/1.4039205",
+          "CorpusId": 58655523,
+          "PubMed": "30662087"
+        },
+        "title": "Design of a Tri-Axial Force Measurement Transducer for Plantar Force Measurements.",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://europepmc.org/articles/pmc6262213?pdf=render",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4039205?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4039205, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2135964295",
+            "name": "Weizi Li"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "297c3109dfbe941d4b4b1604c8dc978fa420c774",
+        "externalIds": {
+          "MAG": "2797114875",
+          "DOI": "10.1016/J.JEURCERAMSOC.2018.04.011",
+          "CorpusId": 139945698
+        },
+        "title": "Quantifying the Accuracy of Fractographic Strength Estimates in Silicate Glasses",
+        "year": 2018,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JEURCERAMSOC.2018.04.011?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JEURCERAMSOC.2018.04.011, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3ddaf447dadeb497187a880d8f3af06bf5845378",
+        "externalIds": {
+          "MAG": "2765240395",
+          "DOI": "10.1177/1475921717732331",
+          "CorpusId": 115654979
+        },
+        "title": "Integrity monitoring of adhesively bonded joints via an electromechanical impedance-based approach",
+        "year": 2018,
+        "citationCount": 60,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1475921717732331?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1475921717732331, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48626317",
+            "name": "Yitao Zhuang"
+          },
+          {
+            "authorId": "3408677",
+            "name": "F. Kopsaftopoulos"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "143991666",
+            "name": "F. Chang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "581afa83a016ac52229cfcaf9889156b45291ba6",
+        "externalIds": {
+          "PubMedCentral": "9078480",
+          "MAG": "2788402057",
+          "DOI": "10.1039/c8ra00266e",
+          "CorpusId": 104025917,
+          "PubMed": "35541996"
+        },
+        "title": "Facile fabrication of polyurethane-based graphene foam/lead zirconate titanate/polydimethylsiloxane composites with good damping performance",
+        "year": 2018,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2018/ra/c8ra00266e",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9078480, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155134502",
+            "name": "Chunmei Zhang"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "2105535139",
+            "name": "Wenchao Xue"
+          },
+          {
+            "authorId": "47367907",
+            "name": "R. Tian"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": "In modern society, much more noise and vibration are produced in traffic and industrial systems, which is harmful to human health, equipment safety and the environment, therefore damping materials are becoming increasingly important. A piezoelectric damping composite could broaden the damping temperature range and enhance the damping loss factor simultaneously by introducing a dissipation route of mechanical to electrical to heat energy. In this paper, a novel piezo-damping polyurethane-based graphene foam (PGF)/PZT/PDMS composite (PGPP) was facilely fabricated using a one-step vacuum-assisted filling method. Using three-dimensional graphene foam as a conductive phase, and due to its three-dimensional network structure, the PGPP composite can reach the percolation threshold with a dramatically reduced amount of RGO sheets. The effects of PZT content and frequency on the damping properties of the PGPP composites were investigated, and the results show that the storage modulus, loss modulus and loss factor of the PGPPs are all greatly enhanced compared to those of the PDMS matrix. Due to their flexibility, the PGPP composites can be used as good surface coating damping materials over a wide temperature range at different frequencies."
+      },
+      {
+        "paperId": "5873dddceee29af863b734fcc3725c8e906968ef",
+        "externalIds": {
+          "MAG": "2770724228",
+          "DOI": "10.1007/s10853-017-1838-3",
+          "CorpusId": 139756367
+        },
+        "title": "Facile synthesis of three-dimensional lightweight nitrogen-doped graphene aerogel with excellent electromagnetic wave absorption properties",
+        "year": 2018,
+        "citationCount": 65,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10853-017-1838-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10853-017-1838-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2125096410",
+            "name": "Jie Zhou"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "50385929",
+            "name": "Qi Du"
+          },
+          {
+            "authorId": "2085467648",
+            "name": "Hafeez urRehman"
+          },
+          {
+            "authorId": "47142861",
+            "name": "Hongmei Kang"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7a97500f086bcb16aada264dcffe2a506ec3a9b9",
+        "externalIds": {
+          "MAG": "2803012149",
+          "DOI": "10.1051/MATECCONF/201816601005",
+          "CorpusId": 188414767
+        },
+        "title": "Improved Fractographic Strength Estimates Based on Surface Profilometry",
+        "year": 2018,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://www.matec-conferences.org/articles/matecconf/pdf/2018/25/matecconf_icmaa2018_01005.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1051/MATECCONF/201816601005?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1051/MATECCONF/201816601005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": "Fractography is a valuable method that uses post-mortem topographical information to estimate the stress field near the fracture origin and help establish the root cause of failures. Typically, in glass and ceramics the mirror radius is one of the features sought for by fractographers since its length could be empirically related to the sample’s strength. The mirror radius is usually subjectively estimated by fractographers though microscopy measurements. Nonetheless, variations in the estimates introduced by inconsistent viewing modes and the subjectivity of observers could lead to substantial errors even when standard protocols such as ASTM C1678 were followed. In this manuscript, a novel method combining a fracture mechanics model describing the mist formation in silicate glasses with profilometry data carried out by confocal laser scanning microscope is introduced. The new method was shown to be able to objectively establish the mirror-mist boundary. Furthermore, it was found that the proposed technique was repeatable within 2% regardless of the magnification or imaging mode used. Whereas the average strength estimated per ASTM C1678 by eight individual observers was influenced by both the magnification and the imaging mode used and displayed standard deviation of over 3%."
+      },
+      {
+        "paperId": "8ed7106989945369502706d0d42e1a4d13a7d1b5",
+        "externalIds": {
+          "MAG": "2946303153",
+          "CorpusId": 182690342
+        },
+        "title": "Determining stresses in silicon-based microdevices using fractography",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "103595977",
+            "name": "A. Moulins"
+          },
+          {
+            "authorId": "49213544",
+            "name": "G. Grosse"
+          },
+          {
+            "authorId": "2061475524",
+            "name": "A. Esteves"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "aca22dd47cbfbc4e07be0b4fe70dbc80714de42e",
+        "externalIds": {
+          "MAG": "2791188258",
+          "DOI": "10.1007/S12204-018-1924-Y",
+          "CorpusId": 125359706
+        },
+        "title": "Non-Linearity of the Mirror Constant for Glasses Fractured in Flexure",
+        "year": 2018,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-018-1924-Y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-018-1924-Y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "12798365",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "103595977",
+            "name": "A. Moulins"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b8a9e2eaf8671a144e3e35faad5cfb6e8c59acbb",
+        "externalIds": {
+          "DOI": "10.1007/s12204-018-1924-y",
+          "CorpusId": 255539832
+        },
+        "title": "Non-Linearity of the Mirror Constant for Glasses Fractured in Flexure",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-018-1924-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-018-1924-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115503822",
+            "name": "Lingyue Ma"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "103595977",
+            "name": "A. Moulins"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d3aba5367450fcc01cda1b902da439c60c06465b",
+        "externalIds": {
+          "MAG": "2789386759",
+          "DOI": "10.1007/S12204-018-1917-X",
+          "CorpusId": 125602559
+        },
+        "title": "Estimation of Load-Induced Damage and Repair Cost in Post-Tensioned Concrete Rocking Walls",
+        "year": 2018,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-018-1917-X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-018-1917-X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed9d53ae2d323f994c827e4fe3a8820c6fff0c3d",
+        "externalIds": {
+          "MAG": "2795726552",
+          "PubMedCentral": "9079627",
+          "DOI": "10.1039/C8RA00175H",
+          "CorpusId": 92986897,
+          "PubMed": "35541253"
+        },
+        "title": "High loss factor piezoelectric damping composite with three-dimensional reduced graphene oxide as the conductive phase",
+        "year": 2018,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2018/ra/c8ra00175h",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9079627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2105535139",
+            "name": "Wenchao Xue"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "34704710",
+            "name": "H. Rehman"
+          },
+          {
+            "authorId": "2155134502",
+            "name": "Chunmei Zhang"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": "In this study, a lead zirconate titanate (PZT)/in situ polymerized polyurethane (PU) composite with three-dimensional (3D) reduced graphene oxide (rGO) as the conductive phase was prepared and the potential of 3D rGO to enhance the damping properties was investigated. The conductivity and damping properties of the composite were systematically investigated. The results show that the conductive threshold of the composite is reached at a very low rGO content of about 0.7 wt% by using the 3D rGO structure. The best damping performance of the piezoelectric damping composite is achieved at the conductive threshold, where the loss factor is 0.22 (almost 41%) higher and the temperature range where tan δ ≥ 0.3 is 13.2 °C (almost 84%) wider than those of the PU matrix. A composite consisting of only PU and rGO sheets without the 3D structure was prepared for comparison. The conductive threshold of this composite is more than 0.9 wt% and the highest tensile strength is 5.63 MPa when the rGO content is 0.6 wt%, indicating that the 3D structure reduces the use of the conductive phase and does not significantly affect the tensile strength of the matrix."
+      },
+      {
+        "paperId": "f5d84fefb2b58e56572f3839640d480748fa79e1",
+        "externalIds": {
+          "MAG": "2770096453",
+          "DOI": "10.1142/9789813232808_0007",
+          "CorpusId": 139935704
+        },
+        "title": "Multi-Layered TiO2 Nanotubes Prepared by Repeated Anodization and Their Photoelectric Performance in Dye-Sensitized Solar Cells",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1142/9789813232808_0007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/9789813232808_0007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152302043",
+            "name": "H. Li"
+          },
+          {
+            "authorId": "2230270177",
+            "name": "C. Zhang"
+          },
+          {
+            "authorId": "2235396503",
+            "name": "Y. Wang"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "98049719",
+            "name": "Y. Zhang"
+          },
+          {
+            "authorId": "73365393",
+            "name": "Y. Chen"
+          },
+          {
+            "authorId": "2107114909",
+            "name": "H. Kang"
+          },
+          {
+            "authorId": "49216454",
+            "name": "H. Duan"
+          },
+          {
+            "authorId": "2171088617",
+            "name": "Y. Guo"
+          },
+          {
+            "authorId": "8424471",
+            "name": "H. Liu"
+          },
+          {
+            "authorId": "152354820",
+            "name": "Y. Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fbf3f33ec5356d4da7aae56e5a3786aba638cce7",
+        "externalIds": {
+          "DOI": "10.1007/s12204-018-1917-x",
+          "CorpusId": 255533874
+        },
+        "title": "RETRACTED ARTICLE: Estimation of Load-Induced Damage and Repair Cost in Post-Tensioned Concrete Rocking Walls",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-018-1917-x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-018-1917-x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1bfe0b7463d5be4dbb8c561d96d9a8385d9dfdd7",
+        "externalIds": {
+          "MAG": "2730936250",
+          "DOI": "10.1016/J.JNONCRYSOL.2017.06.027",
+          "CorpusId": 136469775
+        },
+        "title": "Residual stress in ion-exchanged silicate glass: An analytical solution",
+        "year": 2017,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JNONCRYSOL.2017.06.027?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JNONCRYSOL.2017.06.027, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3fdd66996ab0bb29956fc55001cc8f081f6fc19e",
+        "externalIds": {
+          "DOI": "10.1038/s41598-017-05968-9",
+          "CorpusId": 256908463
+        },
+        "title": "Fabricating fast triggered electro-active shape memory graphite/silver nanowires/epoxy resin composite from polymer template",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41598-017-05968-9.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s41598-017-05968-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s41598-017-05968-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2193139627",
+            "name": "Jie Zhou"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "47367907",
+            "name": "R. Tian"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "2157763608",
+            "name": "H. Lu"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "10977319",
+            "name": "Yiping Guo"
+          },
+          {
+            "authorId": "34307396",
+            "name": "H. Duan"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": "In recent years shape-memory polymers have been under intense investigation due to their unique mechanical, thermal, and electrical properties that could potentially make them extremely valuable in numerous engineering applications. In this manuscript, we report a polymer-template-assisted assembly manufacturing strategy used to fabricate graphite/silver nanowires/epoxy resin (PGSE) composite. In the proposed method, the porous polymer foams work as the skeleton by forming three-dimensional graphite structure, whereas the silver nanowires act as the continuous conductive network. Preliminary testing on hybrid foams after vacuum infusion showed high electrical conductivity and excellent thermal stability. Furthermore, the composites were found to recover their original shape within 60 seconds from the application of a 0.8 V mm−1 electric field. Notably, the reported shape-memory polymer composites are manufactured with readily-available raw materials, they are fast to manufacture, and are shape-controlled."
+      },
+      {
+        "paperId": "5bf157ca678c539988dab4cc545a1daee3bf0402",
+        "externalIds": {
+          "CorpusId": 29163960
+        },
+        "title": "nal sulfur / reduced graphene oxide with embedded carbon nanotubes composite as a binder-free , free-standing cathode for lithium – sulfur batteries †",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "47688597",
+            "name": "Kong Ying"
+          },
+          {
+            "authorId": "47367907",
+            "name": "R. Tian"
+          },
+          {
+            "authorId": "2125096410",
+            "name": "Jie Zhou"
+          },
+          {
+            "authorId": "2142423453",
+            "name": "H. Li"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "2146557271",
+            "name": "Y. Lu"
+          },
+          {
+            "authorId": "34307396",
+            "name": "H. Duan"
+          },
+          {
+            "authorId": "10977319",
+            "name": "Yiping Guo"
+          },
+          {
+            "authorId": "93672913",
+            "name": "H. Liuab"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "760c5d228c4e33f3e528c055533b46ac87f8179e",
+        "externalIds": {
+          "MAG": "2747313344",
+          "DOI": "10.1039/C7RA07794G",
+          "CorpusId": 104045522
+        },
+        "title": "Facile fabrication of ultra-light and highly resilient PU/RGO foams for microwave absorption",
+        "year": 2017,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2017/ra/c7ra07794g",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C7RA07794G?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C7RA07794G, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155134502",
+            "name": "Chunmei Zhang"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "96471144",
+            "name": "Zhangzhi Zhuo"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "10760334",
+            "name": "Chongyang Sun"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": "Using commercial polyurethane foams as templates, PU/RGO foams were prepared by a simple dip-coating method, which is economical and suitable for industrialized production. The formation of RGO was studied using X-ray diffraction (XRD), X-ray photoelectron spectroscopy (XPS), Raman spectroscopy, and scanning electron microscopy (SEM). The microwave absorption properties of the PU/RGO foams were investigated and the results show that for composites with a RGO loading of 31.3 wt%, the minimum reflection loss of the PU/RGO foam can reach −50.8 dB at 12.9 GHz, and the frequency bandwidth at less than −10 dB is from 10.75 to 15.95 GHz at a thickness of 2.5 mm. In addition, the results of cyclic compression tests and twisting experiments indicated that the PU/RGO composite was highly resilient. Moreover, the measured density of the foam material is just approximately 0.027 g cm−3 which is considerably smaller compared with most commercial wave-absorbing materials. The fabricated PU/RGO foams can be used as good microwave absorbing commercial cladding materials, with particularly lightweight and highly elastic properties."
+      },
+      {
+        "paperId": "7ddee1abbccfbaf52d1fd5587e0e5c5782a29215",
+        "externalIds": {
+          "MAG": "2737635811",
+          "DOI": "10.1039/C7RA06328H",
+          "CorpusId": 102841633
+        },
+        "title": "Characterization of the damping and mechanical properties of a novel (ZnSnO3/PVDF)@PPy nanofibers/EP composite",
+        "year": 2017,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2017/ra/c7ra06328h",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C7RA06328H?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C7RA06328H, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155134502",
+            "name": "Chunmei Zhang"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "96471144",
+            "name": "Zhangzhi Zhuo"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "2105535139",
+            "name": "Wenchao Xue"
+          },
+          {
+            "authorId": "49455333",
+            "name": "Yong Zhou"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": "In this paper, a novel (ZnSnO3/PVDF)@PPy nanofiber (ZPPs)/EP composite (ZPPE) was prepared and its damping and mechanical properties were investigated. The morphology and structure of the composites were studied using X-ray diffraction (XRD), scanning electron microscopy (SEM), and energy dispersive spectroscopy (EDS). The damping performance was investigated by dynamic mechanical analysis (DMA), and the results showed that for composite ZPPE-60 (i.e., 60% wt ZnSnO3), the storage modulus (E′), loss modulus (E′′) and loss factor (tan δ) values at 20 °C and 1 Hz increased respectively by about 195%, 655% and 330% compared with the epoxy matrix due to the piezo-damping effect (external mechanical energy–electrical energy–heat energy) and internal friction effect (from fiber–fiber and fiber-matrix friction). The flexural strength and Shore D hardness were also measured to test the composites' mechanical and wear resistance properties. The results suggested that the fabricated ZPPE composites can be used as good structural damping materials."
+      },
+      {
+        "paperId": "8678a1b1734cb9ddb4cb3595b45348b95af74733",
+        "externalIds": {
+          "MAG": "2735021605",
+          "PubMedCentral": "5514128",
+          "DOI": "10.1038/s41598-017-05968-9",
+          "CorpusId": 3320652,
+          "PubMed": "28717165"
+        },
+        "title": "Fabricating fast triggered electro-active shape memory graphite/silver nanowires/epoxy resin composite from polymer template",
+        "year": 2017,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41598-017-05968-9.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5514128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108485349",
+            "name": "Jie Zhou"
+          },
+          {
+            "authorId": "2118501042",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "47367907",
+            "name": "R. Tian"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "2115781578",
+            "name": "Hui Lu"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "10977319",
+            "name": "Yiping Guo"
+          },
+          {
+            "authorId": "34307396",
+            "name": "H. Duan"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": "In recent years shape-memory polymers have been under intense investigation due to their unique mechanical, thermal, and electrical properties that could potentially make them extremely valuable in numerous engineering applications. In this manuscript, we report a polymer-template-assisted assembly manufacturing strategy used to fabricate graphite/silver nanowires/epoxy resin (PGSE) composite. In the proposed method, the porous polymer foams work as the skeleton by forming three-dimensional graphite structure, whereas the silver nanowires act as the continuous conductive network. Preliminary testing on hybrid foams after vacuum infusion showed high electrical conductivity and excellent thermal stability. Furthermore, the composites were found to recover their original shape within 60 seconds from the application of a 0.8 V mm−1 electric field. Notably, the reported shape-memory polymer composites are manufactured with readily-available raw materials, they are fast to manufacture, and are shape-controlled."
+      },
+      {
+        "paperId": "c1f65972c27da9f46693e6053078b210486ea698",
+        "externalIds": {
+          "MAG": "2384009832",
+          "DOI": "10.1177/1045389X16645864",
+          "CorpusId": 137763759
+        },
+        "title": "Analytical model of lap-joint adhesive with embedded piezoelectric transducer for weak bond detection",
+        "year": 2017,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1045389X16645864?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1045389X16645864, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "143991666",
+            "name": "F. Chang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e769c76250da49bb36fcabe37199adc5047e95aa",
+        "externalIds": {
+          "MAG": "2756404644",
+          "DOI": "10.1039/C7RA07418B",
+          "CorpusId": 44087592
+        },
+        "title": "A three dimensional sulfur/reduced graphene oxide with embedded carbon nanotubes composite as a binder-free, free-standing cathode for lithium–sulfur batteries",
+        "year": 2017,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2017/ra/c7ra07418b",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C7RA07418B?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C7RA07418B, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2027698475",
+            "name": "Ying Kongqing"
+          },
+          {
+            "authorId": "47367907",
+            "name": "R. Tian"
+          },
+          {
+            "authorId": "2111750599",
+            "name": "Zhou Jie"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "2146557271",
+            "name": "Y. Lu"
+          },
+          {
+            "authorId": "34307396",
+            "name": "H. Duan"
+          },
+          {
+            "authorId": "10977319",
+            "name": "Yiping Guo"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": "Binder-free and free-standing electrodes have been regarded as an attractive and promising structure in lithium–sulfur batteries. In this work we describe how a free-standing sulfur/reduced graphene oxide with embedded carbon nanotubes electrode has been synthesized by a novel, facile and eco-friendly method taking advantage of the solubility difference of polar and nonpolar materials. First, the nonpolar elemental sulfur is dissolved in a weak polar solvent (ethanol) by intensive ultrasonication. During a subsequent heavy polar solvent (deionized water) drop-wise procedure, nano-sized sulfur particles are precipitated from the ethanol and deposited on the dispersed carbon nanotubes and graphene oxide. Noticeably, since ascorbic acid is taken as the reducing agent for graphene oxide at 75 °C, the process produces no toxic byproducts. Besides, the ‘as-designed’ sulfur/reduced graphene oxide with embedded carbon nanotubes graphene oxide displays a unique structure with both the sulfur and carbon nanotubes embedded in the basal plane of reduced graphene oxide. The manufactured electrode is found to exhibit excellent rate capability and cyclability, with the maximum capacity of 1025 mA h g−1 observed in the third cycle and a stable capacity of 704 mA h g−1 after 100 cycles."
+      },
+      {
+        "paperId": "0848dbe5dfd3bc91833d487ab75bc869d08e7851",
+        "externalIds": {
+          "MAG": "2410995546",
+          "DOI": "10.1177/1045389X15620060",
+          "CorpusId": 113575753
+        },
+        "title": "Extension of the Crawley’s adhesive model to dynamically actuated piezoelectric transducers",
+        "year": 2016,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1045389X15620060?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1045389X15620060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "961b2ff4ac890aabb076bec933fa9261d292659b",
+        "externalIds": {
+          "MAG": "2478108985",
+          "PubMedCentral": "4893605",
+          "DOI": "10.1038/srep27365",
+          "CorpusId": 4451326,
+          "PubMed": "27265146"
+        },
+        "title": "Three dimensional Graphene aerogels as binder-less, freestanding, elastic and high-performance electrodes for lithium-ion batteries",
+        "year": 2016,
+        "citationCount": 53,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/srep27365.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4893605, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39937347",
+            "name": "Zhihang Chen"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "47367907",
+            "name": "R. Tian"
+          },
+          {
+            "authorId": "34307396",
+            "name": "H. Duan"
+          },
+          {
+            "authorId": "10977319",
+            "name": "Yiping Guo"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "2125096410",
+            "name": "Jie Zhou"
+          },
+          {
+            "authorId": "2155134502",
+            "name": "Chunmei Zhang"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": "In this work it is shown how porous graphene aerogels fabricated by an eco-friendly and simple technological process, could be used as electrodes in lithium- ion batteries. The proposed graphene framework exhibited excellent performance including high reversible capacities, superior cycling stability and rate capability. A significantly lower temperature (75 °C) than the one currently utilized in battery manufacturing was utilized for self-assembly hence providing potential significant savings to the industrial production. After annealing at 600 °C, the formation of Sn-C-O bonds between the SnO2 nanoparticles and the reduced graphene sheets will initiate synergistic effect and improve the electrochemical performance. The XPS patterns revealed the formation of Sn-C-O bonds. Both SEM and TEM imaging of the electrode material showed that the three dimensional network of graphene aerogels and the SnO2 particles were distributed homogeneously on graphene sheets. Finally, the electrochemical properties of the samples as active anode materials for lithium-ion batteries were tested and examined by constant current charge–discharge cycling and the finding fully described in this manuscript."
+      },
+      {
+        "paperId": "cb7cbad0904356576baeee339574abaf6987562e",
+        "externalIds": {
+          "MAG": "2470324508",
+          "DOI": "10.1177/1475921716655498",
+          "CorpusId": 139045177
+        },
+        "title": "Adhesive bond-line degradation detection via a cross-correlation electromechanical impedance–based approach",
+        "year": 2016,
+        "citationCount": 67,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1475921716655498?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1475921716655498, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "48626317",
+            "name": "Yitao Zhuang"
+          },
+          {
+            "authorId": "3408677",
+            "name": "F. Kopsaftopoulos"
+          },
+          {
+            "authorId": "143991666",
+            "name": "F. Chang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e445b3c3677e741b0685b02e1b3071deb3017c67",
+        "externalIds": {
+          "MAG": "2537799832",
+          "DOI": "10.1016/J.COMPOSITESA.2016.10.021",
+          "CorpusId": 138750872
+        },
+        "title": "A facile method to fabricate polyurethane based graphene foams/epoxy/carbon nanotubes composite for electro-active shape memory application",
+        "year": 2016,
+        "citationCount": 49,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COMPOSITESA.2016.10.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COMPOSITESA.2016.10.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116575512",
+            "name": "Jie-ru Zhou"
+          },
+          {
+            "authorId": "2108839788",
+            "name": "Hua Li"
+          },
+          {
+            "authorId": "2155130391",
+            "name": "Weiwei Liu"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "47367907",
+            "name": "R. Tian"
+          },
+          {
+            "authorId": "2105535139",
+            "name": "Wenchao Xue"
+          },
+          {
+            "authorId": "50580958",
+            "name": "Yujie Chen"
+          },
+          {
+            "authorId": "10977319",
+            "name": "Yiping Guo"
+          },
+          {
+            "authorId": "34307396",
+            "name": "H. Duan"
+          },
+          {
+            "authorId": "5595941",
+            "name": "Hezhou Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f103ffc15d110583efaa0a884540edd23fc4c334",
+        "externalIds": {
+          "MAG": "2511138673",
+          "DOI": "10.1016/J.ENGFRACMECH.2016.08.013",
+          "CorpusId": 138610771
+        },
+        "title": "Geometric description of fracture surface features in isotropic brittle solids",
+        "year": 2016,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENGFRACMECH.2016.08.013?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENGFRACMECH.2016.08.013, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "656c5fe238d9b447b3c7d8231e1298f6f07061e2",
+        "externalIds": {
+          "MAG": "2072636401",
+          "DOI": "10.1177/1045389X14525493",
+          "CorpusId": 110926027
+        },
+        "title": "Novel nondestructive evaluation transducer for imaging of low-impedance targets",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1045389X14525493?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1045389X14525493, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "06f341587f70167721ac263b2452c09d9a64787e",
+        "externalIds": {
+          "MAG": "2562291251",
+          "CorpusId": 113935682
+        },
+        "title": "Study of PVDF-based sensor for wind pressure measurement on transmission line",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2107620112",
+            "name": "F. Wu"
+          },
+          {
+            "authorId": "2219816045",
+            "name": "Y. Song"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5cde69284516aa24e1bfc1b227caad357ad18202",
+        "externalIds": {
+          "MAG": "2118196282",
+          "DOI": "10.1007/s10704-014-9975-z",
+          "CorpusId": 135703816
+        },
+        "title": "Analytical model of dynamic crack evolution in tempered and strengthened glass plates",
+        "year": 2014,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10704-014-9975-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10704-014-9975-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          },
+          {
+            "authorId": "101515011",
+            "name": "P. Verghese"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "71b0cd47f1bf59006255381950a2c9a3d95c5f24",
+        "externalIds": {
+          "MAG": "1979910271",
+          "DOI": "10.1111/JACE.13133",
+          "CorpusId": 12051284
+        },
+        "title": "Reply to “Comment on: ‘Flexural Strength by Fractography in Modern Brittle Materials’”",
+        "year": 2014,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jace.13133",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/JACE.13133?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/JACE.13133, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8b326e54763f27d72c288ddb9073131a9201ea5e",
+        "externalIds": {
+          "MAG": "2014636542",
+          "DOI": "10.1111/JACE.13230",
+          "CorpusId": 43479170
+        },
+        "title": "Quantitative Characterization of Mechanical Stress Field and Fracture Strength in Isotropic Brittle Materials During Crack Tip Propagation",
+        "year": 2014,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/109828/1/jace13230.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/JACE.13230?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/JACE.13230, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9a344599bf2b5c09843ad342c1bc05984fc5aefa",
+        "externalIds": {
+          "MAG": "2101089212",
+          "DOI": "10.1111/IJAC.12101",
+          "CorpusId": 137474168
+        },
+        "title": "Failure Analysis of Modern Silicon Dice",
+        "year": 2014,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/IJAC.12101?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/IJAC.12101, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "101515011",
+            "name": "P. Verghese"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "27bfab0c4ca55f2ed597fd6b345227d22eb79a4b",
+        "externalIds": {
+          "MAG": "2151858712",
+          "DOI": "10.1111/JACE.12627",
+          "CorpusId": 138858984
+        },
+        "title": "Flexural Strength by Fractography in Modern Brittle Materials",
+        "year": 2013,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/102133/1/jace12627.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/JACE.12627?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/JACE.12627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "56e03ec9893dbede9365bd8a2136747ed5902169",
+        "externalIds": {
+          "MAG": "2903748202",
+          "CorpusId": 139804163
+        },
+        "title": "Fractographic technique for characterizing bending strength of thin brittle structures",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "49847921",
+            "name": "R. Zednik"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9444d100d5b8b40e74d5a337ea04811136985985",
+        "externalIds": {
+          "MAG": "1980286480",
+          "DOI": "10.4028/www.scientific.net/KEM.558.435",
+          "CorpusId": 109770810
+        },
+        "title": "Novel Transducer for Characterization of Low-Impedance Materials",
+        "year": 2013,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/www.scientific.net/KEM.558.435?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/www.scientific.net/KEM.558.435, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cd5e5d12ba1401a7c9ce99630d0b5f0e44055a27",
+        "externalIds": {
+          "MAG": "2081502283",
+          "DOI": "10.1177/1045389X13486714",
+          "CorpusId": 110441426
+        },
+        "title": "Monitoring adhesive integrity of disk-shaped transducer by electromechanical impedance",
+        "year": 2013,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1045389X13486714?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1045389X13486714, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "14b5b7b63f3bb9658647ea6d510ca2a222803409",
+        "externalIds": {
+          "MAG": "2128415792",
+          "DOI": "10.1002/9781118433010.CH18",
+          "CorpusId": 137113000
+        },
+        "title": "Analytical Model for Improved Residual Surface Stress Approximation",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/9781118433010.CH18?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/9781118433010.CH18, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "15668988",
+            "name": "Zixiao Pan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a5dcef473a12512a94d44a1e177e0a798d08ee2",
+        "externalIds": {
+          "MAG": "3009927281",
+          "CorpusId": 220867528
+        },
+        "title": "Power Losses in PZT Disk Actuators' Adhesive",
+        "year": 2011,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fe5cbc292d3d501cec05639b7392d8d022f859eb",
+        "externalIds": {
+          "MAG": "2020242996",
+          "DOI": "10.1109/NAPS.2011.6024879",
+          "CorpusId": 19888120
+        },
+        "title": "The role of brush spring kinking in a generator flash-over incident",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/NAPS.2011.6024879?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/NAPS.2011.6024879, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "69484930",
+            "name": "R. W. Klopp"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "38500336",
+            "name": "J. Edmonds"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c46cd3496402a09803cacd18a1d1b2a5e72d9aca",
+        "externalIds": {
+          "MAG": "1993813492",
+          "DOI": "10.1007/s11665-009-9420-z",
+          "CorpusId": 137464293
+        },
+        "title": "Acceptance Criteria for Corrosion Resistance of Medical Devices: Statistical Analysis of Nitinol Pitting in In Vivo Environments",
+        "year": 2009,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11665-009-9420-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11665-009-9420-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93290462",
+            "name": "L. E. Eiselstein"
+          },
+          {
+            "authorId": "4173210",
+            "name": "D. Steffey"
+          },
+          {
+            "authorId": "48612403",
+            "name": "A. Nissan"
+          },
+          {
+            "authorId": "50574401",
+            "name": "N. Corlett"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "48668016",
+            "name": "Esra Kuş"
+          },
+          {
+            "authorId": "2105784167",
+            "name": "Sarah G. Stewart"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cf28dab6031432a4c88c492572d13f2cead869c3",
+        "externalIds": {
+          "MAG": "2038909530",
+          "DOI": "10.1177/1045389X08101633",
+          "CorpusId": 110688624
+        },
+        "title": "Dynamic Behavior of Structure-mounted Disk-shape Piezoelectric Sensors Including the Adhesive Layer",
+        "year": 2009,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1045389X08101633?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1045389X08101633, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0e57793b4fd3c355f8054e92d1947ba781fa9047",
+        "externalIds": {
+          "MAG": "2018613061",
+          "DOI": "10.2320/MATERTRANS.45.233",
+          "CorpusId": 56022683
+        },
+        "title": "Ferroelectric and Piezoelectric Properties of Disk Shape Lead Zirconate Titanate Thick Films",
+        "year": 2004,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://www.jstage.jst.go.jp/article/matertrans/45/2/45_2_233/_pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2320/MATERTRANS.45.233?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2320/MATERTRANS.45.233, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "73513649",
+            "name": "T. Iijima"
+          },
+          {
+            "authorId": "143637824",
+            "name": "S. Ito"
+          },
+          {
+            "authorId": "48247270",
+            "name": "H. Matsuda"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "143991666",
+            "name": "F. Chang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d20a638f09ec3fb55c53189ee4c347d6f0486e50",
+        "externalIds": {
+          "MAG": "1980105347",
+          "DOI": "10.1080/00102200008947290",
+          "CorpusId": 205402575
+        },
+        "title": "Structure and Flame Length of Fully-Modulated, Turbulent Diffusion Flames",
+        "year": 2000,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00102200008947290?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00102200008947290, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48857994",
+            "name": "J. Hermanson"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "102956784",
+            "name": "H. Johari"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eb899b20e7495958296a17f2d788fd397ae6ed44",
+        "externalIds": {
+          "MAG": "2332626181",
+          "DOI": "10.2514/6.1998-561",
+          "CorpusId": 101751766
+        },
+        "title": "Structure and flame length of fully-modulated, pulsed diffusion flames",
+        "year": 1998,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.1998-561?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.1998-561, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48857994",
+            "name": "J. Hermanson"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "102956784",
+            "name": "H. Johari"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b600616608745e0cbed1b5ae165450a35d49ed1a",
+        "externalIds": {
+          "MAG": "7376139",
+          "CorpusId": 91293315
+        },
+        "title": "PREPARATION OF THORIUM THIN LAYERS THROUGH ELECTROLYTICAL DEPOSITION ON DIFFERENT METALLIC SUPPORTS",
+        "year": 1962,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "8394355",
+            "name": "E. Cerrai"
+          },
+          {
+            "authorId": "3594776",
+            "name": "R. Dugnani"
+          },
+          {
+            "authorId": "40759916",
+            "name": "F. Gazzarrini"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

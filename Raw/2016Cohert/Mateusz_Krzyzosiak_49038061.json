@@ -1,0 +1,1015 @@
+{
+  "name": "Mateusz Krzyzosiak",
+  "author_ids": [
+    "49038061"
+  ],
+  "author_data": {
+    "authorId": "49038061",
+    "name": "M. Krzyzosiak",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "0cb61d9a2a18cd53e26fc1cc0d60a85b615b4764",
+        "externalIds": {
+          "DOI": "10.17184/eac.5639",
+          "CorpusId": 246023160
+        },
+        "title": "Do we live in a black hole?",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.17184/eac.5639?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.17184/eac.5639, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": "<jats:p />"
+      },
+      {
+        "paperId": "54ab8f6e136ff17f3a232054260c980be1a2d4fc",
+        "externalIds": {
+          "MAG": "2913559418",
+          "PubMedCentral": "6379445",
+          "DOI": "10.1038/s41598-018-36733-1",
+          "CorpusId": 66990780,
+          "PubMed": "30778095"
+        },
+        "title": "Determination of pressure properties of superconducting systems based on characteristic ratios 2Δ(0)/Tc and ΔC(Tc)/CN(Tc)",
+        "year": 2019,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41598-018-36733-1.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6379445, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": "A simplified analytical model of the effect of high pressure on the critical temperature and other thermodynamic properties of superconducting systems is developed using the general conformal transformation method and group-theoretical arguments. Relationships between the characteristic ratios ℛ1≡2Δ(0)/Tc\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${ {\\mathcal R} }_{1}\\equiv 2{\\rm{\\Delta }}(0)/{T}_{{\\rm{c}}}$$\\end{document} and ℛ2≡ΔC(Tc)/CN(Tc)\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${ {\\mathcal R} }_{2}\\equiv {\\rm{\\Delta }}C({T}_{{\\rm{c}}})/{C}_{{\\rm{N}}}({T}_{{\\rm{c}}})$$\\end{document} and the stability of the superconducting state is discussed. Including a single two-parameter fluctuation in the density of states, placed away from the Fermi level, stable solutions determined by ℛ1\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${ {\\mathcal R} }_{1}$$\\end{document} are found. It is shown that the critical temperature Tc(p), as a function of high external pressure, can be predicted from experimental data, based on the values of the two characteristic ratios, the critical temperature, and a pressure coefficient measured at zero pressure. The model can be applied to s-wave low-temperature and high-temperature superconductors, as well as to some novel superconducting systems of the new generation. The problem of emergence of superconductivity under high pressure is explained as well. The discussion is illustrated by using experimental data for superconducting elements available in the literature. A criterion for compatibility of experimental data is formulated, allowing one to identify incompatible measurement data for superconducting systems for which the maximum or the minimum critical temperature is achieved under high pressure."
+      },
+      {
+        "paperId": "1fb4dbd960a8af938247f998e6a6a84e34feb784",
+        "externalIds": {
+          "MAG": "2807184849",
+          "PubMedCentral": "5955910",
+          "DOI": "10.1038/s41598-018-26029-9",
+          "CorpusId": 205653081,
+          "PubMed": "29769585"
+        },
+        "title": "Simple analytical model of the effect of high pressure on the critical temperature and other thermodynamic properties of superconductors",
+        "year": 2018,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41598-018-26029-9.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5955910, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": "Within the general conformal transformation method a simplified analytical model is proposed to study the effect of external hydrostatic pressure on low- and high-temperature superconducting systems. A single fluctuation in the density of states, placed away from the Fermi level, as well as external pressure are included in the model to derive equations for the superconducting gap, free energy difference, and specific heat difference. The zero- and sub-critical temperature limits are discussed by the method of successive approximations. The critical temperature is found as a function of high external pressure. It is shown that there are four universal types of the response of the system, in terms of dependence of the critical temperature on increasing external pressure. Some effects, which should be possible to be observed experimentally in s-wave superconductors, the cuprates (i.e. high-Tc superconductors) and other superconducting materials of the new generation such as two-gap superconductors, are revealed and discussed. An equation for the ratio ℛ1\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{\\boldsymbol{ {\\mathcal R} }}}_{{\\bf{1}}}$$\\end{document} ≡ 2Δ(0)/Tc, as a function of the introduced parameters, is derived and solved numerically. Analysis of other thermodynamic quantities and the characteristic ratio ℛ2\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${{\\boldsymbol{ {\\mathcal R} }}}_{{\\bf{2}}}$$\\end{document} ≡ ΔC(Tc)/CN(Tc) is performed numerically, and mutual relations between the discussed quantities are investigated. The simple analytical model presented in the paper may turn out to be helpful in searching for novel superconducting components with higher critical temperatures induced by pressure effects."
+      },
+      {
+        "paperId": "29a635e6b0f81baebd6a25b4405fe93c944d0cd4",
+        "externalIds": {
+          "MAG": "2778172609",
+          "DOI": "10.1007/S11467-017-0739-X",
+          "CorpusId": 126372074
+        },
+        "title": "Analytical assessment of some characteristic ratios for s-wave superconductors",
+        "year": 2018,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S11467-017-0739-X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S11467-017-0739-X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9aad30dfe3f590489b284ebf59d85cf8e9603ca1",
+        "externalIds": {
+          "DOI": "10.1007/s11467-017-0739-x",
+          "CorpusId": 255272646
+        },
+        "title": "Analytical assessment of some characteristic ratios for s-wave superconductors",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11467-017-0739-x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11467-017-0739-x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "395695f9c117873fdfe87f1d02620c133861ca04",
+        "externalIds": {
+          "DOI": "10.1007/s11467-016-0579-0",
+          "CorpusId": 255275156
+        },
+        "title": "Applications of the conformal transformation method in studies of composed superconducting systems",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11467-016-0579-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11467-016-0579-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "770a347b979f684e3a19a6bec82274ef01c993c6",
+        "externalIds": {
+          "MAG": "2414236128",
+          "DOI": "10.1007/S11467-016-0579-0",
+          "CorpusId": 125057582
+        },
+        "title": "Applications of the conformal transformation method in studies of composed superconducting systems",
+        "year": 2016,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S11467-016-0579-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S11467-016-0579-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1904a52cb7e38d708d5b53ed36741cdedc4281bc",
+        "externalIds": {
+          "MAG": "2216241770",
+          "DOI": "10.1142/S0217979215501179",
+          "CorpusId": 123652861
+        },
+        "title": "New classes of integrals inherent in the mathematical structure of extended equations describing superconducting systems",
+        "year": 2015,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1142/S0217979215501179?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/S0217979215501179, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ec5e6d5a8de4ecc7feee8e03a7e9129e98772628",
+        "externalIds": {
+          "MAG": "1925796329",
+          "DOI": "10.1155/2015/835897",
+          "CorpusId": 264219527
+        },
+        "title": "On New Families of Integrals in Analytical Studies of Superconductors within the Conformal Transformation Method",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://downloads.hindawi.com/journals/acmp/2015/835897.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1155/2015/835897?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1155/2015/835897, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": "We show that, by applying the conformal transformation method, strongly correlated superconducting systems can be discussed in terms of the Fermi liquid with a variable density of states function. Within this approach, it is possible to formulate and carry out purely analytical study based on a set of fundamental equations. After presenting the mathematical structure of the -wave superconducting gap and other quantitative characteristics of superconductors, we evaluate and discuss integrals inherent in fundamental equations describing superconducting systems. The results presented here extend the approach formulated by Abrikosov and Maki, which was restricted to the first-order expansion. A few infinite families of integrals are derived and allow us to express the fundamental equations by means of analytical formulas. They can be then exploited in order to find quantitative characteristics of superconducting systems by the method of successive approximations. We show that the results can be applied in studies of high- superconductors and other superconducting materials of the new generation."
+      },
+      {
+        "paperId": "5236ba77efea9b83f4eba6354fe7e0652e45e1b5",
+        "externalIds": {
+          "MAG": "764649438",
+          "DOI": "10.12693/APHYSPOLA.119.640",
+          "CorpusId": 55763658
+        },
+        "title": "Phonon Effects on the Weak Measurement of Charge States in Quantum Dots with a Quantum Point Contact",
+        "year": 2011,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.12693/aphyspola.119.640",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.12693/APHYSPOLA.119.640?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.12693/APHYSPOLA.119.640, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "115325245",
+            "name": "Łukasz Marcinowski"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": "We study theoretically the process of a weak measurement of charge states in a double quantum dotperformed bycoupling to a quantumpointcontact. Wefocus on the interplayof the measurementprocess withphonon-induced dephasing of delocalized superpositions of electron states and compare the time scales relevantforthedynamicsoftheopensystemandforthemeasurementprocess: thedecoherencerate,thelocalizationrateof the state conditioned on the measurement outcome and the time scale on which information on the systemstateisgainedintheprocessofthemeasurement.PACS:73.63.Kv,03.65.Ta,63.20.kd"
+      },
+      {
+        "paperId": "186f8d176152ab26c1e46a13b9c40ac14fa08cfd",
+        "externalIds": {
+          "MAG": "1991404013",
+          "DOI": "10.1016/J.PHYSC.2009.10.020",
+          "CorpusId": 119661753
+        },
+        "title": "Electromagnetic response of cuprate superconductors: Meissner effect in the kinetic energy driven superconductivity",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSC.2009.10.020?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSC.2009.10.020, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "143991080",
+            "name": "S. Feng"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "599330cc20d752d3edcd4bb79dbbe493aa16cdd8",
+        "externalIds": {
+          "MAG": "86376393",
+          "DOI": "10.12693/APHYSPOLA.118.283",
+          "CorpusId": 55676801
+        },
+        "title": "Electromagnetic Response in Kinetic Energy Driven Superconductivity: the Meissner Effect",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.12693/aphyspola.118.283",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.12693/APHYSPOLA.118.283?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.12693/APHYSPOLA.118.283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47841337",
+            "name": "Y. Lan"
+          },
+          {
+            "authorId": "143991080",
+            "name": "S. Feng"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          }
+        ],
+        "abstract": "Electromagnetic response of cuprate superconductors is studied within the model of kinetic energy driven d-wave superconductivity by analyzing the Meissner eect. The kernel of the linear response function is found and employed to calculate the magnetic field penetration depth and the superfluid density of cuprate superconductors within the specular reflection model for a purely transverse vector potential. It is shown that the magnetic field penetration depth and the superfluid density depend linearly on temperature, except for a strong deviation from the linear characteristics at extremely low temperatures, which is attributed to nonlocal eects. The zero-temperature superfluid density is found to decrease linearly with decreasing doping concentration in the underdoped regime. The problem of gauge invariance in the theoretical description of the electromagnetic response is addressed, and an approximation which does not violate local charge conservation is proposed."
+      },
+      {
+        "paperId": "29f5d27d8ad0fc2806387e02c452c4c8ee59ac01",
+        "externalIds": {
+          "MAG": "2090543941",
+          "DOI": "10.1088/1742-6596/152/1/012057",
+          "CorpusId": 123248591
+        },
+        "title": "Interplay between spin-singlet and spin-triplet order parameters in a model of an anisotropic superconductor with cuprate planes",
+        "year": 2009,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "http://iopscience.iop.org/article/10.1088/1742-6596/152/1/012057/pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1742-6596/152/1/012057?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1742-6596/152/1/012057, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a15dea080fef37a80ed6a5bafbb5de5aefa72ec",
+        "externalIds": {
+          "MAG": "2059822869",
+          "DOI": "10.1088/1742-6596/152/1/012058",
+          "CorpusId": 121601306
+        },
+        "title": "Singular Fermi liquid as a model of unconventional superconductivity: Thermodynamic and magnetic properties",
+        "year": 2009,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://iopscience.iop.org/article/10.1088/1742-6596/152/1/012058/pdf",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1742-6596/152/1/012058?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1742-6596/152/1/012058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          }
+        ],
+        "abstract": "Superconductivity in the system of strongly correlated to electrons treated as a singular Fermi liquid (SFL) is studied. In the system the scattering amplitude for particles with the same momenta is divergent. Thermodynamics of the system is discussed within the Bogolubov method. The gap equation and the equation for the chemical potential are solved. It is found that the energy gap and the chemical potential are doubly-valued in the subcritical region, however only the upper branches are thermodynamically stable. The obtained results prove that the SFL system displays some features of the superconducting state also in the supercritical temperature range. It is proposed to relate the observed phenomena to the emergence of the pseudogap. The phase transition to the superconducting state is found to be of the first order with a pronounced discontinuity in the entropy. The supercritical temperature range is considered in detail. Some of the magnetic field induced effects are also discussed: the critical magnetic field and the the magnetic field penetration depth are found. Possibilities to generalize the presented results are also pointed out."
+      },
+      {
+        "paperId": "cbc72cf073f72361efa47d8a1eeceaa93764b693",
+        "externalIds": {
+          "MAG": "2808315521",
+          "CorpusId": 125875746
+        },
+        "title": "Meissner effect in cuprate superconductors",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "143991080",
+            "name": "S. Feng"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e691b7cfa7a366914f17126c2ae86aac33611cde",
+        "externalIds": {
+          "ArXiv": "0904.0093",
+          "MAG": "2020712908",
+          "DOI": "10.1016/j.physc.2010.02.092",
+          "CorpusId": 119222174
+        },
+        "title": "Electromagnetic response in kinetic energy driven cuprate superconductors: Linear response approach",
+        "year": 2009,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/0904.0093",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/0904.0093, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "24297597",
+            "name": "Zheyu Huang"
+          },
+          {
+            "authorId": "143991080",
+            "name": "S. Feng"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9ad2c1e18986be417c9711bc20972454d07adfc5",
+        "externalIds": {
+          "MAG": "2045085715",
+          "DOI": "10.1140/EPJB/E2008-00072-6",
+          "CorpusId": 121133179
+        },
+        "title": "Islands of stability of the d-wave order parameter in s-wave anisotropic superconductors",
+        "year": 2008,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1140/EPJB/E2008-00072-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1140/EPJB/E2008-00072-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "903f0948dac065f319832a46d98cba0559baa07e",
+        "externalIds": {
+          "MAG": "2059323683",
+          "DOI": "10.1002/PSSB.200743085",
+          "CorpusId": 121138686
+        },
+        "title": "Coexistence of spin‐singlet s‐ and d‐wave and spin‐triplet p‐wave order parameters in anisotropic superconductors",
+        "year": 2007,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/PSSB.200743085?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/PSSB.200743085, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "04c18d2ca32518ebc2c488b3e25948f21cf23b72",
+        "externalIds": {
+          "MAG": "858256006",
+          "DOI": "10.12693/APHYSPOLA.109.493",
+          "CorpusId": 29075476
+        },
+        "title": "On Possibility of Realization of d- or p-Wave Symmetry States in Anisotropic Superconductors",
+        "year": 2006,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.12693/aphyspola.109.493",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.12693/APHYSPOLA.109.493?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.12693/APHYSPOLA.109.493, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": "We consider a model of high-Tc superconductors with an anisotropic boson-mediated pairing mechanism corresponding to the nearest-neighbor interactions, and the one-particle dispersion relation characterized by 2D Fermi surface nesting. Based upon the tight-binding or t−J approaches with half-filling we show that the effective pairing potential coefficients and the dispersion relation, which can be characterized by the parameter η = 2t1/t0, have a diverse and mutually competing influence on the values of transition temperatures. The spin-singlet d-wave symmetry superconducting state is realized for small values of η, whereas for sufficiently large values, the spin-triplet p-wave symmetry superconducting state should be formed. The specific heat jump and the isotope shift, as functions of the parameter η, are evaluated for the dand p-wave symmetry."
+      },
+      {
+        "paperId": "5f4b0e73b62b09ca426064ee82a84d5ed593453a",
+        "externalIds": {
+          "MAG": "2041149799",
+          "DOI": "10.1016/J.PHYSC.2006.03.105",
+          "CorpusId": 121715931
+        },
+        "title": "Critical parameters in the superconducting singular Fermi liquid model",
+        "year": 2006,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSC.2006.03.105?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSC.2006.03.105, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ac4cc84361fef0242a1d7404f5a0560738ab73d9",
+        "externalIds": {
+          "MAG": "2002718907",
+          "DOI": "10.1002/PSSC.200671562",
+          "CorpusId": 95647133
+        },
+        "title": "Quantum information processing on spin degrees of freedom in QDs placed in diluted magnetic semiconductor",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/PSSC.200671562?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/PSSC.200671562, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1705399",
+            "name": "W. Jacak"
+          },
+          {
+            "authorId": "2079932",
+            "name": "J. Krasnyj"
+          },
+          {
+            "authorId": "2297243",
+            "name": "J. Jacak"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bfbdd2e7071af9601ff438a16e9902697b40b753",
+        "externalIds": {
+          "MAG": "1987982556",
+          "DOI": "10.1140/EPJB/E2006-00047-7",
+          "CorpusId": 120083541
+        },
+        "title": "Competition mechanism between singlet and triplet superconductivity in the\n tight-binding model with anisotropic attractive potential",
+        "year": 2006,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1140/EPJB/E2006-00047-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1140/EPJB/E2006-00047-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "2003461",
+            "name": "Adam Gonczarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1092fc3c3e2c85e3e3715c6ec2071a4f6d19e063",
+        "externalIds": {
+          "MAG": "2060319518",
+          "DOI": "10.1016/J.PHYSB.2005.01.150",
+          "CorpusId": 121642889
+        },
+        "title": "Thermodynamic properties of a high-Tc superconductor in the extended Van Hove scenario",
+        "year": 2005,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSB.2005.01.150?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSB.2005.01.150, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1477426199",
+            "name": "Marta Gładysiewicz-Kudrawiec"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "24edc5061e38f0a4e5c1699edcb81029c65bcb5c",
+        "externalIds": {
+          "MAG": "1973936090",
+          "DBLP": "journals/osid/JacakKJGKM05",
+          "DOI": "10.1007/S11080-005-5724-0",
+          "CorpusId": 34166472
+        },
+        "title": "Spin-Based Quantum Information Processing in Magnetic Quantum Dots",
+        "year": 2005,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S11080-005-5724-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S11080-005-5724-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2406110",
+            "name": "L. Jacak"
+          },
+          {
+            "authorId": "2079932",
+            "name": "J. Krasnyj"
+          },
+          {
+            "authorId": "2430739",
+            "name": "D. Jacak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47194600",
+            "name": "P. Machnikowski"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b6e32c888790014e221945368322502303520ba5",
+        "externalIds": {
+          "MAG": "2074698091",
+          "DOI": "10.1016/J.PHYSC.2005.01.023",
+          "CorpusId": 122333422
+        },
+        "title": "Conformal transformation method and symmetry aspects of the group C4v in a model of high-Tc superconductors with anisotropic gap",
+        "year": 2005,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSC.2005.01.023?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSC.2005.01.023, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d5bec920aa948cf25ad19aee1706103bf0268d10",
+        "externalIds": {
+          "MAG": "1977888708",
+          "DOI": "10.1016/J.PHYSC.2005.02.041",
+          "CorpusId": 120865152
+        },
+        "title": "Thermodynamics and response to a weak magnetic field in a model of superconductivity in a singular Fermi liquid",
+        "year": 2005,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSC.2005.02.041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSC.2005.02.041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6dd3afda4af2c34b5ccab65e0f5643b5cfd8f62f",
+        "externalIds": {
+          "MAG": "1994071888",
+          "DOI": "10.1142/S0217979204026743",
+          "CorpusId": 120833889
+        },
+        "title": "The Superconducting State of a Singular Fermi Liquid in a Magnetic Field",
+        "year": 2004,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1142/S0217979204026743?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/S0217979204026743, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          },
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9ec9d34cc2b9fd46252b84d001ee87522a67c7c9",
+        "externalIds": {
+          "MAG": "2027464015",
+          "DOI": "10.1002/pssb.200301934",
+          "CorpusId": 122156993
+        },
+        "title": "Model of a superconducting singular Fermi liquid with a first‐order phase transition",
+        "year": 2004,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/pssb.200301934?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/pssb.200301934, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e216bc101d0d2c8daea12673e7d61f7c2534ad0f",
+        "externalIds": {
+          "MAG": "1971277223",
+          "ArXiv": "cond-mat/0305191",
+          "DOI": "10.1002/pssb.200301751",
+          "CorpusId": 119093622
+        },
+        "title": "Some universal relations between the gap and thermodynamic functions plausible for various models of superconductors",
+        "year": 2003,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/cond-mat/0305191",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/cond-mat/0305191, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": "It is proven that there exist some universal relations between the energy gap and the differences of the thermodynamic potential, entropy, specific heat and critical magnetic field for many two‐ and three‐dimensional models of superconductivity with spin‐singlet Cooper pairs forming s or d or g etc. states. The obtained formulae make it possible to derive thermodynamic functions and, in particular, the superconducting specific heat and the critical magnetic induction in the whole temperature range 0 ≤ T ≤ Tc employing the form of Δ(T) only. The inverse formula allowing us to find Δ(T), when the temperature dependence of the specific heat difference is known, is also presented. The results are referred to some obtained within the McMillan formalism, and some remarks on the application of the present formulae to the t–J model are given."
+      },
+      {
+        "paperId": "e95ad39bdbb85199bfe6809897fa0360524b701f",
+        "externalIds": {
+          "MAG": "2083913453",
+          "DOI": "10.1142/S0217979203023343",
+          "CorpusId": 123090099
+        },
+        "title": "ON A MODEL OF SUPERCONDUCTIVITY REALIZED IN THE METALLIC PHASE OF STRONGLY CORRELATED ELECTRONS REVEALING A FIRST-ORDER PHASE TRANSITION",
+        "year": 2003,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1142/S0217979203023343?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/S0217979203023343, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47386540",
+            "name": "R. Gonczarek"
+          },
+          {
+            "authorId": "49038061",
+            "name": "M. Krzyzosiak"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,2175 @@
+{
+  "name": "Qianli Chen",
+  "author_ids": [
+    "48772033"
+  ],
+  "author_data": {
+    "authorId": "48772033",
+    "name": "Qianli Chen",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "72af9583b2f549730e98691f77a265eb62aaf597",
+        "externalIds": {
+          "PubMedCentral": "10787107",
+          "DOI": "10.1002/advs.202305065",
+          "CorpusId": 265012429,
+          "PubMed": "37922524"
+        },
+        "title": "Entropy and Isokinetic Temperature in Fast Ion Transport",
+        "year": 2023,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202305065",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10787107, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2265301653",
+            "name": "Peng Du"
+          },
+          {
+            "authorId": "2265460621",
+            "name": "Hong Zhu"
+          },
+          {
+            "authorId": "2064004058",
+            "name": "Artur Braun"
+          },
+          {
+            "authorId": "2265325365",
+            "name": "Arthur Yelon"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": "Ion transport in crystalline solids is an essential process for many electrochemical energy converters such as solid‐state batteries and fuel cells. Empirical data have shown that ion transport in crystal lattices obeys the Meyer‐Neldel Rule (MNR). For similar, closely related materials, when the material properties are changed by doping or by strain, the measured ionic conductivities showing different activation energies intersect on the Arrhenius plot, at an isokinetic temperature. Therefore, the isokinetic temperature is a critical parameter for improving the ionic conductivity. However, a comprehensive understanding of the fundamental mechanism of MNR in ion transport is lacking. Here the physical significance and applicability of MNR is discussed, that is, of activation entropy‐enthalpy compensation, in crystalline fast ionic conductors, and the methods for determining the isokinetic temperature. Lattice vibrations provide the excitation energy for the ions to overcome the activation barrier. The multi‐excitation entropy model suggests that isokinetic temperature can be tuned by modulating the excitation phonon frequency. The relationship between isokinetic temperature and isokinetic prefactor can provide information concerning conductivity mechanisms. The need to effectively determine the isokinetic temperature for accelerating the design of new fast ionic conductors with high conductivity is highlighted."
+      },
+      {
+        "paperId": "2e1c5c286ed800c0105023bea0ab9c4e5e59deb0",
+        "externalIds": {
+          "DOI": "10.1021/acsami.2c12657",
+          "CorpusId": 254625512,
+          "PubMed": "36508578"
+        },
+        "title": "The Role of Strain in Proton Conduction in Multi-Oriented BaZr0.9Y0.1O3-δ Thin Film.",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.2c12657?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.2c12657, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144126649",
+            "name": "M. S. Saleem"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "95898725",
+            "name": "N. A. Shepelin"
+          },
+          {
+            "authorId": "1491932616",
+            "name": "S. Dolabella"
+          },
+          {
+            "authorId": "2994900",
+            "name": "M. Rossell"
+          },
+          {
+            "authorId": "2108184814",
+            "name": "Xuhai Zhang"
+          },
+          {
+            "authorId": "4639558",
+            "name": "C. Kronawitter"
+          },
+          {
+            "authorId": "15347802",
+            "name": "F. La Mattina"
+          },
+          {
+            "authorId": "2064004058",
+            "name": "Artur Braun"
+          }
+        ],
+        "abstract": "Within the emerging field of proton-conducting fuel cells, BaZr0.9Y0.1O3-δ (BZY10) is an attractive material due to its high conductivity and stability. The fundamentals of conduction in sintered pellets and thin films heterostructures have been explored in several studies; however, the role of crystallographic orientation, grains, and grain boundaries is poorly understood for proton conduction. This article reports proton conduction in a self-assembled multi-oriented BZY10 thin film grown on top of a (110) NdGaO3 substrate. The multiple orientations are composed of different lattices, which provide a platform to study the lattice-dependent conductivity through different orientations in the vicinity of grain boundary between them and the substrate. The crystalline stacking of each orientation is confirmed by X-ray diffraction analysis and scanning transmission electron microscopy. The transport measurements are carried out under different gas atmospheres. The highest conductivity of 3.08 × 10-3 S cm-1 at 400 °C is found under a wet H2 environment together with an increased lattice parameter of 4.208 Å, while under O2 and Ar environments, the film shows lower conductivity and lattice parameter. Our findings not only demonstrate the role of crystal lattice for conduction properties but also illustrate the importance of self-assembled strategies to achieve high proton conduction in BZY10 thin films."
+      },
+      {
+        "paperId": "347c935a7b97ea01548132bb5854f7eef31f6a58",
+        "externalIds": {
+          "DOI": "10.1021/acs.jpclett.2c00114",
+          "CorpusId": 247763536,
+          "PubMed": "35343700"
+        },
+        "title": "Observation of Potential-Induced Hydration on the Surface of Ceramic Proton Conductors Using In Situ Near-Ambient Pressure X-ray Photoelectron Spectroscopy.",
+        "year": 2022,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://escholarship.org/content/qt90w6t0pr/qt90w6t0pr.pdf?t=rryy4z",
+          "status": "GREEN",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jpclett.2c00114?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jpclett.2c00114, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143775981",
+            "name": "Zihan Zhao"
+          },
+          {
+            "authorId": "2134836576",
+            "name": "X. Ling"
+          },
+          {
+            "authorId": "3496399",
+            "name": "F. El Gabaly"
+          },
+          {
+            "authorId": "2117175",
+            "name": "Michael E Grass"
+          },
+          {
+            "authorId": "14799733",
+            "name": "N. Jabeen"
+          },
+          {
+            "authorId": "46444577",
+            "name": "Deborah J. Jones"
+          },
+          {
+            "authorId": "2141338495",
+            "name": "Zhi Liu"
+          },
+          {
+            "authorId": "2168313",
+            "name": "B. Mun"
+          },
+          {
+            "authorId": "2064004058",
+            "name": "Artur Braun"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": "Interactions of ceramic proton conductors with the environment under operating conditions play an essential role on material properties and device performance. It remains unclear how the chemical environment of material, as modulated by the operating condition, affects the proton conductivity. Combining near-ambient pressure X-ray photoelectron spectroscopy and impedance spectroscopy, we investigate the chemical environment changes of oxygen and the conductivity of BaZr0.9Y0.1O3-δ under operating condition. Changes in O 1s core level spectra indicate that adding water vapor pressure increases both hydroxyl groups and active proton sites at undercoordinated oxygen. Applying external potential further promotes this hydration effect, in particular, by increasing the amount of undercoordinated oxygen. The enhanced hydration is accompanied by improved proton conductivity. This work highlights the effects of undercoordinated oxygen for improving the proton conductivity in ceramics."
+      },
+      {
+        "paperId": "bb4e2b4d2841727d8933ef52d19deb0e8d4af634",
+        "externalIds": {
+          "PubMedCentral": "9259629",
+          "DOI": "10.1038/s41377-022-00872-y",
+          "CorpusId": 250317379,
+          "PubMed": "35794097"
+        },
+        "title": "Photoinduced large polaron transport and dynamics in organic–inorganic hybrid lead halide perovskite with terahertz probes",
+        "year": 2022,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41377-022-00872-y.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9259629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48816609",
+            "name": "Zuanming Jin"
+          },
+          {
+            "authorId": "143894541",
+            "name": "Yan Peng"
+          },
+          {
+            "authorId": "2112809327",
+            "name": "Yuqing Fang"
+          },
+          {
+            "authorId": "15518093",
+            "name": "Z. Ye"
+          },
+          {
+            "authorId": "2113845598",
+            "name": "Z. Fan"
+          },
+          {
+            "authorId": "2124962275",
+            "name": "Zhilin Liu"
+          },
+          {
+            "authorId": "102828391",
+            "name": "X. Bao"
+          },
+          {
+            "authorId": "101265955",
+            "name": "Heng Gao"
+          },
+          {
+            "authorId": "2075335924",
+            "name": "W. Ren"
+          },
+          {
+            "authorId": "2149264739",
+            "name": "Jing Wu"
+          },
+          {
+            "authorId": "143800910",
+            "name": "G. Ma"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2152735846",
+            "name": "Chao Zhang"
+          },
+          {
+            "authorId": "2078271986",
+            "name": "A. Balakin"
+          },
+          {
+            "authorId": "102854502",
+            "name": "A. Shkurinov"
+          },
+          {
+            "authorId": "92194870",
+            "name": "Yiming Zhu"
+          },
+          {
+            "authorId": "2166163",
+            "name": "S. Zhuang"
+          }
+        ],
+        "abstract": "Organic-inorganic hybrid metal halide perovskites (MHPs) have attracted tremendous attention for optoelectronic applications. The long photocarrier lifetime and moderate carrier mobility have been proposed as results of the large polaron formation in MHPs. However, it is challenging to measure the effective mass and carrier scattering parameters of the photogenerated large polarons in the ultrafast carrier recombination dynamics. Here, we show, in a one-step spectroscopic method, that the optical-pump and terahertz-electromagnetic probe (OPTP) technique allows us to access the nature of interplay of photoexcited unbound charge carriers and optical phonons in polycrystalline CH 3 NH 3 PbI 3 (MAPbI 3 ) of about 10 μm grain size. Firstly, we demonstrate a direct spectral evidence of the large polarons in polycrystalline MAPbI 3 . Using the Drude–Smith–Lorentz model along with the Frӧhlich-type electron-phonon (e-ph) coupling, we determine the effective mass and scattering parameters of photogenerated polaronic carriers. We discover that the resulting moderate polaronic carrier mobility is mainly influenced by the enhanced carrier scattering, rather than the polaron mass enhancement. While, the formation of large polarons in MAPbI 3 polycrystalline grains results in a long charge carrier lifetime at room temperature. Our results provide crucial information about the photo-physics of MAPbI 3 and are indispensable for optoelectronic device development with better performance. Ultrafast terahertz conductivity spectroscopy reveals the formation of large polarons in CH 3 NH 3 PbI 3 , which protects the charge carriers from scattering with polycrystalline grain boundaries or defects and explains the long lifetime."
+      },
+      {
+        "paperId": "c2b0a5a8bf5a2b3804027c329ad5f2ed2003ac2a",
+        "externalIds": {
+          "DOI": "10.1021/acs.jpcc.2c01906",
+          "CorpusId": 250030469
+        },
+        "title": "Surface-Enhanced Raman Scattering Spectroscopy Reveals the Phonon Softening of Yttrium-Doped Barium Zirconate Thin Films",
+        "year": 2022,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.jpcc.2c01906?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.jpcc.2c01906, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108776816",
+            "name": "Yiming Yang"
+          },
+          {
+            "authorId": "2173355436",
+            "name": "Xiao Ling"
+          },
+          {
+            "authorId": "1381725148",
+            "name": "W.-Z. Qiu"
+          },
+          {
+            "authorId": "46502220",
+            "name": "Jianyong Bian"
+          },
+          {
+            "authorId": "2108184814",
+            "name": "Xuhai Zhang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e3e11650dac3bc4775d4f5e2417eddc6c64fd208",
+        "externalIds": {
+          "DOI": "10.1002/aelm.202101286",
+          "CorpusId": 248846135
+        },
+        "title": "Boosted Charge‐Carrier Transport in Triple‐Cation Perovskites by Ultrasonic Vibration Post Treatment",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/173144/3/aelm202101286_am.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/aelm.202101286?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/aelm.202101286, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2165961376",
+            "name": "Yuzhuo Wang"
+          },
+          {
+            "authorId": "1401295586",
+            "name": "Mohammad-Reza Ahmadian-Yazdi"
+          },
+          {
+            "authorId": "2165512906",
+            "name": "Yangyang Ni"
+          },
+          {
+            "authorId": "152771715",
+            "name": "Ye-xin Jiang"
+          },
+          {
+            "authorId": "3016425",
+            "name": "M. Eslamian"
+          },
+          {
+            "authorId": "48816609",
+            "name": "Zuanming Jin"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": "Ultrasonic vibration imposed on the substrate of a drying perovskite solution film has previously been proposed as a nearly annealing‐free method to improve film quality and thus the photovoltaic performance for perovskite solar cells. However, an in‐depth understanding of the underlying mechanism of the improved film quality via ultrasonic vibration is still lacking. In this work, the effects of substrate vibration post treatment on the carrier lifetime and mobility are studied in triple‐cation perovskite films. With 80 s of annealing‐free vibration, the perovskite film demonstrates much stronger photoluminescence intensity and much longer carrier lifetime up to 2.634 µs, 2 orders of magnitude longer than that of the thermal annealed films. Optical pump terahertz probe spectroscopy reveals that the charge‐carrier mobility increases to 121 ± 44 cm2 V−1 s−1 when subjected to 80 s vibration followed by annealing. Such mobility is about 80 ± 40 cm2 V−1 s−1 higher than that of other polycrystalline organic–inorganic hybrid perovskite thin films of similar composition. The diffusion length is improved to nearly 1.5 times. The new understanding on the vibration‐induced charge‐carrier transport properties paves the way for the application of ultrasonic vibration toward the performance improvement of perovskite‐based electronic devices."
+      },
+      {
+        "paperId": "e3f2ea941f2ab9467ddc5ed5bc8eca1361032bf4",
+        "externalIds": {
+          "DOI": "10.1002/aenm.202102939",
+          "CorpusId": 247700489
+        },
+        "title": "Optimizing the Proton Conductivity with the Isokinetic Temperature in Perovskite‐Type Proton Conductors According to Meyer–Neldel Rule",
+        "year": 2021,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/171603/2/aenm202102939-sup-0001-SuppMat.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/aenm.202102939?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/aenm.202102939, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143550950",
+            "name": "Peng Du"
+          },
+          {
+            "authorId": "47577055",
+            "name": "Nana Li"
+          },
+          {
+            "authorId": "144617496",
+            "name": "X. Ling"
+          },
+          {
+            "authorId": "2113846767",
+            "name": "Z. Fan"
+          },
+          {
+            "authorId": "2064004058",
+            "name": "Artur Braun"
+          },
+          {
+            "authorId": "4219846",
+            "name": "Wenge Yang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "1960147",
+            "name": "A. Yelon"
+          }
+        ],
+        "abstract": "Perovskite‐type metal oxides such as Y‐doped BaMO3 (M = Zr/Ce) have drawn considerable attention as proton‐conducting electrolytes for intermediate temperature ceramic electrochemical cells. Improving the proton conductivity at lower temperatures requires a comprehensive understanding of the proton conduction mechanism. By applying high pressure or varying the Ce content of Y‐doped BaMO3, it is demonstrated that the proton conductivity follows the Meyer–Neldel rule (MNR) well. In the Arrhenius plot, the conductivities intersect at an isokinetic temperature, where the proton conductivity is independent of activation energy. Considering the relationship between isokinetic temperature and lattice vibration frequency, a high isokinetic temperature is observed in materials with stiff lattices, consisting of light atoms and small MO bond length. Based on consideration of the MNR, it is suggested that the enhancement of proton conductivity at low temperature can be well achieved by tuning lattice vibration frequency toward a desired isokinetic temperature."
+      },
+      {
+        "paperId": "23f712e94cf186068018d5c0289d11910e28856e",
+        "externalIds": {
+          "MAG": "3018657932",
+          "DOI": "10.1021/acs.chemrev.9b00747",
+          "CorpusId": 216647382,
+          "PubMed": "32347715"
+        },
+        "title": "Classical and Emerging Characterization Techniques for Investigation of Ion Transport Mechanisms in Crystalline Fast Ionic Conductors.",
+        "year": 2020,
+        "citationCount": 198,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acs.chemrev.9b00747?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acs.chemrev.9b00747, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "16605800",
+            "name": "Yirong Gao"
+          },
+          {
+            "authorId": "51909116",
+            "name": "Adelaide M. Nolan"
+          },
+          {
+            "authorId": "39440528",
+            "name": "Peng Du"
+          },
+          {
+            "authorId": "2108742005",
+            "name": "Yifan Wu"
+          },
+          {
+            "authorId": "1646392337",
+            "name": "Chao Yang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "50035191",
+            "name": "Yifei Mo"
+          },
+          {
+            "authorId": "93906486",
+            "name": "Shou‐Hang Bo"
+          }
+        ],
+        "abstract": "Ion transport in crystalline fast ionic conductors is a complex physical phenomenon. Certain ionic species (e.g., Ag+, Cu+, Li+, F-, O2-, H+) in a solid crystalline framework can move as fast as in liquids. This property, although only observed in a limited number of materials, is a key enabler for a broad range of technologies, including batteries, fuel cells, and sensors. However, the mechanisms of ion transport in the crystal lattice of fast ionic conductors are still not fully understood despite the substantial progress achieved in the last 40 years, partly because of the wide range of length and time scales involved in the complex migration processes of ions in solids. Without a comprehensive understanding of these ion transport mechanisms, the rational design of new fast ionic conductors is not possible. In this review, we cover classical and emerging characterization techniques (both experimental and computational) that can be used to investigate ion transport processes in bulk crystalline inorganic materials which exhibit predominant ion conduction (i.e., negligible electronic conductivity) with a primary focus on literature published after 2000 and critically assess their strengths and limitations. Together with an overview of recent understanding, we highlight the need for a combined experimental and computational approach to study ion transport in solids of desired time and length scales and for precise measurements of physical parameters related to ion transport."
+      },
+      {
+        "paperId": "273b195ecc92e305c8fe4d2e33ab887749de314d",
+        "externalIds": {
+          "MAG": "3087624906",
+          "DOI": "10.1021/ACS.JPCC.0C06463",
+          "CorpusId": 224978035
+        },
+        "title": "Influence of Lattice Dynamics on the Proton Transport in BaZrY-Oxide Perovskites under High Pressure",
+        "year": 2020,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACS.JPCC.0C06463?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACS.JPCC.0C06463, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113846767",
+            "name": "Z. Fan"
+          },
+          {
+            "authorId": "47577055",
+            "name": "Nana Li"
+          },
+          {
+            "authorId": "39440528",
+            "name": "Peng Du"
+          },
+          {
+            "authorId": "4219846",
+            "name": "Wenge Yang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": "Proton conducting metal oxides such as Y-doped BaZrO3 have a wide application prospect as electrochemical energy converters at intermediate temperature. Understanding their proton transport mechani..."
+      },
+      {
+        "paperId": "d35d744a14b3b898712477a22bc0f4bf75141404",
+        "externalIds": {
+          "MAG": "3096934495",
+          "DOI": "10.1038/s42005-020-00464-5",
+          "CorpusId": 228909051
+        },
+        "title": "Cooperative origin of proton pair diffusivity in yttrium substituted barium zirconate",
+        "year": 2020,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s42005-020-00464-5.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s42005-020-00464-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s42005-020-00464-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39440528",
+            "name": "Peng Du"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2113846767",
+            "name": "Z. Fan"
+          },
+          {
+            "authorId": "91919887",
+            "name": "H. Pan"
+          },
+          {
+            "authorId": "10808212",
+            "name": "F. Haibach"
+          },
+          {
+            "authorId": "2118823575",
+            "name": "M. A. Gomez"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          }
+        ],
+        "abstract": "Proton conduction is an important property for fuel cell electrolytes. The search for molecular details on proton transport is an ongoing quest. Here, we show that in hydrated yttrium doped barium zirconate using X-ray and neutron diffraction that protons tend to localize near the dopant yttrium as a conjugated superstructure. The proton jump time measured using quasi-elastic neutron scattering follows the Holstein-Samgin polaron model, revealing that proton hopping is weakly coupled to the high-frequency O-H stretching motion, but strongly coupled to low-frequency lattice phonons. The ratio of the proton polaron effective mass, m*, and the proton mass is m*/m = 2, when coupled to the Zr-O stretching mode, giving experimental evidence of proton pairing in perovskites, as a result of proton-phonon coupling. Possible pathways of a proton pair are provided through Nudge Elastic Band calculations. The pairing of protons, when jumping, is discussed in context of a cooperative protonic charge transport process. Proton conduction through ceramic electrolyte membranes involves the ionic transport of H+ ions through a crystalline lattice. Here, the authors investigate the underlying molecular transport mechanism and demonstrate that proton conduction in yttrium-doped barium zirconate occurs through cooperative proton motion."
+      },
+      {
+        "paperId": "ff0d39dc13f1052b42a985233f533dd664dd1a3e",
+        "externalIds": {
+          "MAG": "3036006492",
+          "DOI": "10.1016/j.cclet.2020.06.022",
+          "CorpusId": 225698017
+        },
+        "title": "Highly efficient photocatalytic Suzuki coupling reaction by Pd3P/CdS catalyst under visible-light irradiation",
+        "year": 2020,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.cclet.2020.06.022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.cclet.2020.06.022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2156110599",
+            "name": "Huai Yang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "1992989674",
+            "name": "Fulai Liu"
+          },
+          {
+            "authorId": "2056570992",
+            "name": "Rui Shi"
+          },
+          {
+            "authorId": "2375055068",
+            "name": "Yong Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9cdc03656a84be050d946792db02cb23ad9989a4",
+        "externalIds": {
+          "MAG": "2930494403",
+          "DOI": "10.1016/J.IJSOLSTR.2019.03.031",
+          "CorpusId": 140961156
+        },
+        "title": "On the duality of complex geometry and material heterogeneities in linear elastodynamics",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.ijsolstr.2019.03.031",
+          "status": "HYBRID",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJSOLSTR.2019.03.031?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJSOLSTR.2019.03.031, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "49203421",
+            "name": "A. Elbanna"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d4c563f13bef20fa3cf12c030eb8018a8ff03d00",
+        "externalIds": {
+          "MAG": "2980280055",
+          "DOI": "10.1007/s11998-019-00265-8",
+          "CorpusId": 204034877
+        },
+        "title": "Performance enhancement of large-area graphene–polymer flexible transparent conductive films fabricated by ultrasonic substrate vibration-assisted rod coating",
+        "year": 2019,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11998-019-00265-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11998-019-00265-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2144241431",
+            "name": "Zhe Li"
+          },
+          {
+            "authorId": "2155543251",
+            "name": "Xinyu Zhang"
+          },
+          {
+            "authorId": "2107675821",
+            "name": "L. Shen"
+          },
+          {
+            "authorId": "2113846767",
+            "name": "Z. Fan"
+          },
+          {
+            "authorId": "46772702",
+            "name": "Xuewen Chen"
+          },
+          {
+            "authorId": "2145944917",
+            "name": "Min Chen"
+          },
+          {
+            "authorId": "1381522551",
+            "name": "S. Qiu"
+          },
+          {
+            "authorId": "50340864",
+            "name": "F. Zabihi"
+          },
+          {
+            "authorId": "3016425",
+            "name": "M. Eslamian"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ea67a0b574b8be14b5a6fb9a4dfdb27cb1bf50d7",
+        "externalIds": {
+          "MAG": "2924813531",
+          "DOI": "10.1021/acsami.8b21774",
+          "CorpusId": 85532898,
+          "PubMed": "30916539"
+        },
+        "title": "Effects of Illumination Direction on the Surface Potential of CH3NH3PbI3 Perovskite Films Probed by Kelvin Probe Force Microscopy.",
+        "year": 2019,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1021/acsami.8b21774.s001",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.8b21774?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.8b21774, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49984795",
+            "name": "Chao Yang"
+          },
+          {
+            "authorId": "39440528",
+            "name": "Peng Du"
+          },
+          {
+            "authorId": "2075324963",
+            "name": "Z. Dai"
+          },
+          {
+            "authorId": "2144404413",
+            "name": "Huiqin Li"
+          },
+          {
+            "authorId": "2383942663",
+            "name": "Xudong Yang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": "The development of organic-inorganic hybrid perovskite solar cells requires critical understanding in the charge-carrier behaviors in the perovskite light absorbers and devices. Kelvin probe force microscopy (KPFM) has been applied as a powerful tool to probe the electrical potential distribution of perovskite films and devices, providing fundamental insights into their charge-carrier properties. When measuring the material photoresponses, various approaches have been employed to illuminate the samples. Here, we measured the surface potential of the layer in the regular mesoporous structure (CH3NH3PbI3/m-TiO2/c-TiO2/FTO) and inverted planar structure (CH3NH3PbI3/NiO/FTO) devices via KPFM. Effects of two representative illumination methods are compared-illumination from top, and from underneath through the transparent glass substrate. By comparing the variation in surface potential under two illumination methods, the surface potential of the perovskite-absorbing layer in a regular structure is higher than that in the inverted structure. The potential difference in two structures implies that the photogenerated charge carriers are injected to the TiO2 electron-transport layer and NiO hole-transport layer, resulting in positive charges and negative charges accumulated in the perovskite-absorbing layer. We demonstrated that the illumination direction has an impact on the surface potential measurement. For the CH3NH3PbI3/TiO2 structure, illumination from underneath facilitates a larger potential change. While for the CH3NH3PbI3/NiO structure with insensitive photoresponse in potential change, the illumination direction has a minor effect."
+      },
+      {
+        "paperId": "ffbffb1c0b3f5b4c45c8415478675bee7fc240ec",
+        "externalIds": {
+          "MAG": "2991521689",
+          "DOI": "10.2533/chimia.2019.936",
+          "CorpusId": 208229302,
+          "PubMed": "31753075"
+        },
+        "title": "Hole and Protonic Polarons in Perovskites.",
+        "year": 2019,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://chimia.ch/chimia/article/download/1338/658",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2533/chimia.2019.936?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2533/chimia.2019.936, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "1960147",
+            "name": "A. Yelon"
+          }
+        ],
+        "abstract": "Electric charge transport is an essential process for all electrical and electrochemical energy systems, including inanimate and animate matter. In this issue on materials for energy conversion, we compare and discuss the role of electron holes and protons as charge carriers in solids. Specifically we outline how the temperature or thermal bath affect the charge carrier concentration and mobility for some metal oxides with the perovskite structure. The frequent observation that the conductivity becomes independent of the activation energy at the isokinetic temperature, known as the Meyer-Neldel rule, is an important aspect of our interpretation of the physical mechanism of conduction by polaron hopping."
+      },
+      {
+        "paperId": "061af1bfccfd8773008a72e0bfeaf4888fb0b5e5",
+        "externalIds": {
+          "MAG": "2802324335",
+          "DOI": "10.1109/TPWRS.2018.2832838",
+          "CorpusId": 53017664
+        },
+        "title": "Data-Driven Estimation of Frequency Response From Ambient Synchrophasor Measurements",
+        "year": 2018,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/tpwrs.2018.2832838",
+          "status": "HYBRID",
+          "license": "publisher-specific, author manuscript",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TPWRS.2018.2832838?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TPWRS.2018.2832838, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145854659",
+            "name": "P. Huynh"
+          },
+          {
+            "authorId": "145153303",
+            "name": "Hao Zhu"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "49203421",
+            "name": "A. Elbanna"
+          }
+        ],
+        "abstract": "With the wide deployment of synchrophasor technology, measurement-based dynamic modeling and studies have been becoming increasingly useful for real-time grid operations. This paper considers the problem of estimating the power system frequency response from ambient synchrophasor measurements. Specifically, we develop the analytical conditions for establishing the equivalence between the cross correlation of ambient generator speed data and the system frequency response between any two locations. Our conditions, relying on uniformly damped and equally excited oscillation modes, extend earlier work on electromechanical wave propagation modeling to nonhomogeneous power networks. Numerical results suggest that the validity of the cross correlation approach would hold for more realistic conditions such as nonuniform damping and high-order generator model. Its practical value is further corroborated by real-data results, which closely match with the actual propagation time of electromechanical waves recorded during the 2008 Florida blackout in the Eastern Interconnection system."
+      },
+      {
+        "paperId": "5907347d46f6484517e4761e2bdb98c2264ad5aa",
+        "externalIds": {
+          "MAG": "2803129073",
+          "CorpusId": 126364899
+        },
+        "title": "On the Duality of Complex Geometry and Material Heterogeneity in Elastodynamics: From Topographic Reliefs to Mechanical Metamaterials",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "49203421",
+            "name": "A. Elbanna"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6933a097ca80ab63611da1844812d00c1c7de12a",
+        "externalIds": {
+          "MAG": "2793850937",
+          "DOI": "10.1007/S12204-018-1915-Z",
+          "CorpusId": 125133835
+        },
+        "title": "A Solution Processable Flexible Transparent Conductive Graphene/PEDOT: PSS Film Fabricated by Spin and Blade Coating",
+        "year": 2018,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-018-1915-Z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-018-1915-Z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103560167",
+            "name": "Xiaozhu Fang"
+          },
+          {
+            "authorId": "2113846767",
+            "name": "Z. Fan"
+          },
+          {
+            "authorId": "103918154",
+            "name": "Yichen Gu"
+          },
+          {
+            "authorId": "66372986",
+            "name": "Jiawen Shi"
+          },
+          {
+            "authorId": "2145944917",
+            "name": "Min Chen"
+          },
+          {
+            "authorId": "46772702",
+            "name": "Xuewen Chen"
+          },
+          {
+            "authorId": "1381522551",
+            "name": "S. Qiu"
+          },
+          {
+            "authorId": "50340864",
+            "name": "F. Zabihi"
+          },
+          {
+            "authorId": "3016425",
+            "name": "M. Eslamian"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7197ee72c800c1cb31e6362366f224970d61edd0",
+        "externalIds": {
+          "MAG": "2789853303",
+          "DOI": "10.1088/2053-1591/aaaa88",
+          "CorpusId": 139415666
+        },
+        "title": "Ultrasonic vibration imposed on nanoparticle-based ZnO film improves the performance of the ensuing perovskite solar cell",
+        "year": 2018,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/2053-1591/aaaa88?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/2053-1591/aaaa88, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2048550478",
+            "name": "Yihe Miao"
+          },
+          {
+            "authorId": "39440528",
+            "name": "Peng Du"
+          },
+          {
+            "authorId": "2108503625",
+            "name": "Zhiyu Wang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "3016425",
+            "name": "M. Eslamian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e0f56d28fa43c7fd1882d58a86e68a98e3385b48",
+        "externalIds": {
+          "DOI": "10.1007/s12204-018-1915-z",
+          "CorpusId": 255536178
+        },
+        "title": "A Solution Processable Flexible Transparent Conductive Graphene/PEDOT: PSS Film Fabricated by Spin and Blade Coating",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-018-1915-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-018-1915-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103560167",
+            "name": "Xiaozhu Fang"
+          },
+          {
+            "authorId": "2113846767",
+            "name": "Z. Fan"
+          },
+          {
+            "authorId": "103918154",
+            "name": "Yichen Gu"
+          },
+          {
+            "authorId": "66372986",
+            "name": "Jiawen Shi"
+          },
+          {
+            "authorId": "2145944917",
+            "name": "Min Chen"
+          },
+          {
+            "authorId": "2199772285",
+            "name": "Xuewen Chen"
+          },
+          {
+            "authorId": "1381522551",
+            "name": "S. Qiu"
+          },
+          {
+            "authorId": "50340864",
+            "name": "F. Zabihi"
+          },
+          {
+            "authorId": "3016425",
+            "name": "M. Eslamian"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e56e00f73102a5cd754a19f03cf0ee12d5066c24",
+        "externalIds": {
+          "MAG": "2807430626",
+          "DOI": "10.1016/J.APSUSC.2018.06.002",
+          "CorpusId": 104278216
+        },
+        "title": "In situ ambient pressure XPS observation of surface chemistry and electronic structure of α-Fe2O3 and γ-Fe2O3 nanoparticles",
+        "year": 2018,
+        "citationCount": 156,
+        "openAccessPdf": {
+          "url": "http://manuscript.elsevier.com/S016943321831568X/pdf/S016943321831568X.pdf",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.APSUSC.2018.06.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.APSUSC.2018.06.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "11767789",
+            "name": "D. Flak"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2168313",
+            "name": "B. Mun"
+          },
+          {
+            "authorId": "47781495",
+            "name": "Zhi Liu"
+          },
+          {
+            "authorId": "31788504",
+            "name": "M. Rȩkas"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "efe721a44fe4fcc1467d2530d5aacfa76190b6e6",
+        "externalIds": {
+          "CorpusId": 249176682
+        },
+        "title": "In situ ambient pressure XPS observation of surface chemistry and electronic structure of  -Fe 2 O 3 and  -Fe 2 O",
+        "year": 2018,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "11767789",
+            "name": "D. Flak"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2168313",
+            "name": "B. Mun"
+          },
+          {
+            "authorId": "2141338495",
+            "name": "Zhi Liu"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "181cef4ce8e3f44779c757345b14e9ee3723e909",
+        "externalIds": {
+          "MAG": "2963213940",
+          "PubMedCentral": "5701181",
+          "DOI": "10.1038/s41598-017-16364-8",
+          "CorpusId": 3310117,
+          "PubMed": "29176572"
+        },
+        "title": "Emergent wave phenomena in coupled elastic bars: from extreme attenuation to realization of elastodynamic switches",
+        "year": 2017,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41598-017-16364-8.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5701181, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "49203421",
+            "name": "A. Elbanna"
+          }
+        ],
+        "abstract": "Metamaterials with acoustic and elastic band gaps are of great interest to scientists and engineers. Here, we introduce a novel mechanism for emergence of multiple band gaps with extreme attenuation by coupling continuous one-dimensional elastic structures. We show that it is possible to develop extreme attenuation at several frequencies from coupling two homogenous bars of different elastodynamic properties even though each bar individually possesses no such gaps. Moreover, if each bar is a composite on its own, multiple resonant band gaps appear in the compound system which do not exist in either bar. We verify our results by conducting numerical simulations for the elastodynamic response and show that the resonant gaps are efficient in attenuating wave propagation. Furthermore, we show that by carefully tailoring the properties of the coupled bars we may construct elastodynamic signal choppers. These results open a new gate for designing Metamaterial with unique wave modulation properties."
+      },
+      {
+        "paperId": "18d739e553d629027b993d6d2253e9c34de6c1cd",
+        "externalIds": {
+          "MAG": "2773805586",
+          "DOI": "10.1557/MRE.2017.16",
+          "CorpusId": 139877050
+        },
+        "title": "Protons and the hydrogen economy",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B976FBA899535AC94142859D81FCB187/S2329222917000162a.pdf/div-class-title-protons-and-the-hydrogen-economy-div.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/MRE.2017.16?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/MRE.2017.16, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21c3c3c5a601d244fa20235315521dd1d428aaa8",
+        "externalIds": {
+          "DOI": "10.1038/s41598-017-16364-8",
+          "CorpusId": 256929216
+        },
+        "title": "Emergent wave phenomena in coupled elastic bars: from extreme attenuation to realization of elastodynamic switches",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41598-017-16364-8.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s41598-017-16364-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s41598-017-16364-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2140069222",
+            "name": "A. Elbanna"
+          }
+        ],
+        "abstract": "Metamaterials with acoustic and elastic band gaps are of great interest to scientists and engineers. Here, we introduce a novel mechanism for emergence of multiple band gaps with extreme attenuation by coupling continuous one-dimensional elastic structures. We show that it is possible to develop extreme attenuation at several frequencies from coupling two homogenous bars of different elastodynamic properties even though each bar individually possesses no such gaps. Moreover, if each bar is a composite on its own, multiple resonant band gaps appear in the compound system which do not exist in either bar. We verify our results by conducting numerical simulations for the elastodynamic response and show that the resonant gaps are efficient in attenuating wave propagation. Furthermore, we show that by carefully tailoring the properties of the coupled bars we may construct elastodynamic signal choppers. These results open a new gate for designing Metamaterial with unique wave modulation properties."
+      },
+      {
+        "paperId": "aaa94660bcd76a637894c8f8c6360623e2b0286e",
+        "externalIds": {
+          "MAG": "2735806133",
+          "DOI": "10.1016/S1464-2859(17)30237-7",
+          "CorpusId": 117668857
+        },
+        "title": "Swiss team discovers how protons move through fuel cell",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S1464-2859(17)30237-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S1464-2859(17)30237-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f57aad74fa45c99334e197090a47296a21f9cf96",
+        "externalIds": {
+          "MAG": "2625648512",
+          "PubMedCentral": "5474746",
+          "DOI": "10.1038/ncomms15830",
+          "CorpusId": 21147129,
+          "PubMed": "28613274"
+        },
+        "title": "Experimental neutron scattering evidence for proton polaron in hydrated metal oxide proton conductors",
+        "year": 2017,
+        "citationCount": 58,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1038/ncomms15830",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5474746, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": "Hydration of oxygen-deficient metal oxides causes filling of oxygen vacancies and formation of hydroxyl groups with interstitial structural protons, rotating around the oxygen in localized motion. Thermal activation from 500 to 800 K triggers delocalization of the protons by jumping to adjacent oxygen ions, constituting proton conductivity. We report quantitative analyses of proton and lattice dynamics by neutron-scattering data, which reveal the interaction of protons with the crystal lattice and proton–phonon coupling. The motion for the proton trapped in the elastic crystal field yields Eigen frequencies and coupling constants, which satisfy Holstein’s polaron model for electrons and thus constitutes first experimental evidence for a proton polaron at high temperature. Proton jump rates follow a polaron model for cerium-oxygen and hydroxyl stretching modes, which are thus vehicles for proton conductivity. This confirms that the polaron mechanism is not restricted to electrons, but a universal charge carrier transport process. Hydration of oxygen vacancies could form hydroxyl groups with interstitial structural protons. Here a quasi-elastic neutron scattering study reveals proton polarons in proton-conducting ceramic electrolytes, and the proton transport turns out to be a cooperative process."
+      },
+      {
+        "paperId": "02b7a5db957bf3707d276543e04ce20015528c4f",
+        "externalIds": {
+          "MAG": "2548360122",
+          "DOI": "10.1016/J.SPMI.2016.10.087",
+          "CorpusId": 125185437
+        },
+        "title": "Fabrication of efficient graphene-doped polymer/fullerene bilayer organic solar cells in air using spin coating followed by ultrasonic vibration post treatment",
+        "year": 2016,
+        "citationCount": 38,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.SPMI.2016.10.087?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.SPMI.2016.10.087, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50340864",
+            "name": "F. Zabihi"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "112853501",
+            "name": "Yuge Xie"
+          },
+          {
+            "authorId": "3016425",
+            "name": "M. Eslamian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1b575a6228254748ddba8a1cf36e26754078ebda",
+        "externalIds": {
+          "MAG": "2345068968",
+          "CorpusId": 137938826
+        },
+        "title": "Tension-induced tunable corrugation in bio-inspired two-phase soft composite materials: mechanisms and implications",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "49203421",
+            "name": "A. Elbanna"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "71646a14dff3a6d2c5466996b58c9ce3760ae622",
+        "externalIds": {
+          "MAG": "2504636584",
+          "DBLP": "conf/icira/WangGCLLH16",
+          "DOI": "10.1007/978-3-319-43506-0_3",
+          "CorpusId": 33030723
+        },
+        "title": "Rapid Developing the Simulation and Control Systems for a Multifunctional Autonomous Agricultural Robot with ROS",
+        "year": 2016,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-43506-0_3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-43506-0_3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108305356",
+            "name": "Zhenyu Wang"
+          },
+          {
+            "authorId": "144513168",
+            "name": "Liang Gong"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "50025666",
+            "name": "Yanming Li"
+          },
+          {
+            "authorId": "1699591",
+            "name": "Chengliang Liu"
+          },
+          {
+            "authorId": "2322993177",
+            "name": "Yixiang Huang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "94b18270351c22f93c63afd6018af0e46a536ab2",
+        "externalIds": {
+          "MAG": "2509573107",
+          "DOI": "10.1115/1.4034537",
+          "CorpusId": 54606656
+        },
+        "title": "Modulating Elastic Band Gap Structure in Layered Soft Composites Using Sacrificial Interfaces",
+        "year": 2016,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1115/1.4034537",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4034537?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4034537, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "49203421",
+            "name": "A. Elbanna"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ac79a2784994ad1d0da742e948156860b97f3428",
+        "externalIds": {
+          "MAG": "2272090037",
+          "DOI": "10.1016/J.EML.2016.01.001",
+          "CorpusId": 138291685
+        },
+        "title": "Transfer printing enabled soft composite films for tunable surface topography",
+        "year": 2016,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S2352431616000080",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EML.2016.01.001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EML.2016.01.001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2551082",
+            "name": "Zining Yang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "49203421",
+            "name": "A. Elbanna"
+          },
+          {
+            "authorId": "143622043",
+            "name": "Seok Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d83b325d21dfbd48bafee3615febc947f2318acf",
+        "externalIds": {
+          "MAG": "2549426900",
+          "DOI": "10.1016/J.SYNTHMET.2016.11.009",
+          "CorpusId": 99986099
+        },
+        "title": "Improved functionality of PEDOT:PSS thin films via graphene doping, fabricated by ultrasonic substrate vibration-assisted spray coating",
+        "year": 2016,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.SYNTHMET.2016.11.009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.SYNTHMET.2016.11.009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "50340864",
+            "name": "F. Zabihi"
+          },
+          {
+            "authorId": "3016425",
+            "name": "M. Eslamian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0d0f53dbb1b5faeb97b35d80d5870d09b2747c02",
+        "externalIds": {
+          "MAG": "2589426899",
+          "CorpusId": 136214334
+        },
+        "title": "Tension-induced tunable corrugation in two-phase soft composites and its properties as a band gap structure",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1ccec7360b5b33891040255530c94214aa8db441",
+        "externalIds": {
+          "MAG": "1456281152",
+          "DOI": "10.1016/J.EML.2015.07.009",
+          "CorpusId": 136530966
+        },
+        "title": "Tension-induced tunable corrugation in two-phase soft composites: Mechanisms and implications",
+        "year": 2015,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EML.2015.07.009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EML.2015.07.009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "49203421",
+            "name": "A. Elbanna"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "71edd95ae29cfb6263bc4a50eb1f46e2c01fb594",
+        "externalIds": {
+          "MAG": "2913393574",
+          "CorpusId": 126591856
+        },
+        "title": "Elucidating the biography of a proton in a proton conductor with neutrons and X-rays",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8d837e2e43a88e02b5e67eaab2e31e934d245cb6",
+        "externalIds": {
+          "MAG": "2296746535",
+          "DBLP": "conf/icira/ZhouGCZLL15",
+          "DOI": "10.1007/978-3-319-22873-0_35",
+          "CorpusId": 25351843
+        },
+        "title": "Spatial-Temporal Database Based Asynchronous Operation Approach of Fruit-Harvesting Robots",
+        "year": 2015,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-22873-0_35?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-22873-0_35, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107203695",
+            "name": "B. Zhou"
+          },
+          {
+            "authorId": "144513168",
+            "name": "Liang Gong"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2110151171",
+            "name": "Yuanshen Zhao"
+          },
+          {
+            "authorId": "2056681654",
+            "name": "Xiao Ling"
+          },
+          {
+            "authorId": "1699591",
+            "name": "Chengliang Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cb2668a1aad72d09cde8c673079f42598644059c",
+        "externalIds": {
+          "DBLP": "conf/icira/LiuGCZL14",
+          "MAG": "303481133",
+          "DOI": "10.1007/978-3-319-13963-0_24",
+          "CorpusId": 36174867
+        },
+        "title": "A Stereo Visual Interface for Manipulating the Grasping Operation of a Fruit-Harvesting Robot",
+        "year": 2014,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-13963-0_24?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-13963-0_24, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2116367380",
+            "name": "B. Liu"
+          },
+          {
+            "authorId": "144513168",
+            "name": "Liang Gong"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2110151171",
+            "name": "Yuanshen Zhao"
+          },
+          {
+            "authorId": "1699591",
+            "name": "Chengliang Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "266c103ee9fdd09a3f38c06664ba38e1752b0a2c",
+        "externalIds": {
+          "MAG": "2007994478",
+          "DOI": "10.1016/J.SSI.2013.05.009",
+          "CorpusId": 95786486
+        },
+        "title": "Proton diffusivity in spark plasma sintered BaCe0.8Y0.2O3 − δ: In-situ combination of quasi-elastic neutron scattering and impedance spectroscopy",
+        "year": 2013,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.SSI.2013.05.009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.SSI.2013.05.009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "92819165",
+            "name": "J. Banyṫe"
+          },
+          {
+            "authorId": "2108265684",
+            "name": "Xinyu Zhang"
+          },
+          {
+            "authorId": "5485547",
+            "name": "J. Embs"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "29ad6e7f863cefd5a9dcc0144f58450dd45fac37",
+        "externalIds": {
+          "MAG": "2325878652",
+          "DOI": "10.1021/CM401977P",
+          "CorpusId": 102039944
+        },
+        "title": "Observation of Oxygen Vacancy Filling under Water Vapor in Ceramic Proton Conductors in Situ with Ambient Pressure XPS",
+        "year": 2013,
+        "citationCount": 58,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/CM401977P?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/CM401977P, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "16355599",
+            "name": "F. E. Gabaly"
+          },
+          {
+            "authorId": "92359392",
+            "name": "Funda Aksoy Akgul"
+          },
+          {
+            "authorId": "47781495",
+            "name": "Zhi Liu"
+          },
+          {
+            "authorId": "2168313",
+            "name": "B. Mun"
+          },
+          {
+            "authorId": "7657274",
+            "name": "S. Yamaguchi"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5cc8a12778f1a6e182fa492e59c831b0f537d9af",
+        "externalIds": {
+          "MAG": "2223497591",
+          "DOI": "10.1149/ma2012-02/16/1969",
+          "CorpusId": 101174056
+        },
+        "title": "Functional Relationships between Structure and Transport in the BZY and BCY Proton Conductors",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://iopscience.iop.org/article/10.1149/MA2012-02/16/1969/pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1149/ma2012-02/16/1969?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1149/ma2012-02/16/1969, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "96fe3b2dca927a4e6439224de24eedfa0d5b9cef",
+        "externalIds": {
+          "MAG": "2322003071",
+          "DOI": "10.1080/08957959.2012.725729",
+          "CorpusId": 101804659
+        },
+        "title": "High-temperature high pressure cell for neutron-scattering studies",
+        "year": 2012,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/08957959.2012.725729?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/08957959.2012.725729, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "48740570",
+            "name": "S. Holdsworth"
+          },
+          {
+            "authorId": "5485547",
+            "name": "J. Embs"
+          },
+          {
+            "authorId": "5221002",
+            "name": "V. Pomjakushin"
+          },
+          {
+            "authorId": "2327635",
+            "name": "B. Frick"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a8e2f49cbe0d4228adabc0fb9ed9c04ef29e552d",
+        "externalIds": {
+          "MAG": "2327448291",
+          "DOI": "10.1021/CM301829Y",
+          "CorpusId": 138471889
+        },
+        "title": "Observation of Substrate Orientation-Dependent Oxygen Defect Filling in Thin WO3−δ/TiO2 Pulsed Laser-Deposited Films with in Situ XPS at High Oxygen Pressure and Temperature",
+        "year": 2012,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/CM301829Y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/CM301829Y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "92359392",
+            "name": "Funda Aksoy Akgul"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "92092076",
+            "name": "S. Erat"
+          },
+          {
+            "authorId": "2027195702",
+            "name": "Tzu-Wen Huang"
+          },
+          {
+            "authorId": "14799733",
+            "name": "N. Jabeen"
+          },
+          {
+            "authorId": "47781495",
+            "name": "Zhi Liu"
+          },
+          {
+            "authorId": "2168313",
+            "name": "B. Mun"
+          },
+          {
+            "authorId": "33927702",
+            "name": "S. Mao"
+          },
+          {
+            "authorId": "2144584508",
+            "name": "Xiao-juan Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d4c6def696852302a06e63702833793631282e53",
+        "externalIds": {
+          "MAG": "2101941003",
+          "DOI": "10.1002/cphc.201200074",
+          "CorpusId": 26518109,
+          "PubMed": "22674527"
+        },
+        "title": "Iron resonant photoemission spectroscopy on anodized hematite points to electron hole doping during anodization.",
+        "year": 2012,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/cphc.201200074?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/cphc.201200074, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "11767789",
+            "name": "D. Flak"
+          },
+          {
+            "authorId": "34911931",
+            "name": "G. Fortunato"
+          },
+          {
+            "authorId": "1399846876",
+            "name": "K. Gajda-Schrantz"
+          },
+          {
+            "authorId": "31013779",
+            "name": "M. Grätzel"
+          },
+          {
+            "authorId": "91339968",
+            "name": "T. Graule"
+          },
+          {
+            "authorId": "2240130",
+            "name": "Jinghua Guo"
+          },
+          {
+            "authorId": "2027195702",
+            "name": "Tzu-Wen Huang"
+          },
+          {
+            "authorId": "2141338495",
+            "name": "Zhi Liu"
+          },
+          {
+            "authorId": "12963926",
+            "name": "A. V. Popelo"
+          },
+          {
+            "authorId": "4635571",
+            "name": "K. Sivula"
+          },
+          {
+            "authorId": "10132618",
+            "name": "H. Wadati"
+          },
+          {
+            "authorId": "13295212",
+            "name": "P. P. Wyss"
+          },
+          {
+            "authorId": "2146642293",
+            "name": "Liang Zhang"
+          },
+          {
+            "authorId": "6377164",
+            "name": "Junfa Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "38ca32a0fac15f46d2b02bbf5b4782f582a36c15",
+        "externalIds": {
+          "MAG": "2273847760",
+          "ArXiv": "1206.6287",
+          "DOI": "10.1016/j.jeurceramsoc.2011.02.014",
+          "CorpusId": 119286551
+        },
+        "title": "Effect of lattice volume and compressive strain on the conductivity of BaCeY-oxide ceramic proton conductors",
+        "year": 2011,
+        "citationCount": 44,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1206.6287",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1206.6287, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "2268177639",
+            "name": "Songhak Yoon"
+          },
+          {
+            "authorId": "5380651",
+            "name": "N. Bagdassarov"
+          },
+          {
+            "authorId": "91339968",
+            "name": "T. Graule"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce3756ba618fb54777d66cfeec33722dfb20634c",
+        "externalIds": {
+          "ArXiv": "1111.6210",
+          "MAG": "2062716270",
+          "DOI": "10.1021/jp208525j",
+          "CorpusId": 97366611
+        },
+        "title": "The effect of compressive strain on the Raman modes of the dry and hydrated BaCe0.8Y0.2O3 proton conductor",
+        "year": 2011,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1111.6210",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1111.6210, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2027195702",
+            "name": "Tzu-Wen Huang"
+          },
+          {
+            "authorId": "79283092",
+            "name": "M. Baldini"
+          },
+          {
+            "authorId": "12520262",
+            "name": "A. Hushur"
+          },
+          {
+            "authorId": "5221002",
+            "name": "V. Pomjakushin"
+          },
+          {
+            "authorId": "46750486",
+            "name": "S. Clark"
+          },
+          {
+            "authorId": "6185746",
+            "name": "W. Mao"
+          },
+          {
+            "authorId": "14622373",
+            "name": "M. Manghnani"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "91339968",
+            "name": "T. Graule"
+          }
+        ],
+        "abstract": "The BaCe0.8Y0.2O3-{\\delta} proton conductor under hydration and under compressive strain has been analyzed with high pressure Raman spectroscopy and high pressure x-ray diffraction. The pressure dependent variation of the Ag and B2g bending modes from the O-Ce-O unit is suppressed when the proton conductor is hydrated, affecting directly the proton transfer by locally changing the electron density of the oxygen ions. Compressive strain causes a hardening of the Ce-O stretching bond. The activation barrier for proton conductivity is raised, in line with recent findings using high pressure and high temperature impedance spectroscopy. The increasing Raman frequency of the B1g and B3g modes thus implies that the phonons become hardened and increase the vibration energy in the a-c crystal plane upon compressive strain, whereas phonons are relaxed in the b-axis, and thus reveal softening of the Ag and B2g modes. Lattice toughening in the a-c crystal plane raises therefore a higher activation barrier for proton transfer and thus anisotropic conductivity. The experimental findings of the interaction of protons with the ceramic host lattice under external strain may provide a general guideline for yet to develop epitaxial strained proton conducting thin film systems with high proton mobility and low activation energy."
+      },
+      {
+        "paperId": "f304d02dc2a707392b133bdf9cfa5ae15ac2afe2",
+        "externalIds": {
+          "MAG": "2326358461",
+          "DOI": "10.1021/JP202375H",
+          "CorpusId": 101375208
+        },
+        "title": "Surface and Bulk Oxygen Vacancy Defect States near the Fermi Level in 125 nm WO3−δ/TiO2 (110) Films: A Resonant Valence Band Photoemission Spectroscopy Study",
+        "year": 2011,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/JP202375H?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/JP202375H, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "92092076",
+            "name": "S. Erat"
+          },
+          {
+            "authorId": "2144584508",
+            "name": "Xiao-juan Zhang"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2027195702",
+            "name": "Tzu-Wen Huang"
+          },
+          {
+            "authorId": "13567542",
+            "name": "F. Aksoy"
+          },
+          {
+            "authorId": "117645436",
+            "name": "R. Löhnert"
+          },
+          {
+            "authorId": "47781495",
+            "name": "Zhi Liu"
+          },
+          {
+            "authorId": "33927702",
+            "name": "S. Mao"
+          },
+          {
+            "authorId": "91339968",
+            "name": "T. Graule"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "28dee7a02b7fe34f9b10cf2b00cd129e94cbf2c2",
+        "externalIds": {
+          "ArXiv": "1106.1091",
+          "MAG": "2040133764",
+          "DOI": "10.1063/1.3464162",
+          "CorpusId": 117342314
+        },
+        "title": "Protons in lattice confinement: Static pressure on the Y-substituted, hydrated BaZrO3 ceramic proton conductor decreases proton mobility",
+        "year": 2010,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "https://www.dora.lib4ri.ch/empa/islandora/object/empa%3A4058/datastream/PDF/Chen-2010-Hydrostatic_pressure_decreases_the_proton-%28published_version%29.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1106.1091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "37797151",
+            "name": "A. Braun"
+          },
+          {
+            "authorId": "145011581",
+            "name": "Alejandro Ovalle"
+          },
+          {
+            "authorId": "8432637",
+            "name": "C. Savaniu"
+          },
+          {
+            "authorId": "91339968",
+            "name": "T. Graule"
+          },
+          {
+            "authorId": "5380651",
+            "name": "N. Bagdassarov"
+          }
+        ],
+        "abstract": "Yttrium substituted BaZrO3, with nominal composition BaZr0.9Y0.1O3, a ceramic proton conductor, was subject to impedance spectroscopy for temperatures 300 K 1.2 GPa. The grain boundary activation energy is around a factor two times as that of the bulk, and it reaches a maximum at 1.25 - 1.5 GPa, and then decrease as the pressure increases, indicating higher proton mobility in the grain boundaries at higher pressure. Since this effect is not reversible, it is suggested that the grain boundary resistance decreases as a result of pressure induced sintering. The steady increase of the bulk resistivity upon pressurizing suggests that the proton mobility depends on the space available in the lattice. In return, an expanded lattice with a/a0 > 1 should thus have a lower activation energy, suggesting that thin films expansive tensile strain could have a larger proton conductivity with desirable properties for applications."
+      },
+      {
+        "paperId": "876aa3233a13ce9f63b3b1a81701c408eca509ed",
+        "externalIds": {
+          "MAG": "2166866587",
+          "DOI": "10.1021/ja909291h",
+          "CorpusId": 36432470,
+          "PubMed": "20307069"
+        },
+        "title": "Efficient electron transfer and sensitizer regeneration in stable pi-extended tetrathiafulvalene-sensitized solar cells.",
+        "year": 2010,
+        "citationCount": 180,
+        "openAccessPdf": {
+          "url": "https://infoscience.epfl.ch/record/148689/files/JACS1321.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ja909291h?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ja909291h, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47317102",
+            "name": "S. Wenger"
+          },
+          {
+            "authorId": "9871732",
+            "name": "Pierre‐Antoine Bouit"
+          },
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "50195834",
+            "name": "J. Teuscher"
+          },
+          {
+            "authorId": "9820946",
+            "name": "D. Di Censo"
+          },
+          {
+            "authorId": "1395735989",
+            "name": "R. Humphry‐Baker"
+          },
+          {
+            "authorId": "1752699701",
+            "name": "J. Moser"
+          },
+          {
+            "authorId": "36594077",
+            "name": "J. L. Delgado"
+          },
+          {
+            "authorId": "145277294",
+            "name": "N. Martín"
+          },
+          {
+            "authorId": "144523509",
+            "name": "S. M. Zakeeruddin"
+          },
+          {
+            "authorId": "31013779",
+            "name": "M. Grätzel"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eb3d621c2353f59bb54a20b736cc69c17562abd0",
+        "externalIds": {
+          "CorpusId": 261939538
+        },
+        "title": "Hydrostatic pressure decreases the proton mobility in the hydrated BaZr 0.9 Y 0.1 O 3 proton conductor",
+        "year": 2010,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48772033",
+            "name": "Qianli Chen"
+          },
+          {
+            "authorId": "2064004058",
+            "name": "Artur Braun"
+          },
+          {
+            "authorId": "145011581",
+            "name": "Alejandro Ovalle"
+          },
+          {
+            "authorId": "8432637",
+            "name": "C. Savaniu"
+          },
+          {
+            "authorId": "91339968",
+            "name": "T. Graule"
+          },
+          {
+            "authorId": "2241992082",
+            "name": "Nikolai Bagdassarov"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

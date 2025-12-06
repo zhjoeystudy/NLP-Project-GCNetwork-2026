@@ -1,0 +1,1356 @@
+{
+  "name": "Jun Zhang",
+  "author_ids": [
+    "2155659297"
+  ],
+  "author_data": {
+    "authorId": "2155659297",
+    "name": "Jun Zhang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "51f9ced46527160f5e4235acae72147180370c30",
+        "externalIds": {
+          "DOI": "10.1007/s10773-022-05240-5",
+          "CorpusId": 253155435
+        },
+        "title": "Information-theoretical Discord for a Class of Three-qubit X States",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10773-022-05240-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10773-022-05240-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153693163",
+            "name": "Jiansu. Wei"
+          },
+          {
+            "authorId": "8879539",
+            "name": "Zhoubo Duan"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8980ef9bec43a37194ba3ccfc173746fcd99ef3b",
+        "externalIds": {
+          "ArXiv": "2207.10327",
+          "DBLP": "journals/automatica/XiaoWZDYPY23",
+          "DOI": "10.1016/j.automatica.2023.111124",
+          "CorpusId": 250920926
+        },
+        "title": "On the regularization and optimization in quantum detector tomography",
+        "year": 2022,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S0005109823002844",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2207.10327, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "29882571",
+            "name": "Shuixin Xiao"
+          },
+          {
+            "authorId": "2146017026",
+            "name": "Yuanlong Wang"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2143654810",
+            "name": "Daoyi Dong"
+          },
+          {
+            "authorId": "50456909",
+            "name": "S. Yokoyama"
+          },
+          {
+            "authorId": "1739741",
+            "name": "I. Petersen"
+          },
+          {
+            "authorId": "2737055",
+            "name": "H. Yonezawa"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "caff1a5fe145cab996eae49b47b423762fd8d80b",
+        "externalIds": {
+          "DBLP": "conf/cdc/Xiao0DZ22",
+          "DOI": "10.1109/CDC51059.2022.9992920",
+          "CorpusId": 255599223
+        },
+        "title": "Two-stage solution of quantum process tomography in the natural basis",
+        "year": 2022,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CDC51059.2022.9992920?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CDC51059.2022.9992920, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "29882571",
+            "name": "Shuixin Xiao"
+          },
+          {
+            "authorId": "2146017026",
+            "name": "Yuanlong Wang"
+          },
+          {
+            "authorId": "2143654810",
+            "name": "Daoyi Dong"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": "Quantum process tomography (QPT) is a critical task for characterizing the dynamics of quantum systems and achieving precise quantum control. In this paper, we propose an effective two-stage solution (TSS) for QPT in the natural basis. Our algorithm has O(d6) computational complexity where d is the dimension of the quantum system. We establish an error bound $O\\left( {\\frac{{{d^5}}}{{\\sqrt N }}} \\right)$ where N is the copy number for each output state. The numerical examples compared with a convex optimization algorithm demonstrate the effectiveness of our algorithm."
+      },
+      {
+        "paperId": "8739a309b2f15b27dcffbfa8d6f9b9358647dbdf",
+        "externalIds": {
+          "DBLP": "conf/cdc/XiaoWDZ21",
+          "DOI": "10.1109/CDC45484.2021.9683213",
+          "CorpusId": 246478618
+        },
+        "title": "Optimal quantum detector tomography via linear regression estimation*",
+        "year": 2021,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CDC45484.2021.9683213?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CDC45484.2021.9683213, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "29882571",
+            "name": "Shuixin Xiao"
+          },
+          {
+            "authorId": "2146017026",
+            "name": "Yuanlong Wang"
+          },
+          {
+            "authorId": "2143654810",
+            "name": "Daoyi Dong"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": "Quantum detector tomography is a fundamental technique for calibrating quantum devices and performing quantum engineering tasks. In this paper, we design the optimal probe states for quantum detector tomography via linear regression estimation. In particular, two optimal criteria are adopted where one is related to upper bound of the mean squared error and the other concerns how robust the estimation result is with respect to measurement noise. We prove the optimal value based on the two criteria and provide two illustrative examples of optimal probe states."
+      },
+      {
+        "paperId": "994ebcd6c6147a433c896c33620330a064690fd7",
+        "externalIds": {
+          "ArXiv": "2106.09255",
+          "DBLP": "journals/automatica/XiaoWDZ22",
+          "DOI": "10.1016/j.automatica.2022.110296",
+          "CorpusId": 245880714
+        },
+        "title": "Optimal and two-step adaptive quantum detector tomography",
+        "year": 2021,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S0005109822001431",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2106.09255, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "29882571",
+            "name": "Shuixin Xiao"
+          },
+          {
+            "authorId": "2146017026",
+            "name": "Yuanlong Wang"
+          },
+          {
+            "authorId": "2143654810",
+            "name": "Daoyi Dong"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4b0358d85631d8904ce5da50b9ecbb94386f879",
+        "externalIds": {
+          "DOI": "10.1109/TQE.2021.3093055",
+          "CorpusId": 236184368
+        },
+        "title": "Identification of Time-Varying Decoherence Rates for Open Quantum Systems",
+        "year": 2021,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/8924785/9347847/09468348.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TQE.2021.3093055?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TQE.2021.3093055, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "29882571",
+            "name": "Shuixin Xiao"
+          },
+          {
+            "authorId": "2729070",
+            "name": "Shibei Xue"
+          },
+          {
+            "authorId": "3053987",
+            "name": "D. Dong"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": "Parameter identification of quantum systems is a fundamental task in developing practical quantum technology. In this article, we study the identification of time-varying decoherence rates for open quantum systems. Given the measurement data of local observables, this can be formulated as an optimization problem. We expand the unknown decoherence rates into Fourier series and take the expansion coefficients as optimization variables. We then convert it into a minimax problem and apply a sequential linear programming technique to solve it. Numerical study on a two-qubit quantum system with a time-varying decoherence rate demonstrates the effectiveness of our algorithm."
+      },
+      {
+        "paperId": "c632b87faa9464f531f6b155cd00c2638f6a971c",
+        "externalIds": {
+          "CorpusId": 235458182
+        },
+        "title": "Optimal and adaptive quantum detector tomography",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "29882571",
+            "name": "Shuixin Xiao"
+          },
+          {
+            "authorId": "2146017026",
+            "name": "Yuanlong Wang"
+          },
+          {
+            "authorId": "2143654810",
+            "name": "Daoyi Dong"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5b00f0484f6eb6063278fe38580718b42afc6466",
+        "externalIds": {
+          "MAG": "3014112597",
+          "DOI": "10.32604/cmc.2020.07681",
+          "CorpusId": 216305600
+        },
+        "title": "An Efficient and Practical Quantum Blind Signature Protocol with Relaxed Security Model",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.32604/cmc.2020.07681",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.32604/cmc.2020.07681?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.32604/cmc.2020.07681, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2114222852",
+            "name": "Hao Xiao"
+          },
+          {
+            "authorId": "1657482947",
+            "name": "Hong-Qun Zhai"
+          },
+          {
+            "authorId": "8399251",
+            "name": "Xiaodong Meng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6e10385bf7033da3d773842ead3bbc39ce0ec645",
+        "externalIds": {
+          "MAG": "3081423776",
+          "DOI": "10.1103/physreva.102.022417",
+          "CorpusId": 225249634
+        },
+        "title": "Generation of hexapartite entanglement in a four-wave-mixing process with a spatially structured pump: Theoretical study",
+        "year": 2020,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1103/physreva.102.022417?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/physreva.102.022417, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1492025591",
+            "name": "Hailong Wang"
+          },
+          {
+            "authorId": "2152986605",
+            "name": "Kai Zhang"
+          },
+          {
+            "authorId": "5716570",
+            "name": "N. Treps"
+          },
+          {
+            "authorId": "144061068",
+            "name": "C. Fabre"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "4086003",
+            "name": "J. Jing"
+          }
+        ],
+        "abstract": "We have experimentally shown in a recent paper [Wang et al. , Phys. Rev. A 95 , 051802(R) (2017)] that a four-wave mixing (FWM) process in a Rb vapor with a spatially structured pump (SSP), consisting of a coherent combination of two tilted pump beams, can generate six well-separated bright beams that are quantum correlated. The experimental setup is compact, simple, phase insensitive, and easily scalable to a larger number of quantum correlated beams. For applications to quantum information processing, multipartite entanglement is needed in addition to quantum correlations. Very recently, we have also experimentally demonstrated the generation of the hexapartite entanglement from this SSP-based FWM process [Zhang et al. , Phys. Rev. Lett. 124 , 090501 (2020)]. The purpose of this theoretical paper is to extensively investigate the hexapartite entanglement properties by using different entanglement witnesses such as the van Loock-Furusawa criterion and the positivity under partial transposition criterion. We ﬁnd that hexapartite entanglement is indeed present among the six beams. In addition, we also study the supermodes of this system using basis change."
+      },
+      {
+        "paperId": "69884e80f274d9d809da55aee8b3166cf8cb700b",
+        "externalIds": {
+          "MAG": "2802213559",
+          "DOI": "10.1103/PHYSREVB.97.161115",
+          "CorpusId": 125826979
+        },
+        "title": "Experimental realization of a feedback optical parametric amplifier with four-wave mixing",
+        "year": 2018,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.97.161115?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.97.161115, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153368977",
+            "name": "Xiaozhou Pan"
+          },
+          {
+            "authorId": "2155553287",
+            "name": "Hui Chen"
+          },
+          {
+            "authorId": "2068207528",
+            "name": "Tianxiang Wei"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "34757390",
+            "name": "A. Marino"
+          },
+          {
+            "authorId": "5716570",
+            "name": "N. Treps"
+          },
+          {
+            "authorId": "25823065",
+            "name": "R. Glasser"
+          },
+          {
+            "authorId": "4086003",
+            "name": "J. Jing"
+          },
+          {
+            "authorId": "4086003",
+            "name": "J. Jing"
+          },
+          {
+            "authorId": "4086003",
+            "name": "J. Jing"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "798e813d3ce9ca5946d5027a1397284497d61a01",
+        "externalIds": {
+          "MAG": "3100137886",
+          "ArXiv": "1810.11923",
+          "DBLP": "journals/tcst/XueZP19",
+          "DOI": "10.1109/TCST.2018.2879042",
+          "CorpusId": 53595962
+        },
+        "title": "Identification of Non-Markovian Environments for Spin Chains",
+        "year": 2018,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1810.11923",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1810.11923, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2729070",
+            "name": "Shibei Xue"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "1739741",
+            "name": "I. Petersen"
+          }
+        ],
+        "abstract": "Correlations of an environment are crucial for the dynamics of non-Markovian quantum systems, which may not be known in advance. In this brief, we propose a gradient algorithm for identifying the correlations in terms of the time-varying damping rate functions in a time-convolution-less master equation for spin chains. By measuring time trace observables of the system, the identification procedure can be formulated as an optimization problem. The gradient algorithm is designed based on a calculation of the derivative of an objective function with respect to the damping rate functions, whose effectiveness is shown in a comparison with a differential approach for a two-qubit spin chain."
+      },
+      {
+        "paperId": "86dfe70a1df9d96fda7e6e859b5652aab7efbd14",
+        "externalIds": {
+          "DOI": "10.1140/epjqt/s40507-016-0054-4",
+          "CorpusId": 256403373
+        },
+        "title": "Reliability of analog quantum simulation",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://epjquantumtechnology.springeropen.com/track/pdf/10.1140/epjqt/s40507-016-0054-4",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1140/epjqt/s40507-016-0054-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1140/epjqt/s40507-016-0054-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2707503",
+            "name": "M. Sarovar"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "3940732",
+            "name": "Lishan Zeng"
+          }
+        ],
+        "abstract": "Analog quantum simulators (AQS) will likely be the first nontrivial application of quantum technology for predictive simulation. However, there remain questions regarding the degree of confidence that can be placed in the results of AQS since they do not naturally incorporate error correction. Specifically, how do we know whether an analog simulation of a quantum model will produce predictions that agree with the ideal model in the presence of inevitable imperfections? At the same time there is a widely held expectation that certain quantum simulation questions will be robust to errors and perturbations in the underlying hardware. Resolving these two points of view is a critical step in making the most of this promising technology. In this work we formalize the notion of AQS reliability by determining sensitivity of AQS outputs to underlying parameters, and formulate conditions for robust simulation. Our approach naturally reveals the importance of model symmetries in dictating the robust properties. To demonstrate the approach, we characterize the robust features of a variety of quantum many-body models."
+      },
+      {
+        "paperId": "a31df0507940f136ef41223b3b39a3a8d7c70c35",
+        "externalIds": {
+          "MAG": "2767082180",
+          "DOI": "10.1016/J.IFACOL.2017.08.1949",
+          "CorpusId": 158967112
+        },
+        "title": "An Approximate Algorithm for Quantum Hamiltonian Identification with Complexity Analysis",
+        "year": 2017,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.ifacol.2017.08.1949",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IFACOL.2017.08.1949?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IFACOL.2017.08.1949, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146017026",
+            "name": "Yuanlong Wang"
+          },
+          {
+            "authorId": "3053987",
+            "name": "D. Dong"
+          },
+          {
+            "authorId": "1739741",
+            "name": "I. Petersen"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eab5fdb9905cf9dacee8dd8205a107fb3f5ca57f",
+        "externalIds": {
+          "DBLP": "conf/smc/XueJLZP17",
+          "MAG": "2773897659",
+          "DOI": "10.1109/SMC.2017.8122619",
+          "CorpusId": 21324116
+        },
+        "title": "Identifying a damping rate function for a non-Markovian single qubit system",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SMC.2017.8122619?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SMC.2017.8122619, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2729070",
+            "name": "Shibei Xue"
+          },
+          {
+            "authorId": "145309464",
+            "name": "Min Jiang"
+          },
+          {
+            "authorId": "36104480",
+            "name": "Dewei Li"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "1739741",
+            "name": "I. Petersen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1f84f40690aed4af4b4a082a71ed5057d48fc6f8",
+        "externalIds": {
+          "MAG": "2949625899",
+          "ArXiv": "1603.09283",
+          "DOI": "10.1140/epjqt/s40507-016-0054-4",
+          "CorpusId": 36889500
+        },
+        "title": "Reliability of analog quantum simulation",
+        "year": 2016,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "https://epjquantumtechnology.springeropen.com/track/pdf/10.1140/epjqt/s40507-016-0054-4",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1603.09283, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2707503",
+            "name": "M. Sarovar"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "3940732",
+            "name": "Lishan Zeng"
+          }
+        ],
+        "abstract": "Analog quantum simulators (AQS) will likely be the first nontrivial application of quantum technology for predictive simulation. However, there remain questions regarding the degree of confidence that can be placed in the results of AQS since they do not naturally incorporate error correction. Specifically, how do we know whether an analog simulation of a quantum model will produce predictions that agree with the ideal model in the presence of inevitable imperfections? At the same time there is a widely held expectation that certain quantum simulation questions will be robust to errors and perturbations in the underlying hardware. Resolving these two points of view is a critical step in making the most of this promising technology. In this work we formalize the notion of AQS reliability by determining sensitivity of AQS outputs to underlying parameters, and formulate conditions for robust simulation. Our approach naturally reveals the importance of model symmetries in dictating the robust properties. To demonstrate the approach, we characterize the robust features of a variety of quantum many-body models."
+      },
+      {
+        "paperId": "a18a68464bed0fcda714addeeba431e31a586b59",
+        "externalIds": {
+          "MAG": "2539509463",
+          "DBLP": "journals/tac/WangDQZPY18",
+          "ArXiv": "1610.08841",
+          "DOI": "10.1109/TAC.2017.2747507",
+          "CorpusId": 14002329
+        },
+        "title": "A Quantum Hamiltonian Identification Algorithm: Computational Complexity and Error Analysis",
+        "year": 2016,
+        "citationCount": 80,
+        "openAccessPdf": {
+          "url": "https://research-repository.griffith.edu.au/bitstreams/13b32510-0106-493a-981c-7665245993ab/download",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1610.08841, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146017026",
+            "name": "Yuanlong Wang"
+          },
+          {
+            "authorId": "3053987",
+            "name": "D. Dong"
+          },
+          {
+            "authorId": "46743314",
+            "name": "B. Qi"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "1739741",
+            "name": "I. Petersen"
+          },
+          {
+            "authorId": "2737055",
+            "name": "H. Yonezawa"
+          }
+        ],
+        "abstract": "Quantum Hamiltonian identification (QHI) is important for characterizing the dynamics of quantum systems, calibrating quantum devices, and achieving precise quantum control. In this paper, an effective two-step optimization (TSO) QHI algorithm is developed within the framework of quantum process tomography. In the identification method, different probe states are input into quantum systems and the output states are estimated using the quantum state tomography protocol via linear regression estimation. The time-independent system Hamiltonian is reconstructed based on the experimental data for the output states. The Hamiltonian identification method has computational complexity <inline-formula><tex-math notation=\"LaTeX\">$O(d^6)$</tex-math></inline-formula>, where <inline-formula> <tex-math notation=\"LaTeX\">$d$</tex-math></inline-formula> is the dimension of the system Hamiltonian. An error upper bound <inline-formula><tex-math notation=\"LaTeX\">$O(\\frac{d^3}{\\sqrt{N}})$</tex-math></inline-formula> is also established, where <inline-formula><tex-math notation=\"LaTeX\">$N$</tex-math></inline-formula> is the resource number for the tomography of each output state, and several numerical examples demonstrate the effectiveness of the proposed TSO Hamiltonian identification method."
+      },
+      {
+        "paperId": "5f858397340884aa217367cc22c4fb226e1b1831",
+        "externalIds": {
+          "ArXiv": "1503.06918",
+          "MAG": "1539883696",
+          "DOI": "10.1103/PhysRevA.91.052121",
+          "CorpusId": 117653003
+        },
+        "title": "Identification of open quantum systems from observable time traces",
+        "year": 2015,
+        "citationCount": 49,
+        "openAccessPdf": {
+          "url": "https://link.aps.org/accepted/10.1103/PhysRevA.91.052121",
+          "status": "HYBRID",
+          "license": "publisher-specific, author manuscript",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1503.06918, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2707503",
+            "name": "M. Sarovar"
+          }
+        ],
+        "abstract": "Estimating the parameters that dictate the dynamics of a quantum system is an important task for quantum information processing and quantum metrology, as well as fundamental physics. In our paper we develop a method for parameter estimation for Markovian open quantum systems using a temporal record of measurements on the system. Furthermore, the method is based on system realization theory and is a generalization of our previous work on identification of Hamiltonian parameters."
+      },
+      {
+        "paperId": "c3cfd54d86be65d5ef71b660eb88df705e862d48",
+        "externalIds": {
+          "MAG": "2463913654",
+          "CorpusId": 63166080
+        },
+        "title": "When can we trust an analog quantum simulator",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2707503",
+            "name": "M. Sarovar"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "3940732",
+            "name": "Lishan Zeng"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ecc8d278cba118259661d4c1b0dca34fe46cdc9f",
+        "externalIds": {
+          "ArXiv": "1505.00209",
+          "MAG": "3098464266",
+          "DOI": "10.1088/1751-8113/49/16/165305",
+          "CorpusId": 117962891
+        },
+        "title": "Schedule path optimization for adiabatic quantum computing and optimization",
+        "year": 2015,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1505.00209",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1505.00209, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3940732",
+            "name": "Lishan Zeng"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2707503",
+            "name": "M. Sarovar"
+          }
+        ],
+        "abstract": "Adiabatic quantum computing and optimization have garnered much attention recently as possible models for achieving a quantum advantage over classical approaches to optimization and other special purpose computations. Both techniques are probabilistic in nature and the minimum gap between the ground state and first excited state of the system during evolution is a major factor in determining the success probability. In this work we investigate a strategy for increasing the minimum gap and success probability by introducing intermediate Hamiltonians that modify the evolution path between initial and final Hamiltonians. We focus on an optimization problem relevant to recent hardware implementations and present numerical evidence for the existence of a purely local intermediate Hamiltonian that achieve the optimum performance in terms of pushing the minimum gap to one of the end points of the evolution. As a part of this study we develop a convex optimization formulation of the search for optimal adiabatic schedules that makes this computation more tractable, and which may be of independent interest. We further study the effectiveness of random intermediate Hamiltonians on the minimum gap and success probability, and empirically find that random Hamiltonians have a significant probability of increasing the success probability, but only by a modest amount."
+      },
+      {
+        "paperId": "81c9b41ab60eb2fdee1333633b1ab20196624065",
+        "externalIds": {
+          "MAG": "2341454859",
+          "CorpusId": 124774385
+        },
+        "title": "Quantum Hamiltonian identification from experimental time traces.",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2707503",
+            "name": "M. Sarovar"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a1e8560f3e162cb8c4473cb01c73e8da06b344cf",
+        "externalIds": {
+          "MAG": "1965156282",
+          "DOI": "10.1155/2014/465216",
+          "CorpusId": 5936402
+        },
+        "title": "Bifurcation Analysis for Phage Lambda with Binding Energy Uncertainty",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1155/2014/465216",
+          "status": "GOLD",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1155/2014/465216?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1155/2014/465216, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2072806000",
+            "name": "Ning Xu"
+          },
+          {
+            "authorId": "2072810705",
+            "name": "X. Lei"
+          },
+          {
+            "authorId": "2057530",
+            "name": "P. Ao"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": "In a phage genetic switch model, bistable dynamical behavior can be destroyed due to the bifurcation caused by inappropriately chosen model parameters. Since the values of many parameters with biological \nsignificance often cannot be accurately acquired, it is thus of fundamental importance to analyze how and to \nwhich extent the system dynamics is influenced by model parameters, especially those parameters pertaining \nto binding energies. In this paper, we apply a Jacobian method to investigate the relation between bifurcation \nand parameter uncertainties on a phage OR model. By introducing bistable range as a measure of system robustness, we find that RNA polymerase binding energies have the minimum bistable ranges among all the \nbinding energies, which implies that the uncertainties on these parameters tend to demolish the bistability \nmore easily. Moreover, parameters describing mutual prohibition between proteins Cro and CI have finite \nbistable ranges, whereas those describing self-prohibition have infinity bistable ranges. Hence, the former are \nmore sensitive to parameter uncertainties than the latter. These results help to understand the influence of \nparameter uncertainties on the bifurcation and thus bistability."
+      },
+      {
+        "paperId": "c96ff82abf6d12625a7a69767be1c6d6459e9d52",
+        "externalIds": {
+          "MAG": "2075892056",
+          "ArXiv": "1401.5780",
+          "DOI": "10.1103/PhysRevLett.113.080401",
+          "CorpusId": 29541983,
+          "PubMed": "25192077"
+        },
+        "title": "Quantum Hamiltonian identification from measurement time traces.",
+        "year": 2014,
+        "citationCount": 113,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1401.5780",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1401.5780, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2707503",
+            "name": "M. Sarovar"
+          }
+        ],
+        "abstract": "Precise identification of parameters governing quantum processes is a critical task for quantum information and communication technologies. In this Letter, we consider a setting where system evolution is determined by a parametrized Hamiltonian, and the task is to estimate these parameters from temporal records of a restricted set of system observables (time traces). Based on the notion of system realization from linear systems theory, we develop a constructive algorithm that provides estimates of the unknown parameters directly from these time traces. We illustrate the algorithm and its robustness to measurement noise by applying it to a one-dimensional spin chain model with variable couplings."
+      },
+      {
+        "paperId": "b9662c8901854972a9034f431560d9d6c9610bdb",
+        "externalIds": {
+          "DBLP": "journals/qip/Zhang13a",
+          "MAG": "2021158378",
+          "DOI": "10.1007/s11128-012-0411-x",
+          "CorpusId": 19577205
+        },
+        "title": "Entanglement dynamics of two-qubit pure state",
+        "year": 2013,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11128-012-0411-x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11128-012-0411-x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e1f11a1aec6bf934c26305ce1da39a1d4668c52a",
+        "externalIds": {
+          "MAG": "2949303520",
+          "ArXiv": "1304.4477",
+          "DBLP": "journals/qip/WuCHZ14",
+          "DOI": "10.1007/s11128-013-0713-7",
+          "CorpusId": 36632011
+        },
+        "title": "Quantum secret sharing with continuous variable graph state",
+        "year": 2013,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1304.4477, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1409786580",
+            "name": "Yadong Wu"
+          },
+          {
+            "authorId": "3398831",
+            "name": "Runze Cai"
+          },
+          {
+            "authorId": "2290424",
+            "name": "G. He"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": "In this paper, we study several physically feasible quantum secret sharing (QSS) schemes using continuous variable graph state (CVGS). Their implementation protocols are given, and the estimation error formulae are derived. Then, we present a variety of results on the theory of QSS with CVGS. Any $$(k,n)$$(k,n) threshold protocol of the three specific schemes satisfying $$\\frac{n}{2}<k\\le n$$n2<k≤n, where $$n$$n denotes the total number of players and $$k$$k denotes the minimum number of players who can collaboratively access the secret, can be implemented by certain weighted CVGS. The quantum secret is absolutely confidential to any player group with number less than threshold. Besides, the effect of finite squeezing to these results is properly considered. In the end, the duality between two specific schemes is investigated."
+      },
+      {
+        "paperId": "08fcfe681f75a06eee28dd166a2a2d86c6d40bdd",
+        "externalIds": {
+          "MAG": "2117001929",
+          "DOI": "10.1007/S11434-012-5186-Z",
+          "CorpusId": 123497149
+        },
+        "title": "Geometric method in quantum control",
+        "year": 2012,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/s11434-012-5186-z.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S11434-012-5186-Z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S11434-012-5186-Z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "237bfbad07a3fe1f6bb07b6dd1db9908fe0cd20a",
+        "externalIds": {
+          "DOI": "10.1007/s11128-012-0411-x",
+          "CorpusId": 254978596
+        },
+        "title": "Entanglement dynamics of two-qubit pure state",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11128-012-0411-x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11128-012-0411-x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3272fcc971ea202d8181f620248906c5db15025f",
+        "externalIds": {
+          "MAG": "2950880527",
+          "ArXiv": "1210.7972",
+          "DBLP": "journals/tcst/ZhangGDW14",
+          "DOI": "10.1109/TCST.2014.2308515",
+          "CorpusId": 15824179
+        },
+        "title": "Robust Control Pulses Design for Electron Shuttling in Solid-State Devices",
+        "year": 2012,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1210.7972",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1210.7972, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2677948",
+            "name": "Loren Greenman"
+          },
+          {
+            "authorId": "19354848",
+            "name": "Xiaotian Deng"
+          },
+          {
+            "authorId": "52089889",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "In this brief, we study robust pulse design for electron shuttling in solid-state devices. This is crucial for many practical applications of coherent quantum mechanical systems. Our objective is to design control pulses that can transport an electron along a chain of donors and that also make this process robust to parameter uncertainties. We formulate this problem here as a set of optimal control problems and derive explicit expressions for the gradients of the aggregate transfer fidelity. Numerical results for a donor chain of ionized phosphorus atoms in bulk silicon demonstrate the efficacy of our algorithm."
+      },
+      {
+        "paperId": "7f6bcf327917e33c7b93b5525539a433987b264a",
+        "externalIds": {
+          "MAG": "2006495966",
+          "ArXiv": "1208.2781",
+          "DOI": "10.1103/PhysRevB.87.235324",
+          "CorpusId": 46111995
+        },
+        "title": "Optimal control for electron shuttling",
+        "year": 2012,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1208.2781",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1208.2781, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2677948",
+            "name": "Loren Greenman"
+          },
+          {
+            "authorId": "19354848",
+            "name": "Xiaotian Deng"
+          },
+          {
+            "authorId": "51173987",
+            "name": "I. Hayes"
+          },
+          {
+            "authorId": "52089889",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "In this paper we apply an optimal control technique to derive control fields that transfer an electron between ends of a chain of donors or quantum dots. We formulate the transfer as an optimal steering problem, and then derive the dynamics of the optimal control. A numerical algorithm is developed to effectively generate control pulses. We apply this technique to transfer an electron between sites of a triple quantum dot and an ionized chain of phosphorus dopants in silicon. Using the optimal pulses for the spatial shuttling of phosphorus dopants, we then add hyperfine interactions to the Hamiltonian and show that a 500 G magnetic field will transfer the electron spatially as well as transferring the spin components of two of the four hyperfine states of the electron-nuclear spin pair."
+      },
+      {
+        "paperId": "9e632534c097379cc731a71e9218134867417115",
+        "externalIds": {
+          "MAG": "1677503658",
+          "ArXiv": "1105.5267",
+          "CorpusId": 118444143
+        },
+        "title": "Time evolution of Two-qubit Entanglement",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1105.5267, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": "We show that the entanglement dynamics for a closed two-qubit system is part of a 10-dimensional complex linear differential equation defined on a supersphere, and the coefficients therein are completely determined by the Hamiltonian. We apply the result to investigate two physical examples of Josephson junction qubits and exchange Hamiltonians, deriving analytic solutions for the time evolution of entanglement. The Hamiltonian coefficients determines whether the entanglement is periodic. These results allow of investigating how to generate and manipulate entanglements efficiently, which are required by both quantum computation and quantum communication."
+      },
+      {
+        "paperId": "f0efcf1d86edd65d62bcf365acc9b0eb6de9fb34",
+        "externalIds": {
+          "MAG": "2323737512",
+          "DOI": "10.4156/IJACT.VOL3.ISSUE9.11",
+          "CorpusId": 62442041
+        },
+        "title": "Efficient Arbitrated Quantum Signature with Bell entangled state",
+        "year": 2011,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4156/IJACT.VOL3.ISSUE9.11?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4156/IJACT.VOL3.ISSUE9.11, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "551073f4beeb1faf3d8e97473f380faa6d5d7f82",
+        "externalIds": {
+          "MAG": "1970807403",
+          "ArXiv": "0704.0771",
+          "DOI": "10.1103/PhysRevA.77.032334",
+          "CorpusId": 53643238
+        },
+        "title": "Suppression of 1/fxx noise in one-qubit systems",
+        "year": 2007,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/0704.0771",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/0704.0771, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "102627661",
+            "name": "P. Kuopanportti"
+          },
+          {
+            "authorId": "2249198787",
+            "name": "Mikko Möttönen"
+          },
+          {
+            "authorId": "3201137",
+            "name": "V. Bergholm"
+          },
+          {
+            "authorId": "4922662",
+            "name": "O. Saira"
+          },
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2238230505",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "We investigate the generation of quantum operations for one-qubit systems under classical noise with 1/f^\\alpha power spectrum, where 2>\\alpha > 0. We present an efficient way to approximate the noise with a discrete multi-state Markovian fluctuator. With this method, the average temporal evolution of the qubit density matrix under 1/f^\\alpha noise can be feasibly determined from recently derived deterministic master equations. We obtain qubit operations such as quantum memory and the NOT}gate to high fidelity by a gradient based optimization algorithm. For the NOT gate, the computed fidelities are qualitatively similar to those obtained earlier for random telegraph noise. In the case of quantum memory however, we observe a nonmonotonic dependency of the fidelity on the operation time, yielding a natural access rate of the memory."
+      },
+      {
+        "paperId": "4e379f20340a9984e65a431dc9b3ac9f8b4437f8",
+        "externalIds": {
+          "ArXiv": "quant-ph/0504137",
+          "MAG": "2007769515",
+          "DOI": "10.1103/PhysRevA.73.022306",
+          "CorpusId": 38961558
+        },
+        "title": "Optimal generation of single-qubit operation from an always-on interaction by algebraic decoupling",
+        "year": 2005,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/quant-ph/0504137",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/quant-ph/0504137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2238230505",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "We present a direct algebraic decoupling approach to generate arbitrary single-qubit operations in the presence of a constant interaction by application of local control signals. To overcome the difficulty of undesirable entanglement generated by the untunable interaction, we use an algebraic approach to decouple the two-qubit Hamiltonian into two single-qubit Hamiltonians and the desired single-qubit operations are then generated by steering on the single-qubit operation spaces. Specifically, we derive local control fields that are designed to drive the qubit systems back to unentangled states at the end of the time interval over which the desired single-qubit operation is completed. As a result of the decoupling, optimal control strategies may be carried out on single qubit subspaces rather than on the full coupled qubit Hilbert space. This approach is seen to be particularly relevant for the physical implementation of solid-state quantum computation."
+      },
+      {
+        "paperId": "f34efeb0946af4ca022e96c2dec01542f3216d69",
+        "externalIds": {
+          "MAG": "993101713",
+          "ArXiv": "quant-ph/0412169",
+          "DOI": "10.1103/PhysRevA.71.052317",
+          "CorpusId": 10695702
+        },
+        "title": "Generation of quantum logic operations from physical Hamiltonians (13 pages)",
+        "year": 2004,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/quant-ph/0412169",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/quant-ph/0412169, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2238230505",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "We provide a systematic analysis of the physical generation of single- and two-qubit quantum operations from Hamiltonians available in various quantum systems for scalable quantum information processing. We show that generation of single-qubit operations can be transformed into a steering problem on the Bloch sphere, which represents all R{sub z}-equivalence classes of single-qubit operations, whereas the two-qubit problem can be generally transformed into a steering problem in a tetrahedron representing all the local-equivalence classes of two-qubit operations (the Weyl chamber). We use this approach to investigate several physical examples for the generation of two-qubit operations. The steering approach provides useful guidance for the realization of various quantum computation schemes."
+      },
+      {
+        "paperId": "07a26ba2c051c090507ddcbfd577a3e3b13e7883",
+        "externalIds": {
+          "ArXiv": "quant-ph/0312193",
+          "MAG": "2056851757",
+          "DOI": "10.1103/PhysRevLett.93.020502",
+          "CorpusId": 9632700,
+          "PubMed": "15323888"
+        },
+        "title": "Minimum construction of two-qubit quantum operations.",
+        "year": 2003,
+        "citationCount": 63,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/quant-ph/0312193",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/quant-ph/0312193, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "145015174",
+            "name": "J. Vala"
+          },
+          {
+            "authorId": "2062932428",
+            "name": "S. Sastry"
+          },
+          {
+            "authorId": "52089889",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "Optimal construction of quantum operations is a fundamental problem in the realization of quantum computation. We here introduce a newly discovered quantum gate, B, that can implement any arbitrary two-qubit quantum operation with minimal number of both two- and single-qubit gates. We show this by giving an analytic circuit that implements a generic nonlocal two-qubit operation from just two applications of the B gate. Realization of the B gate is illustrated with an example of charge-coupled superconducting qubits for which the B gate is seen to be generated in shorter time than the CNOT gate."
+      },
+      {
+        "paperId": "118be1cc2cdec1ed76191efa6ad0be1078709000",
+        "externalIds": {
+          "MAG": "1521705787",
+          "CorpusId": 118056490
+        },
+        "title": "Geometric methods in quantum computation",
+        "year": 2003,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2062932428",
+            "name": "S. Sastry"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b90c6a9cdb2d74447b48d5611ab74b654216ba9d",
+        "externalIds": {
+          "MAG": "2037793298",
+          "ArXiv": "quant-ph/0308167",
+          "DOI": "10.1103/PhysRevA.69.042309",
+          "CorpusId": 18722208
+        },
+        "title": "Optimal quantum circuit synthesis from controlled-unitary gates",
+        "year": 2003,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/quant-ph/0308167",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/quant-ph/0308167, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "145015174",
+            "name": "J. Vala"
+          },
+          {
+            "authorId": "2062932428",
+            "name": "S. Sastry"
+          },
+          {
+            "authorId": "52089889",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "Using a geometric approach, we derive the minimum number of applications needed for an arbitrary controlled-unitary gate to construct a universal quantum circuit. An analytic construction procedure is presented and shown to be either optimal or close to optimal. This result can be extended to improve the efficiency of universal quantum circuit construction from any entangling gate. In addition, for both the controlled-NOT (CNOT) and double-cNoT gates, we develop simple analytic ways to construct universal quantum circuits with three applications, which is the least possible for these gates."
+      },
+      {
+        "paperId": "1819e265dc752533311c20c1ed3ea66989426da6",
+        "externalIds": {
+          "CorpusId": 17447879
+        },
+        "title": "ESTIMATION FOR SENSOR NETWORKS ?",
+        "year": 2002,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "2062932428",
+            "name": "S. Sastry"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "26641f1e4ca1af4d3c1d28a6119e0ea77dc2df74",
+        "externalIds": {
+          "ArXiv": "quant-ph/0209120",
+          "MAG": "2066365197",
+          "DOI": "10.1103/PhysRevA.67.042313",
+          "CorpusId": 1560834
+        },
+        "title": "Geometric theory of nonlocal two-qubit operations",
+        "year": 2002,
+        "citationCount": 362,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/quant-ph/0209120",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/quant-ph/0209120, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "145015174",
+            "name": "J. Vala"
+          },
+          {
+            "authorId": "2062932428",
+            "name": "S. Sastry"
+          },
+          {
+            "authorId": "52089889",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "We study nonlocal two-qubit operations from a geometric perspective. By applying a Cartan decomposition to su(4), we find that the geometric structure of nonlocal gates is a 3-torus. We derive the invariants for local transformations, and connect these local invariants to the coordinates of the 3-torus. Since different points on the 3-torus may correspond to the same local equivalence class, we use the Weyl group theory to reduce the symmetry. We show that the local equivalence classes of two-qubit gates are in one-to-one correspondence with the points in a tetrahedron except on the base. We then study the properties of perfect entanglers, that is, the two-qubit operations that can generate maximally entangled states from some initially separable states. We provide criteria to determine whether a given two-qubit gate is a perfect entangler and establish a geometric description of perfect entanglers by making use of the tetrahedral representation of nonlocal gates. We find that exactly half the nonlocal gates are perfect entanglers. We also investigate the nonlocal operations generated by a given Hamiltonian. We first study the gates that can be directly generated by a Hamiltonian. Then we explicitly construct a quantum circuit that contains at most three nonlocal gates generated by a two-body interaction Hamiltonian, together with at most four local gates generated by single-qubit terms. We prove that such a quantum circuit can simulate any arbitrary two-qubit gate exactly, and hence it provides an efficient implementation of universal quantum computation and simulation."
+      },
+      {
+        "paperId": "5bc65bcd2d01658a0f7ecbdcb486f6112a27f63d",
+        "externalIds": {
+          "MAG": "1966935888",
+          "ArXiv": "quant-ph/0212109",
+          "DOI": "10.1103/PhysRevLett.91.027903",
+          "CorpusId": 14137865,
+          "PubMed": "12906510"
+        },
+        "title": "Exact two-qubit universal quantum circuit.",
+        "year": 2002,
+        "citationCount": 62,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/quant-ph/0212109",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/quant-ph/0212109, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155659297",
+            "name": "Jun Zhang"
+          },
+          {
+            "authorId": "145015174",
+            "name": "J. Vala"
+          },
+          {
+            "authorId": "2062932428",
+            "name": "S. Sastry"
+          },
+          {
+            "authorId": "2238230505",
+            "name": "K. B. Whaley"
+          }
+        ],
+        "abstract": "We provide an analytic way to implement any arbitrary two-qubit unitary operation, given an entangling two-qubit gate together with local gates. This is shown to provide explicit construction of a universal quantum circuit that exactly simulates arbitrary two-qubit operations in SU(4). Each block in this circuit is given in a closed form solution. We also provide a uniform upper bound of the applications of the given entangling gates, and find that exactly half of all the controlled-unitary gates satisfy the same upper bound as the CNOT gate. These results allow for the efficient implementation of operations in SU(4) required for both quantum computation and quantum simulation."
+      }
+    ]
+  }
+}

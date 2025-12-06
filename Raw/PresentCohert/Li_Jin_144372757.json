@@ -1,0 +1,1286 @@
+{
+  "name": "Li Jin",
+  "author_ids": [
+    "144372757"
+  ],
+  "author_data": {
+    "authorId": "144372757",
+    "name": "Li Jin",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "6a349a85dc645146bfa274825651e1c01c5708a5",
+        "externalIds": {
+          "ArXiv": "2303.11646",
+          "DBLP": "journals/tcst/ChengTYJ24",
+          "DOI": "10.1109/TCST.2024.3387588",
+          "CorpusId": 257636778
+        },
+        "title": "Vehicle Sequencing at Signal-Free Intersections: Analytical Performance Guarantees Based on PDMP Formulation",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2303.11646",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.11646, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9307336",
+            "name": "Xiang-qin Cheng"
+          },
+          {
+            "authorId": "2180126178",
+            "name": "Weihong Tang"
+          },
+          {
+            "authorId": "47345461",
+            "name": "Ming Yang"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Signal-free intersections are a representative application of smart and connected vehicle technologies. Although extensive results have been developed for trajectory planning and autonomous driving, the formulation and evaluation of vehicle sequencing have not been well understood. In this article, we consider theoretical guarantees of macroscopic performance (i.e., capacity and delay) of typical sequencing policies at signal-free intersections. We model intersection traffic as a piecewise-deterministic Markov process (PDMP). We analytically characterize the intersection capacity regions and provide upper bounds on travel delay under three typical policies, viz. first-in-first-out (FIFO), min-switchover (MS), and longer-queue-first (LQF). We obtain these results by constructing policy-specific Lyapunov functions and computing mean drift of the PDMP. We also validate the results via a series of micro-simulation-based experiments."
+      },
+      {
+        "paperId": "d8c607c1988fbb2e80f149e5f8b0853ee2c7e7cd",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2301-00918",
+          "ArXiv": "2301.00918",
+          "DOI": "10.48550/arXiv.2301.00918",
+          "CorpusId": 255394048
+        },
+        "title": "Evaluation of Public Transit Systems under Short Random Service Suspensions: A Bulk-Service Queuing Approach",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2301.00918",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.00918, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "40914230",
+            "name": "Baichuan Mo"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "1990743",
+            "name": "H. Koutsopoulos"
+          },
+          {
+            "authorId": "2037126",
+            "name": "Z. Shen"
+          },
+          {
+            "authorId": "2125434853",
+            "name": "Jinhua Zhao"
+          }
+        ],
+        "abstract": "Baichuan Mo Department of Civil and Environmental Engineering, Massachusetts Institute of Technology, Cambridge, MA 02139, USA Li Jin* UMich Joint Institute, Shanghai Jiao Tong University, Shanghai 200240, China; Tandon School of Engineering, New York University, Brooklyn, NY 11201, USA Haris N. Koutsopoulos Department of Civil and Environmental Engineering, Northeastern University, Boston, MA 02115, USA Zuo-Jun Max Shen Department of Industrial Engineering and Operations Research, University of California, Berkeley, Berkeley, CA 94720, USA Jinhua Zhao Department of Urban Studies and Planning, Massachusetts Institute of Technology, Cambridge, MA 02139, USA"
+      },
+      {
+        "paperId": "e5a51a460fc08fcfb2280edc051388c3931d5994",
+        "externalIds": {
+          "DBLP": "journals/automatica/XieWJ24",
+          "ArXiv": "2301.11530",
+          "DOI": "10.1016/j.automatica.2023.111467",
+          "CorpusId": 256358494
+        },
+        "title": "Cost-aware defense for parallel server systems against reliability and security failures",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2301.11530",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.11530, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2203246146",
+            "name": "Qian Xie"
+          },
+          {
+            "authorId": "2110272663",
+            "name": "Jiayi Wang"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5b47acb349e8a64db9825918ec1b0fcbfc5424ba",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2204-08187",
+          "ArXiv": "2204.08187",
+          "DOI": "10.1109/CDC51059.2022.9992788",
+          "CorpusId": 248227354
+        },
+        "title": "Securing Signal-free Intersections against Strategic Jamming Attacks: A Macroscopic Approach",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2204.08187",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2204.08187, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115835272",
+            "name": "Yumeng Bai"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          },
+          {
+            "authorId": "2108077313",
+            "name": "Xudong Wang"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "We consider the security-by-design of a signal-free intersection for connected and autonomous vehicles in the face of strategic jamming attacks. We use a fluid model to characterize macroscopic traffic flow through the intersection, where the saturation rate is derived from a vehicle coordination algorithm. We model jamming attacks as sudden increase in communication latency induced on vehicle-to-infrastructure connectivity; such latency triggers the safety mode for vehicle coordination and thus reduces the intersection saturation rate. A strategic attacker selects the attacking rate, while a system operator selects key design parameters, either the saturation rate or the recovery rate. Both players’ actions induce technological costs and jointly determine the mean travel delay. By analyzing the equilibrium of the security game, we study the preferable level of investment in the intersection’s nominal discharging capability or recovery capability."
+      },
+      {
+        "paperId": "b8d4944e4f35b7b41740a9edfce154f81e5db76e",
+        "externalIds": {
+          "DOI": "10.23919/CCC55666.2022.9901939",
+          "CorpusId": 252851308
+        },
+        "title": "Analysis of Vehicle Sequencing at Smart Intersections: A PDMP Approach",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23919/CCC55666.2022.9901939?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23919/CCC55666.2022.9901939, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2187596361",
+            "name": "Q. Dai"
+          },
+          {
+            "authorId": "2187668862",
+            "name": "Jingye Lin"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "With the development of connected and autonomous vehicles (CAVs), signal-free intersections with both efficiency and safety is under great need. However, macroscopic performance metrics of smart intersections have not been well evaluated. In this paper, we model a signal-free intersection as a piecewise-deterministic Markov process. We use Foster-Lyapunov theory to analyze the macroscopic properties such as intersection capacity and waiting time of the system, and compare the performance of three typical sequencing policies: first-in-first-out (FIFO), minimal switch-over (MSO) and longer queue first (LQF). We reach the conclusion that MSO performs the best while LQF performs the worst. Finally, we apply the results to a numerical example to gain insights for sequencing policy design and validate the proposed model using simulation of urban mobility."
+      },
+      {
+        "paperId": "e69c1dca0665997659c32b845f922161e6c0d199",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2206-13441",
+          "ArXiv": "2206.13441",
+          "DOI": "10.1016/j.trc.2022.103955",
+          "CorpusId": 250072508
+        },
+        "title": "EMVLight: a Multi-agent Reinforcement Learning Framework for an Emergency Vehicle Decentralized Routing and Traffic Signal Control System",
+        "year": 2022,
+        "citationCount": 50,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2206.13441",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2206.13441, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49466406",
+            "name": "Haoran Su"
+          },
+          {
+            "authorId": "35367989",
+            "name": "Yaofeng Desmond Zhong"
+          },
+          {
+            "authorId": "2070774103",
+            "name": "Joseph Y. J. Chow"
+          },
+          {
+            "authorId": "32553531",
+            "name": "Biswadip Dey"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4a74cc5845f98978e753456e42876f56f115a93f",
+        "externalIds": {
+          "ArXiv": "2104.10823",
+          "DBLP": "journals/corr/abs-2104-10823",
+          "CorpusId": 233346891
+        },
+        "title": "Resilient Ramp Control for Highways Facing Stochastic Perturbations",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2104.10823, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "2119309204",
+            "name": "Yu Tang"
+          },
+          {
+            "authorId": "2835861",
+            "name": "A. Kurzhanskiy"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": "Highway capacity is often subject to stochastic perturbations due to the combined effects of weather, traffic mixture, driver behavior, etc. This paper is motivated by the need of a systematic approach to traffic control with performance guarantees in the face of such perturbations. We develop a novel control-theoretic method for designing perturbation-resilient ramp metering. We consider a cell-transmission model with 1) Markovian cell capacities and 2) buffers representing on-ramps and upstream mainline. Using this model, we analyze the stability of on-ramp queues by constructing piecewise Lyapunov functions that consider the nature of nonlinear traffic dynamics. Then, we design ramp controllers that guarantee bounds for throughput and queue sizes. We also formulate the problem of coordinated ramp metering as a bi-level optimization with non-convex inner sub-problems. To address the computational issue in solving this problem, we also consider localized and partially coordinated reformulations. A case study of a 18.1-km highway in Los Angeles, USA indicates a 8.3\\% (resp. 9.9\\%) reduction of vehicle-hours-traveled obtained by the localized (resp. partially coordinated) control, both outperforming the classical ALINEA and METALINE controllers."
+      },
+      {
+        "paperId": "913bdeb533533fff5374c2ac14181faca5e856a5",
+        "externalIds": {
+          "DOI": "10.23919/CCC52363.2021.9549973",
+          "CorpusId": 238416478
+        },
+        "title": "Analysis of a Markovian Queuing Model for High-Speed Signal-Free Intersections",
+        "year": 2021,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23919/CCC52363.2021.9549973?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23919/CCC52363.2021.9549973, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2065114654",
+            "name": "H. Dai"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Signal-free intersections for connected and autonomous vehicles (CAVs) is an emerging technology with significant efficiency and safety benefits. However, models for macroscopic performance evaluation and decision making have not been well developed. To address this, we consider a novel, analytical queuing model for CAV coordination at signal-free intersections. CAVs arrive at the intersection according to Poisson processes, and the service times are heterogeneous and sequencing-dependent. We use this model to quantitatively relate key operational parameters (vehicle speed/acceleration, inter-vehicle headway) to key performance metrics (throughput and delay). We apply the Foster-Lyapunov drift condition to obtain stability criteria, which leads to a lower bound for mean capacity and an upper bound for mean delay. We validate our model and results on a realistic microscopic simulation testbed. We also quantitatively estimate the performance improvement due to CAVs with respect to non-CAV intersections. Keywords: Connected and autonomous vehicles, signalfree intersections, piecewise-deterministic Markov processes, Lyapunov function."
+      },
+      {
+        "paperId": "faae5e9779eab5b415edbaa56bcfea8759d4357b",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2103-14202",
+          "ArXiv": "2103.14202",
+          "CorpusId": 232379982
+        },
+        "title": "A Hybrid Queuing Model for Coordinated Vehicle Platooning on Mixed-Autonomy Highways: Training and Validation",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.14202, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49466406",
+            "name": "Haoran Su"
+          },
+          {
+            "authorId": "2099823600",
+            "name": "Zhen Ji"
+          },
+          {
+            "authorId": "1679177",
+            "name": "K. Johansson"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Platooning of connected and autonomous vehicles (CAVs) is an emerging technology with a strong potential for throughput improvement and fuel reduction. Adequate macroscopic models are critical for system-level efficiency and reliability of platooning. In this paper, we consider a hybrid queuing model for a mixed-autonomy highway section and develop an easy-to-use training algorithm. The model predicts CAV and non-CAV counts according to the traffic demand as well as key parameters of the highway section. The training algorithm learns the highway parameters from observed data in real time. We test the model and the algorithm in Simulation of Urban Mobility (SUMO) and show that the prediction error is around 15% in a stationary setting and around 25% in a non-stationary setting. We also show that the trained model leads to a platoon headway regulation policy very close to the simulated optimum. The proposed model and algorithm can directly support model-predictive decision-making for platooning in mixed autonomy."
+      },
+      {
+        "paperId": "fb5bf1a2fafc9e227568e06650e3c95b4dc86e9b",
+        "externalIds": {
+          "CorpusId": 253100906
+        },
+        "title": "Resilience of Public Transit Systems Under Short Random Service Suspensions: A Bulk-Service Queue Model",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "40914230",
+            "name": "Baichuan Mo"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "2072601186",
+            "name": "M. Shen"
+          },
+          {
+            "authorId": "1990743",
+            "name": "H. Koutsopoulos"
+          },
+          {
+            "authorId": "2125434853",
+            "name": "Jinhua Zhao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3646f7604e5c2f095ebee9967d1a4f0aaa9b3181",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2003-01025",
+          "ArXiv": "2003.01025",
+          "MAG": "3007463476",
+          "CorpusId": 211678143
+        },
+        "title": "V2I Connectivity-Based Dynamic Queue-Jumper Lane for Emergency Vehicles: An Approximate Dynamic Programming Approach",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2003.01025, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49466406",
+            "name": "Haoran Su"
+          },
+          {
+            "authorId": "47822589",
+            "name": "Joseph Y. J. Chow"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Emergency vehicle (EV) service is a key function of cities and is exceedingly challenging due to urban traffic congestion. A key contributor to EV service delay is the lack of communication and cooperation between vehicles blocking EVs. In this paper, we study the improvement of EV service using vehicle-to-vehicle connectivity. We consider the establishment of dynamic queue jumper lanes (DQJLs) based on real-time coordination of connected vehicles. We develop a novel stochastic dynamic programming formulation for the DQJL problem, which explicitly account for the uncertainty of drivers' reaction to approaching EVs. We propose a deep neural network-based approximate dynamic programming (ADP) algorithm that efficiently computes the optimal coordination instructions. We also validate our approach on a micro-simulation testbed using Simulation On Urban Mobility (SUMO)."
+      },
+      {
+        "paperId": "458c9e2a96bff453448a8b093fecda0b75ee42ac",
+        "externalIds": {
+          "MAG": "3096133887",
+          "ArXiv": "2002.08164",
+          "DBLP": "journals/tac/JinCJA21",
+          "DOI": "10.1109/TAC.2020.3034871",
+          "CorpusId": 211171886
+        },
+        "title": "Analysis and Design of Vehicle Platooning Operations on Mixed-Traffic Highways",
+        "year": 2020,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/tac.2020.3034871",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2002.08164, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "3239856",
+            "name": "Mladen Čičić"
+          },
+          {
+            "authorId": "1679177",
+            "name": "K. Johansson"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": "Platooning of connected and autonomous vehicles (CAVs) has a significant potential for throughput improvement. However, the interaction between CAVs and non-CAVs may limit the practically attainable improvement due to platooning. To better understand and address this limitation, we introduce a new fluid model of mixed-autonomy traffic flow and use this model to analyze and design platoon coordination strategies. We propose a tandem-link fluid model that considers randomly arriving platoons sharing highway capacity with non-CAVs. We derive verifiable conditions for stability of the fluid model by analyzing an underlying M/D/1 queuing process and establishing a Foster–Lyapunov drift condition for the fluid model. These stability conditions enable a quantitative analysis of highway throughput under various scenarios. The model is useful for designing platoon coordination strategies that maximize throughput and minimize delay. Such coordination strategies are provably optimal in the fluid model and are practically relevant. We also validate our results using standard macroscopic (cell transmission model) and microscopic (simulation for urban mobility) simulation models."
+      },
+      {
+        "paperId": "58e0e6eb47cb5ba558aa601235ba50c2272b587e",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2008-00335",
+          "MAG": "3046269747",
+          "ArXiv": "2008.00335",
+          "CorpusId": 220936194
+        },
+        "title": "V2I Connectivity-Based Dynamic Queue-Jump Lane for Emergency Vehicles: A Deep Reinforcement Learning Approach",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2008.00335, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49466406",
+            "name": "Haoran Su"
+          },
+          {
+            "authorId": "46749263",
+            "name": "Kejian Shi"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "47822589",
+            "name": "Joseph Y. J. Chow"
+          }
+        ],
+        "abstract": "Emergency vehicle (EMV) service is a key function of cities and is exceedingly challenging due to urban traffic congestion. A main reason behind EMV service delay is the lack of communication and cooperation between vehicles blocking EMVs. In this paper, we study the improvement of EMV service under V2I connectivity. We consider the establishment of dynamic queue jump lanes (DQJLs) based on real-time coordination of connected vehicles. We develop a novel Markov decision process formulation for the DQJL problem, which explicitly accounts for the uncertainty of drivers' reaction to approaching EMVs. We propose a deep neural network-based reinforcement learning algorithm that efficiently computes the optimal coordination instructions. We also validate our approach on a micro-simulation testbed using Simulation of Urban Mobility (SUMO). Validation results show that with our proposed methodology, the centralized control system saves approximately 15\\% EMV passing time than the benchmark system."
+      },
+      {
+        "paperId": "70188afc8dd6bf9c49c36b5df5bf33788b656008",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2009-13373",
+          "MAG": "3088171458",
+          "ArXiv": "2009.13373",
+          "DOI": "10.23919/ACC50511.2021.9482689",
+          "CorpusId": 221970212
+        },
+        "title": "Latency-Robust Control of High-Speed Signal-Free Intersections",
+        "year": 2020,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2009.13373",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2009.13373, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152803236",
+            "name": "Yang Liu"
+          },
+          {
+            "authorId": "1972010016",
+            "name": "Zev Nicolai-Scanio"
+          },
+          {
+            "authorId": "144073377",
+            "name": "Zhong-Ping Jiang"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "High-speed signal-free intersections are a novel urban traffic operation enabled by connected and autonomous vehicles. However, the impact of communication latency on intersection performance has not been well understood. In this paper, we consider vehicle coordination at signal-free intersections with latency. We focus on two questions: (i) how to ensure latency-resiliency of the coordination algorithm, and (ii) how latency affects the intersection's capacity. We consider a trajectory-based model with bounded speed uncertainties. Latency leads to uncertain state observation. We propose a piecewise-linear control law that ensures safety (avoidance of interference) as long as the initial condition is safe. We also analytically quantify the throughput that the proposed control can attain in the face of latency."
+      },
+      {
+        "paperId": "8f574a25157579da84287523851eba8925f1ad5b",
+        "externalIds": {
+          "DBLP": "journals/tcns/XieJ22",
+          "MAG": "3108413371",
+          "ArXiv": "2011.11788",
+          "DOI": "10.1109/TCNS.2022.3145752",
+          "CorpusId": 227152587
+        },
+        "title": "Stabilizing Queuing Networks With Model Data-Independent Control",
+        "year": 2020,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2011.11788",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2011.11788, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9326516",
+            "name": "Qiang-Jun Xie"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Classical queuing network control strategies typically rely on accurate knowledge of model data, i.e., arrival and service rates. However, such data are not always available and may be time-variant. To address this challenge, we consider a class of model data-independent (MDI) control policies that only rely on traffic state observation and network topology. In this article, we focus on the MDI control policies that can stabilize multiclass Markovian queuing networks under centralized and decentralized policies. Control actions include routing, sequencing, and holding. By expanding the routes and constructing piecewise-linear test functions, we derive an easy-to-use criterion to check the stability of a multiclass network under a given MDI policy. For stabilizable multiclass networks, we show that a centralized, stabilizing MDI policy exists. For stabilizable single-class networks, we further show that a decentralized, stabilizing MDI policy exists. In addition, for both settings, we construct explicit policies that attain maximal throughput and present numerical examples to illustrate the results."
+      },
+      {
+        "paperId": "c15da48a86657c8108e5a11503a6415d488b1843",
+        "externalIds": {
+          "ArXiv": "2004.00159",
+          "DBLP": "journals/tac/TangJ24",
+          "DOI": "10.1109/TAC.2023.3349303",
+          "CorpusId": 214743285
+        },
+        "title": "Resilient Control of Dynamic Flow Networks Subject to Stochastic Cyber-Physical Disruptions",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.00159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2119309204",
+            "name": "Yu Tang"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Modern network systems, such as transportation and communication systems, are prone to cyber-physical disruptions and thus suffer efficiency loss. This article studies network resiliency, in terms of throughput, and develops resilient control to improve throughput. We consider single-commodity networks that admit congestion propagation. We also apply a Markov process to model disruption switches. For throughput analysis, we first use insights into congestion spillback to propose novel Lyapunov functions and then exploit monotone network dynamics to reduce computational costs of verifying stability conditions. For control design, we show that 1) for a network with infinite link storage space, there exists an open-loop control that attains the min-expected-cut capacity; 2) for a network with observable disruptions that restrict maximum sending and/or receiving flows, there exists a mode-dependent control that attains the expected-min-cut capacity; 3) for general networks, there exists a closed-loop control with throughput guarantees. We also derive lower bounds of resiliency scores for a set of numerical examples and verify resiliency improvement with our method."
+      },
+      {
+        "paperId": "d59ad87373b672fa60579094d02afb44a90587ef",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2009-12938",
+          "ArXiv": "2009.12938",
+          "MAG": "3087779327",
+          "CorpusId": 221970672
+        },
+        "title": "Analysis of a Markovian Queuing Model for Autonomous Signal-Free Intersection",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2009.12938, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2065114654",
+            "name": "H. Dai"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "We consider a novel, analytical queuing model for vehicle coordination at signal-free intersections. Vehicles arrive at an intersection according to Poisson processes, and the crossing times are constants dependent of vehicle types. We use this model to quantitatively relate key operational parameters (vehicle speed/acceleration, inter-vehicle headway) to key performance metrics (throughput and delay) under the first-come-first-serve rule. We use the Foster-Lyapunov drift condition to obtain stability criteria and an upper bound for average time delay. Based on these results, we compare the efficiency of signal free intersections with conventional vehicles and with connected and autonomous vehicles. We also validate our results in Simulation of Urban Mobility (SUMO)."
+      },
+      {
+        "paperId": "e0beb2cf718a7f571f5f7cc20999d7f3b0f13599",
+        "externalIds": {
+          "ArXiv": "2003.13067",
+          "DBLP": "journals/corr/abs-2003-13067",
+          "MAG": "3013502906",
+          "DOI": "10.1016/j.trb.2021.06.009",
+          "CorpusId": 214713804
+        },
+        "title": "Optimizing Coordinated Vehicle Platooning: An Analytical Approach Based on Stochastic Dynamic Programming",
+        "year": 2020,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2003.13067",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2003.13067, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "13736477",
+            "name": "Xincheng Xiong"
+          },
+          {
+            "authorId": "2071397347",
+            "name": "Junyi Sha"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ed0cf7a462dcb9317bc0f108a7c87a7863795e04",
+        "externalIds": {
+          "MAG": "3108583319",
+          "DBLP": "journals/at/GugatHJ20",
+          "DOI": "10.1515/auto-2020-0071",
+          "CorpusId": 227217250
+        },
+        "title": "Closed loop control of gas flow in a pipe: stability for a transient model",
+        "year": 2020,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1515/auto-2020-0071?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1515/auto-2020-0071, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1733562",
+            "name": "M. Gugat"
+          },
+          {
+            "authorId": "1775966",
+            "name": "Falk M. Hante"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Abstract This contribution focuses on the analysis and control of friction-dominated flow of gas in pipes. The pressure in the gas flow is governed by a partial differential equation that is a doubly nonlinear parabolic equation of p-Laplace type, where p = 3 2 p=\\frac{3}{2}. Such equations exhibit positive solutions, finite speed of propagation and satisfy a maximum principle. The pressure is fixed on one end (upstream), and the flow is specified on the other end (downstream). These boundary conditions determine a unique steady equilibrium flow. We present a boundary feedback flow control scheme, that ensures local exponential stability of the equilibrium in an L 2 {L^{2}}-sense. The analysis is done both for the PDE system and an ODE system that is obtained by a suitable spatial semi-discretization. The proofs are based upon suitably chosen Lyapunov functions."
+      },
+      {
+        "paperId": "0b5a46a5dc21b808e4a508714f396d63820f9a14",
+        "externalIds": {
+          "MAG": "2942604248",
+          "ArXiv": "1905.02100",
+          "CorpusId": 146120825
+        },
+        "title": "Analyzing a Tandem Fluid Queueing Model with Stochastic Capacity and Spillback",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.02100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": "The tandem fluid queueing model is a useful tool for performance analysis and control design for a variety of transportation systems. In this article, we study the joint impact of stochastic capacity and spillback on the long-time properties of this model. Our analysis focuses on the system of two fluid queueing links in series. The upstream link has a constant capacity (saturation rate) and an infinite buffer size. The downstream link has a stochastic capacity and a finite buffer size. Queue spillback occurs when the the downstream link is full. We derive a necessary condition and a sufficient condition for the total queue length to be bounded on average. The necessary (resp. sufficient) condition leads to an upper (resp. lower) bound for the throughput of the two-link system. Using our results, we analyze the sensitivity of throughput of the two-link system with respect to the frequency and intensity of capacity disruptions, and to the buffer size. In addition, we discuss how our analysis can be extended to feedback-controlled systems and to networks consisting of merges and splits."
+      },
+      {
+        "paperId": "18d2916a069d04bb8da08969a7c57b8701d2f676",
+        "externalIds": {
+          "MAG": "2966553122",
+          "DBLP": "journals/tits/CicicXJJ22",
+          "ArXiv": "1907.13049",
+          "DOI": "10.1109/tits.2021.3088775",
+          "CorpusId": 198985875
+        },
+        "title": "Coordinating Vehicle Platoons for Highway Bottleneck Decongestion and Throughput Improvement",
+        "year": 2019,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1907.13049",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1907.13049, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3239856",
+            "name": "Mladen Čičić"
+          },
+          {
+            "authorId": "13736477",
+            "name": "Xincheng Xiong"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "1679177",
+            "name": "K. Johansson"
+          }
+        ],
+        "abstract": "Truck platooning is a technology that is expected to become widespread in the coming years. Apart from the numerous benefits that it brings, its potential effects on the overall traffic situation need to be studied further, especially at bottlenecks and ramps. Assuming we can control the platoons from the infrastructure, they can be used as controlled moving bottlenecks, actuating control actions on the rest of the traffic, and potentially improving the throughput of the whole system. In this work, we use a tandem queueing model with moving bottlenecks as a prediction model to calculate control actions for the platoons. We use platoon speeds and formations as control inputs, and design a control law for throughput improvement of a highway section with a stationary bottleneck. By postponing and shaping the inflow to the bottleneck, we are able to avoid capacity drop, which significantly reduces the total time spent of all vehicles. We derived the estimated improvement in throughput that is achieved by applying the proposed control law, and tested it in a simulation study, with multi-class cell transmission model with platoons used as the simulation model, finding that the median delay of all vehicles is reduced by 75.6% compared to the uncontrolled case. Notably, although they are slowed down while actuating control actions, platooned vehicles experience less delay compared to the uncontrolled case, since they avoid going through congestion at the bottleneck."
+      },
+      {
+        "paperId": "33bf2d16d2a123f3f1eb61953b137cf5ac683cf8",
+        "externalIds": {
+          "MAG": "3011139909",
+          "DBLP": "conf/cdc/JinW19",
+          "ArXiv": "1903.05510",
+          "DOI": "10.1109/CDC40024.2019.9028934",
+          "CorpusId": 119670671
+        },
+        "title": "Behavior and Management of Stochastic Multiple-Origin-Destination Traffic Flows Sharing a Common Link",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1903.05510",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1903.05510, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "49021114",
+            "name": "Yining Wen"
+          }
+        ],
+        "abstract": "In transportation systems (e.g. highways, railways, airports), traffic flows with distinct origin-destination pairs usually share common facilities and interact extensively. Such interaction is typically stochastic due to natural fluctuations in the traffic flows. In this paper, we study the interaction between multiple traffic flows and propose intuitive but provably efficient control algorithms based on modern sensing and actuating capabilities. We decompose the problem into two sub-problems: the impact of a merging junction and the impact of a diverging junction. We use a fluid model to show that (i) appropriate choice of priority at the merging junction is decisive for stability of the upstream queues and (ii) discharging priority at the diverging junction does not affect stability. We also illustrate the insights of our analysis via an example of management of multi-class traffic flows with platooning."
+      },
+      {
+        "paperId": "33f1caf313d21e8d9f3e18f8fcdb98f555e37665",
+        "externalIds": {
+          "MAG": "2976504745",
+          "DBLP": "journals/corr/abs-1909-11040",
+          "ArXiv": "1909.11040",
+          "DOI": "10.23919/ACC45564.2020.9147588",
+          "CorpusId": 202734627
+        },
+        "title": "Resilience of Dynamic Routing in the Face of Recurrent and Random Sensing Faults",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1909.11040",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1909.11040, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9326516",
+            "name": "Qiang-Jun Xie"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Feedback dynamic routing is a commonly used control strategy in transportation systems. This class of control strategies rely on real-time information about the traffic state in each link. However, such information may not always be observable due to temporary sensing faults. In this article, we consider dynamic routing over two parallel routes, where the sensing on each link is subject to recurrent and random faults. The faults occur and clear according to a finite-state Markov chain. When the sensing is faulty on a link, the traffic state on that link appears to be zero to the controller. Building on the theories of Markov processes and monotone dynamical systems, we derive lower and upper bounds for the resilience score, i.e. the guaranteed throughput of the network, in the face of sensing faults by establishing stability conditions for the network. We use these results to study how a variety of key parameters affect the resilience score of the network. The main conclusions are: (i) Sensing faults can reduce throughput and destabilize a nominally stable network; (ii) A higher failure rate does not necessarily reduce throughput, and there may exist a worst rate that minimizes throughput; (iii) Higher correlation between the failure probabilities of two links leads to greater throughput; (iv) A large difference in capacity between two links can result in a drop in throughput."
+      },
+      {
+        "paperId": "391ab63c786f861e9f1f8525b25c5c85ef708e12",
+        "externalIds": {
+          "ArXiv": "1908.02405",
+          "MAG": "2964680776",
+          "DBLP": "journals/corr/abs-1908-02405",
+          "CorpusId": 199472726
+        },
+        "title": "Evaluation of Headway Threshold-based Coordinated Platooning over a Cascade of Highway Junctions",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1908.02405, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "13736477",
+            "name": "Xincheng Xiong"
+          },
+          {
+            "authorId": "1391165199",
+            "name": "Teze Wang"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Platooning of vehicles with coordinated adaptive cruise control (CACC) capabilities is a promising technology with a strong potential for fuel savings and congestion mitigation. Although some researchers have studied the vehicle-level fuel savings of platooning, few have considered the system-level benefits. This paper evaluates vehicle platooning as a fuel-reduction method and propose a hierarchical control system. We particularly focus on the impact of platooning coordination algorithm on system-wide benefits. The main task of platooning coordination is to regulate the times at which multiple vehicles arrive at a particular junction: these vehicles can platoon only if they meet (i.e. arrive within a common time interval) at the junction. We use a micro-simulation model to evaluate a class of threshold-based coordination strategies and derive insights about the trade-off between the fuel savings due to air drag reduction in platoons and the extra fuel consumption due to the coordination (i.e. acceleration of some vehicles to catch up with the leading ones). The model is calibrated using real traffic data of a section of Interstate 210 in the Los Angeles metropolitan area. We study the relation between key decision variables, including the platooning threshold and the coordination radius, and key performance metric, fuel consumption."
+      },
+      {
+        "paperId": "4afba596281ad40dde9313487c9c0f7df935caf8",
+        "externalIds": {
+          "ArXiv": "1903.06741",
+          "MAG": "3011154083",
+          "DBLP": "conf/cdc/XiongXJ19",
+          "DOI": "10.1109/CDC40024.2019.9029179",
+          "CorpusId": 81980951
+        },
+        "title": "Analysis of a Stochastic Model for Coordinated Platooning of Heavy-duty Vehicles",
+        "year": 2019,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1903.06741",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1903.06741, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "13736477",
+            "name": "Xincheng Xiong"
+          },
+          {
+            "authorId": "88193821",
+            "name": "Erdong Xiao"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "Platooning of heavy-duty vehicles (HDVs) is a key component of smart and connected highways and is expected to bring remarkable fuel savings and emission reduction. In this paper, we study the coordination of HDV platooning on a highway section. We model the arrival of HDVs as a Poisson process. Multiple HDVs are merged into one platoon if their headways are below a given threshold. The merging is done by accelerating the following vehicles to catch up with the leading ones. We characterize the following random variables: (i) platoon size, (ii) headway between platoons, and (iii) travel time increment due to platoon formation. We formulate and solve an optimization problem to determine the headway threshold for platooning that leads to minimal cost (time plus fuel). We also compare our results with that from Simulation of Urban MObility (SUMO)."
+      },
+      {
+        "paperId": "ca49d4fccb6bd159b0b6e8a5ddaafeff7a089c4f",
+        "externalIds": {
+          "MAG": "2943641664",
+          "DBLP": "journals/corr/abs-1904-12988",
+          "ArXiv": "1904.12988",
+          "DOI": "10.1109/tits.2020.3004406",
+          "CorpusId": 140212543
+        },
+        "title": "Resilient UAV Traffic Congestion Control Using Fluid Queuing Models",
+        "year": 2019,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/tits.2020.3004406",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1904.12988, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3164759",
+            "name": "Jiazhen Zhou"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "2144549940",
+            "name": "Xiao Wang"
+          },
+          {
+            "authorId": "2056368",
+            "name": "Dengfeng Sun"
+          }
+        ],
+        "abstract": "In this paper, we address the issue of congestion in future Unmanned Aerial Vehicle (UAVs) traffic system in uncertain weather. We treat the traffic of UAVs as fluid queues, and introduce models for traffic dynamics at three basic traffic components: single link, tandem link, and merge link. The impact of weather uncertainty is captured as fluctuation of the saturation rate of fluid queue discharge (capacity). The uncertainty is assumed to follow a continuous-time Markov process. We define the resilience of the UAV traffic system as the long-run stability of the traffic queues and the optimal throughput strategy under uncertainties. We derive the necessary and sufficient conditions for the stabilities of the traffic queues in the three basic traffic components. Both conditions can be easily verified in practice. The optimal throughput can be calculated via the stability conditions. Our results offer strong insight and tool for designing flows in the UAV traffic system that is resilient against weather uncertainty."
+      },
+      {
+        "paperId": "e341fdd8c9e75fa67e84f5f217ac912870b43a1c",
+        "externalIds": {
+          "MAG": "2977068192",
+          "DBLP": "journals/corr/abs-1909-11199",
+          "ArXiv": "1909.11199",
+          "DOI": "10.23919/ACC45564.2020.9147745",
+          "CorpusId": 202750340
+        },
+        "title": "Security Risk Analysis of the Shorter-Queue Routing Policy for Two Symmetric Servers",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1909.11199",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1909.11199, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2119309204",
+            "name": "Yu Tang"
+          },
+          {
+            "authorId": "49021114",
+            "name": "Yining Wen"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          }
+        ],
+        "abstract": "In this article, we study the classical shortest queue problem under the influence of malicious attacks, which is relevant to a variety of engineering system including transportation, manufacturing, and communications. We consider a homogeneous Poisson arrival process of jobs and two parallel exponential servers with symmetric service rates. A system operator route incoming jobs to the shorter queue; if the queues are equal, the job is routed randomly. A malicious attacker is able to intercept the operator’s routing instruction and overwrite it with a randomly generated one. The operator is able to defend individual jobs to ensure correct routing. Both attacking and defending induce technological costs. The attacker’s (resp. operator’s) decision is the probability of attacking (resp. defending) the routing of each job. We first quantify the queuing cost for given strategy profiles by deriving a theoretical upper bound for the cost. Then, we formulate a non-zero-sum attacker-defender game, characterize the equilibria in multiple regimes, and quantify the security risk. We find that the attacker’s best strategy is either to attack all jobs or not to attack, and the defender’s strategy is strongly influenced by the arrival rate of jobs. Finally, as a benchmark, we compare the security risks of the feedback-controlled system to a corresponding open-loop system with Bernoulli routing. We show that the shorter-queue policy has a higher (resp. lower) security risk than the Bernoulli policy if the demand is lower (resp. higher) than the service rate of one server."
+      },
+      {
+        "paperId": "2a34ab91a31e948ccdf84ded8a05edbba72501d2",
+        "externalIds": {
+          "MAG": "2925311874",
+          "DBLP": "conf/hybrid/JinCAJ18",
+          "DOI": "10.1145/3178126.3178146",
+          "CorpusId": 4551277
+        },
+        "title": "Modeling the Impact of Vehicle Platooning on Highway Congestion: A Fluid Queuing Approach",
+        "year": 2018,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3178126.3178146",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3178126.3178146?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3178126.3178146, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "3239856",
+            "name": "Mladen Čičić"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          },
+          {
+            "authorId": "1679177",
+            "name": "K. Johansson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "85080b6251bfc7a03c64dc8627ff5fe9fc0f1742",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-1809-07610",
+          "MAG": "2890169217",
+          "ArXiv": "1809.07610",
+          "CorpusId": 52308636
+        },
+        "title": "Throughput-Improving Control of Highways Facing Stochastic Perturbations",
+        "year": 2018,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1809.07610, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "2835861",
+            "name": "A. Kurzhanskiy"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": "In this paper, we study the problem of traffic management in highways facing stochastic perturbations. To model the macroscopic traffic flow under perturbations, we use cell-transmission model with Markovian capacities. The decision variables are: (i) the admissible flow through each on-ramp, and (ii) whether individual on-ramps are metered to prioritize the mainline traffic or not. The objective is to maximize the throughput while ensuring that on-ramp queues remain bounded on average. We develop a computational approach to solving this stability-constrained, throughput-maximization problem. We establish a mixed-integer linear program for throughput maximization and construct an algorithm that gives the optimal solution in particular settings. We illustrate the performance benefits of the proposed approach through a computational study on a segment of Interstate 210 in California, USA."
+      },
+      {
+        "paperId": "9fe6e97c77f48599eddcb0e4b70901c8c02e87d7",
+        "externalIds": {
+          "MAG": "2964227028",
+          "DBLP": "journals/tac/JinA18",
+          "DOI": "10.1109/TAC.2018.2808044",
+          "CorpusId": 53080606
+        },
+        "title": "Stability of Fluid Queueing Systems With Parallel Servers and Stochastic Capacities",
+        "year": 2018,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/tac.2018.2808044",
+          "status": "HYBRID",
+          "license": "publisher-specific, author manuscript",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TAC.2018.2808044?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TAC.2018.2808044, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": "This note introduces a piecewise-deterministic queueing (PDQ) model to study the stability of traffic queues in parallel-link transportation systems facing stochastic capacity fluctuations. The saturation rate (capacity) of the PDQ model switches between a finite set of modes according to a Markov chain, and link inflows are controlled by a state-feedback policy. A PDQ system is stable only if a lower bound on the time-average link inflows does not exceed the corresponding time-average saturation rate. Furthermore, a PDQ system is stable if the following two conditions hold: the nominal mode's saturation rate is high enough that all queues vanish in this mode, and a bilinear matrix inequality involving an underestimate of the discharge rates of the PDQ in individual modes is feasible. The stability conditions can be strengthened for two-mode PDQs. These results can be used for design of routing policies that guarantee stability of traffic queues under stochastic capacity fluctuations."
+      },
+      {
+        "paperId": "acc88dda6dddaf62ad579e8728b71ef9a63b3d5b",
+        "externalIds": {
+          "MAG": "2950770425",
+          "DBLP": "journals/corr/abs-1803-08415",
+          "ArXiv": "1803.08415",
+          "DOI": "10.1109/CDC.2018.8619109",
+          "CorpusId": 4110192
+        },
+        "title": "Signaling Game-based Misbehavior Inspection in V2I-enabled Highway Operations",
+        "year": 2018,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1803.08415",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1803.08415, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2220759",
+            "name": "Manxi Wu"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          },
+          {
+            "authorId": "1805753",
+            "name": "Patrick Jaillet"
+          }
+        ],
+        "abstract": "Vehicle-to-Infrastructure (V2I) communications are increasingly supporting highway operations such as electronic toll collection, carpooling, and vehicle platooning. In this paper we study the incentives of strategic misbehavior by individual vehicles who can exploit the security vulnerabilities in V2I communications and negatively impact the highway operations. We consider a V2I-enabled highway segment facing two classes of vehicles (agent populations), each with an authorized access to one server (subset of lanes). Vehicles are strategic in that they can misreport their class (type) to the system operator and get an unauthorized access to the server dedicated to the other class. This misbehavior causes additional congestion externality on the compliant vehicles, and thus, needs to be deterred. We focus on an environment where the operator is able to inspect the vehicles for misbehavior. The inspection is costly and successful detection incurs a fine on the misbehaving vehicle. We formulate a signaling game to study the strategic interaction between the vehicle classes and the operator. Our equilibrium analysis provides conditions on the cost parameters that govern the vehicles' incentive to misbehave or not. We also determine the operator's equilibrium inspection strategy."
+      },
+      {
+        "paperId": "3a41451a4cdadb1b80949d38ffc44571a4c50b2f",
+        "externalIds": {
+          "MAG": "2605643765",
+          "CorpusId": 53504370
+        },
+        "title": "Calibration of a Macroscopic Traffic Flow Model with Stochastic Saturation Rates",
+        "year": 2017,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "33ed45759c7649207e09a196c9749e86b1610e1f",
+        "externalIds": {
+          "ArXiv": "1604.02008",
+          "CorpusId": 3345947
+        },
+        "title": "Stability and Control of Piecewise-Deterministic Queueing Systems",
+        "year": 2016,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1604.02008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": "We consider a piecewise-deterministic queueing (PDQ) model to study traffic queues due to stochastic capacity fluctuations in transportation facilities. The saturation rate (capacity) of the PDQ model switches between a finite set of values (modes) according to a Markov chain. The inflow to the PDQ is controlled by a state-feedback policy. The main results of this article are stability conditions of PDQs, i.e. conditions under which the distribution of the queue length converges to a unique invariant probability measure. On one hand, a necessary condition for stability is that the average inflow does not exceed the average saturation rate. On the other hand, based on the Foster-Lyapunov criteria, we derive a sufficient condition that requires a bilinear matrix inequality to admit positive solutions and the invariant probability measure to be unique. We also study the rate of convergence for stable PDQs. Furthermore, for PDQs with two modes, a necessary and sufficient condition for stability is available. In addition, we present examples for the stability analysis of feedback control policies for single PDQs as well as a network of two PDQ links in parallel."
+      },
+      {
+        "paperId": "63e48ce4fc5945ace55033563976362e24d5d68c",
+        "externalIds": {
+          "MAG": "2340309757",
+          "CorpusId": 18051379
+        },
+        "title": "Stability and Control of Piecewise-Deterministic Queueing Networks",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "74eb441e0477c80309ecd324964d5a4b834b12ac",
+        "externalIds": {
+          "MAG": "2964132493",
+          "DBLP": "journals/tac/JinA19",
+          "ArXiv": "1601.00204",
+          "DOI": "10.1109/TAC.2018.2822872",
+          "CorpusId": 11640166
+        },
+        "title": "Analysis of a Stochastic Switching Model of Freeway Traffic Incidents",
+        "year": 2016,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/tac.2018.2822872",
+          "status": "HYBRID",
+          "license": "publisher-specific, author manuscript",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1601.00204, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": "This paper introduces a model for freeway traffic dynamics under stochastic capacity-reducing incidents, and provides insights for freeway incident management by analyzing long-time (stability) properties of the proposed model. Incidents on a multicell freeway are modeled by reduction in capacity at the affected freeway sections, which occur and clear according to a Markov chain. We develop conditions under which the traffic queue induced by stochastic incidents is bounded. A necessary condition is that the demand must not exceed the time-average capacity adjusted for spillback. A sufficient condition, in the form of a set of bilinear inequalities, is also established by constructing a Lyapunov function and applying the classical Foster–Lyapunov drift condition. Both conditions can be easily verified for realistic instances of the stochastic incident model. Our analysis relies on the construction of a globally attracting invariant set, and exploits the properties of the traffic flow dynamics. We use our results to analyze the impact of stochastic capacity fluctuation (frequency, intensity, and spatial correlation) on the throughput of a freeway segment."
+      },
+      {
+        "paperId": "5c6c59ec67b26b16c3c15b4d6747b5429ac851ef",
+        "externalIds": {
+          "MAG": "2529612018",
+          "DOI": "10.2514/ATCQ.22.3.251",
+          "CorpusId": 17820253
+        },
+        "title": "Evaluation of Fuel Benefits Depending on Continuous Descent Approach Procedures",
+        "year": 2014,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/ATCQ.22.3.251?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/ATCQ.22.3.251, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146246634",
+            "name": "Yi Cao"
+          },
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "2072556311",
+            "name": "N. V. Nguyen"
+          },
+          {
+            "authorId": "152596967",
+            "name": "S. Landry"
+          },
+          {
+            "authorId": "2056368",
+            "name": "Dengfeng Sun"
+          },
+          {
+            "authorId": "50378770",
+            "name": "J. Post"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "af6992d9796fedc50392361e810dcb4929b11aeb",
+        "externalIds": {
+          "DBLP": "conf/cdc/JinA14",
+          "MAG": "2028822303",
+          "DOI": "10.1109/CDC.2014.7039649",
+          "CorpusId": 29473636
+        },
+        "title": "A piecewise-deterministic Markov model of freeway accidents",
+        "year": 2014,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CDC.2014.7039649?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CDC.2014.7039649, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "35666735",
+            "name": "Saurabh Amin"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "606755271fd454f6384954d9c066b322196f12f6",
+        "externalIds": {
+          "MAG": "2168512591",
+          "DOI": "10.2514/1.C032000",
+          "CorpusId": 15431430
+        },
+        "title": "Investigation of Potential Fuel Savings Due to Continuous-Descent Approach",
+        "year": 2013,
+        "citationCount": 57,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/1.C032000?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/1.C032000, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144372757",
+            "name": "Li Jin"
+          },
+          {
+            "authorId": "2146246634",
+            "name": "Yi Cao"
+          },
+          {
+            "authorId": "2056368",
+            "name": "Dengfeng Sun"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,1584 @@
+{
+  "name": "Min Qiu",
+  "author_ids": [
+    "50563238"
+  ],
+  "author_data": {
+    "authorId": "50563238",
+    "name": "Min Qiu",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "2c8096b1f359a3bad3ee71fdedf7afc9d870ad78",
+        "externalIds": {
+          "ArXiv": "2507.01685",
+          "DBLP": "journals/corr/abs-2507-01685",
+          "DOI": "10.1109/ITW62417.2025.11240476",
+          "CorpusId": 280113237
+        },
+        "title": "Half Spatially Coupled Turbo-Like Codes",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.01685, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107942570",
+            "name": "Xiaowei Wu"
+          },
+          {
+            "authorId": "145431996",
+            "name": "Lei Yang"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2374419358",
+            "name": "Chong Han"
+          },
+          {
+            "authorId": "2277675355",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "This paper presents a new class of spatially coupled turbo-like codes (SC-TCs), namely half spatially coupled braided convolutional codes (HSC-BCCs) and half spatially coupled parallel concatenated codes (HSC-PCCs). Different from the conventional SC-TCs, the proposed codes have simpler and deterministic coupling structures. Most notably, the coupling of HSC-BCCs is performed by re-encoding the whole coupling sequence in the component encoder of one time instant, rather than spreading the coupling bits to component encoders of multiple time instants. This simplification not only addresses the window decoding threshold loss issue in existing BCCs, but also allows the proposed codes to attain very close-to-capacity performance with a coupling memory as small as 2. Both theoretical and numerical results are provided to demonstrate the performance advantages of the proposed codes over existing spatially coupled codes."
+      },
+      {
+        "paperId": "42ec6623412f968630c3895c418c30b4a7ee1a33",
+        "externalIds": {
+          "DBLP": "conf/icc/HuangSYQA25",
+          "DOI": "10.1109/ICC52391.2025.11161877",
+          "CorpusId": 281605989
+        },
+        "title": "Orthogonal Delay-Doppler Division Multiplexing with FMCW for ISAC",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC52391.2025.11161877?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC52391.2025.11161877, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2265726950",
+            "name": "Kehan Huang"
+          },
+          {
+            "authorId": "1635372910",
+            "name": "A. Shafie"
+          },
+          {
+            "authorId": "2266440330",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2676512",
+            "name": "E. Aboutanios"
+          }
+        ],
+        "abstract": "Orthogonal delay-Doppler (DD) division multiplexing (ODDM) modulation has recently been proposed as a promising paradigm for communications in doubly-selective channels. In this work, we propose a novel ODDM with frequency modulated continuous wave (FMCW) (ODDM-FMCW) signal to enable integrated sensing and communication (ISAC) with a low peak-to-average power ratio (PAPR). We first propose the DD-domain embedded root-raised-cosine filtered FMCW (DD-RRC-FMCW) signal, where digital chirp compression is introduced for efficient radar signal processing. By superimposing this signal onto an ODDM data frame, we obtain the ODDM-FMCW signal for the proposed ISAC system. Next, we introduce a modified orthogonal matching pursuit algorithm for data-aided sensing. The algorithm is then combined with the soft successive interference cancellation with minimum mean square error detector to perform joint channel estimation and data detection. Our numerical results show that the proposed ODDM-FMCW signal delivers excellent normalized mean square error and bit error rate performance for ISAC."
+      },
+      {
+        "paperId": "a2eb30424d004f447ff6b277f359a010c511a252",
+        "externalIds": {
+          "DBLP": "conf/isit/QiuLHY25",
+          "DOI": "10.1109/ISIT63088.2025.11195702",
+          "CorpusId": 282265883
+        },
+        "title": "On the Scaling Law Tradeoff of Integrated Sensing and Communication Networks",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISIT63088.2025.11195702?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISIT63088.2025.11195702, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2346211204",
+            "name": "Ming-Chun Lee"
+          },
+          {
+            "authorId": "2345748217",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "2316897256",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we investigate the communication and sensing performance tradeoff of ad hoc integrated sensing and communication (ISAC) wireless networks. Specifically, we consider that $n$ nodes are randomly located in an extended network with area $n$ and transmit ISAC signals. Our goal is to answer the following questions: what is the tradeoff between the throughput and sensing range of an ISAC network and how does it scale with the network size or node numbers? Under the condition that the transmission power scales according to the communication distance, we fully characterize the scaling law tradeoff between throughput and sensing distance by proposing an achievable scheme and proving its converse. Interestingly, our results reveal that by reducing the throughput by a factor of a function of $n$, the sensing range order improves according to the same function of $n$, raised to the power of the ratio between the path loss factors in communication and sensing. We also show that the scaling law tradeoff cannot be improved by allowing the transmission power and communication distance to scale differently. To the best of our knowledge, this is the first work formally formulating and characterizing the communication and sensing performance scaling law tradeoff of ad hoc ISAC networks."
+      },
+      {
+        "paperId": "deb84870c21b70f1f3b3fe907419bbfe14a37c21",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2502-10042",
+          "ArXiv": "2502.10042",
+          "DOI": "10.48550/arXiv.2502.10042",
+          "CorpusId": 276394921
+        },
+        "title": "Scaling Law Tradeoff Between Throughput and Sensing Distance in Large ISAC Networks",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.10042, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2346211204",
+            "name": "Ming-Chun Lee"
+          },
+          {
+            "authorId": "2345748217",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "2277675355",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we investigate the fundamental tradeoff between communication and sensing performance of \\emph{ad hoc} integrated sensing and communication (ISAC) wireless networks. Specifically, we consider that $n$ nodes are randomly located in an extended network with area $n$ and transmit ISAC signals. Under the pure path loss channel gain model and the condition that the transmission power scales according to the communication distance, we fully characterize the optimal scaling law tradeoff between throughput and sensing distance by proposing an achievable scheme and proving its converse. Our results can be interpreted as follows: by reducing the throughput by a factor of a function of $n$, the sensing range order improves according to the same function of $n$, raised to the power of the ratio between the path loss factors in communication and sensing. We prove that the same result also holds true for ISAC networks with random fading, despite the uncertainty on the connectivity and power level created by random fading. In addition, we show that the scaling law tradeoff cannot be improved by allowing the transmission power and communication distance to scale freely. To the best of our knowledge, this is the first work formally formulating and characterizing the communication and sensing performance scaling law tradeoff of \\emph{ad hoc} ISAC networks."
+      },
+      {
+        "paperId": "e5ed49dc62288bea36419dff1dff8283120b2355",
+        "externalIds": {
+          "DBLP": "conf/wcnc/Huang0Y25",
+          "ArXiv": "2501.08026",
+          "DOI": "10.1109/WCNC61545.2025.10978829",
+          "CorpusId": 275515486
+        },
+        "title": "Orthogonal Delay-Doppler Division Multiplexing Modulation with Hierarchical Mode-Based Index Modulation",
+        "year": 2025,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.08026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2265726950",
+            "name": "Kehan Huang"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2277675355",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "The orthogonal time frequency space with index modulation (OTFS-IM) offers flexible tradeoffs between spectral efficiency (SE) and bit error rate (BER) in doubly selective fading channels. While OTFS-IM schemes demonstrated such potential, a persistent challenge lies in the detection complexity. To address this problem, we propose the hierarchical mode-based index modulation (HMIM). HMIM introduces a novel approach to modulate information bits by IM patterns, significantly simplifying the complexity of maximum a posteriori (MAP) estimation with Gaussian noise. Further, we incorporate HMIM with the recently proposed orthogonal delay-Doppler division multiplexing (ODDM) modulation, namely ODDM-HMIM, to exploit the full diversity of the delay-Doppler (DD) channel. The BER performance of ODDM-HMIM is analyzed considering a maximum likelihood (ML) detector. Our numerical results reveal that, with the same SE, HMIM can outperform conventional IM in terms of both BER and computational complexity. In addition, we propose a successive interference cancellation-based minimum mean square error (SIC-MMSE) detector for ODDM-HMIM, which enables low-complexity detection with large frame sizes."
+      },
+      {
+        "paperId": "f2e0b48b3baf4308ddf2952c10c29ef7474291ae",
+        "externalIds": {
+          "DBLP": "journals/tcom/LiYQ25",
+          "ArXiv": "2502.01078",
+          "DOI": "10.1109/TCOMM.2025.3538833",
+          "CorpusId": 276095165
+        },
+        "title": "Parallel Coding for Orthogonal Delay-Doppler Division Multiplexing",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.01078, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2261451416",
+            "name": "Qi Li"
+          },
+          {
+            "authorId": "2277675355",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          }
+        ],
+        "abstract": "This paper proposes a novel parallel coding transmission strategy and an iterative detection and decoding receiver signal processing technique for orthogonal delay-Doppler division multiplexing (ODDM) modulation. Specifically, the proposed approach employs a parallel channel encoding (PCE) scheme that consists of multiple short-length codewords for each delay-Doppler multicarrier (DDMC) symbol. Building upon such a PCE transmission framework, we then introduce an iterative detection and decoding algorithm incorporating a successive decoding feedback (SDF) technique, which enables instant information exchange between the detector and decoder for each DDMC symbol. To characterize the error performance of the proposed scheme, we perform density evolution analysis considering the finite blocklength effects. Our analysis results, coupled with extensive simulations, demonstrate that the proposed PCE scheme with the SDF algorithm not only showcases a better overall performance but also requires much less decoding complexity to implement, compared to the conventional benchmark scheme that relies on a single long channel code for coding the entire ODDM frame."
+      },
+      {
+        "paperId": "027a3aa16da3f52e6f1132aa58d448421850a8bb",
+        "externalIds": {
+          "DBLP": "journals/tcom/LiYQLX24",
+          "ArXiv": "2401.11058",
+          "DOI": "10.1109/TCOMM.2024.3357431",
+          "CorpusId": 267069025
+        },
+        "title": "Low Complexity Turbo SIC-MMSE Detection for Orthogonal Time Frequency Space Modulation",
+        "year": 2024,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2401.11058",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.11058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2261451416",
+            "name": "Qi Li"
+          },
+          {
+            "authorId": "2277675355",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2133436113",
+            "name": "Shuangyang Li"
+          },
+          {
+            "authorId": "2024410",
+            "name": "Yixuan Xie"
+          }
+        ],
+        "abstract": "Recently, orthogonal time frequency space (OTFS) modulation has garnered considerable attention due to its robustness against doubly-selective wireless channels. In this paper, we propose a low-complexity iterative successive interference cancellation based minimum mean squared error (SIC-MMSE) detection algorithm for zero-padded OTFS (ZP-OTFS) modulation. In the proposed algorithm, signals are detected based on layers processed by multiple SIC-MMSE linear filters for each sub-channel, with interference on the targeted signal layer being successively canceled either by hard or soft information. To reduce the complexity of computing individual layer filter coefficients, we also propose a novel filter coefficients recycling approach in place of generating the exact form of MMSE filter weights. Moreover, we design a joint detection and decoding algorithm for ZP-OTFS to enhance error performance. Compared to the conventional SIC-MMSE detection, our proposed algorithms outperform other linear detectors, e.g., maximal ratio combining (MRC), for ZP-OTFS with up to 3 dB gain while maintaining comparable computation complexity."
+      },
+      {
+        "paperId": "417860171fb528e90d5715fd2c253407f615aa8b",
+        "externalIds": {
+          "ArXiv": "2401.01433",
+          "DBLP": "journals/pieee/ClerckxMYCALQYWM24",
+          "DOI": "10.1109/JPROC.2024.3409428",
+          "CorpusId": 266741988
+        },
+        "title": "Multiple Access Techniques for Intelligent and Multifunctional 6G: Tutorial, Survey, and Outlook",
+        "year": 2024,
+        "citationCount": 70,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.01433, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143631590",
+            "name": "B. Clerckx"
+          },
+          {
+            "authorId": "39380513",
+            "name": "Yijie Mao"
+          },
+          {
+            "authorId": "2265619319",
+            "name": "Zhaohui Yang"
+          },
+          {
+            "authorId": "2292143998",
+            "name": "Mingzhe Chen"
+          },
+          {
+            "authorId": "2257286726",
+            "name": "Ahmed Alkhateeb"
+          },
+          {
+            "authorId": "2117085825",
+            "name": "Liang Liu"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2277675355",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "2263869461",
+            "name": "V. Wong"
+          },
+          {
+            "authorId": "2277601259",
+            "name": "Juan Montojo"
+          }
+        ],
+        "abstract": "Multiple access (MA) is a crucial part of any wireless system and refers to techniques that make use of the resource dimensions (e.g., time, frequency, power, antenna, code, and message) to serve multiple users/devices/machines/ services, ideally in the most efficient way. Given the increasing need of multifunctional wireless networks for integrated communications, sensing, localization, and computing, coupled with the surge of machine learning (ML)/artificial intelligence (AI) in wireless networks, MA techniques are expected to experience a paradigm shift in 6G and beyond. In this article, we provide a tutorial, survey, and outlook on past, emerging, and future MA techniques and pay particular attention to how wireless network intelligence and multifunctionality will lead to a rethinking of those techniques. This article starts with an overview of orthogonal, physical-layer multicasting, space domain, power domain (PD), rate-splitting, code-domain MAs, MAs in other domains, and random access (RA), and highlights the importance of conducting research in universal MA (UMA) to shrink instead of grow the knowledge tree of MA schemes by providing a unified understanding of MA schemes across all resource dimensions. It then jumps into rethinking MA schemes in the era of wireless network intelligence, covering AI for MA such as AI-empowered resource allocation, optimization, channel estimation, and receiver designs, for different MA schemes, and MA for AI such as federated learning (FL)/edge intelligence and over-the-air computation (AirComp). We then discuss MA for network multifunctionality and the interplay between MA and integrated sensing, localization, and communications, covering MA for joint sensing and communications, multimodal sensing-aided communications, multimodal sensing and digital twin-assisted communications, and communication-aided sensing/localization systems. We finish with studying MA for emerging intelligent applications such as semantic communications (SeComs), virtual reality (VR), and smart radio and reconfigurable intelligent surfaces (RISs), before presenting a roadmap toward 6G standardization. Throughout the text, we also point out numerous directions that are promising for future research."
+      },
+      {
+        "paperId": "5ae6d18321ab01347345e7fdedb55f6ab7aa010a",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2411-15529",
+          "ArXiv": "2411.15529",
+          "DOI": "10.1109/TCOMM.2024.3508264",
+          "CorpusId": 274234044
+        },
+        "title": "Uplink Multiple Access With Heterogeneous Blocklength and Reliability Constraints: Discrete Signaling With Treating Interference as Noise",
+        "year": 2024,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.15529, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2206553340",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "2277675355",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "We consider the uplink multiple access of heterogeneous users, e.g., ultra-reliable low-latency communications (URLLC) and enhanced mobile broadband (eMBB) users. Each user has its own reliability requirement and blocklength constraint, and users transmitting longer blocks suffer from heterogeneous interference. On top of that, the decoding of URLLC messages cannot leverage successive interference cancellation (SIC) owing to the stringent latency requirements. This can significantly degrade the spectral efficiency of all URLLC users when the interference is strong. To overcome this issue, we propose a new multiple access scheme employing discrete signaling and treating interference as noise (TIN) decoding, i.e., without SIC. Specifically, to handle heterogeneous interference while maintaining the single-user encoding and decoding complexities, each user uses a single channel code and maps its coded bits onto sub-blocks of symbols, where the underlying constellations can be different. We demonstrate theoretically and numerically that the proposed scheme employing quadrature amplitude modulations and TIN decoding can perform very close to the benchmark scheme based on Gaussian signaling with perfect SIC decoding. Interestingly, we show that the proposed scheme does not need to use all the transmit power budget, but also can sometimes even outperform the benchmark scheme."
+      },
+      {
+        "paperId": "68e6d6b34c939e04c01582456615564e27164b87",
+        "externalIds": {
+          "ArXiv": "2410.17556",
+          "DBLP": "journals/tcom/HuangQTYL25",
+          "DOI": "10.1109/TCOMM.2024.3487797",
+          "CorpusId": 273532064
+        },
+        "title": "Performance of Orthogonal Delay-Doppler Division Multiplexing Modulation With Imperfect Channel Estimation",
+        "year": 2024,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.17556, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2265726950",
+            "name": "Kehan Huang"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2075368035",
+            "name": "Jun Tong"
+          },
+          {
+            "authorId": "2277675355",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "2261736628",
+            "name": "Hai Lin"
+          }
+        ],
+        "abstract": "The orthogonal delay-Doppler division multiplexing (ODDM) modulation is a recently proposed multi-carrier modulation that features a realizable pulse orthogonal with respect to the delay-Doppler (DD) plane’s fine resolutions. In this paper, we investigate the performance of ODDM systems with imperfect channel estimation considering three detectors, namely the message passing algorithm (MPA) detector, iterative maximum-ratio combining (MRC) detector, and successive interference cancellation with minimum mean square error (SIC-MMSE) detector. We derive the post-equalization signal-to-interference-plus-noise ratio (SINR) for MRC and SIC-MMSE and analyze their bit error rate (BER) performance. Based on this analysis, we propose the MRC with subtractive dither (MRC-SD) and soft SIC-MMSE initialized MRC (SSMI-MRC) detector to improve the BER of iterative MRC. Our results demonstrate that soft SIC-MMSE consistently outperforms the other detectors in BER performance under perfect and imperfect CSI. While MRC exhibits a BER floor above $10^{-5}$ , MRC-SD effectively lowers the BER with a negligible increase in detection complexity. SSMI-MRC achieves better BER than hard SIC-MMSE with the same detection complexity order. Additionally, we show that MPA has an error floor and is sensitive to imperfect CSI."
+      },
+      {
+        "paperId": "7be59cd803e3550e1f12f14f1dc6791a78fad802",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2405-07547",
+          "ArXiv": "2405.07547",
+          "DOI": "10.1109/ojcoms.2024.3390000",
+          "CorpusId": 269200396
+        },
+        "title": "Channel Coding Toward 6G: Technical Overview and Outlook",
+        "year": 2024,
+        "citationCount": 46,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/8782661/8901158/10502324.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.07547, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "66617822",
+            "name": "Mohammad Rowshan"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2024410",
+            "name": "Yixuan Xie"
+          },
+          {
+            "authorId": "2184287655",
+            "name": "Xinyi Gu"
+          },
+          {
+            "authorId": "2261700179",
+            "name": "Jinghong Yuan"
+          }
+        ],
+        "abstract": "Channel coding plays a pivotal role in ensuring reliable communication over wireless channels. With the growing need for ultra-reliable communication in emerging wireless use cases, the significance of channel coding has amplified. Furthermore, minimizing decoding latency is crucial for critical-mission applications, while optimizing energy efficiency is paramount for mobile and the Internet of Things (IoT) communications. As the fifth generation (5G) of mobile communications is currently in operation and 5G-advanced is on the horizon, the objective of this paper is to assess prominent channel coding schemes in the context of recent advancements and the anticipated requirements for the sixth generation (6G). In this paper, after considering the potential impact of channel coding on key performance indicators (KPIs) of wireless networks, we review the evolution of mobile communication standards and the organizations involved in the standardization, from the first generation (1G) to the current 5G, highlighting the technologies integral to achieving targeted KPIs such as reliability, data rate, latency, energy efficiency, spectral efficiency, connection density, and traffic capacity. Following this, we delve into the anticipated requirements for potential use cases in 6G. The subsequent sections of the paper focus on a comprehensive review of three primary coding schemes utilized in past generations and their recent advancements: low-density parity-check (LDPC) codes, turbo codes (including convolutional codes), and polar codes (alongside Reed-Muller codes). Additionally, we examine alternative coding schemes like Fountain codes (also known as rate-less codes), sparse regression codes, among others. Our evaluation includes a comparative analysis of error correction performance and the performance of hardware implementation for these coding schemes, providing insights into their potential and suitability for the upcoming 6G era. Lastly, we will briefly explore considerations such as higher-order modulations and waveform design, examining their contributions to enhancing key performance indicators in conjunction with channel coding schemes."
+      },
+      {
+        "paperId": "0b0c545e674937f296e809935624e0ef4fc65a93",
+        "externalIds": {
+          "DBLP": "conf/spawc/HuangQTYL23",
+          "DOI": "10.1109/SPAWC53906.2023.10304518",
+          "CorpusId": 265055904
+        },
+        "title": "Performance of ODDM with Imperfect Channel Estimation",
+        "year": 2023,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SPAWC53906.2023.10304518?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SPAWC53906.2023.10304518, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2265726950",
+            "name": "Kehan Huang"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2075368035",
+            "name": "Jun Tong"
+          },
+          {
+            "authorId": "2237130216",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "2261736628",
+            "name": "Hai Lin"
+          }
+        ],
+        "abstract": "The orthogonal delay-Doppler division multiplexing (ODDM) modulation is a newly proposed multi-carrier modulation that features a realizable pulse orthogonal with respect to the delay-Doppler (DD) plane’s fine resolutions. In this paper, we investigate the performance of the ODDM system with three detectors, namely the message passing algorithm (MPA) detector, iterative maximum-ratio combining (MRC) detector, and successive interference cancellation with minimum mean square error (SIC-MMSE) detector. Our study presents a comprehensive comparison of these algorithms on their detection performance, taking into account bit error rate, convergence characteristics, and impacts of imperfect channel state information (CSI). We demonstrate that the MPA detector is more sensitive to imperfect CSI. With high channel estimation errors, both MRC and SIC-MMSE can outperform MPA in terms of BER performance."
+      },
+      {
+        "paperId": "2adf6f015c1882c29845bdc8b098ac73865c2030",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2301-09303",
+          "ArXiv": "2301.09303",
+          "DOI": "10.1109/ICC45041.2023.10278757",
+          "CorpusId": 256105049
+        },
+        "title": "Downlink Transmission Under Heterogeneous Blocklength Constraints: Discrete Signaling with Single-User Decoding",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2301.09303",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.09303, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we consider the downlink broadcast channel under heterogenous blocklength constraints, where each user experiences different interference statistics across its received symbols. Different from the homogeneous blocklength case, the strong users with short blocklength transmitted symbol blocks usually cannot wait to receive the entire transmission frame and perform successive interference cancellation (SIC) owing to their stringent latency requirements. Even if SIC is feasible, it may not be perfect under finite blocklength constraints. To cope with the heterogeneity in latency and reliability requirements, we propose a practical downlink transmission scheme with discrete signaling and single-user decoding, i.e., without SIC. In addition, we derive the finite blocklength achievable rate and use it for guiding the design of channel coding and modulations. Both achievable rate and error probability simulation show that the proposed scheme can operate close to the benchmark scheme which assumes capacity-achieving signaling and perfect SIC."
+      },
+      {
+        "paperId": "8562b5a6e5f0cf9b9fc2f9fba4ccc47b498ac2c9",
+        "externalIds": {
+          "DBLP": "conf/icc/LiQY23",
+          "DOI": "10.1109/ICCWorkshops57953.2023.10283488",
+          "CorpusId": 264445462
+        },
+        "title": "Parallel Encoded Orthogonal Delay-Doppler Division Multiplexing with Successive Detection and Decoding Feedback",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCWorkshops57953.2023.10283488?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCWorkshops57953.2023.10283488, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2261451416",
+            "name": "Qi Li"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2237130216",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "This paper proposes a novel parallel encoding transmission scheme plus an iterative detection and decoding for zero-padded orthogonal delay-Doppler division multiplexing (ZP-ODDM) modulation. The proposed transmission scheme features a parallel channel encoding (PCE) for each delay-Doppler multi-carrier symbol. Based on such PCE, we then design an iterative detection and decoding algorithm characterized by successive decoding feedback (SDF) technique that constantly exchanges information between the detector and decoder. This frequent information exchange can potentially reduce the error propagation effect in the detection process, in which a successive interference cancellation minimum mean squared error (SIC-MMSE) algorithm is adopted. Simulations show that the proposed scheme with short blocklength codes can outperform the benchmark scheme which uses a single long channel code to code over the whole ODDM frame."
+      },
+      {
+        "paperId": "aa38799151b70e6c04fe68bfc3d49e2e51f2afe6",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2308-08883",
+          "ArXiv": "2308.08883",
+          "DOI": "10.1109/GLOBECOM54140.2023.10437394",
+          "CorpusId": 261030813
+        },
+        "title": "Coexistence of Heterogeneous Services in the Uplink with Discrete Signaling and Treating Interference as Noise",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.08883, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "The problem of enabling the coexistence of heterogeneous services, e.g., different ultra-reliable low-latency communications (URLLC) services and/or enhanced mobile broadband (eMBB) services, in the uplink is studied. Each service has its own error probability and blocklength constraints and the longer transmission block suffers from heterogeneous interference. Due to the latency concern, the decoding of URLLC messages cannot leverage successive interference cancellation (SIC) and should always be performed before the decoding of eMBB messages. This can significantly degrade the achievable rates of URLLC users when the interference from other users is strong. To overcome this issue, we propose a new transmission scheme based on discrete signaling and treating interference as noise decoding, i.e., without SIC. Guided by the deterministic model, we provide a systematic way to construct discrete signaling for handling heterogeneous interference effectively. We demonstrate theoretically and numerically that the proposed scheme can perform close to the benchmark scheme based on capacity-achieving Gaussian signaling with the assumption of perfect SIC."
+      },
+      {
+        "paperId": "bd4c581d96ac64c9aa9402dffe8183c03e6772eb",
+        "externalIds": {
+          "ArXiv": "2306.17451",
+          "DBLP": "journals/icl/LiaoQY23",
+          "DOI": "10.1109/LCOMM.2023.3291705",
+          "CorpusId": 259308843
+        },
+        "title": "Self-Connected Spatially Coupled LDPC Codes With Improved Termination",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2306.17451",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.17451, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2114120914",
+            "name": "Yihuan Liao"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "This letter investigates the design of self-connected spatially coupled low-density parity-check (SC-LDPC) codes. First, a termination method is proposed to reduce rate loss. Particularly, a single-side open SC-LDPC ensemble is introduced, which halves the rate loss of a conventional terminated SC-LDPC by reducing the number of check nodes. We further propose a self-connection method that allows reliable information to propagate from several directions to improve the decoding threshold. We demonstrate that the proposed ensembles not only achieve a better trade-off between rate loss and gap to capacity than several existing protograph SC-LDPC codes with short chain lengths but also exhibit threshold saturation behavior. Finite blocklength error performance is provided to exemplify the superiority of the proposed codes over conventional protograph SC-LDPC codes."
+      },
+      {
+        "paperId": "191d2e6c57089f1cef6e447ea4a47c400d54e430",
+        "externalIds": {
+          "ArXiv": "2212.01736",
+          "DBLP": "journals/jsac/QiuHY23",
+          "DOI": "10.1109/JSAC.2023.3280994",
+          "CorpusId": 254246248
+        },
+        "title": "Downlink Transmission With Heterogeneous URLLC Services: Discrete Signaling With Single-User Decoding",
+        "year": 2022,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2212.01736",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.01736, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "The problem of designing downlink transmission schemes for supporting heterogeneous ultra-reliable low-latency communications (URLLC) and/or with other types of services is investigated. We consider the broadcast channel, where the base station sends superimposed signals to multiple users. Under heterogeneous blocklength constraints, strong users who are URLLC users cannot wait to receive the entire transmission frame and perform successive interference cancellation (SIC) due to stringent latency requirements, in contrast to the conventional infinite blocklength cases. Even if SIC is feasible, SIC may be imperfect under finite blocklength constraints. To cope with the heterogeneity in latency and reliability requirements, we propose a practical downlink transmission scheme with discrete signaling and single-user decoding (SUD), i.e., without SIC. We carefully design the discrete input distributions to enable efficient SUD by exploiting the structural interference. Furthermore, we derive the second-order achievable rate under heterogenous blocklength and error probability constraints and use it to guide the design of channel coding and modulations. It is shown that in terms of achievable rate under short blocklength, the proposed scheme with regular quadrature amplitude modulations and SUD can operate extremely close to the benchmark schemes that assume perfect SIC with Gaussian signaling."
+      },
+      {
+        "paperId": "48a83ce2600b4c21e063be655b1e8d79b744bebb",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2201-09414",
+          "ArXiv": "2201.09414",
+          "DOI": "10.1109/TCOMM.2022.3196686",
+          "CorpusId": 246240204
+        },
+        "title": "Generalized Spatially-Coupled Parallel Concatenated Codes With Partial Repetition",
+        "year": 2022,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2201.09414",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.09414, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2107942570",
+            "name": "Xiaowei Wu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "120905669",
+            "name": "A. Graell i Amat"
+          }
+        ],
+        "abstract": "A new class of spatially-coupled turbo-like codes (SC-TCs), dubbed generalized spatially coupled parallel concatenated codes (GSC-PCCs), is introduced. These codes are constructed by applying spatial coupling on parallel concatenated codes (PCCs) with a fraction of information bits repeated <inline-formula> <tex-math notation=\"LaTeX\">$q$ </tex-math></inline-formula> times. GSC-PCCs can be seen as a generalization of the original spatially-coupled parallel concatenated codes proposed by Moloudi <italic>et al.</italic>, 2017. To characterize the asymptotic performance of GSC-PCCs, we derive the corresponding density evolution equations and compute their decoding thresholds. The threshold saturation effect is observed and proven. Most importantly, we rigorously prove that the rate-<inline-formula> <tex-math notation=\"LaTeX\">$R$ </tex-math></inline-formula> GSC-PCC ensemble with 2-state convolutional component codes achieves at least a fraction <inline-formula> <tex-math notation=\"LaTeX\">$1-\\frac {R}{R+q}$ </tex-math></inline-formula> of the capacity of the binary erasure channel (BEC) for repetition factor <inline-formula> <tex-math notation=\"LaTeX\">$q\\geq 2$ </tex-math></inline-formula> and this multiplicative gap vanishes as <inline-formula> <tex-math notation=\"LaTeX\">$q$ </tex-math></inline-formula> tends to infinity. To the best of our knowledge, this is the first class of SC-TCs that are proven to be capacity-achieving. Further, the connection between the strength of the component codes, the decoding thresholds of GSC-PCCs, and the repetition factor is established. The superiority of the proposed codes with finite blocklength is exemplified by comparing their error performance with that of existing SC-TCs via computer simulations."
+      },
+      {
+        "paperId": "8488f3d35e43593e13a8f7080f92be10cf9e014f",
+        "externalIds": {
+          "ArXiv": "2201.09415",
+          "DBLP": "journals/corr/abs-2201-09415",
+          "DOI": "10.1109/TCOMM.2022.3187791",
+          "CorpusId": 246240926
+        },
+        "title": "Sub-Block Rearranged Staircase Codes",
+        "year": 2022,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2201.09415",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2201.09415, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "We propose a new family of spatially coupled product codes, called sub-block rearranged staircase (SR-staircase) codes. Each code block of SR-staircase codes is obtained by encoding rearranged preceding code blocks and new information blocks, where the rearrangement involves sub-blocks decomposition and transposition. The proposed codes can be constructed to have each code block size of $1/q$ to that of the conventional staircase codes while having the same rate and component codes, for any positive integer $q$ . In this regard, we can use strong algebraic component codes to construct SR-staircase codes with a similar or the same code block size and rate as staircase codes with weak component codes. We characterize the decoding threshold of the proposed codes under iterative bounded distance decoding (iBDD) by using density evolution. We also derive the conditions under which they achieve a better decoding threshold than that of staircase codes. Further, we investigate the error floor performance by analyzing the contributing error patterns and their multiplicities. Both theoretical and simulation results show that the designed SR-staircase codes outperform staircase codes in terms of waterfall and error floor while the performance can be further improved by using a large coupling width."
+      },
+      {
+        "paperId": "ca65e7e251fe3e49eb6ce2de142e0cc469de9a89",
+        "externalIds": {
+          "ArXiv": "2206.13752",
+          "DBLP": "conf/isit/QiuY22",
+          "DOI": "10.48550/arXiv.2206.13752",
+          "CorpusId": 250089034
+        },
+        "title": "Sub-Block Rearranged Staircase Codes for Optical Transport Networks",
+        "year": 2022,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2206.13752",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2206.13752, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "We propose a new family of spatially coupled product codes, called sub-block rearranged staircase (SR-staircase) codes. Each SR-staircase code block is constructed by encoding rearranged preceding code blocks and new information blocks, where the rearrangement involves sub-blocks decomposition and transposition. The proposed codes can be constructed to have each code block size of 1/q to that of the conventional staircase codes while having the same rate and component codes, for any positive integer q. In this regard, we can use strong algebraic component codes to construct SR-staircase codes with a similar or the same code block size and rate as staircase codes with weak component codes. Moreover, both waterfall and error floor performance can be further improved by using a large coupling width. The superior performance of the proposed codes is demonstrated through density evolution and error floor analysis as well as simulation."
+      },
+      {
+        "paperId": "19afd28254da6ceb6cf7a0ab4436282f3fa1c278",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2107-02327",
+          "ArXiv": "2107.02327",
+          "DOI": "10.1109/ISTC49272.2021.9594212",
+          "CorpusId": 235742932
+        },
+        "title": "Connecting Spatially Coupled LDPC Code Chains for Bit-Interleaved Coded Modulation",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2107.02327",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2107.02327, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2114120914",
+            "name": "Yihuan Liao"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "This paper investigates the design of spatially coupled low-density parity-check (SC-LDPC) codes constructed from connected-chain ensembles for bit-interleaved coded modulation (BICM) schemes. For short coupling lengths, connecting multiple SC-LDPC chains can improve decoding performance over single-chains and impose structured unequal error protection (UEP). A joint design of connected-chain ensembles and bit mapping to further exploit the UEP from codes and high-order modulations is proposed. Numerical results demonstrate the superiority of the proposed design over existing connected-chain ensembles and over single-chain ensembles with existing bit mapping design."
+      },
+      {
+        "paperId": "4ab6ac8b053bba76f489d38d03830e2308edf8df",
+        "externalIds": {
+          "DBLP": "journals/tcom/WuQY21",
+          "MAG": "3183875927",
+          "DOI": "10.1109/tcomm.2021.3098686",
+          "CorpusId": 237691910
+        },
+        "title": "Partially Information Coupled Bit-Interleaved Polar Coded Modulation",
+        "year": 2021,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/tcomm.2021.3098686?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/tcomm.2021.3098686, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107942570",
+            "name": "Xiaowei Wu"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we propose partially information coupled bit-interleaved polar coded modulation (PIC-BIPCM), which is a class of spatially coupled polar coding schemes designed for $2^{Q}$ -ary modulations. Specifically, we consider PIC-BIPCM schemes respectively constructed with three BIPCM schemes: direct BIPCM, punctured BIPCM, and multi-kernel BIPCM. We analyze the error performance of the proposed PIC-BIPCM over the binary erasure channel (BEC) via density evolution. With the analysis as a guideline, we jointly design the positions of coupled bits and the modulation bit-mapper by taking into account the partial polarization of finite length polar codes as well as the unequal error protection of high order modulations. Simulation results demonstrate significant performance improvement of the proposed PIC-BIPCM over the uncoupled BIPCM on both BEC and AWGN channels."
+      },
+      {
+        "paperId": "53f2c883697b76b4eda71816c55564eec326d545",
+        "externalIds": {
+          "ArXiv": "2108.06697",
+          "DBLP": "journals/corr/abs-2108-06697",
+          "DOI": "10.1109/lcomm.2021.3107104",
+          "CorpusId": 237091299
+        },
+        "title": "Windowed Decoding for Delayed Bit-Interleaved Coded Modulation",
+        "year": 2021,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1109/lcomm.2021.3107104",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2108.06697, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2114120914",
+            "name": "Yihuan Liao"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "Delayed bit-interleaved coded modulation (DBICM) generalizes bit-interleaved coded modulation (BICM) by modulating differently delayed sub-blocks of codewords onto the same signals. DBICM improves transmission reliability over BICM due to its capability of detecting undelayed sub-blocks with the extrinsic information of the decoded delayed sub-blocks. In this work, we propose a novel windowed decoding algorithm for DBICM, which uses the extrinsic information of both the decoded delayed and undelayed sub-blocks, to improve the detection on all sub-blocks. Numerical results show that the proposed windowed decoding significantly outperforms the original decoding."
+      },
+      {
+        "paperId": "6b83f3374bf4153eb922204cae86a36966f056d0",
+        "externalIds": {
+          "DBLP": "conf/isit/00010YA21",
+          "ArXiv": "2105.00698",
+          "DOI": "10.1109/ISIT45174.2021.9517979",
+          "CorpusId": 233481589
+        },
+        "title": "Generalized Spatially Coupled Parallel Concatenated Convolutional Codes With Partial Repetition",
+        "year": 2021,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2105.00698",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2105.00698, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2107942570",
+            "name": "Xiaowei Wu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "3233575",
+            "name": "A. G. Amat"
+          }
+        ],
+        "abstract": "We introduce generalized spatially coupled parallel concatenated codes (GSC-PCCs), a class of spatially coupled turbo-like codes obtained by coupling parallel concatenated codes (PCCs) with a fraction of information bits repeated before the PCC encoding. GSC-PCCs can be seen as a generalization of the original spatially coupled parallel concatenated convolutional codes (SC-PCCs) proposed by Moloudi et al. [1]. To characterize the asymptotic performance of GSC-PCCs, we derive the corresponding density evolution equations and compute their decoding thresholds. We show that the proposed codes have some nice properties such as threshold saturation and that their decoding thresholds improve with the repetition factor $q$. Most notably, our analysis suggests that the proposed codes asymptotically approach the capacity as $q$ tends to infinity with any given constituent convolutional code."
+      },
+      {
+        "paperId": "862e091e7f5495b863dafba970acd937c96b39b4",
+        "externalIds": {
+          "DBLP": "journals/tcom/LiaoQY21",
+          "ArXiv": "2103.02105",
+          "MAG": "3133616490",
+          "DOI": "10.1109/TCOMM.2021.3064941",
+          "CorpusId": 232105216
+        },
+        "title": "Design and Analysis of Delayed Bit-Interleaved Coded Modulation With LDPC Codes",
+        "year": 2021,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2103.02105",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.02105, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2114120914",
+            "name": "Yihuan Liao"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "This paper investigates the design and performance of delayed bit-interleaved coded modulation (DBICM) with low-density parity-check (LDPC) codes. For Gray labeled square $M$ -ary quadrature amplitude modulation (QAM) constellations, we investigate the optimal delay scheme with the largest spectrum efficiency of DBICM for a fixed maximum number of delayed time slots and a given signal-to-noise ratio. When analyzing the capacity of DBICM, we find two important properties: the capacity improvement due to delayed coded bits being mapped to the real and imaginary parts of the transmitted symbols are independent of each other; a pair of delay schemes with delayed coded bits having identical bit-channel capacity lead to equivalent DBICM capacity. Using these two properties, we efficiently optimize the delay scheme for any uniform Gray-QAM systems. Furthermore, these two properties enable efficient LDPC code designs regarding unequal error protection via bit-channel type classifications. Moreover, we use protograph-based extrinsic information transfer charts to jointly optimize degree distributions and channel assignments of LDPC codes and propose a constrained progressive edge growth like algorithm to jointly construct LDPC codes and bit-interleavers for DBICM, taking distinctive bit-channel’s capacity into account. Simulation results demonstrate that the designed LDPC coded DBICM systems significantly outperform LDPC coded BICM systems."
+      },
+      {
+        "paperId": "a1a356d91d7be36563c67fba1174923fa0952b75",
+        "externalIds": {
+          "DBLP": "conf/globecom/00020Y21",
+          "DOI": "10.1109/GCWkshps52748.2021.9682041",
+          "CorpusId": 246291594
+        },
+        "title": "Delayed Bit-Interleaved Polar Coded Modulation with Superposition Gray Labeling",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GCWkshps52748.2021.9682041?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GCWkshps52748.2021.9682041, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107942570",
+            "name": "Xiaowei Wu"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "We present a delayed bit-interleaved polar coded modulation (D-BIPCM) scheme. Particularly, we consider uniform quadrature amplitude modulation (QAM) and without iterative detection and decoding. We propose a superposition constellation labeling, which treats an M-QAM constellation as the superposition of two Gray-labeled QAM constellations of smaller sizes. The delay indices for D-BIPCM are then designed based on the proposed labeling. The labeling and delay indices joint design accelerates the polarization under a fixed codeword length and consequently improves the error performance of D-BIPCM. Both performance analysis and simulation results show that the proposed design outperforms Gray labeling QAM-based BIPCM and D-BIPCM with the delay indices optimized from the capacity’s perspective."
+      },
+      {
+        "paperId": "00c0d449421e54b133430835b960f1a8d5bf84c4",
+        "externalIds": {
+          "MAG": "3032397930",
+          "DBLP": "journals/tit/QiuHY21",
+          "ArXiv": "2006.00151",
+          "DOI": "10.1109/TIT.2021.3111551",
+          "CorpusId": 219177161
+        },
+        "title": "Discrete Signaling and Treating Interference as Noise for the Gaussian Interference Channel",
+        "year": 2020,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2006.00151",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2006.00151, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "The two-user Gaussian interference channel (G-IC) is revisited, with a particular focus on practically amenable discrete input signalling and treating interference as noise (TIN) receivers. The corresponding deterministic interference channel (D-IC) is first investigated and coding schemes that can achieve the entire capacity region of the D-IC under TIN are proposed. These schemes are then systematically translated into multi-layer superposition coding schemes based on purely discrete inputs for the real-valued G-IC. Our analysis shows that the proposed scheme is able to achieve the entire capacity region to within a constant gap for all channel parameters. To the best of our knowledge, this is the first constant-gap result under purely discrete signalling and TIN for the entire capacity region and all the interference regimes. Furthermore, the approach is extended to obtain coding schemes based on discrete inputs for the complex-valued G-IC. For such a scenario, the minimum distance and the achievable rate of the proposed scheme under TIN are analyzed, which takes into account the effects of random phase rotations introduced by the channels. Simulation results show that our scheme is capable of approaching the capacity region of the complex-valued G-IC and significantly outperforms Gaussian signalling with TIN in various interference regimes."
+      },
+      {
+        "paperId": "40846e4f77791687a93d89c22ddbc2e6e09a24d9",
+        "externalIds": {
+          "MAG": "3080419917",
+          "DBLP": "conf/isit/0001HY20",
+          "DOI": "10.1109/ISIT44484.2020.9174486",
+          "CorpusId": 221387679
+        },
+        "title": "On Discrete Signaling and Treating Interference as Noise for Complex Gaussian Interference Channels",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://unsworks.unsw.edu.au/bitstreams/f07e3a9c-0b05-452d-af07-f7f8d3d504dc/download",
+          "status": "GREEN",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISIT44484.2020.9174486?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISIT44484.2020.9174486, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we study the achievable rate performance and the design of using purely discrete input signaling and treating interference as noise (TIN) for the two-user complex Gaussian interference channel (G-IC), where the channel introduces random phase rotation for all links. To analyze the achievable rate performance under this scenario, we first look into the corresponding deterministic interference channel model and design schemes to achieve the entire capacity region under TIN. Then, we translate the scheme into a multi-layer superposition coding scheme based on discrete inputs for GIC and analyze the achievable rate under TIN. Our simulation results show that our scheme is capable of approaching the (outer bound of) capacity region of the complex G-IC and performs significantly better than Gaussian signalling with TIN."
+      },
+      {
+        "paperId": "93885f3eea5f7dc42f0698d1dd3025932ca98895",
+        "externalIds": {
+          "DBLP": "journals/tcom/QiuWAY21",
+          "ArXiv": "2012.13082",
+          "MAG": "3134781073",
+          "DOI": "10.1109/TCOMM.2021.3052227",
+          "CorpusId": 229371418
+        },
+        "title": "Analysis and Design of Partially Information- and Partially Parity-Coupled Turbo Codes",
+        "year": 2020,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2012.13082",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2012.13082, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2107942570",
+            "name": "Xiaowei Wu"
+          },
+          {
+            "authorId": "3233575",
+            "name": "A. G. Amat"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we study a class of spatially coupled turbo codes, namely partially information- and partially parity-coupled turbo codes. This class of codes enjoy several advantages such as flexible code rate adjustment by varying the coupling ratio and the encoding and decoding architectures of the underlying component codes can remain unchanged. For this work, we first provide the construction methods for partially coupled turbo codes with coupling memory $m$ and study the corresponding graph models. We then derive the density evolution equations for the corresponding ensembles on the binary erasure channel to precisely compute their iterative decoding thresholds. Rate-compatible designs and their decoding thresholds are also provided, where the coupling and puncturing ratios are jointly optimized to achieve the largest decoding threshold for a given target code rate. Our results show that for a wide range of code rates, the proposed codes attain close-to-capacity performance and the decoding performance improves with increasing the coupling memory. In particular, the proposed partially parity-coupled turbo codes have thresholds within 0.0002 of the BEC capacity for rates ranging from 1/3 to 9/10, yielding an attractive way for constructing rate-compatible capacity-approaching channel codes."
+      },
+      {
+        "paperId": "e663bd6bf9965fc617b51608d0db6d7165e3e581",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2006-11998",
+          "ArXiv": "2006.11998",
+          "MAG": "3080991179",
+          "DOI": "10.1109/ISIT44484.2020.9174156",
+          "CorpusId": 219965916
+        },
+        "title": "Partially Information Coupled Duo-Binary Turbo Codes",
+        "year": 2020,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2006.11998",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2006.11998, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2107942570",
+            "name": "Xiaowei Wu"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "Partially information coupled turbo codes (PIC-TCs) is a class of spatially coupled turbo codes that can approach the BEC capacity while keeping the encoding and decoding architectures of the underlying component codes unchanged. However, PIC-TCs have significant rate loss compared to its component rate-$\\frac{1}{3}$ turbo code, and the rate loss increases with the coupling ratio. To absorb the rate loss, in this paper, we propose the partially information coupled duo-binary turbo codes (PIC-dTCs). Given a rate-$\\frac{1}{3}$ turbo code as the benchmark, we construct a duo-binary turbo code by introducing one extra input to the benchmark code. Then, parts of the information sequence from the original input are coupled to the extra input of the succeeding code blocks. By looking into the graph model of PIC-dTC ensembles, we derive the exact density evolution equations of the PIC-dTC ensembles, and compute their belief propagation decoding thresholds on the binary erasure channel. Simulation results verify the correctness of our theoretical analysis, and also show significant error performance improvement over the uncoupled rate-$\\frac{1}{3}$ turbo codes and existing designs of spatially coupled turbo codes."
+      },
+      {
+        "paperId": "2bcd1ba652a8e660d58c0dfe662abb3e21d6ddc9",
+        "externalIds": {
+          "DBLP": "journals/tcom/QiuHYW19",
+          "MAG": "2898917474",
+          "DOI": "10.1109/TCOMM.2018.2878847",
+          "CorpusId": 61807813
+        },
+        "title": "Lattice-Partition-Based Downlink Non-Orthogonal Multiple Access Without SIC for Slow Fading Channels",
+        "year": 2019,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TCOMM.2018.2878847?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TCOMM.2018.2878847, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "2116625508",
+            "name": "Chin-Liang Wang"
+          }
+        ],
+        "abstract": "In this paper, the problem of downlink non-orthogonal multiple access (NOMA) over slow fading channels is studied. Full-channel state information (CSI) is assumed at the receivers, while only the statistical CSI is assumed to be available at the transmitter. A novel lattice-partition-based scheme is proposed which, according to statistical CSI, employs discrete inputs from appropriately designed constellations carved from a lattice, rather than continuous Gaussian inputs as used in most existing works. Theoretical analysis shows that for any outage probability smaller than 63.21%, which covers almost all the cases of practical interest, the proposed scheme with single-user decoding, i.e., without successive interference cancellation (SIC) is able to approach the NOMA outage capacity region within a constant gap, independent of the signal-to-noise ratio, and the number of users. Simulation results fortify the effectiveness of the proposed scheme by showing that the approach without SIC can achieve outage rates that are very close to the outage capacity region and the gap becomes even smaller when SIC is employed."
+      },
+      {
+        "paperId": "561d69b0dde165e2ef3eee7a6c54b4ac613eb073",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-1906-06649",
+          "MAG": "2953314719",
+          "ArXiv": "1906.06649",
+          "DOI": "10.1109/ITW44776.2019.8989359",
+          "CorpusId": 189928013
+        },
+        "title": "Density Evolution Analysis of Partially Information Coupled Turbo Codes on the Erasure Channel",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1906.06649",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1906.06649, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "2107942570",
+            "name": "Xiaowei Wu"
+          },
+          {
+            "authorId": "2024410",
+            "name": "Yixuan Xie"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we investigate the performance of a class of spatially coupled codes, namely partially information coupled turbo codes (PIC-TCs) over the binary erasure channel (BEC). This class of codes enjoy flexible code rate adjustment by varying the coupling ratio. Moreover, the coupling method can be directly applied to any component codes without changing the encoding and decoding architectures of the underlying component codes. However, the theoretical performance of PIC-TCs has not been fully investigated. For this work, we consider the codes that have coupling memory $m$ and study the corresponding graph model. We then derive the exact density evolution equations for these code ensembles with any given coupling ratio and coupling memory $m$ to precisely compute their belief propagation decoding thresholds for the BEC. Our simulation results verify the correctness of our theoretical analysis and also show better error performance over uncoupled turbo codes with a variety of code rates on the BEC."
+      },
+      {
+        "paperId": "659710b03877be43ef3aa06b25cc6d6dc932020f",
+        "externalIds": {
+          "DBLP": "conf/globecom/0001HY19",
+          "MAG": "3009426300",
+          "DOI": "10.1109/GLOBECOM38437.2019.9014142",
+          "CorpusId": 211690778
+        },
+        "title": "Multiuser MISO Broadcast Channels with Imperfect CSI: Discrete Signaling without SIC",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOBECOM38437.2019.9014142?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOBECOM38437.2019.9014142, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we study the communication problem of multiuser multiple-input single-output (MISO) broadcast channels with imperfect channel state information (CSI) at the transmitter. Zero-forcing precoding based on the imperfect CSI is adopted so that the channel can be transformed into a Gaussian interference channel. We consider a practical setting where only discrete input signalings are employed and all the receivers adopt single-user treating-interference-as-noise (TIN) decoding, as opposed to rate-splitting and successive interference cancellation. Under this setting, we first use the deterministic model to approximate the original channel model and develop communication schemes to achieve the entire capacity region. By translating the results of the deterministic model back to the MISO model, we develop a systematic way to design discrete input signalings for the original problem. Our simulation results show that our scheme is capable of approaching the (outer bound of) capacity region of the Gaussian interference channel."
+      },
+      {
+        "paperId": "82a305b727b3f4eb25d66ff7222ab1da257895bf",
+        "externalIds": {
+          "MAG": "2944713142",
+          "ArXiv": "1905.02955",
+          "DBLP": "conf/spawc/WeiQNY19",
+          "DOI": "10.1109/SPAWC.2019.8815404",
+          "CorpusId": 147703966
+        },
+        "title": "A Two-Stage Beam Alignment Framework for Hybrid MmWave Distributed Antenna Systems",
+        "year": 2019,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1905.02955",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.02955, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1409683594",
+            "name": "Zhiqiang Wei"
+          },
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "1786350",
+            "name": "Derrick Wing Kwan Ng"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we investigate the beam alignment problem in millimeter-wave (mmWave) distributed antenna systems where a home base station communicates with multiple users through a number of distributed remote radio units (RRUs). Specifically, a two-stage schedule-and-align (TSSA) scheme is proposed to facilitate efficient communications. In the first stage, a coarse beam scanning over the entire angular space is performed while beam indices and the corresponding peak-to-background ratios of the received power-angle-spectrum are obtained from users' feedback. Then, by exploiting the user feedback, an efficient user scheduling algorithm is developed to improve the system spectral efficiency and to reduce the system misalignment probability. Next, the second stage of beam search is performed by each RRU with reconfigured search angles, search steps, and power levels to obtain a refined beam alignment. Simulation results show that the proposed TSSA scheme can significantly outperform the conventional one-stage method in both centralized and distributed mmWave systems in terms of beam alignment accuracy and spectral efficiency."
+      },
+      {
+        "paperId": "9c551cc47a0ec33c803772bb5921b252a650e7bf",
+        "externalIds": {
+          "MAG": "2968169907",
+          "DBLP": "journals/twc/QiuHY19",
+          "ArXiv": "1905.09514",
+          "DOI": "10.1109/TWC.2019.2919292",
+          "CorpusId": 162183744
+        },
+        "title": "Downlink Non-Orthogonal Multiple Access Without SIC for Block Fading Channels: An Algebraic Rotation Approach",
+        "year": 2019,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1905.09514",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.09514, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we investigate the problem of downlink non-orthogonal multiple access (NOMA) over block fading channels. For the single antenna case, we propose a class of NOMA schemes where all the users’ signals are mapped into $n$ -dimensional constellations corresponding to the same algebraic lattices from a number field, allowing every user attains full diversity gain with single-user decoding, i.e., no successive interference cancellation (SIC). The minimum product distances of the proposed scheme with arbitrary power allocation factor are analyzed and their upper bounds are derived. Within the proposed class of schemes, we also identify a special family of NOMA schemes based on lattice partitions of the underlying ideal lattices, whose minimum product distances can be easily controlled. Our analysis shows that among the proposed schemes, the lattice-partition-based schemes achieve the largest minimum product distances of the superimposed constellations, which are closely related to the symbol error rates for receivers with single-user decoding. The simulation results are presented to verify our analysis and to show the effectiveness of the proposed schemes as compared to benchmark NOMA schemes. Extensions of our design to the multi-antenna case are also considered where similar analysis and results are presented."
+      },
+      {
+        "paperId": "bf584aa161985c7588e759c2f2999c5891fcbfa9",
+        "externalIds": {
+          "MAG": "2952534776",
+          "ArXiv": "1906.06651",
+          "DBLP": "phd/basesearch/Qiu19",
+          "CorpusId": 189928354
+        },
+        "title": "Lattice Coding for Downlink Multiuser Transmission",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1906.06651, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          }
+        ],
+        "abstract": "In this thesis, we mainly investigate the lattice coding problem of the downlink communication between a base station and multiple users. The base station broadcasts a message containing each user's intended message. The capacity limit of such a system setting is already well-known while the design of practical coding and modulation schemes to approach the theoretical limit has not been fully studied and investigated in the literature. This thesis attempts to address this problem by providing a systematic design on lattice coding and modulation schemes for downlink multiuser communication systems. The main idea is to exploit the structure property of lattices to harness interference from downlink users."
+      },
+      {
+        "paperId": "d94190ebeac2f19b1ec3843597508deb78aaf8fa",
+        "externalIds": {
+          "MAG": "2956904373",
+          "DBLP": "conf/icc/QiuHY19",
+          "DOI": "10.1109/ICC.2019.8761481",
+          "CorpusId": 198169152
+        },
+        "title": "Downlink NOMA Without SIC for Fast Fading Channels: Lattice Partitions with Algebraic Rotations",
+        "year": 2019,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC.2019.8761481?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC.2019.8761481, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "The problem of downlink non-orthogonal multiple access (NOMA) scheme over fast fading channels is studied. A new class of downlink NOMA scheme is proposed, where each user's signals are encoded to a constellation corresponding to the same algebraic lattices from number fields and the transmitter sends the superposition of users' signals. The minimum product distance achieved by the proposed scheme with an arbitrary power allocation factor is investigated and its upper bounds are derived. Within this class, a family of NOMA schemes based on lattice partitions of the underlying ideal lattice is identified, whose minimum product distances can be easily controlled. Numerical results show that the scheme based on lattice partitions always results in the largest possible minimum product distance among the proposed class. Simulation results further indicate that the proposed scheme significantly outperforms the conventional NOMA scheme and the current state-of-the-art."
+      },
+      {
+        "paperId": "2a1f7693a2a6f450fa1edbcfc2737d5a0961fc72",
+        "externalIds": {
+          "DBLP": "journals/tcom/QiuYXY18a",
+          "MAG": "2903952412",
+          "DOI": "10.1109/TCOMM.2018.2863371",
+          "CorpusId": 56594555
+        },
+        "title": "Terminated Staircase Codes for NAND Flash Memories",
+        "year": 2018,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TCOMM.2018.2863371?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TCOMM.2018.2863371, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "145431996",
+            "name": "Lei Yang"
+          },
+          {
+            "authorId": "2024410",
+            "name": "Yixuan Xie"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, we propose novel terminated staircase codes for NAND flash memories. Specifically, we design a rate 0.89 staircase code whose component code is a Bose–Chaudhuri–Hocquenghem (BCH) code, for flash memories with page size of 16K bytes. Different from most conventional unterminated staircase codes, we propose a novel coding structure by performing cyclic redundancy check (CRC) encoding and decoding on each component codeword including information bits and parity bits. The CRC bits are protected by both row and column codewords. Furthermore, a novel iterative bit flipping algorithm is developed to solve stall patterns and lower the error floor. Based on our design, we perform an improved analysis on the error floor. We prove and show that our proposed decoding algorithm can solve more stall patterns which leads to a lower error floor compared with conventional staircase codes. Numerical results show that our terminated staircase codes outperform the stand-alone BCH codes and the conventional staircase codes."
+      },
+      {
+        "paperId": "55f6fd4a42d63a6f48543b8d53d3cfae3749145b",
+        "externalIds": {
+          "MAG": "2917791694",
+          "DBLP": "conf/globecom/QiuHYW18",
+          "DOI": "10.1109/GLOCOM.2018.8647840",
+          "CorpusId": 67864772
+        },
+        "title": "Downlink Lattice-Partition-Based Non-Orthogonal Multiple Access without SIC for Slow Fading Channels",
+        "year": 2018,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOCOM.2018.8647840?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOCOM.2018.8647840, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          },
+          {
+            "authorId": "2116625508",
+            "name": "Chin-Liang Wang"
+          }
+        ],
+        "abstract": "In this paper, we develop a lattice-partition- based downlink non-orthogonal multiple access (NOMA) scheme for slow fading channels without successive interference cancellation (SIC) at the receivers. With the knowledge of statistical channel state information at the transmitter, our scheme uses a finite constellation drawn from an $n$-dimensional lattice and employs channel coding on top of it. The outage rates achieved by our scheme without SIC are analyzed and their gaps to the multiuser outage capacity are derived. We show, both theoretically and numerically, that our scheme without SIC is capable of approaching any point in the multiuser outage capacity region within a constant gap when the required outage probability is smaller than 63.21%, which covers almost all cases of practical interest. Simulation results based on various lattices are provided and demonstrate that the near-capacity performance can be attained by our NOMA scheme without SIC."
+      },
+      {
+        "paperId": "e7acbbcd54701c748558a9155a148070d836d045",
+        "externalIds": {
+          "MAG": "2793680280",
+          "DBLP": "journals/tcom/QiuHSY18",
+          "DOI": "10.1109/TCOMM.2018.2805895",
+          "CorpusId": 49185483
+        },
+        "title": "A Lattice-Partition Framework of Downlink Non-Orthogonal Multiple Access Without SIC",
+        "year": 2018,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TCOMM.2018.2805895?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TCOMM.2018.2805895, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "34553378",
+            "name": "Shin-Lin Shieh"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "In this paper, a novel lattice-partition-based downlink non-orthogonal multiple access framework is proposed. This framework is motivated by recognizing the algebraic structure behind the previous scheme recently proposed by Shieh and Huang as a lattice partition in <inline-formula> <tex-math notation=\"LaTeX\">$ \\mathbb {Z}$ </tex-math></inline-formula> and is in fact a generalization of the scheme to any base lattice. The schemes in the proposed framework enjoy many desirable properties such as explicit and systematic design and discrete input distributions. Moreover, the proposed method only requires a limited knowledge of channel parameters. The rates achieved by the proposed scheme with <italic>any base lattice</italic> and with single-user decoding (i.e., without successive interference cancellation) are analyzed, and a universal upper bound on the gap to the multiuser capacity is obtained as a function of the normalized second moment of the base lattice. Since the proposed framework has a substantially larger design space than that of the previous scheme of Shieh and Huang whose base lattice is a 1-D lattice, one can easily find instances in larger dimensions that can provide superior performance. Design examples with the base lattices <inline-formula> <tex-math notation=\"LaTeX\">$A_{2}$ </tex-math></inline-formula>, <inline-formula> <tex-math notation=\"LaTeX\">$D_{4}$ </tex-math></inline-formula>, <inline-formula> <tex-math notation=\"LaTeX\">$E_{8}$ </tex-math></inline-formula>, and Construction A lattices, respectively, are provided, and both theoretical and simulation results exhibit smaller gaps to the multiuser capacity as dimensions increase."
+      },
+      {
+        "paperId": "b9366623d4bb03d7454a762bfdbd8de372c1f3e0",
+        "externalIds": {
+          "MAG": "2783143992",
+          "DBLP": "conf/globecom/QiuHSY17",
+          "DOI": "10.1109/GLOCOM.2017.8254176",
+          "CorpusId": 21240392
+        },
+        "title": "A Lattice-Partition Framework of Downlink Non-Orthogonal Multiple Access without SIC",
+        "year": 2017,
+        "citationCount": 46,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOCOM.2017.8254176?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOCOM.2017.8254176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "144135372",
+            "name": "Yu-Chih Huang"
+          },
+          {
+            "authorId": "34553378",
+            "name": "Shin-Lin Shieh"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e64ba9015a3af3e319df5880cea485df70287591",
+        "externalIds": {
+          "DBLP": "conf/isit/QiuYXY17",
+          "MAG": "2742203113",
+          "DOI": "10.1109/ISIT.2017.8006999",
+          "CorpusId": 3314180
+        },
+        "title": "On the design of multi-dimensional irregular repeat-accumulate lattice codes",
+        "year": 2017,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1710.01475",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISIT.2017.8006999?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISIT.2017.8006999, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "145431996",
+            "name": "Lei Yang"
+          },
+          {
+            "authorId": "2024410",
+            "name": "Yixuan Xie"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f2580374dd4d9d16fe35b52cfcac08af59a7654c",
+        "externalIds": {
+          "MAG": "2761195379",
+          "ArXiv": "1710.01475",
+          "DBLP": "journals/tcom/QiuYXY18",
+          "DOI": "10.1109/TCOMM.2017.2762323",
+          "CorpusId": 43164951
+        },
+        "title": "On the Design of Multi-Dimensional Irregular Repeat-Accumulate Lattice Codes",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1710.01475",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1710.01475, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "145431996",
+            "name": "Lei Yang"
+          },
+          {
+            "authorId": "2024410",
+            "name": "Yixuan Xie"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": "Most multi-dimensional (more than two dimensions) lattice partitions only form additive quotient groups and lack multiplication operations. This prevents us from constructing lattice codes based on multi-dimensional lattice partitions directly from non-binary linear codes over finite fields. In this paper, we design lattice codes from Construction A lattices where the underlying linear codes are non-binary irregular repeat-accumulate (IRA) codes. Most importantly, our codes are based on multi-dimensional lattice partitions with finite constellations. We propose a novel encoding structure that adds randomly generated lattice sequences to the encoder’s messages, instead of multiplying lattice sequences to the encoder’s messages. We prove that our approach can ensure that the decoder’s messages exhibit permutation-invariance and symmetry properties. With these two properties, the densities of the messages in the iterative decoder can be modeled by Gaussian distributions described by a single parameter. With Gaussian approximation, extrinsic information transfer charts for our multi-dimensional IRA lattice codes are developed and used for analyzing the convergence behavior and optimizing the decoding thresholds. Simulation results show that our codes can approach the unrestricted Shannon limit within 0.46 dB and outperform the previously designed lattice codes with 2-D lattice partitions and existing lattice coding schemes for large codeword length."
+      },
+      {
+        "paperId": "e4666485604d67ccad187cf19878c3c3236628af",
+        "externalIds": {
+          "MAG": "2585176482",
+          "DBLP": "conf/globecom/QiuYY16",
+          "DOI": "10.1109/GLOCOM.2016.7841918",
+          "CorpusId": 44378608
+        },
+        "title": "Irregular Repeat-Accumulate Lattice Network Codes for Two-Way Relay Channels",
+        "year": 2016,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GLOCOM.2016.7841918?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GLOCOM.2016.7841918, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50563238",
+            "name": "Min Qiu"
+          },
+          {
+            "authorId": "145431996",
+            "name": "Lei Yang"
+          },
+          {
+            "authorId": "143910093",
+            "name": "Jinhong Yuan"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

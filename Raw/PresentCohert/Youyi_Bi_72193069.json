@@ -1,0 +1,628 @@
+{
+  "name": "Youyi Bi",
+  "author_ids": [
+    "72193069"
+  ],
+  "author_data": {
+    "authorId": "72193069",
+    "name": "Youyi Bi",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "37f1cf589999b2abd205506c6058049abf9ac54c",
+        "externalIds": {
+          "DOI": "10.1016/s1876-3804(23)60413-6",
+          "CorpusId": 259483973
+        },
+        "title": "Geological characteristics and models of fault-fold-fracture body in deep tight sandstone of the second member of Upper Triassic Xujiahe Formation in Xinchang structural belt of Sichuan Basin, SW China",
+        "year": 2023,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/s1876-3804(23)60413-6",
+          "status": "CLOSED",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/s1876-3804(23)60413-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/s1876-3804(23)60413-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153240138",
+            "name": "Junlong Liu"
+          },
+          {
+            "authorId": "65732896",
+            "name": "Zhongqun Liu"
+          },
+          {
+            "authorId": "2109092173",
+            "name": "Zhenfeng Liu"
+          },
+          {
+            "authorId": "2144470700",
+            "name": "Yali Liu"
+          },
+          {
+            "authorId": "152668085",
+            "name": "B. Shen"
+          },
+          {
+            "authorId": "2125547635",
+            "name": "Kaihua Xiao"
+          },
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "2221636094",
+            "name": "Xiaowen Wang"
+          },
+          {
+            "authorId": "2115787739",
+            "name": "Ai Wang"
+          },
+          {
+            "authorId": "145814627",
+            "name": "Lingxiao Fan"
+          },
+          {
+            "authorId": "2109013759",
+            "name": "Jitong Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "38e2688ca57138471466d940fde6e83278bba8d2",
+        "externalIds": {
+          "DOI": "10.1115/imece2022-95364",
+          "CorpusId": 256721560
+        },
+        "title": "An Integrated Task and Path Planning Approach for Mobile Robots in Smart Factory",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2022-95364?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2022-95364, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2205190475",
+            "name": "Shuo Liu"
+          },
+          {
+            "authorId": "2205233923",
+            "name": "Bohan Feng"
+          },
+          {
+            "authorId": "2111468160",
+            "name": "Dan Yu"
+          },
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          }
+        ],
+        "abstract": "\n Mobile robots are being widely used in smart manufacturing, and efficient task assignment and path planning for these robots is an area of high interest. In previous studies, task assignment and path planning are usually solved as separate problems, which can result in optimal solutions in their respective fields, but not necessarily optimal as an integrated problem. Meanwhile, precedence constraints exist between sequential processing operations and material delivery tasks in the manufacturing environment. Thus, those planning methods developed for warehousing and logistics may not simply apply to the environment of smart factories. In this paper, we propose an integrated task and path planning approach based on Looking-backward Search Strategy (LSS) and Regret-based Search Strategy (RSS). In the stage of task assignment, the real paths for mobile robots are identified based on the Cooperative A* (CA*) algorithm and the time and energy consumed by mobile robots and machining centers are calculated. Then a greedy strategy working with LSS or RSS is used to search reasonable task assignments in time-series, which can generate a joint optimal solution for both task assignment and path planning. We verify the validity of the proposed approach in a simulated smart factory and the results show that our approach can improve the operation efficiency of the smart factory and save the time and energy consumption effectively."
+      },
+      {
+        "paperId": "c2f76e07774eed49489252a8cb5f516eed851c32",
+        "externalIds": {
+          "DOI": "10.1115/imece2022-95362",
+          "CorpusId": 256715451
+        },
+        "title": "Approach for Kano-IPA Analysis of Product Attributes From Online Reviews and Product Maintenance Records",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2022-95362?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2022-95362, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2205042352",
+            "name": "Aoxiang Cheng"
+          },
+          {
+            "authorId": "2205156644",
+            "name": "Mengyuan Shen"
+          },
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          }
+        ],
+        "abstract": "\n Kano analysis and importance-performance analysis (IPA) are widely used for needs analysis, product positioning, and strategic planning in product design. Previous research uses customer surveys and online reviews as the main data sources. However, these data carry inevitable subjective bias. In contrast, product maintenance records provide objective information on product quality issues and failure patterns, which can be cross-validated with customers’ personal experience from online reviews. In this paper, we propose a systematic approach for conducting Kano-IPA analysis from online reviews and product maintenance records synthetically. An attribute-keyword dictionary is first established using keyword extraction and clustering methods from online reviews and maintenance records. After that, semantic groups including product attributes and associated descriptions are extracted by dependency parsing analysis. The sentiment scores of identified attributes are calculated by a self-supervised representation learning approach (Sentiment Knowledge Enhanced Pre-training, SKEP) from the built semantic groups. Sentiment scores and occurrence frequencies of attributes in online reviews are utilized for Kano analysis. The importance of product attributes in IPA is estimated from the impact of sentiments of each product attribute on product ratings, while the performance is estimated from the sentiment scores of online reviews or the quality statistics from maintenance records. A case study of passenger vehicles shows that integrated data can provide more comprehensive results and richer insights. The proposed approach enables automatic data processing and can support companies to make efficient design decisions with broader perspectives from multi-source data."
+      },
+      {
+        "paperId": "6b4471bb2ed244ed0e0407768e1d4df92d1c0d86",
+        "externalIds": {
+          "MAG": "3159708606",
+          "DOI": "10.1007/s11067-021-09526-9",
+          "CorpusId": 234599629
+        },
+        "title": "Modeling Multi-Year Customers’ Considerations and Choices in China’s Auto Market Using Two-Stage Bipartite Network Analysis",
+        "year": 2021,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11067-021-09526-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11067-021-09526-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "2092516369",
+            "name": "Y. Qiu"
+          },
+          {
+            "authorId": "1858912",
+            "name": "Zhenghui Sha"
+          },
+          {
+            "authorId": "2115270564",
+            "name": "Mingxian Wang"
+          },
+          {
+            "authorId": "144252268",
+            "name": "Yan Fu"
+          },
+          {
+            "authorId": "67128030",
+            "name": "N. Contractor"
+          },
+          {
+            "authorId": "144894630",
+            "name": "Wei Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2e9b019dc4398decca0b8806c307ba173508f341",
+        "externalIds": {
+          "MAG": "2965498416",
+          "DOI": "10.1017/DSI.2019.390",
+          "CorpusId": 201132190
+        },
+        "title": "Comparing Utility-based and Network-based Approaches in Modeling Customer Preferences for Engineering Design",
+        "year": 2019,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B18E32D537DF01364D7A708E1151EC7D/S2220434219003901a.pdf/div-class-title-comparing-utility-based-and-network-based-approaches-in-modeling-customer-preferences-for-engineering-design-div.pdf",
+          "status": "HYBRID",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1017/DSI.2019.390?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/DSI.2019.390, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1858912",
+            "name": "Zhenghui Sha"
+          },
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "2115270564",
+            "name": "Mingxian Wang"
+          },
+          {
+            "authorId": "97514243",
+            "name": "A. Stathopoulos"
+          },
+          {
+            "authorId": "67128030",
+            "name": "N. Contractor"
+          },
+          {
+            "authorId": "144252268",
+            "name": "Yan Fu"
+          },
+          {
+            "authorId": "144894630",
+            "name": "Wei Chen"
+          }
+        ],
+        "abstract": "Customer preference modeling provides quantitative assessment of the effects of engineering design attributes on customers’ choices. Utility-based approaches, such as discrete choice model (DCM), and network analysis approaches, such as exponential random graph model (ERGM), have been developed for customer preference modeling. However, no studies have compared these two approaches. Our objective is to identify the distinctions and connections between these two approaches based on both the theoretical foundation and the empirical evidence. Using the vehicle preference modeling as an example, our study shows that when network structure effects are not considered, results from ERGM are consistent with DCM in most of the test cases. However, in one case where customers have varying choice set with multiple alternatives, inconsistencies are observed, possibly due to the discrepancies of the two models in taking different information when calculating choice probabilities. The insights will lead to valuable guidance for choosing the technique for customer preference modeling and co- developing the two frameworks to support engineering design."
+      },
+      {
+        "paperId": "5aa4bbd6a4f84e39f5e63b43f3b1458db06fa406",
+        "externalIds": {
+          "MAG": "2989706661",
+          "DOI": "10.1115/detc2019-98385",
+          "CorpusId": 212997173
+        },
+        "title": "Data-Driven Dynamic Network Modeling for Analyzing the Evolution of Product Competitions",
+        "year": 2019,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/detc2019-98385?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/detc2019-98385, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2153624329",
+            "name": "Jian Xie"
+          },
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "1858912",
+            "name": "Zhenghui Sha"
+          },
+          {
+            "authorId": "2115270564",
+            "name": "Mingxian Wang"
+          },
+          {
+            "authorId": "144252268",
+            "name": "Yan Fu"
+          },
+          {
+            "authorId": "67128030",
+            "name": "N. Contractor"
+          },
+          {
+            "authorId": "144066449",
+            "name": "Lin Gong"
+          },
+          {
+            "authorId": "2283009",
+            "name": "Wei Chen"
+          }
+        ],
+        "abstract": "\n Understanding the impact of engineering design on product competitions is imperative for product designers to better address customer needs and develop more competitive products. In this paper, we propose a dynamic network-based approach for modeling and analyzing the evolution of product competitions using multi-year buyer survey data. The product co-consideration network, formed based on the likelihood of two products being co-considered from survey data, is treated as a proxy of products’ competition relations in a market. The separate temporal exponential random graph model (STERGM) is employed as the dynamic network modeling technique to model the evolution of network as two separate processes: link formation and link dissolution. We use China’s automotive market as a case study to illustrate the implementation of the proposed approach and the benefits of dynamic network models compared to the static network modeling approach based on an exponential random graph model (ERGM). The results show that since STERGM takes preexisting competition relations into account, it provides a pathway to gain insights into why a product may maintain or lose its competitiveness over time. These driving factors include both product attributes (e.g., fuel consumption) as well as current market structures (e.g., the centralization effect). With the proposed dynamic network-based approach, the insights gained from this paper can help designers better interpret the temporal changes of product competition relations to support product design decisions."
+      },
+      {
+        "paperId": "616c86b619fcf35aa7fc903ceeaab28f14ec77d1",
+        "externalIds": {
+          "DBLP": "conf/icra/YoungMBCA19",
+          "MAG": "2967102000",
+          "DOI": "10.1109/ICRA.2019.8793475",
+          "CorpusId": 195738191
+        },
+        "title": "Formalized Task Characterization for Human-Robot Autonomy Allocation",
+        "year": 2019,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICRA.2019.8793475?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICRA.2019.8793475, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2087276282",
+            "name": "Michael Young"
+          },
+          {
+            "authorId": "2111521884",
+            "name": "Christopher Miller"
+          },
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "144894630",
+            "name": "Wei Chen"
+          },
+          {
+            "authorId": "1836885",
+            "name": "B. Argall"
+          }
+        ],
+        "abstract": "Humans and robots team together to perform tasks in various domains. Some tasks are easier to perform than others, but little work focuses on discovering the underlying mechanisms that affect perceived difficulty and task performance. To fill this gap, we propose a formalized approach to task characterization for human-robot teams using Taguchi design of experiments and conjoint analysis. With this, we conduct a 20 person study where participants operate a 6 degree of freedom robotic arm to perform manipulations defined by 6 kinematic features. We find that rotational features of a task contribute significantly more to decreased performance and increased difficulty than translational features. The participants also perform the activities with autonomy assistance. The data shows a reduction in the effect of these features on performance and difficulty when assistance is active. Furthermore, we examine when to trigger assistance based on thresholds set from outlier detection. The analysis indicates that rotational features and features leading to kinematic singularities are useful for triggering assistance."
+      },
+      {
+        "paperId": "f5a1ca16ca56469ba968c287e68aff9e67f61923",
+        "externalIds": {
+          "MAG": "2899420417",
+          "DOI": "10.1115/DETC2018-86245",
+          "CorpusId": 69563796
+        },
+        "title": "Modeling Spatiotemporal Heterogeneity of Customer Preferences in Engineering Design",
+        "year": 2018,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2018-86245?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2018-86245, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "2153624329",
+            "name": "Jian Xie"
+          },
+          {
+            "authorId": "1858912",
+            "name": "Zhenghui Sha"
+          },
+          {
+            "authorId": "2115270564",
+            "name": "Mingxian Wang"
+          },
+          {
+            "authorId": "144252268",
+            "name": "Yan Fu"
+          },
+          {
+            "authorId": "144894630",
+            "name": "Wei Chen"
+          }
+        ],
+        "abstract": "Customer preferences are found to evolve over time and correlate with geographical locations. Studying spatiotemporal heterogeneity of customer preferences is crucial to engineering design as it provides a dynamic perspective for a thorough understanding of preference trend. However, existing analytical models for demand modeling do not take the spatiotemporal heterogeneity of customer preferences into consideration. To fill this research gap, a spatial panel modeling approach is developed in this study to investigate the spatiotemporal heterogeneity of customer preferences by introducing engineering attributes explicitly as model inputs in support of demand forecasting in engineering design. In addition, a step-by-step procedure is proposed to aid the implementation of the approach. To demonstrate this approach, a case study is conducted on small SUV in China’s automotive market. Our results show that small SUVs with lower prices, higher power, and lower fuel consumption tend to have a positive impact on their sales in each region. In understanding the spatial patterns of China’s small SUV market, we found that each province has a unique spatial specific effect influencing the small SUV demand, which suggests that even if changing the design attributes of a product to the same extent, the resulting effects on product demand might be different across different regions. In understanding the underlying social-economic factors that drive the regional differences, it is found that Gross Domestic Product (GDP) per capita, length of paved roads per capita and household consumption expenditure have significantly positive influence on small SUV sales. These results demonstrate the potential capability of our approach in handling spatial variations of customers for product design and marketing strategy development. The main contribution of this research is the development of an analytical approach integrating spatiotemporal heterogeneity into demand modeling to support engineering design."
+      },
+      {
+        "paperId": "2429585c5cf5b9dee0e1ece9550ca0b61166b51b",
+        "externalIds": {
+          "MAG": "2760781019",
+          "CorpusId": 115791217
+        },
+        "title": "An Interdisciplinary Approach for Understanding Information Utilization in Engineering and Product Design",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "46f011f16c67f03f0e35475b560255907fcaf196",
+        "externalIds": {
+          "MAG": "2946011210",
+          "CorpusId": 182278337
+        },
+        "title": "Evaluating students’ understanding of statics concepts using eye gaze data",
+        "year": 2017,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "40689411",
+            "name": "Tahira Reid"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "48f078152f73ee6f0bef454793d88430a63b40b5",
+        "externalIds": {
+          "MAG": "2734682694",
+          "DOI": "10.3397/1/376442",
+          "CorpusId": 117332070
+        },
+        "title": "An exploratory study on proposed new sounds for future products",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.3397/1/376442?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3397/1/376442, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "40689411",
+            "name": "Tahira Reid"
+          },
+          {
+            "authorId": "143705607",
+            "name": "P. Davies"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ad0415879a39adf52a0ef19c9ac2e08cf906d95e",
+        "externalIds": {
+          "MAG": "2770919433",
+          "DOI": "10.1017/dsj.2017.22",
+          "CorpusId": 115895181
+        },
+        "title": "The impact of vehicle silhouettes on perceptions of car environmental friendliness and safety in 2009 and 2016: a comparative study",
+        "year": 2017,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1017/dsj.2017.22",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1017/dsj.2017.22?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/dsj.2017.22, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "2118155670",
+            "name": "Sixuan Li"
+          },
+          {
+            "authorId": "2150584398",
+            "name": "D. Wagner"
+          },
+          {
+            "authorId": "40689411",
+            "name": "Tahira Reid"
+          }
+        ],
+        "abstract": "Automakers are interested in creating optimal car shapes that can visually convey environmental friendliness and safety to customers. This research examined the influence of vehicle form on perceptions based on two subjective inference measures: safety and perceived environmental friendliness (PEF). A within-subjects study was conducted in 2009 (Study 1) to study how people would evaluate 20 different vehicle silhouettes created by designers in industry. Participants were asked to evaluate forms on several scales, including PEF, safety, inspired by nature, familiarity, and overall preference. The same study was repeated in 2016 (Study 2). The results from the first study showed an inverse relationship between PEF and perceptions of safety. That is, vehicles that appeared to be safe were perceived to be less environmentally friendly, and vice versa. Participants in the second study showed a similar trend, but not as strongly as the 2009 participants. Several shape variables were identified to be correlated with participants’ PEF and safety ratings. The changes in the trend of participants’ evaluations over seven years were also discussed. These results can provide designers with insights into how to create car shapes with balanced PEF and safety in the early design stage."
+      },
+      {
+        "paperId": "fb68445da331d055cd77c7ac8d34c1ca795fec55",
+        "externalIds": {
+          "MAG": "2559768824",
+          "DOI": "10.1115/DETC2016-60293",
+          "CorpusId": 114012169
+        },
+        "title": "Evaluations That Matter: Customer Preferences Using Industry-Based Evaluations and Eye-Gaze Data",
+        "year": 2016,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2016-60293?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2016-60293, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "34031079",
+            "name": "P. Seshadri"
+          },
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "100469456",
+            "name": "Jaykishan Bhatia"
+          },
+          {
+            "authorId": "2052945217",
+            "name": "Ross Simons"
+          },
+          {
+            "authorId": "40190162",
+            "name": "J. Hartley"
+          },
+          {
+            "authorId": "40689411",
+            "name": "Tahira Reid"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "742179b6ce7168e635a3e815d2fd0bb86f41317f",
+        "externalIds": {
+          "MAG": "2321426697",
+          "DOI": "10.1115/DETC2015-46495",
+          "CorpusId": 61969391
+        },
+        "title": "Understanding the Utilization of Information Stimuli in Design Decision Making Using Eye Gaze Data",
+        "year": 2015,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2015-46495?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2015-46495, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "72196105",
+            "name": "Murtuza N. Shergadwala"
+          },
+          {
+            "authorId": "40689411",
+            "name": "Tahira Reid"
+          },
+          {
+            "authorId": "1757039",
+            "name": "Jitesh H. Panchal"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "02f359c1d3f09decb8391161cddf27210e18f30e",
+        "externalIds": {
+          "MAG": "2559546493",
+          "DOI": "10.18260/1-2--23225",
+          "CorpusId": 64224925
+        },
+        "title": "Understanding Students’ Process for Solving Engineering Problems Using Eye Gaze Data",
+        "year": 2014,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://peer.asee.org/23225.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.18260/1-2--23225?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18260/1-2--23225, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "40689411",
+            "name": "Tahira Reid"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7122d6334ad7231561fbb3f126ace69705c60036",
+        "externalIds": {
+          "CorpusId": 15824736
+        },
+        "title": "A General Design Pattern for Programs of Scene Graph and its Application in a Simulation Instance",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "72193069",
+            "name": "Youyi Bi"
+          },
+          {
+            "authorId": "1410696259",
+            "name": "C. Domínguez"
+          },
+          {
+            "authorId": "1690415",
+            "name": "H. Hassan"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

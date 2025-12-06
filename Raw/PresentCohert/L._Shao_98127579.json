@@ -1,0 +1,964 @@
+{
+  "name": "L. Shao",
+  "author_ids": [
+    "98127579"
+  ],
+  "author_data": {
+    "authorId": "98127579",
+    "name": "L. Shao",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "3939e63702ff30fecb743aa3a4b8fc9c05dada92",
+        "externalIds": {
+          "PubMedCentral": "8816924",
+          "DOI": "10.1038/s41467-022-28223-w",
+          "CorpusId": 246556869,
+          "PubMed": "35121745"
+        },
+        "title": "Femtometer-amplitude imaging of coherent super high frequency vibrations in micromechanical resonators",
+        "year": 2022,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41467-022-28223-w.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8816924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "2652568",
+            "name": "V. Gokhale"
+          },
+          {
+            "authorId": "2054591322",
+            "name": "B. Peng"
+          },
+          {
+            "authorId": "147844902",
+            "name": "Penghui Song"
+          },
+          {
+            "authorId": "46754752",
+            "name": "Jingjie Cheng"
+          },
+          {
+            "authorId": "30873795",
+            "name": "J. Kuo"
+          },
+          {
+            "authorId": "143964934",
+            "name": "A. Lal"
+          },
+          {
+            "authorId": "2124974696",
+            "name": "Wenming Zhang"
+          },
+          {
+            "authorId": "32777360",
+            "name": "J. Gorman"
+          }
+        ],
+        "abstract": "Dynamic measurement of femtometer-displacement vibrations in mechanical resonators at microwave frequencies is critical for a number of emerging high-impact technologies including 5G wireless communications and quantum state generation, storage, and transfer. However, the resolution of continuous-wave laser interferometry, the method most commonly used for imaging vibration wavefields, has been limited to vibration amplitudes just below a picometer at several gigahertz. This is insufficient for these technologies since vibration amplitudes precipitously decrease for increasing frequency. Here we present a stroboscopic optical sampling approach for the transduction of coherent super high frequency vibrations. Phase-sensitive absolute displacement detection with a noise floor of 55 fm/√Hz for frequencies up to 12 GHz is demonstrated, achieving higher bandwidth and significantly lower noise floor simultaneously compared to previous work. An acoustic microresonator with resonances above 10 GHz and displacements smaller than 70 fm is measured using the presented method to reveal complex mode superposition, dispersion, and anisotropic propagation. Methods for imaging vibrations in mechanical resonators have been limited to picometer amplitudes and frequencies above 2 GHz. Here, the authors use a stroboscopic optical sampling approach, with simultaneous high bandwidth and low noise-floor, and measure 70 fm displacements out to 12 GHz."
+      },
+      {
+        "paperId": "f39be7927385aea3ed70f041634d45e2941e12da",
+        "externalIds": {
+          "MAG": "2997719126",
+          "DOI": "10.1109/JMEMS.2019.2958427",
+          "CorpusId": 211055602
+        },
+        "title": "A Sensitivity Tunable Accelerometer Based on Series-Parallel Electromechanically Coupled Resonators Using Mode Localization",
+        "year": 2020,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JMEMS.2019.2958427?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JMEMS.2019.2958427, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2054591322",
+            "name": "B. Peng"
+          },
+          {
+            "authorId": "8684101",
+            "name": "Kai-Ming Hu"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "145341029",
+            "name": "Han Yan"
+          },
+          {
+            "authorId": "2151531579",
+            "name": "Lei Li"
+          },
+          {
+            "authorId": "2713116",
+            "name": "Xueyong Wei"
+          },
+          {
+            "authorId": "2124974696",
+            "name": "Wenming Zhang"
+          }
+        ],
+        "abstract": "This paper reports a novel mode-localized resonant accelerometer, which can keep high sensitivity even over a wide range. To improve the adjustability of sensitivity, a new four degree of freedom (4-DoF) series-parallel resonator array is proposed. Three sensing resonators are mechanically coupled together in series by folding beams and the fourth sensitivity-tuning resonator is electrically coupled in parallel with the sensing system. When the stiffness perturbation caused by acceleration occurs, a change of modal amplitude ratio due to the mode localization phenomenon can be detected. By tuning the voltage on the sensitivity-tuning resonator, the sensitivity of the accelerometer can be altered to keep the amplitude ratio within a reasonable range. The theoretical model of the accelerometer is established and analyzed by numerical method. To confirm the feasibility of the design, a device fabricated by SOI-MEMS technology is tested under open-loop circuit. The measured amplitude ratio sensitivity varies from 1.14/g to 23.37/g with the change of the tuning voltage, and the sensitivity adjustment range reaches 2050%. [2019-0199]"
+      },
+      {
+        "paperId": "a2ff03afd6f83621c5bcedb8a8163b509a96c0da",
+        "externalIds": {
+          "MAG": "2902739031",
+          "DOI": "10.31438/TRF.HH2018.106",
+          "CorpusId": 139260642
+        },
+        "title": "IMAGING GIGAHERTZ DYNAMICS IN MICROMECHANICAL RESONATORS USING ULTRAFAST PULSED LASER INTERFEROMETRY",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.31438/trf.hh2018.106",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.31438/TRF.HH2018.106?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.31438/TRF.HH2018.106, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "2652568",
+            "name": "V. Gokhale"
+          },
+          {
+            "authorId": "30873795",
+            "name": "J. Kuo"
+          },
+          {
+            "authorId": "143964934",
+            "name": "A. Lal"
+          },
+          {
+            "authorId": "32777360",
+            "name": "J. Gorman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7dd35a44d5822ae380b8180aae813d0ec57359ff",
+        "externalIds": {
+          "MAG": "2772819829",
+          "DOI": "10.1364/OL.42.005125",
+          "CorpusId": 46851631,
+          "PubMed": "29240153"
+        },
+        "title": "Effect of pulse asymmetry and nonlinear chirp on the accuracy of ultrafast pulsed laser interferometry.",
+        "year": 2017,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.42.005125?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.42.005125, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "32049132",
+            "name": "J. Lawall"
+          },
+          {
+            "authorId": "32777360",
+            "name": "J. Gorman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1670e5bbc486ff04c8e52597fc7633f54db41456",
+        "externalIds": {
+          "MAG": "2479993422",
+          "DOI": "10.1364/OE.24.017459",
+          "CorpusId": 45234417,
+          "PubMed": "27464192"
+        },
+        "title": "Pulsed laser interferometry with sub-picometer resolution using quadrature detection.",
+        "year": 2016,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.24.017459",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.24.017459?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.24.017459, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "32777360",
+            "name": "J. Gorman"
+          }
+        ],
+        "abstract": "Femtosecond pulsed laser interferometry has important applications in measuring picometer-level displacements on sub-nanosecond time scales. In this paper, we experimentally examine its achievable displacement resolution, as well as the relationship between the laser's optical spectrum and the interferometer's effective wavelength. The resulting broadband displacement noise and noise floor of the pulsed laser Michelson interferometer are equivalent to that achieved with a stabilized continuous wave HeNe laser, where values of 1.01 nm RMS and 27.75 fm/√Hz have been demonstrated. It is also shown that a single effective wavelength can accurately describe the fringes of the pulsed laser interferometer but the effective wavelength value can only be determined from the optical spectrum under certain conditions. These results will be used for time-resolved displacement metrology with picosecond temporal resolution in the future."
+      },
+      {
+        "paperId": "3a9e107a9ca3a392d95f25331495121d2be35e4e",
+        "externalIds": {
+          "MAG": "2065714274",
+          "DOI": "10.4236/JMP.2013.41001",
+          "CorpusId": 26244965
+        },
+        "title": "First Observation of Acceleration of Electrons by a Laser in a Vacuum",
+        "year": 2013,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "http://www.scirp.org/journal/PaperDownload.aspx?paperID=26491",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4236/JMP.2013.41001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4236/JMP.2013.41001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49320675",
+            "name": "D. Cline"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "2107349565",
+            "name": "X. Ding"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "49831073",
+            "name": "P. Wang"
+          }
+        ],
+        "abstract": "Using the BNL Accelerator Test Facility we have shown that a tightly focused laser on a vacuum can accelerate an electron beam in free space. The electron beam had energy of 20 MeV and the CO2 laser had energy of about 3 Joule. In the readout of the experiment we detect a clear effect for the laser beam off and on. The size of the effect is about 20% and is reproducible over many laser and beam shots. This is a proof of principle and the data are fully consistent with the CAS theory. The results of this experiment may have an impact on the LASER fusion method."
+      },
+      {
+        "paperId": "d3b8052b051bb2a582f4b37d0475c8e85a509a7e",
+        "externalIds": {
+          "MAG": "2058834642",
+          "ArXiv": "1109.6839",
+          "DOI": "10.1016/j.nima.2012.09.053",
+          "CorpusId": 119200348
+        },
+        "title": "Simulation prediction and experiment setup of vacuum laser acceleration at Brookhaven National Lab-Accelerator Test Facility",
+        "year": 2011,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1109.6839",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1109.6839, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "49320675",
+            "name": "D. Cline"
+          },
+          {
+            "authorId": "2148783253",
+            "name": "X. Ding"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "13838500",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "2107783131",
+            "name": "J. Xu"
+          },
+          {
+            "authorId": "3704621",
+            "name": "I. Pogorelsky"
+          },
+          {
+            "authorId": "144005412",
+            "name": "V. Yakimenko"
+          },
+          {
+            "authorId": "145660696",
+            "name": "K. Kusche"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eab6029659ddba069c675846eab23060a0c0fb32",
+        "externalIds": {
+          "MAG": "2162428670",
+          "DOI": "10.1109/PLASMA.2009.5227610",
+          "CorpusId": 39167859
+        },
+        "title": "Vacuum laser acceleration in proof of principle at BNLATF",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PLASMA.2009.5227610?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PLASMA.2009.5227610, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49320675",
+            "name": "D. Cline"
+          },
+          {
+            "authorId": "2107349565",
+            "name": "X. Ding"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "28348526",
+            "name": "Pingxiao Wang"
+          },
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "3704621",
+            "name": "I. Pogorelsky"
+          },
+          {
+            "authorId": "144005412",
+            "name": "V. Yakimenko"
+          },
+          {
+            "authorId": "145660696",
+            "name": "K. Kusche"
+          },
+          {
+            "authorId": "2884327",
+            "name": "D. Stolyarov"
+          },
+          {
+            "authorId": "2116003676",
+            "name": "Jangho Park"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d0c1472ac323eba0af17af56158c7e9a520613c1",
+        "externalIds": {
+          "MAG": "1935944498",
+          "DOI": "10.1109/PAC.2005.1591327",
+          "CorpusId": 24078285
+        },
+        "title": "Parameters Optimization for A Novel Vacuum Laser Acceleration Test at BNL-ATF",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PAC.2005.1591327?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PAC.2005.1591327, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "49320675",
+            "name": "D. Cline"
+          },
+          {
+            "authorId": "21744257",
+            "name": "F. Zhou"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a17de05b38febca9daffbf01c19e3cc47ba0e06b",
+        "externalIds": {
+          "MAG": "2081096759",
+          "DOI": "10.1007/S00340-004-1488-4",
+          "CorpusId": 123016339
+        },
+        "title": "Interaction of an electron bunch with a laser pulse in vacuum",
+        "year": 2004,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S00340-004-1488-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S00340-004-1488-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "2219965480",
+            "name": "Y. J. Xie"
+          },
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "48354791",
+            "name": "Z. Chen"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "117898365",
+            "name": "Q. S. Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f91b837bdcb34978b8eb2c00022e5f14fd9c35b3",
+        "externalIds": {
+          "MAG": "1608265323",
+          "DOI": "10.1063/1.1842563",
+          "CorpusId": 122477713
+        },
+        "title": "Experimental Test For Novel Vacuum Laser Acceleration at the BNL-ATF",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1842563?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1842563, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21744257",
+            "name": "F. Zhou"
+          },
+          {
+            "authorId": "49320675",
+            "name": "D. Cline"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "145660696",
+            "name": "K. Kusche"
+          },
+          {
+            "authorId": "3704621",
+            "name": "I. Pogorelsky"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "144005412",
+            "name": "V. Yakimenko"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "587d630cac5a2903818021844d68d4b30f18bc85",
+        "externalIds": {
+          "MAG": "2051561231",
+          "DOI": "10.1007/S00340-003-1166-Y",
+          "CorpusId": 121466121
+        },
+        "title": "Intensity threshold in vacuum laser acceleration\n",
+        "year": 2003,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S00340-003-1166-Y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S00340-003-1166-Y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "2219965480",
+            "name": "Y. J. Xie"
+          },
+          {
+            "authorId": "1491117326",
+            "name": "Z. Chen"
+          },
+          {
+            "authorId": "4849180",
+            "name": "S. Y. Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a1ba7b5eacafff12007ed955df5ed076fa30925b",
+        "externalIds": {
+          "MAG": "2150919402",
+          "DOI": "10.1109/PAC.2003.1288705",
+          "CorpusId": 59147886
+        },
+        "title": "A proposal to experimentally demonstrate a novel regime of electron vacuum acceleration by using a tightly focused laser beam",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PAC.2003.1288705?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PAC.2003.1288705, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "21744257",
+            "name": "F. Zhou"
+          },
+          {
+            "authorId": "46298453",
+            "name": "D. Cline"
+          },
+          {
+            "authorId": "2053568724",
+            "name": "H. Ho"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c422768cc9f6370cfe889fca953f57569f8b0ae6",
+        "externalIds": {
+          "MAG": "2065671638",
+          "DOI": "10.1016/J.PHYSLETA.2003.09.021",
+          "CorpusId": 123287886
+        },
+        "title": "Subluminous phase velocity regions of an accurately described Gaussian laser field and laser-driven acceleration",
+        "year": 2003,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSLETA.2003.09.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSLETA.2003.09.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2219965480",
+            "name": "Y. J. Xie"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "48354791",
+            "name": "Z. Chen"
+          },
+          {
+            "authorId": "2155153174",
+            "name": "Shuyu Zhang"
+          },
+          {
+            "authorId": "46700056",
+            "name": "J. Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "04811035f2420d090f1f5aadc9ce4b53eba12f0c",
+        "externalIds": {
+          "MAG": "67741234",
+          "DOI": "10.1063/1.1514308",
+          "CorpusId": 55015851
+        },
+        "title": "Field Polarization Effect On Electron Dynamics In Strong Laser Field",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1514308?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1514308, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "49831073",
+            "name": "P. Wang"
+          },
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "2158403505",
+            "name": "Y. Yuan"
+          },
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "2219965480",
+            "name": "Y. J. Xie"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "198cc04f15277b5ea972acdd76570ef19dd63492",
+        "externalIds": {
+          "MAG": "1572391559",
+          "DOI": "10.1063/1.1514267",
+          "CorpusId": 45130188
+        },
+        "title": "Lower Phase Velocity of Focused Laser Beam and Vacuum Laser Acceleration",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1514267?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1514267, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "2219965480",
+            "name": "Y. J. Xie"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6a06cfe73f0fcddd0a067809671378cbf84a2af5",
+        "externalIds": {
+          "MAG": "1673929917",
+          "DOI": "10.1063/1.1524883",
+          "CorpusId": 118255143
+        },
+        "title": "Acceleration Channel of Light Beam and Vacuum Laser Acceleration",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1524883?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1524883, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2219965480",
+            "name": "Y. J. Xie"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "90a0eb8d612c26a218452a103a54e73921d6c773",
+        "externalIds": {
+          "MAG": "2050471353",
+          "DOI": "10.1007/S003400200865",
+          "CorpusId": 121315084
+        },
+        "title": "Electron dynamics characteristics in high-intensity laser fields\n",
+        "year": 2002,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S003400200865?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S003400200865, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "49831073",
+            "name": "P. Wang"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "98eef9bf66f1b01f24e7d0135ea6bd63a3581155",
+        "externalIds": {
+          "MAG": "1993627504",
+          "DOI": "10.1103/PHYSREVE.66.066501",
+          "CorpusId": 27117985,
+          "PubMed": "12513421"
+        },
+        "title": "Subluminous phase velocity of a focused laser beam and vacuum laser acceleration.",
+        "year": 2002,
+        "citationCount": 83,
+        "openAccessPdf": {
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc737475/m2/1/high_res_d/809288.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVE.66.066501?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVE.66.066501, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "2107658135",
+            "name": "X. Yuan"
+          },
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "49831073",
+            "name": "P. Wang"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "1897823",
+            "name": "E. Esarey"
+          },
+          {
+            "authorId": "3617277",
+            "name": "A. Sessler"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9ede5f4f01cc04e164aa9204d042e50f3d21ea78",
+        "externalIds": {
+          "MAG": "2023011892",
+          "DOI": "10.1063/1.1509867",
+          "CorpusId": 121113966
+        },
+        "title": "Output features of vacuum laser acceleration",
+        "year": 2002,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://pubs.aip.org/aip/jap/article-pdf/92/9/5581/10623776/5581_1_online.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.1509867?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.1509867, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2105542219",
+            "name": "N. Cao"
+          },
+          {
+            "authorId": "72282699",
+            "name": "Y. Ho"
+          },
+          {
+            "authorId": "49831073",
+            "name": "P. Wang"
+          },
+          {
+            "authorId": "31245627",
+            "name": "J. Pang"
+          },
+          {
+            "authorId": "102853761",
+            "name": "Q. Kong"
+          },
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "117898365",
+            "name": "Q. S. Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "44278fc2d7f8c304aeba5bc1b3ce96c451faaf6d",
+        "externalIds": {
+          "MAG": "2377875208",
+          "CorpusId": 112784936
+        },
+        "title": "An interchangeable thermometer using NTC sensors",
+        "year": 2000,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "98127579",
+            "name": "L. Shao"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

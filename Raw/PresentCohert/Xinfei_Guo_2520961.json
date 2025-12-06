@@ -1,0 +1,1775 @@
+{
+  "name": "Xinfei Guo",
+  "author_ids": [
+    "2520961",
+    "2276004768"
+  ],
+  "author_data": {
+    "authorId": "2520961",
+    "name": "Xinfei Guo",
+    "affiliations": [
+      "University of Virginia"
+    ],
+    "papers": [
+      {
+        "paperId": "6df3c9365301e2733cf4c6be1aa164a0371a652e",
+        "externalIds": {
+          "ArXiv": "2503.07297",
+          "DBLP": "journals/corr/abs-2503-07297",
+          "DOI": "10.48550/arXiv.2503.07297",
+          "CorpusId": 276929096
+        },
+        "title": "Cool-3D: An End-to-End Thermal-Aware Framework for Early-Phase Design Space Exploration of Microfluidic-Cooled 3DICs",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.07297, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2294306475",
+            "name": "Runxi Wang"
+          },
+          {
+            "authorId": "2349545879",
+            "name": "Ziheng Wang"
+          },
+          {
+            "authorId": "2349560013",
+            "name": "Ting Lin"
+          },
+          {
+            "authorId": "2349537404",
+            "name": "Jacob M. Raby"
+          },
+          {
+            "authorId": "2244001238",
+            "name": "Mircea R. Stan"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "The rapid advancement of three-dimensional integrated circuits (3DICs) has heightened the need for early-phase design space exploration (DSE) to minimize design iterations and unexpected challenges. Emphasizing the pre-register-transfer level (Pre-RTL) design phase is crucial for reducing trial-and-error costs. However, 3DIC design introduces additional complexities due to thermal constraints and an expanded design space resulting from vertical stacking and various cooling strategies. Despite this need, existing Pre-RTL DSE tools for 3DICs remain scarce, with available solutions often lacking comprehensive design options and full customization support. To bridge this gap, we present Cool-3D, an end-to-end, thermal-aware framework for 3DIC design that integrates mainstream architectural-level simulators, including gem5, McPAT, and HotSpot 7.0, with advanced cooling models. Cool-3D enables broad and fine-grained design space exploration, built-in microfluidic cooling support for thermal analysis, and an extension interface for non-parameterizable customization, allowing designers to model and optimize 3DIC architectures with greater flexibility and accuracy. To validate the Cool-3D framework, we conduct three case studies demonstrating its ability to model various hardware design options and accurately capture thermal behaviors. Cool-3D serves as a foundational framework that not only facilitates comprehensive 3DIC design space exploration but also enables future innovations in 3DIC architecture, cooling strategies, and optimization techniques. The entire framework, along with the experimental data, is in the process of being released on GitHub."
+      },
+      {
+        "paperId": "21fe3d9d5e5808c0dc8202fe1a8b041bc8541915",
+        "externalIds": {
+          "DOI": "10.1109/CSTIC58779.2023.10219214",
+          "CorpusId": 261106954
+        },
+        "title": "Post-training Quantization or Quantization-aware Training? That is the Question",
+        "year": 2023,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CSTIC58779.2023.10219214?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CSTIC58779.2023.10219214, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218947091",
+            "name": "Xiaotian Zhao"
+          },
+          {
+            "authorId": "2219570471",
+            "name": "Ruge Xu"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "Quantization has been demonstrated to be one of the most effective model compression solutions that can potentially be adapted to support large models on a resource-constrained edge device while maintaining a minimal power budget. There are two forms of quantization: post-training quantization (PTQ) and quantization-aware training (QAT). The former starts from a trained model with floating-point computation and then gets quantized afterward, while the latter compensates for the quantization-related errors by training the neural network using the quantized version in the forward pass during training. Though QAT is able to produce accuracy benefits, it suffers from a long training process and less flexibility during deployment. Traditionally, researchers usually make the one-time bold decision between QAT and PTQ depending on the quantized bit-width and hardware requirement. In this work, we observed that even though the hardware cost is approximately the same for various quantization schemes, the sensitivity to training for each quantized layer is different. This leads to that certain scheme requires QAT more than others. We argue that it is necessary to look into this dimension by measuring the accuracy difference for each layer under QAT and PTQ conditions. In this paper, we introduce a methodology to provide a systematic and explainable way to quantity the tradeoffs between the quantization forms. This is especially beneficial for evaluating a layer-wise mixed-precision quantization (MPQ) scheme, where different bit-widths across are allowed and the search space is enormous."
+      },
+      {
+        "paperId": "48ff8b23696ff5c209bbb3e3e59317979aa6393b",
+        "externalIds": {
+          "DOI": "10.1109/CSTIC58779.2023.10219304",
+          "CorpusId": 261106559
+        },
+        "title": "Convolutional Neural Networks on the Edge: A Comparison Between FPGA and GPU",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CSTIC58779.2023.10219304?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CSTIC58779.2023.10219304, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2233376691",
+            "name": "Yichen Wei"
+          },
+          {
+            "authorId": "2117513350",
+            "name": "Siyi Gong"
+          },
+          {
+            "authorId": "2233338550",
+            "name": "Hongfei Mei"
+          },
+          {
+            "authorId": "2233374403",
+            "name": "Longxing Shi"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "With more computation tasks being pushed towards the edge, it becomes increasingly challenging to decide the right hardware approach for running edge AI tasks. Besides customized AI accelerators, existing hardware platforms such as FPGAs have been employed to support edge computing. Recently, small GPUs have also been developed to run AI tasks that are tailored for edge. While each platform exhibits its own advantages, the shortcomings are also identified. In this work, we present a study where a head to head comparison is conducted by running the same CNN on two popular edge platforms, FPGAs and GPUs. We compare multiple dimensions such as power, inference speed, ease of development and accuracy. The comparison results can provide an initial guidance for edge computing developers who don’t have immediate access to both platforms."
+      },
+      {
+        "paperId": "820ac78d227d7083723b1e39589a4a60669a25c3",
+        "externalIds": {
+          "DBLP": "conf/igsc/WangHSG23",
+          "ArXiv": "2403.20050",
+          "DOI": "10.1145/3634769.3634801",
+          "CorpusId": 268793552
+        },
+        "title": "Hot-LEGO: Architect Microfluidic Cooling Equipped 3DIC with Pre-RTL Thermal Simulation",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2403.20050",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.20050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2294306475",
+            "name": "Runxi Wang"
+          },
+          {
+            "authorId": "2186624790",
+            "name": "Jun-Han Han"
+          },
+          {
+            "authorId": "2244001238",
+            "name": "Mircea R. Stan"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "Microfluidic cooling has been recognized as one of the most promising solutions to achieve efficient thermal management for three-dimensional integrated circuits (3DICs). It enables more opportunities to architect 3DICs with different die configurations. It becomes increasingly important to perform thermal analysis in the early design phases to validate the architectural design decisions. This is even more critical for microfluidic cooling equipped 3DICs as the embedded cooling structures greatly influence the performance, power, and reliability of the stacked system. We exploited the existing architectural simulators and developed a Pre-register-transfer-level (Pre-RTL) thermal simulation methodology named Hot-LEGO that integrates these tools with their latest features such as support for microfluidic cooling and 3DIC stacking configurations. This methodology differs from existing ones by looking into the design granularity at a much finer level which enables the exploration of unique architecture combinations across the vertical stack. Though architectural-level simulators are not designed for signoff-calibre, it offers speed and agility which are imperative for early design space exploration. We claim that this ongoing work will speed up the co-design cycle of microfluidic cooling and offer a portable methodology for architects to perform exhaustive search for the optimal microarchitecture solutions in 3DICs."
+      },
+      {
+        "paperId": "875d94e41466d8733bf960447c7356424c3f0697",
+        "externalIds": {
+          "DBLP": "conf/aicas/WangG23",
+          "DOI": "10.1109/AICAS57966.2023.10168564",
+          "CorpusId": 259363281
+        },
+        "title": "A Hierarchically Reconfigurable SRAM-Based Compute-in-Memory Macro for Edge Computing",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/AICAS57966.2023.10168564?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/AICAS57966.2023.10168564, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "89674649",
+            "name": "Runxi Wang"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "AI running on the edge requires silicon that can meet demanding performance requirements while meeting the aggressive power and area budget. Frequently updated AI algorithms also demand matched processors to well employ their advantages. Compute-in-memory (CIM) architecture appears as a promising energy-efficient solution that completes the intensive computations in-situ where the data are stored. While prior works have shown great progress in designing SRAM-based CIM macros with fixed functionality that were tailored for specific AI applications, the flexibility reserved for wider usage scenarios is missing. In this paper, we propose a novel SRAM-based CIM macro that can be hierarchically configured to support various boolean operations, arithmetic operations, and macro operations. In addition, we demonstrate with an example that the proposed design can be expanded to support more essential edge computations with minimal overhead. Compared with the existing reconfigurable SRAM-based CIM macros, this work achieves a greater balance of reconfigurability vs. hardware cost by implementing flexibility at various design hierarchies."
+      },
+      {
+        "paperId": "9b072d9881e2d19e3d1f6a0cb96468e9ec2b14ca",
+        "externalIds": {
+          "DBLP": "conf/glvlsi/ZhaoGVXSG23",
+          "DOI": "10.1145/3583781.3590292",
+          "CorpusId": 258990640
+        },
+        "title": "Design Space Exploration of Layer-Wise Mixed-Precision Quantization with Tightly Integrated Edge Inference Units",
+        "year": 2023,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3583781.3590292?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3583781.3590292, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218947091",
+            "name": "Xiaotian Zhao"
+          },
+          {
+            "authorId": "2218843949",
+            "name": "Yimin Gao"
+          },
+          {
+            "authorId": "34555540",
+            "name": "Vaibhav Verma"
+          },
+          {
+            "authorId": "2219570471",
+            "name": "Ruge Xu"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "Layer-wise mixed-precision quantization (MPQ) has become prevailing for edge inference since it strikes a better balance between accuracy and efficiency compared to the uniform quantization scheme. Existing MPQ strategies either lacked hardware awareness or incurred huge computation costs, which gated their deployment at the edge. In this work, we propose a novel MPQ search algorithm that obtains an optimal scheme by \"sampling\" layer-wise sensitivity with respect to a newly proposed metric that incorporates both accuracy and proxy of hardware cost. To further efficiently deploy post-training MPQ on edge chips, we propose to tightly integrate the quantized inference units as part of the processor pipeline through micro-architecture and Instruction Set Architecture (ISA) co-design. Evaluation results show that the proposed search algorithm achieves 3% ~ 11% higher inference accuracy with similar hardware cost compared to the state-of-the-art MPQ strategies. In addition, the tightly integrated MPQ units achieve speedup of 15.13x ~ 29.65x compared to a baseline RISC-V processor."
+      },
+      {
+        "paperId": "a771ff51386c0e0f17e5293ea5759bfa385f6ac4",
+        "externalIds": {
+          "DBLP": "journals/integration/ElHadedyGYCHBH23",
+          "DOI": "10.1016/j.vlsi.2023.102061",
+          "CorpusId": 260396533
+        },
+        "title": "RECO-ASCON: Reconfigurable ASCON hash functions for IoT applications",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S0167926023001037",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.vlsi.2023.102061?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.vlsi.2023.102061, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1411042628",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1696668",
+            "name": "Kazutomo Yoshii"
+          },
+          {
+            "authorId": "2226674190",
+            "name": "Yichen Cai"
+          },
+          {
+            "authorId": "123908180",
+            "name": "Robert Herndon"
+          },
+          {
+            "authorId": "2226573452",
+            "name": "Bryan Banta"
+          },
+          {
+            "authorId": "143668320",
+            "name": "Wen-mei W. Hwu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4b30a2c92d785084f3f03e423e6ee035a5955d0",
+        "externalIds": {
+          "DBLP": "conf/aicas/ZhuGG23",
+          "DOI": "10.1109/AICAS57966.2023.10168562",
+          "CorpusId": 259364467
+        },
+        "title": "RC-GNN: Fast and Accurate Signoff Wire Delay Estimation with Customized Graph Neural Networks",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/AICAS57966.2023.10168562?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/AICAS57966.2023.10168562, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2221305824",
+            "name": "Linyu Zhu"
+          },
+          {
+            "authorId": "2222887845",
+            "name": "Yue Gu"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "As interconnect delay becomes more dominate in a timing path compared to the gate delay, accurate yet fast estimation of wire delay during the signoff stage is required. Prior machine learning-based wire delay estimation approaches either relied on tedious feature extraction processes or failed to capture the net topology information, incurring long turn around time. In this paper, we propose to leverage the power of graph neural networks (GNN) to estimate the interconnect delays during signoff. Different from other GNN-assisted timing analysis methods that were usually applied to a netlist, we harness the global message passing graph representation learning on RC graph directly to perform ultra-fast net delay estimation without requiring extra features. Furthermore, pre-processed graph features can be added to boost the estimation accuracy with slight run time penalty. Our proposed customized GNN models have been evaluated with the industrial design and compared against state of the art ML-based wire delay estimator. It shows that the proposed model outperforms the state-of-the-art ML-based signoff wire delay estimator by 4x in terms of run time while achieving similar accuracy levels."
+      },
+      {
+        "paperId": "fefe1908dbca10296ff176d92f4d422466560231",
+        "externalIds": {
+          "DBLP": "conf/socc/GaoMSVGS23",
+          "DOI": "10.1109/SOCC58585.2023.10257058",
+          "CorpusId": 262130053
+        },
+        "title": "LiteAIR5: A System-Level Framework for the Design and Modeling of AI-extended RISC-V Cores",
+        "year": 2023,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SOCC58585.2023.10257058?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SOCC58585.2023.10257058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218843949",
+            "name": "Yimin Gao"
+          },
+          {
+            "authorId": "23207302",
+            "name": "Sergiu Mosanu"
+          },
+          {
+            "authorId": "2301590291",
+            "name": "M. N. Sakib"
+          },
+          {
+            "authorId": "34555540",
+            "name": "Vaibhav Verma"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "2244001238",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "The rapid evolution of machine learning applications along with the exponential growth in the Internet of Things (IoT) has driven a surge in demand for high-performance and energy-efficient hardware solutions for Edge AI applications. While traditional Edge AI hardware either falls short in performance or incurs massive power/area overhead, this paper presents a novel RISC-V processor core architecture with instruction set architecture (ISA) extensions that achieves up to 37x performance improvement for a General Matrix Multiply (GEMM) kernel compared to a baseline RISC-V core. Furthermore, this paper proposes an end-to-end framework named LiteAIR5 that encompasses system-level modeling of ISA-extended RISC-V cores, System-on-Chip Generation, Compiler Support, and FPGA emulation. This all-encompassing framework provides users with the ability to develop optimized AI hardware while also taking into account the effects on the entire system."
+      },
+      {
+        "paperId": "14a8749e42d380470c54ac82cba1c8a4591722fd",
+        "externalIds": {
+          "DBLP": "conf/isqed/WeiG22",
+          "DOI": "10.1109/isqed54688.2022.9806141",
+          "CorpusId": 250161452
+        },
+        "title": "Beyond Verilog: Evaluating Chisel versus High-level Synthesis with Tiny Designs",
+        "year": 2022,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/isqed54688.2022.9806141?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/isqed54688.2022.9806141, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2162221849",
+            "name": "Xiangdong Wei"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "198facc8fadd062c41398f56b7ebe1f7fa7d4125",
+        "externalIds": {
+          "DOI": "10.1109/CSTIC55103.2022.9856710",
+          "CorpusId": 251773417
+        },
+        "title": "Design-for-Recovery Techniques for Combating Chip Aging Issues",
+        "year": 2022,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CSTIC55103.2022.9856710?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CSTIC55103.2022.9856710, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "Nowadays, on a computer chip with size of a fingernail, there are billions of transistors that serve as the smallest computing units. Just as in the biological systems, these transistors and their interconnects will age with time, the degradation over time leads slowly but surely to decreased switching speeds, and it can even result in outright circuit failures. It is also unfortunate that aging is becoming much more troublesome for design teams at 10nm and below. The reduction in PPA, coupled with a demand for longer lifetime from the application spaces, has pushed the designers to examine alternative approaches to deal with aging issues instead of assigning conservative static margins as what has been done for a long time. In this work, we propose a new design dimension that explores the unique recovery properties several aging mechanisms offered. A set of design for recovery techniques will be introduced. Implementation details and results are presented."
+      },
+      {
+        "paperId": "27ba28e411c8b7991e62888e36425c63f83bca16",
+        "externalIds": {
+          "DBLP": "conf/isvlsi/MorgulGS22",
+          "DOI": "10.1109/ISVLSI54635.2022.00084",
+          "CorpusId": 253000248
+        },
+        "title": "Towards Everlasting Flash: Preventing Permanent Flash Cell Damage using Circadian Rhythms",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISVLSI54635.2022.00084?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISVLSI54635.2022.00084, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2046874698",
+            "name": "M. C. Morgul"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "Flash memories are widely preferred, yet they still suffer from low endurance. The existing passive (resting) and accelerated passive (thermal annealing) self-healing techniques have been proven to be beneficial at the device level. However, they have been proposed only for the near the end of the lifetime of a flash; thus, the permanent component of the damages, which accumulates throughout the lifetime, has not been addressed. In this paper, we propose to implement “Circadian Rhythm (CR) of flash” recovery technique that tries to prevent the accumulation of permanent wearout as an analogue of biology. Our experimental results with flash devices show that one of the higher frequency rhythms slows down the speed of occurrences of the Byte Error Rate (BER) by around 70 times compared to the lower frequency rhythms, and this is reflected by a more flat and linear error occurrence trend since the CR technique prevents most of the permanent damages. This leads to 9x lifetime improvement by staying under the 1-bit-ECC (Error Correction Code) limit until around 2M Program-Erase (P/E) cycles, with a 0.06% outlier exception. Based on the experiments, we further investigated the implementation of CR with the worst-case scenario. Even in that, CR reduces the silicon waste by half along with replacement costs. Overall, the proposed CR techniques show promising improvements in flash reliability and open the opportunity for designing “everlasting” flash chips."
+      },
+      {
+        "paperId": "49729bdaeefe67d1ff93f4057a2c98988f7b3ecd",
+        "externalIds": {
+          "DOI": "10.1109/ICCS56666.2022.9936234",
+          "CorpusId": 253401483
+        },
+        "title": "ReaLSE: Reconfigurable Lightweight Security Engines for Trusted Edge Devices",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCS56666.2022.9936234?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCS56666.2022.9936234, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1411042628",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "Security has become a serious threat for IoT devices running on the edge. While IoT chips are usually subject to numerous constraints such as power, form factor, cost and more. The budget for on-chip security engines is very limited. A worldwide competition was launched by NIST to define lightweight cryptographic (LWC) primitives for securing tiny devices. So far, the final round of the LWC competition consists of ten candidates’ submissions that can be categorized as substitution box (Sbox)-based and add-rotate-xor (ARX)-based. The former heavily involves memory accessibility, while the latter involves heavy computations such as additions and rotations. While one can design customized accelerator for each LWC cipher, it lacks generality and involves huge design effort. In the meanwhile, a full reconfigurable system will incur hardware overheads in terms of area and power. Inspired by domain-specific architecture, we propose a series of compact security engine architectures called Reconfigurable Lightweight Security Engines (ReaLSE), that are coupled with some levels of reconfigurability such as different word sizes, different encryption/decryption processes or even different security levels. By striking a balance between flexibility and hardware cost, our proposed designs were able to integrate micro-architectural level optimizations that are specific to certain LWC ciphers while supporting various modes. This new design family increases the availability and adaptability of embedded LWC engines for IoT. We will present various such reconfigurable designs including both ARX and S-boxed based ciphers. Architecture details along with hardware implementation results will also be discussed."
+      },
+      {
+        "paperId": "76a43a50e7638345585f257858cbe61be9419f14",
+        "externalIds": {
+          "DOI": "10.1109/iTherm54085.2022.9899649",
+          "CorpusId": 252625064
+        },
+        "title": "From 2.5D to 3D Chiplet Systems: Investigation of Thermal Implications with HotSpot 7.0",
+        "year": 2022,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/iTherm54085.2022.9899649?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/iTherm54085.2022.9899649, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "98344120",
+            "name": "Jun-Han Han"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1735065",
+            "name": "Kevin Skadron"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "Recent advanced packaging technologies such as 2.5D chiplet-package offer a modular approach to increasing yield over monolithic SoC designs. As 2.5D chiplet systems shed light on reducing product development times and costs, 3D chiplet systems can extend the benefits furthermore by offering more remarkable performance. As semiconductor technology continues, the significance of thermal management has arisen even for a monolithic chip. When it comes to 3D chiplet systems, thermal issue remains being one of the most critical obstacles to transitioning from 2.5D to 3D. Microfluidic cooling has been proved to be a promising cooling solution, yet the actual detailed thermal indications for making the direct transition under this cooling strategy are still missing. HotSpot 7.0 emerged as the latest pre-RTL thermal analysis framework that introduced a novel thermal management method using microfluidic cooling on the widely used pre-RTL power and thermal simulator. This paper presents evolution investigations from 2.5D to microfluidic-cooled 3D integration from the thermal management aspect using HotSpot 7.0. We studied a typical 2.5D chiplet as an example, and it has one processor chip in the center and four high bandwidth memory (HBM) chips on the sides. The thermal management method with microfluidics reduces the maximum temperature of 2.5D and 3D chiplet by 47.2°C and 63.83°C, respectively. In addition, as a high-performance system example, a hypothetical processor-processor integration is investigated. The simulation results show that the conventional air convection type is hard to maintain the chiplet temperature under the operating temperature range. Microfluidic cooling is advantageous in heat dissipation and heat spreading. The cooling capacity is dependent on the pump pressure. Multi-layer cooling is a promising cost-effective solution for the 3D chiplet system."
+      },
+      {
+        "paperId": "7a718a449166e27c361b5ce4fe182bdd2618d846",
+        "externalIds": {
+          "DOI": "10.1145/3578438",
+          "CorpusId": 254927618
+        },
+        "title": "Session details: Novel Chiplet Approaches from Interconnect to System (Virtual)",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3578438?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3578438, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "98d7a8528de25b56ada61f541c746a2e2044fdd2",
+        "externalIds": {
+          "DBLP": "journals/integration/GuoEMWSS22",
+          "DOI": "10.1016/j.vlsi.2022.04.005",
+          "CorpusId": 248114868
+        },
+        "title": "Agile-AES: Implementation of configurable AES primitive with agile design approach",
+        "year": 2022,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.vlsi.2022.04.005?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.vlsi.2022.04.005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1411042628",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "23207302",
+            "name": "Sergiu Mosanu"
+          },
+          {
+            "authorId": "2162221849",
+            "name": "Xiangdong Wei"
+          },
+          {
+            "authorId": "1735065",
+            "name": "Kevin Skadron"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e5552616a2f41d922a8da43b3e7014081526febf",
+        "externalIds": {
+          "DBLP": "conf/mwscas/MorgulSG22",
+          "DOI": "10.1109/MWSCAS54063.2022.9859449",
+          "CorpusId": 251747156
+        },
+        "title": "Scheduling Active and Accelerated Recovery to Combat Aging in Integrated Circuits",
+        "year": 2022,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MWSCAS54063.2022.9859449?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MWSCAS54063.2022.9859449, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2046874698",
+            "name": "M. C. Morgul"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "As semiconductor chips are widely adopted in mission- or safety-critical application domains, and as the scale of these chips increases dramatically with heterogeneous integration, there is a growing interest in extending the silicon lifetime. This is especially true in scenarios like automotive, data center or medical devices. Even in consumer electronics like cell phones, the cost of the design drives up the necessity of designing highly reliable chips that last longer. Chip aging, a device-level degradation mechanism, has been a major threat to silicon lifetime. It happens to all major parts of a computing system, such as computation/memory, interconnects, and storage. This paper demonstrates this with the most critical and dominant aging phenomena, BTI, EM, and flash wearout. Although each unique aging phenomenon is characterized in its own way, damages are all caused when the design is subjected to some forms of electric stress, either voltage or current. In this paper, we look into all these major aging effects from a global view, in which we analyze the commonalities and propose to schedule the active and accelerated periods proactively to fundamentally “attack the cause” instead of “attack the symptom We present experimental results and implementation details, followed by a global scheduler that aims to conduct “scheduled recovery” in an all-in-one fashion."
+      },
+      {
+        "paperId": "efc6e19003a42900853658502243aca901b836b4",
+        "externalIds": {
+          "DBLP": "conf/socc/WeiEMZHG22",
+          "DOI": "10.1109/SOCC56010.2022.9908100",
+          "CorpusId": 252832483
+        },
+        "title": "RECO-HCON: A High-Throughput Reconfigurable Compact ASCON Processor for Trusted IoT",
+        "year": 2022,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SOCC56010.2022.9908100?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SOCC56010.2022.9908100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2162221849",
+            "name": "Xiangdong Wei"
+          },
+          {
+            "authorId": "1411042628",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "23207302",
+            "name": "Sergiu Mosanu"
+          },
+          {
+            "authorId": "2118932356",
+            "name": "Zhengping Zhu"
+          },
+          {
+            "authorId": "143668320",
+            "name": "Wen-mei W. Hwu"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": "Statistics show that in 2030 the number of connected IoT devices will reach 25.44 billion, which can lead to the security breach in the back-end of high-performance computing clusters connected with the same network. Unfortunately, the current security primitives are not suitable algorithms to be implemented on physically constrained devices designed for IoT. Thus, the National Institute of Standard and Technology has announced a worldwide lightweight cryptographic competition (LWC) for securing tiny devices. This paper introduces a flexible, reconfigurable, and energy-efficient crypto-processor running one of the LWC finalist candidates - ASCON, which uses sponge construction that has fewer memory accesses that leads to less power consumption compared to other ones. The proposed processor is reconfigurable in a way both authenticated cipher (Encryption/decryption processes) and hash functions of ASCON are implemented in a six-mode compact fashion, covering a diversity of applications in the IoT spectrum. The design is developed in Chisel and evaluated in 28/32nm technology with commercial EDA tools. Evaluation results show that the proposed processor achieves the highest throughput while consuming 29% less power, operating at over 667 MHz. The design has also been implemented in Skywater 130nm technology node with the latest released OpenLane design flow to ensure an end-to-end open-source delivery of the IP."
+      },
+      {
+        "paperId": "17ca7051c452f596de8e084dd9529e561c30907f",
+        "externalIds": {
+          "MAG": "3094981687",
+          "DOI": "10.1007/978-3-030-63092-8_50",
+          "CorpusId": 228908514
+        },
+        "title": "Edge Crypt-Pi: Securing Internet of Things with Light and Fast Crypto-Processor",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-63092-8_50?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-63092-8_50, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1411042628",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1735065",
+            "name": "Kevin Skadron"
+          },
+          {
+            "authorId": "143668320",
+            "name": "Wen-mei W. Hwu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3807690bce9bb5142f4be7caf91e12305120fe17",
+        "externalIds": {
+          "MAG": "2953439521",
+          "DOI": "10.1007/978-3-030-20051-0",
+          "CorpusId": 198312556
+        },
+        "title": "Circadian Rhythms for Future Resilient Electronic Systems",
+        "year": 2020,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-20051-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-20051-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a0d113e64d126032717bce9761eff2a9ad6dd8c8",
+        "externalIds": {
+          "MAG": "3080389403",
+          "DOI": "10.1109/mssc.2020.3001885",
+          "CorpusId": 226550249
+        },
+        "title": "IEEE SSCS and tiny ML Hold First Young Professionals Webinar [Chapters]",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/4563670/9177131/09177142.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/mssc.2020.3001885?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/mssc.2020.3001885, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3410674",
+            "name": "S. Z. Lulec"
+          },
+          {
+            "authorId": "35241832",
+            "name": "A. Loke"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "2352912",
+            "name": "Ka-Meng Lei"
+          },
+          {
+            "authorId": "2014678892",
+            "name": "Po-Hsuan Wei"
+          },
+          {
+            "authorId": "1743279",
+            "name": "S. Mirabbasi"
+          },
+          {
+            "authorId": "100542575",
+            "name": "Abira Altvater"
+          },
+          {
+            "authorId": "116942093",
+            "name": "K. Rodriguez"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b934be0e9e92281946b86009033aa13b27679e33",
+        "externalIds": {
+          "MAG": "3081056518",
+          "DBLP": "journals/jetc/Gonzalez-Guerrero20",
+          "DOI": "10.1145/3404975",
+          "CorpusId": 222110605
+        },
+        "title": "Towards on-node Machine Learning for Ultra-low-power Sensors Using Asynchronous Σ Δ Streams",
+        "year": 2020,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3404975?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3404975, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1397293471",
+            "name": "Patricia Gonzalez-Guerrero"
+          },
+          {
+            "authorId": "1486412959",
+            "name": "Tommy Tracy II"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1980490207",
+            "name": "R. Sreekumar"
+          },
+          {
+            "authorId": "2290262",
+            "name": "Marzieh Lenjani"
+          },
+          {
+            "authorId": "1735065",
+            "name": "Kevin Skadron"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "We propose a novel architecture to enable low-power, complex on-node data processing, for the next generation of sensors for the internet of things (IoT), smartdust, or edge intelligence. Our architecture combines near-analog-memory-computing (NAM) and asynchronous-computing-with-streams (ACS), eliminating the need for ADCs. ACS enables ultra-low power, massive computational resources required to execute on-node complex Machine Learning (ML) algorithms; while NAM addresses the memory-wall that represents a common bottleneck for ML and other complex functions. In ACS an analog value is mapped to an asynchronous stream that can take one of two logic levels (vh, vl). This stream-based data representation enables area/power-efficient computing units such as a multiplier implemented as an AND gate yielding savings in power of ∼90% compared to digital approaches. The generation of streams for NAM and ACS in a brute force manner, using analog-to-digital-converters (ADCs) and digital-to-streams-converters, would sky-rocket the power-latency-energy cost making the approach impractical. Our NAM-ACS architecture eliminates expensive conversions, enabling an end-to-end processing on asynchronous streams data-path. We tailor the NAM-ACS architecture for random forest (RaF), an ML algorithm, chosen for its ability to classify using a reduced number of features. Simulations show that our NAM-ACS architecture enables 75% of savings in power compared with a single ADC, obtaining a classification accuracy of 85% using an RaF-inspired algorithm."
+      },
+      {
+        "paperId": "0161c9f5ec5a8e6c43628059eb8e6e33d5ecc493",
+        "externalIds": {
+          "MAG": "2921301810",
+          "DBLP": "conf/lascas/Gonzalez-Guerrero19",
+          "DOI": "10.1109/LASCAS.2019.8667599",
+          "CorpusId": 84185456
+        },
+        "title": "ASC-FFT: Area-Efficient Low-Latency FFT Design Based on Asynchronous Stochastic Computing",
+        "year": 2019,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LASCAS.2019.8667599?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LASCAS.2019.8667599, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1397293471",
+            "name": "Patricia Gonzalez-Guerrero"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "Asynchronous Stochastic Computing (ASC) is a new paradigm that addresses Synchronous Stochastic Computing (SSC) drawbacks, expensive stochastic number generation (SNG) and long latency, by using continuous time streams (CTS). To go beyond the basic operations of addition and multiplication in ASC we need to incorporate a memory element. Although for SSC the natural memory element is a clocked-flip-flop, using the same approach with no synchronized data leads to unacceptable large error. In this paper, we propose to use a capacitor embedded in a feedback loop as the ASC memory element. Based on this idea, we design a low-error asynchronous adder that stores the carry information in the capacitor. Our adder enables the implementation of more complex computation logic. As an example, we implement an asynchronous stochastic Fast Fourier Transform (ASC-FFT) using a FinFET1X1 technology. The proposed adder requires 76%-24% less hardware cost compared against conventional and SSC adders respectively. Besides, the ASC-FFT shows 3X less latency when compared with SSC-FFT approaches and significant improvements in latency and area over conventional FFT architectures with no degradation of the computation accuracy measured by the FFT Signal to Noise Ratio (SNR)."
+      },
+      {
+        "paperId": "01704acf0991db78331997101cb0776558cca4c8",
+        "externalIds": {
+          "MAG": "2955210298",
+          "DOI": "10.1007/978-3-030-20051-0_5",
+          "CorpusId": 198591231
+        },
+        "title": "Active Accelerated Self-healing as a Key Design Knob for Cross-Layer Resilience",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-20051-0_5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-20051-0_5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1085ec4a3a244619c5b21f2bb0d2c4490a7c0f90",
+        "externalIds": {
+          "MAG": "2953643922",
+          "DOI": "10.1007/978-3-030-20051-0_1",
+          "CorpusId": 198870375
+        },
+        "title": "Introduction to Wearout",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-20051-0_1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-20051-0_1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "14422269b22485c3346203d06ce4860a1f811976",
+        "externalIds": {
+          "MAG": "2953725209",
+          "DOI": "10.1007/978-3-030-20051-0_2",
+          "CorpusId": 198289751
+        },
+        "title": "Accelerated and Active Self-healing Techniques for BTI Wearout",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-20051-0_2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-20051-0_2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "20aa537270efb03c2a1378be3952450ada138ffe",
+        "externalIds": {
+          "MAG": "2953241216",
+          "DOI": "10.1007/978-3-030-20051-0_7",
+          "CorpusId": 197715869
+        },
+        "title": "Future Directions in Self-healing",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-20051-0_7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-20051-0_7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3b584937a76612d18881393630f0fd83f786ed5e",
+        "externalIds": {
+          "MAG": "2955560694",
+          "DOI": "10.1007/978-3-030-20051-0_3",
+          "CorpusId": 198685738
+        },
+        "title": "Accelerating and Activating Recovery Against EM Wearout",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-20051-0_3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-20051-0_3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "66da67d73f85ca8d4f1e526ac8d7a40929843d84",
+        "externalIds": {
+          "MAG": "2950311421",
+          "DOI": "10.1007/978-3-030-20051-0_4",
+          "CorpusId": 198060188
+        },
+        "title": "Circuit Techniques for BTI and EM Accelerated and Active Recovery",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-20051-0_4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-20051-0_4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "72eae53ee42dbe7848a41e3c176926f484853b00",
+        "externalIds": {
+          "CorpusId": 199422705
+        },
+        "title": "TECHNICAL PROGRAM LASCAS / IBERCHIP / LAEDC",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48972443",
+            "name": "Patricia Gonzalez-Guerrero"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9b1105c4210ca0ee7a1b346e93c2e600648590bc",
+        "externalIds": {
+          "DBLP": "conf/green/Gonzalez-Guerrero19",
+          "MAG": "3000025084",
+          "DOI": "10.1109/IGSC48788.2019.8957193",
+          "CorpusId": 210696052
+        },
+        "title": "Towards low-power random forest using asynchronous computing with streams",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IGSC48788.2019.8957193?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IGSC48788.2019.8957193, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1397293471",
+            "name": "Patricia Gonzalez-Guerrero"
+          },
+          {
+            "authorId": "1486412959",
+            "name": "Tommy Tracy II"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "We propose a sensor architecture for the internet of things (IoT), smartdust or edge-intelligence (EI) that combines near-analog-memory (NAM) processing and asynchronous computing with streams (ACS) addressing the need for machine learning (ML) capabilities at low power budgets. In ACS an analog value is mapped to an asynchronous stream that can take one of two values (vh, vl). This stream-based data representation enables area-power efficient computing units such as the multiplier implemented as an AND gate yielding savings in power of 90% compared with digital approaches. However, a major bottleneck for computing on streams, vision sensors, and NAM approaches is the cost of analog-to-digital (ADC) and digital-to-stream-to-digital converters. Our NAM-ACS architecture, simplifies the sensor and eliminates the need for the expensive conversions. The architecture is tailored for random forest (Raf), a ML algorithm, chosen for its ability to classify using a reduced number of features. Our simulations show that using an analog-memory array of 256 512, the power consumption of the ACS-core combined with the memory interface is comparable with the consumption of an ADC based memory interface, obtaining an accuracy of 83%."
+      },
+      {
+        "paperId": "f1f910e3be0a727b1bef879827e2b8d7f9d33a8e",
+        "externalIds": {
+          "MAG": "2955440211",
+          "DOI": "10.1007/978-3-030-20051-0_6",
+          "CorpusId": 198357884
+        },
+        "title": "Design and Aging Challenges in FinFET Circuits and Internet of Things (IoT) Applications",
+        "year": 2019,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-20051-0_6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-20051-0_6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f4488e849300dfc71f3dc6771e433595f89631eb",
+        "externalIds": {
+          "DBLP": "conf/fccm/MosanuGEAS19",
+          "MAG": "2951089012",
+          "DOI": "10.1109/FCCM.2019.00079",
+          "CorpusId": 189825084
+        },
+        "title": "Flexi-AES: A Highly-Parameterizable Cipher for a Wide Range of Design Constraints",
+        "year": 2019,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/FCCM.2019.00079?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/FCCM.2019.00079, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "23207302",
+            "name": "Sergiu Mosanu"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1411042628",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "143887827",
+            "name": "L. Anghel"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "Interconnected devices communicate efficiently and securely over untrusted networks via security protocols that employ various encryption algorithms, often as hardware modules. State-of-the-art hardware implementations typically focus on optimizing a single metric and are tedious to adapt to a wider set of design constraints. In this work, we develop an open-source, flexible and parameterizable hardware implementation of the Advanced Encryption Standard (AES). We present a feature-rich implementation in Chisel that is simple to employ to any architectures and to fine-tune to specific design requirements. Despite the larger design space, we use 50% fewer lines of code than existing Verilog versions, thus enabling a higher level of development productivity."
+      },
+      {
+        "paperId": "04c1cd232e0a6533033e53a0d15e79956e5cc3ec",
+        "externalIds": {
+          "DBLP": "conf/icrc/Gonzalez-Guerrero18",
+          "MAG": "2913917727",
+          "DOI": "10.1109/ICRC.2018.8638611",
+          "CorpusId": 61809352
+        },
+        "title": "SC-SD: Towards Low Power Stochastic Computing Using Sigma Delta Streams",
+        "year": 2018,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICRC.2018.8638611?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICRC.2018.8638611, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1397293471",
+            "name": "Patricia Gonzalez-Guerrero"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "Processing data using Stochastic Computing (SC) requires only $\\sim$ 7% of the area and power of the typical binary approach. However, SC has two major drawbacks that eclipse any area and power savings. First, it takes $sim$ 99% more time to finish a computation when compared with the binary approach, since data is represented as streams of bits. Second, the Linear Feedback Shift Registers (LFSRs) required to generate the stochastic streams increment the power and area of the overall SC-LFSR system. These drawbacks result in similar or higher area, power, and energy numbers when compared with the binary counterpart. In this work, we address these drawbacks by applying SC directly on Pulse Density Modulated (PDM) streams. Most modern Systems on Chip (SoCs) already include Analog to Digital Converters (ADCs). The core of $\\Sigma\\Delta$ -ADCs is the $\\Sigma\\Delta$ Modulator whose output is a PDM stream. Our approach (SC-SD) simplifies the system hardware in two ways. First, we drop the filter stage at the ADC and, second, we replace the costly Stochastic Number Generators (SNGs) with $\\Sigma\\Delta$ -Modulators. To further lower the system complexity, we adopt an Asynchronous $\\Sigma\\Delta$ -Modulator $(\\mathrm{A}\\Sigma\\Delta \\mathrm{M})$ architecture. We design and simulate the $\\mathrm{A}\\Sigma\\Delta \\mathrm{M}$: using an industry-standard 1×FinFET11In modern technologies the node number does not refer to any one feature in the process, and foundries use slightly different conventions; we use 1x to denote the 14/16nm FinFET nodes offered by the foundry. technology with foundry models. We achieve power savings of 81 % in SNG compared to the LFSR approach. To evaluate how this area and power savings scale to more complex applications, we implement Gamma Correction, a popular image processing algorithm. For this application, our simulations show that SC-SD can save 98%-11% in the total system latency and 50%-38% in power consumption when compared with the SC-LFSR approach or the binary counterpart."
+      },
+      {
+        "paperId": "5b2d9e0b7c3f686cf89038d931298ce0e678552c",
+        "externalIds": {
+          "DBLP": "conf/iccd/RoelkeGS18",
+          "MAG": "2909168125",
+          "DOI": "10.1109/ICCD.2018.00031",
+          "CorpusId": 58675504
+        },
+        "title": "OldSpot: A Pre-RTL Model for Fine-Grained Aging and Lifetime Optimization",
+        "year": 2018,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCD.2018.00031?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCD.2018.00031, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3456359",
+            "name": "A. Roelke"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": "Modern technologies have been experiencing evergrowing power densities as they scale down, raising temperatures and increasing aging and reliability concerns. High-level simulation is necessary in order to measure aging effects on lifetime. Existing simulation tools are inadequate due to their assumptions about homogeneity and failure tolerance. These limitations reduce their accuracy in modeling heterogeneous systems or systems with shared resources, leading to lifetime overestimation. We propose a new open-source tool called \"OldSpot\" that relaxes these assumptions and integrates low-level models for aging mechanisms with high-level reliability modeling techniques to enable fine-grained lifetime simulation, and then show how it can be used to improve the lifetime of a multicore system by duplicating functional units rather than adding extra cores. Using this structural duplication, we show area improvement by up to 13% while eliminating performance degradation due to failing resources. Additionally, we use OldSpot to show that lifetime and temperature are not perfectly correlated and that aging must be simulated along with temperature for optimal lifetime."
+      },
+      {
+        "paperId": "8eccde54afa8be9821e6b7fa0fc6853a492e105f",
+        "externalIds": {
+          "DBLP": "conf/isqed/GuoVGS18",
+          "MAG": "2802600479",
+          "DOI": "10.1109/ISQED.2018.8357304",
+          "CorpusId": 13703682
+        },
+        "title": "When “things” get older: Exploring circuit aging in IoT applications",
+        "year": 2018,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISQED.2018.8357304?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISQED.2018.8357304, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "34555540",
+            "name": "Vaibhav Verma"
+          },
+          {
+            "authorId": "1397293471",
+            "name": "Patricia Gonzalez-Guerrero"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b52fe83cfede510bba34053584ba79c62daa1d3e",
+        "externalIds": {
+          "CorpusId": 201858976
+        },
+        "title": "Low-Power Design with Open-Source Hardware : Opportunities and Challenges",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "34555540",
+            "name": "Vaibhav Verma"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bf65d8b50ef7b3ae619a0418222ba956723b2b43",
+        "externalIds": {
+          "DBLP": "conf/isqed/KamakshiGPSC18",
+          "MAG": "2800420045",
+          "DOI": "10.1109/ISQED.2018.8357310",
+          "CorpusId": 13716950
+        },
+        "title": "A post-silicon hold time closure technique using data-path tunable-buffers for variation-tolerance in sub-threshold designs",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISQED.2018.8357310?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISQED.2018.8357310, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3184427",
+            "name": "Divya Akella"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "143681152",
+            "name": "H. Patel"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          },
+          {
+            "authorId": "9164761",
+            "name": "B. Calhoun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2ca4d0e50ea5e0dbf9be0a9eaa0ed85e4bd9b9c5",
+        "externalIds": {
+          "DBLP": "journals/jolpe/GuoVGMS17",
+          "MAG": "2746490985",
+          "DOI": "10.1166/JOLPE.2017.1489",
+          "CorpusId": 27188876
+        },
+        "title": "Back to the Future: Digital Circuit Design in the FinFET Era",
+        "year": 2017,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1166/JOLPE.2017.1489?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1166/JOLPE.2017.1489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "34555540",
+            "name": "Vaibhav Verma"
+          },
+          {
+            "authorId": "48972443",
+            "name": "Patricia Gonzalez-Guerrero"
+          },
+          {
+            "authorId": "23207302",
+            "name": "Sergiu Mosanu"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5efb7266353be9401fdf98d7cd0705a5f1c725de",
+        "externalIds": {
+          "MAG": "2751914772",
+          "DBLP": "conf/dsn/GuoS17",
+          "DOI": "10.1109/DSN-W.2017.50",
+          "CorpusId": 9302436
+        },
+        "title": "Deep Healing: Ease the BTI and EM Wearout Crisis by Activating Recovery",
+        "year": 2017,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/DSN-W.2017.50?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/DSN-W.2017.50, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7f40aa839350a853fe56222a2a6f3abb3e04c512",
+        "externalIds": {
+          "CorpusId": 49298209
+        },
+        "title": "RE-HASE : Regular-Expressions Hardware Synthesis Engine",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1727380",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9f8c71730e3c102638cf2deafb0cb657fb1a0ef5",
+        "externalIds": {
+          "DBLP": "conf/ahs/El-HadedyGSS17",
+          "MAG": "2757864480",
+          "DOI": "10.1109/AHS.2017.8046372",
+          "CorpusId": 34580660
+        },
+        "title": "PPE-ARX: Area- and power-efficient VLIW programmable processing element for IoT crypto-systems",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/AHS.2017.8046372?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/AHS.2017.8046372, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1411042628",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          },
+          {
+            "authorId": "1735065",
+            "name": "Kevin Skadron"
+          }
+        ],
+        "abstract": "In this paper, we propose a novel programmable processing element (PPE) for various cryptographic systems that can be used in IoT applications. The design enables the programmability, thus supporting a wide range of bit-widths (such as 16, 32, and 64). It employs a very long instruction word (VLIW) architecture with an instruction set and memory hierarchy specialized for crypto-processing. Both FPGA and ASIC implementations demonstrate that the design utilizes a very tiny area and consumes very low power. For example, it takes only 227 slices for FPGA implementations to include 512-byte instruction and coefficient memory along with the computational unit by achieving a maximum clock frequency of 250 MHz. For ASIC implementation (in 28/32nm technology), the design takes only 0.15mm2 of silicon area and consumes only 34.5μW of total power while achieving a maximum frequency of 952MHz. To evaluate the effectiveness of the design in a larger system, we implement Blue Midnight Wish (BMW) hash function with the PPE. Compared to the previous BMW-512 implementation which stores the intermediate coefficients of the BMW-512 in 2048 bytes, the proposed design just uses 512 bytes. Meanwhile, we reduce the instruction memory size from 4864 bytes to 1792 bytes."
+      },
+      {
+        "paperId": "b99425c926158acd44e3a81ffd87934c35a74504",
+        "externalIds": {
+          "MAG": "2789814974",
+          "DOI": "10.5004/DWT.2017.21049",
+          "CorpusId": 102572430
+        },
+        "title": "Membrane fouling mitigation during enhanced coagulation membrane filtration via zero valent iron (ZVI) addition to treat micro-polluted surface water",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.5004/dwt.2017.21049",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.5004/DWT.2017.21049?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5004/DWT.2017.21049, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "50439155",
+            "name": "Dongliang Liu"
+          },
+          {
+            "authorId": "145968232",
+            "name": "Cong Ma"
+          },
+          {
+            "authorId": "2146041453",
+            "name": "Jie Wang"
+          },
+          {
+            "authorId": "2143636062",
+            "name": "Hongwei Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d26872cc0fcb14ebdc799020cc0eb7398010856f",
+        "externalIds": {
+          "MAG": "2534108490",
+          "DBLP": "journals/integration/GuoS17",
+          "DOI": "10.1016/J.VLSI.2016.10.008",
+          "CorpusId": 46279179
+        },
+        "title": "Implications of accelerated self-healing as a key design knob for cross-layer resilience",
+        "year": 2017,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S0167926016300840",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.VLSI.2016.10.008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.VLSI.2016.10.008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "23f2d476adf0857dd6f57f2bad982d3b07d5ef56",
+        "externalIds": {
+          "CorpusId": 51762104
+        },
+        "title": "Enabling Wearout-Immune BEOL and FEOL with Active Rejuvenation",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b38c655cb2cc1cbd9b9afbd8a1c203eb25ac4b6e",
+        "externalIds": {
+          "DBLP": "journals/vlsisp/El-HadedyGMSS17",
+          "MAG": "2551063852",
+          "DOI": "10.1007/s11265-016-1199-1",
+          "CorpusId": 31999435
+        },
+        "title": "Dual-Data Rate Transpose-Memory Architecture Improves the Performance, Power and Area of Signal-Processing Systems",
+        "year": 2016,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11265-016-1199-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11265-016-1199-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1411042628",
+            "name": "Mohamed El-Hadedy"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1691663",
+            "name": "M. Margala"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          },
+          {
+            "authorId": "1735065",
+            "name": "Kevin Skadron"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c8fa1f42a2653b6173c928af3b65c7df96b6ff1d",
+        "externalIds": {
+          "MAG": "2296722675",
+          "DBLP": "conf/aspdac/GuoS16",
+          "DOI": "10.1109/ASPDAC.2016.7428085",
+          "CorpusId": 9029948
+        },
+        "title": "Work hard, sleep well - Avoid irreversible IC wearout with proactive rejuvenation",
+        "year": 2016,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ASPDAC.2016.7428085?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ASPDAC.2016.7428085, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "386a269826cb897a89bd20bc71f7f6eb0de4cb1d",
+        "externalIds": {
+          "CorpusId": 29641254
+        },
+        "title": "Towards Wearout-aware and Accelerated Self-healing Digital Systems",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "57c31d69b19ea65093177749c3b100cde47dd836",
+        "externalIds": {
+          "CorpusId": 32586834
+        },
+        "title": "Stack Height Analysis for FinFET Logic and Circuit",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "2066430990",
+            "name": "Qing Qin"
+          },
+          {
+            "authorId": "2111163352",
+            "name": "Charles L. Brown"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fafd60734f94df9dafc9c3614d059e93f5b2fc95",
+        "externalIds": {
+          "CorpusId": 26149481
+        },
+        "title": "MCPENS : Multiple-Critical-Path Embeddable NBTI Sensors for Dynamic Wearout Management",
+        "year": 2015,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          },
+          {
+            "authorId": "2111163352",
+            "name": "Charles L. Brown"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "825c2cfb74744afaae6dd2495408c03649e125c2",
+        "externalIds": {
+          "MAG": "2137656581",
+          "DBLP": "conf/dac/GuoBS14",
+          "DOI": "10.1145/2593069.2593162",
+          "CorpusId": 18019949
+        },
+        "title": "Modeling and experimental demonstration of accelerated self-healing techniques",
+        "year": 2014,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/2593069.2593162?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/2593069.2593162, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1746650",
+            "name": "W. Burleson"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f2dcc503bea9d00f6e9c917e7293069c22b02b0f",
+        "externalIds": {
+          "DBLP": "conf/iscas/ZhaoYMGS14",
+          "MAG": "2124137556",
+          "DOI": "10.1109/ISCAS.2014.6865464",
+          "CorpusId": 38528370
+        },
+        "title": "A multi-output on-chip switched-capacitor DC-DC converter for near- and sub-threshold power modes",
+        "year": 2014,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISCAS.2014.6865464?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISCAS.2014.6865464, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47827915",
+            "name": "Yingbo Zhao"
+          },
+          {
+            "authorId": "46285939",
+            "name": "Yintang Yang"
+          },
+          {
+            "authorId": "34991903",
+            "name": "K. Mazumdar"
+          },
+          {
+            "authorId": "2520961",
+            "name": "Xinfei Guo"
+          },
+          {
+            "authorId": "1741387",
+            "name": "Mircea R. Stan"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

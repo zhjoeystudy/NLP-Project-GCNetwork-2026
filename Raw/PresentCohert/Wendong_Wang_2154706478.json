@@ -1,0 +1,967 @@
+{
+  "name": "Wendong Wang",
+  "author_ids": [
+    "2154706478"
+  ],
+  "author_data": {
+    "authorId": "2154706478",
+    "name": "Wendong Wang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "61c4d589bf2833852baf41fdafa347567e978e5a",
+        "externalIds": {
+          "DOI": "10.1021/acsnano.4c16689",
+          "CorpusId": 276738442,
+          "PubMed": "40025732"
+        },
+        "title": "Facile Synthesis of Silicone Oil-Based Ferrofluid: Toward Smart Materials and Soft Robots.",
+        "year": 2025,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsnano.4c16689?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsnano.4c16689, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218610209",
+            "name": "Leilei Chen"
+          },
+          {
+            "authorId": "2154522044",
+            "name": "Hengao Yu"
+          },
+          {
+            "authorId": "2348217054",
+            "name": "Jilan Yang"
+          },
+          {
+            "authorId": "2185164801",
+            "name": "Jinzhuo Shi"
+          },
+          {
+            "authorId": "2348219948",
+            "name": "Chun-He Li"
+          },
+          {
+            "authorId": "2348210076",
+            "name": "Zijie Qu"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          }
+        ],
+        "abstract": "Ferrofluids are stable colloidal dispersions of magnetic nanoparticles in carrier liquids. Their combination of magnetic and fluidic characteristics not only inspires fundamental inquiries into forms and functions of matter but also enables diverse applications ranging from sealants and coolants in mechanical devices to active components in smart materials and soft robots. Spurred by such fundamental and applied interests, a growing need for easy-to-synthesize, high-quality ferrofluid exists. Here, we report the facile synthesis and comprehensive characterization of a silicone oil-based ferrofluid that displays the characteristic surface instability of high-quality ferrofluids and demonstrate its functions in smart interfacial materials and soft robots. Silicone's chemical immiscibility with polar solvents and its biological inertness, when coupled with magnetic responsiveness and fluidic deformability, enable the manipulation of solid particles, gas bubbles, simple and complex liquids, as well as micro-organisms. We envision that the silicone oil-based ferrofluid will find applications in diverse areas, including magnetic digital microfluidics, multifunctional materials, and small-scale robotics."
+      },
+      {
+        "paperId": "097e082e674da7d18f7f6cafd24f27847d6ea827",
+        "externalIds": {
+          "DOI": "10.1017/pma.2023.6",
+          "CorpusId": 258758520
+        },
+        "title": "Programmable active matter across scales",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7832B782B4A52DFD0719F9D5DBB71ABF/S2752807323000064a.pdf/div-class-title-programmable-active-matter-across-scales-div.pdf",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1017/pma.2023.6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/pma.2023.6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154522044",
+            "name": "Hengao Yu"
+          },
+          {
+            "authorId": "46956599",
+            "name": "Yulei Fu"
+          },
+          {
+            "authorId": "2155561467",
+            "name": "Xinli Zhang"
+          },
+          {
+            "authorId": "2218610209",
+            "name": "Leilei Chen"
+          },
+          {
+            "authorId": "2173655921",
+            "name": "Duo Qi"
+          },
+          {
+            "authorId": "2185164801",
+            "name": "Jinzhuo Shi"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          }
+        ],
+        "abstract": "\n Programmable active matter (PAM) combines information processing and energy transduction. The physical embodiment of information could be the direction of magnetic spins, a sequence of molecules, the concentrations of ions, or the shape of materials. Energy transduction involves the transformation of chemical, magnetic, or electrical energies into mechanical energy. A major class of PAM consists of material systems with many interacting units. These units could be molecules, colloids, microorganisms, droplets, or robots. Because the interaction among units determines the properties and functions of PAMs, the programmability of PAMs is largely due to the programmable interactions. Here, we review PAMs across scales, from supramolecular systems to macroscopic robotic swarms. We focus on the interactions at different scales and describe how these (often local) interactions give rise to global properties and functions. The research on PAMs will contribute to the pursuit of generalised crystallography and the study of complexity and emergence. Finally, we ponder on the opportunities and challenges in using PAM to build a soft-matter brain."
+      },
+      {
+        "paperId": "50cd9b9691361f8d040ef48267029af36d0e1eeb",
+        "externalIds": {
+          "PubMedCentral": "10456758",
+          "DOI": "10.3390/mi14081503",
+          "CorpusId": 260264169,
+          "PubMed": "37630039"
+        },
+        "title": "Entropy by Neighbor Distance as a New Measure for Characterizing Spatiotemporal Orders in Microscopic Collective Systems",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2072-666X/14/8/1503/pdf?version=1690431831",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10456758, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46956599",
+            "name": "Yulei Fu"
+          },
+          {
+            "authorId": "2144382905",
+            "name": "Zong-Bo Wu"
+          },
+          {
+            "authorId": "2225718700",
+            "name": "Sirui Zhan"
+          },
+          {
+            "authorId": "2225486056",
+            "name": "Jiacheng Yang"
+          },
+          {
+            "authorId": "46922958",
+            "name": "Gaurav Gardi"
+          },
+          {
+            "authorId": "46373330",
+            "name": "Vimal Kishore"
+          },
+          {
+            "authorId": "2312518087",
+            "name": "P. Malgaretti"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          }
+        ],
+        "abstract": "Collective systems self-organize to form globally ordered spatiotemporal patterns. Finding appropriate measures to characterize the order in these patterns will contribute to our understanding of the principles of self-organization in all collective systems. Here we examine a new measure based on the entropy of the neighbor distance distributions in the characterization of collective patterns. We study three types of systems: a simulated self-propelled boid system, two active colloidal systems, and one centimeter-scale robotic swarm system. In all these systems, the new measure proves sensitive in revealing active phase transitions and in distinguishing steady states. We envision that the entropy by neighbor distance could be useful for characterizing biological swarms such as bird flocks and for designing robotic swarms."
+      },
+      {
+        "paperId": "86a1a079a87cb0a14982a91157e8e6ac63df7737",
+        "externalIds": {
+          "DBLP": "journals/ral/BasualdoGWDBGLS22",
+          "DOI": "10.1109/LRA.2022.3143306",
+          "CorpusId": 245968653
+        },
+        "title": "Control and transport of passive particles using self-organized spinning micro-disks",
+        "year": 2022,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://hal.science/hal-03789972/file/pinan2021control.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LRA.2022.3143306?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LRA.2022.3143306, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2083417957",
+            "name": "Franco N. Piñan Basualdo"
+          },
+          {
+            "authorId": "46922958",
+            "name": "Gaurav Gardi"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "15242860",
+            "name": "S. Demir"
+          },
+          {
+            "authorId": "2963580",
+            "name": "A. Bolopion"
+          },
+          {
+            "authorId": "30519889",
+            "name": "M. Gauthier"
+          },
+          {
+            "authorId": "145630580",
+            "name": "P. Lambert"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": "Traditional robotic systems have proven to be instrumental in object manipulation tasks for automated manufacturing processes. Object manipulation in such cases typically involves transport, pick-and-place and assembly of objects using automated conveyors and robotic arms. However, the forces at microscopic scales (e.g., surface tension, van der Waals, electrostatic) can be qualitatively and quantitatively different from those at macroscopic scales. These forces render the release of objects difficult, and hence, traditional systems cannot be directly transferred to small scales (below a few millimeters). Consequently, novel micro-robotic manipulation systems have to be designed to take into account these scaling effects. Such systems could be beneficial for micro-fabrication processes and for biological studies. Here, we show autonomous position control of passive particles floating at the air-water interface using a collective of self-organized spinning micro-disks with a diameter of 300 micro-meters. First, we show that the spinning micro-disks collectives generate azimuthal flows that cause passive particles to orbit around them. We then develop a closed-loop controller to demonstrate autonomous position control of passive particles without physical contact. Finally, we showcase the capability of our system to split from an expanded to several circular collectives while holding the particle at a fixed target. Our system's contact-free object manipulation capability could be used for transporting delicate biological objects and for guiding self-assembly of passive objects for micro-fabrication in the future."
+      },
+      {
+        "paperId": "8c7833ed9b83276fcbe5c18c68fb98713246f37e",
+        "externalIds": {
+          "PubMedCentral": "8876490",
+          "DOI": "10.3390/mi13020295",
+          "CorpusId": 246852390,
+          "PubMed": "35208419"
+        },
+        "title": "Microscopic Swarms: From Active Matter Physics to Biomedical and Environmental Applications",
+        "year": 2022,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2072-666X/13/2/295/pdf?version=1645494703",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8876490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46956599",
+            "name": "Yulei Fu"
+          },
+          {
+            "authorId": "2154522044",
+            "name": "Hengao Yu"
+          },
+          {
+            "authorId": "2155561467",
+            "name": "Xinli Zhang"
+          },
+          {
+            "authorId": "2312518087",
+            "name": "P. Malgaretti"
+          },
+          {
+            "authorId": "46373330",
+            "name": "Vimal Kishore"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          }
+        ],
+        "abstract": "Microscopic swarms consisting of, e.g., active colloidal particles or microorganisms, display emergent behaviors not seen in equilibrium systems. They represent an emerging field of research that generates both fundamental scientific interest and practical technological value. This review seeks to unite the perspective of fundamental active matter physics and the perspective of practical applications of microscopic swarms. We first summarize experimental and theoretical results related to a few key aspects unique to active matter systems: the existence of long-range order, the prediction and observation of giant number fluctuations and motility-induced phase separation, and the exploration of the relations between information and order in the self-organizing patterns. Then we discuss microscopic swarms, particularly microrobotic swarms, from the perspective of applications. We introduce common methods to control and manipulate microrobotic swarms and summarize their potential applications in fields such as targeted delivery, in vivo imaging, biofilm removal, and wastewater treatment. We aim at bridging the gap between the community of active matter physics and the community of micromachines or microrobotics, and in doing so, we seek to inspire fruitful collaborations between the two communities."
+      },
+      {
+        "paperId": "c4d205aac2a0aa5dfbc5c52320ec118d4ebec93f",
+        "externalIds": {
+          "DOI": "10.1038/s42254-022-00458-y",
+          "CorpusId": 248351304
+        },
+        "title": "Polymer-free assembly of ultraclean van der Waals heterostructures",
+        "year": 2022,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s42254-022-00458-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s42254-022-00458-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fdb56f7b3dca2c62b11c69dc27c9518f20f4fd6a",
+        "externalIds": {
+          "PubMedCentral": "9043221",
+          "DOI": "10.1038/s41467-022-29882-5",
+          "CorpusId": 248403765,
+          "PubMed": "35473915"
+        },
+        "title": "Microrobot collectives with reconfigurable morphologies, behaviors, and functions",
+        "year": 2022,
+        "citationCount": 122,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41467-022-29882-5.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9043221, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46922958",
+            "name": "Gaurav Gardi"
+          },
+          {
+            "authorId": "9851296",
+            "name": "Steven Ceron"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "8120983",
+            "name": "Kirstin H. Petersen"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": "Mobile microrobots, which can navigate, sense, and interact with their environment, could potentially revolutionize biomedicine and environmental remediation. Many self-organizing microrobotic collectives have been developed to overcome inherent limits in actuation, sensing, and manipulation of individual microrobots; however, reconfigurable collectives with robust transitions between behaviors are rare. Such systems that perform multiple functions are advantageous to operate in complex environments. Here, we present a versatile microrobotic collective system capable of on-demand reconfiguration to adapt to and utilize their environments to perform various functions at the air–water interface. Our system exhibits diverse modes ranging from isotropic to anisotrpic behaviors and transitions between a globally driven and a novel self-propelling behavior. We show the transition between different modes in experiments and simulations, and demonstrate various functions, using the reconfigurability of our system to navigate, explore, and interact with the environment. Such versatile microrobot collectives with globally driven and self-propelled behaviors have great potential in future medical and environmental applications. Reconfigurability at the micro-scale is rare. Here, authors present a versatile magnetic microrobot collective that reconfigures on-demand among miscellaneous behaviors that allow for exploration, navigation, and interaction with diverse environments."
+      },
+      {
+        "paperId": "0ea61d1062dc8a8fa0418b4cf627dfa344b9ac30",
+        "externalIds": {
+          "MAG": "3014322889",
+          "ArXiv": "2004.00687",
+          "DOI": "10.1063/1.5143007",
+          "CorpusId": 214774831
+        },
+        "title": "Selectively controlled magnetic microrobots with opposing helices",
+        "year": 2020,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "https://aip.scitation.org/doi/pdf/10.1063/1.5143007",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2004.00687, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2288474",
+            "name": "J. Giltinan"
+          },
+          {
+            "authorId": "69406581",
+            "name": "Panayiota Katsamba"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "5556315",
+            "name": "E. Lauga"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": "Magnetic microrobots that swim through liquid media are of interest for minimally invasive medical procedures, bioengineering, and manufacturing. Many of the envisaged applications, such as micromanipulation and targeted cargo delivery, necessitate the use and adequate control of multiple microrobots, which will increase the velocity, robustness, and efficacy of a procedure. While various methods involving heterogeneous geometries, magnetic properties, and surface chemistries have been proposed to enhance independent control, the main challenge has been that the motion between all microwsimmers remains coupled through the global control signal of the magnetic field. Katsamba and Lauga proposed transchiral microrobots, a theoretical design with magnetized spirals of opposite handedness. The competition between the spirals can be tuned to give an intrinsic nonlinearity that each device can function only within a given band of frequencies. This allows individual microrobots to be selectively controlled by varying the frequency of the rotating magnetic field. Here we present the experimental realization and characterization of transchiral micromotors composed of independently driven magnetic helices. We show a swimming micromotor that yields negligible net motion until a critical frequency is reached and a micromotor that changes its translation direction as a function of the frequency of the rotating magnetic field. This work demonstrates a crucial step towards completely decoupled and addressable swimming magnetic microrobots."
+      },
+      {
+        "paperId": "447cb4662dbc8ba5152d78a1327f2a3b044f2b8b",
+        "externalIds": {
+          "MAG": "3007548603",
+          "PubMedCentral": "7034993",
+          "DOI": "10.1126/sciadv.aay0929",
+          "CorpusId": 211829451,
+          "PubMed": "32128400"
+        },
+        "title": "Additive manufacturing of cellulose-based materials with continuous, multidirectional stiffness gradients",
+        "year": 2020,
+        "citationCount": 90,
+        "openAccessPdf": {
+          "url": "https://www.science.org/doi/pdf/10.1126/sciadv.aay0929?download=true",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7034993, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1395501442",
+            "name": "Pedro Augusto Galbiati Silva Giachini"
+          },
+          {
+            "authorId": "49436773",
+            "name": "S. Gupta"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "15147578",
+            "name": "D. Wood"
+          },
+          {
+            "authorId": "40362588",
+            "name": "M. Yunusa"
+          },
+          {
+            "authorId": "72561601",
+            "name": "E. Baharlou"
+          },
+          {
+            "authorId": "72561601",
+            "name": "E. Baharlou"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          },
+          {
+            "authorId": "1714012",
+            "name": "A. Menges"
+          }
+        ],
+        "abstract": "We combine materials engineering and digital processing to design and print cellulose-based continuous stiffness gradients. Functionally graded materials (FGMs) enable applications in fields such as biomedicine and architecture, but their fabrication suffers from shortcomings in gradient continuity, interfacial bonding, and directional freedom. In addition, most commercial design software fail to incorporate property gradient data, hindering explorations of the design space of FGMs. Here, we leveraged a combined approach of materials engineering and digital processing to enable extrusion-based multimaterial additive manufacturing of cellulose-based tunable viscoelastic materials with continuous, high-contrast, and multidirectional stiffness gradients. A method to engineer sets of cellulose-based materials with similar compositions, yet distinct mechanical and rheological properties, was established. In parallel, a digital workflow was developed to embed gradient information into design models with integrated fabrication path planning. The payoff of integrating these physical and digital tools is the ability to achieve the same stiffness gradient in multiple ways, opening design possibilities previously limited by the rigid coupling of material and geometry."
+      },
+      {
+        "paperId": "72feb82f689a584a4cc0f574bc135edcfee1eb6a",
+        "externalIds": {
+          "CorpusId": 245667256
+        },
+        "title": "Multifunctional Ferrofluid-Infused Structured Surfaces with Dynamically Reconfigurable Multiscale Topography",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "2962859",
+            "name": "Jaakko V. I. Timonen"
+          },
+          {
+            "authorId": "50259899",
+            "name": "A. Carlson"
+          },
+          {
+            "authorId": "15118977",
+            "name": "D. Drotlef"
+          },
+          {
+            "authorId": "2148267796",
+            "name": "Y. CathyT."
+          },
+          {
+            "authorId": "2146909804",
+            "name": "Zhang"
+          },
+          {
+            "authorId": "27224358",
+            "name": "Stefan Kolle"
+          },
+          {
+            "authorId": "4802389",
+            "name": "Alison Grinthal"
+          },
+          {
+            "authorId": "6960293",
+            "name": "Tak-Sing Wong"
+          },
+          {
+            "authorId": "4555696",
+            "name": "B. Hatton"
+          },
+          {
+            "authorId": "96595018",
+            "name": "S. Hoon"
+          },
+          {
+            "authorId": "2059283703",
+            "name": "Kang"
+          },
+          {
+            "authorId": "2149309548",
+            "name": "Stephen Kennedy"
+          },
+          {
+            "authorId": "50882966",
+            "name": "Joshua Chi"
+          },
+          {
+            "authorId": "50884057",
+            "name": "Robert Thomas Blough"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          },
+          {
+            "authorId": "2105640434",
+            "name": "L."
+          },
+          {
+            "authorId": "2103592264",
+            "name": "Mahadevan"
+          },
+          {
+            "authorId": "2602073",
+            "name": "J. Aizenberg"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "08866e149d18ff49347c4a25c397b762582641f3",
+        "externalIds": {
+          "MAG": "2982242800",
+          "CorpusId": 204852298
+        },
+        "title": "Order and Information in the Phases of a Torque-driven Artificial Collective System",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "46922958",
+            "name": "Gaurav Gardi"
+          },
+          {
+            "authorId": "46373330",
+            "name": "Vimal Kishore"
+          },
+          {
+            "authorId": "3828499",
+            "name": "L. Koens"
+          },
+          {
+            "authorId": "49153974",
+            "name": "Donghoon Son"
+          },
+          {
+            "authorId": "2050630",
+            "name": "H. Gilbert"
+          },
+          {
+            "authorId": "1382653093",
+            "name": "Palak Harwani"
+          },
+          {
+            "authorId": "5556315",
+            "name": "E. Lauga"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6472e633ec623956bc900472cf208036fcff9657",
+        "externalIds": {
+          "MAG": "2908553426",
+          "ArXiv": "1901.09703",
+          "DOI": "10.1039/C8SM02215A",
+          "CorpusId": 59249752,
+          "PubMed": "30681697"
+        },
+        "title": "The near and far of a pair of magnetic capillary disks.",
+        "year": 2019,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1901.09703",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1901.09703, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3828499",
+            "name": "L. Koens"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          },
+          {
+            "authorId": "5556315",
+            "name": "E. Lauga"
+          }
+        ],
+        "abstract": "Control on microscopic scales depends critically on our ability to manipulate interactions with different physical fields. The creation of micro-machines therefore requires us to understand how multiple fields, such as surface capillary or electro-magnetic fields, can be used to produce predictable behaviour. Recently, a spinning micro-raft system was developed that exhibited both static and dynamic self-assembly [Wang et al., Sci. Adv., 2017, 3, e1602522]. These rafts employed both capillary and magnetic interactions and, at a critical driving frequency, would suddenly change from stable orbital patterns to static assembled structures. In this paper, we explain the dynamics of two interacting micro-rafts through a combination of theoretical models and experiments. This is first achieved by identifying the governing physics of the orbital patterns, the assembled structures, and the collapse separately. We find that the orbital patterns are determined by the short range capillary interactions between the disks, while the explanations of the other two behaviours only require the capillary far field. Finally we combine the three models to explain the dynamics of a new micro-raft experiment."
+      },
+      {
+        "paperId": "9f4f06464d6c538f02eda1f4e56d962c4917b647",
+        "externalIds": {
+          "ArXiv": "1910.11226",
+          "PubMedCentral": "8759740",
+          "DOI": "10.1126/sciadv.abk0685",
+          "CorpusId": 245968512,
+          "PubMed": "35030013"
+        },
+        "title": "Order and information in the patterns of spinning magnetic micro-disks at the air-water interface",
+        "year": 2019,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "https://www.science.org/doi/pdf/10.1126/sciadv.abk0685?download=true",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1910.11226, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "46922958",
+            "name": "Gaurav Gardi"
+          },
+          {
+            "authorId": "4261864",
+            "name": "P. Malgaretti"
+          },
+          {
+            "authorId": "46373330",
+            "name": "Vimal Kishore"
+          },
+          {
+            "authorId": "3828499",
+            "name": "L. Koens"
+          },
+          {
+            "authorId": "49153974",
+            "name": "Donghoon Son"
+          },
+          {
+            "authorId": "2102541579",
+            "name": "H. Gilbert"
+          },
+          {
+            "authorId": "2144382905",
+            "name": "Zong-Bo Wu"
+          },
+          {
+            "authorId": "1382653093",
+            "name": "Palak Harwani"
+          },
+          {
+            "authorId": "5556315",
+            "name": "E. Lauga"
+          },
+          {
+            "authorId": "144649445",
+            "name": "Daniel Fink"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": "A local measure based on the Shannon entropy establishes connections among information, structures, and interactions."
+      },
+      {
+        "paperId": "c59c26d66a853a50624b13e69ec0e5230a8589c1",
+        "externalIds": {
+          "MAG": "3011021566",
+          "CorpusId": 216376413
+        },
+        "title": "Order and Information in the Phases of a Torque-driven Collective System",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "46922958",
+            "name": "Gaurav Gardi"
+          },
+          {
+            "authorId": "46373330",
+            "name": "Vimal Kishore"
+          },
+          {
+            "authorId": "3828499",
+            "name": "L. Koens"
+          },
+          {
+            "authorId": "49153974",
+            "name": "Donghoon Son"
+          },
+          {
+            "authorId": "2050630",
+            "name": "H. Gilbert"
+          },
+          {
+            "authorId": "1382653093",
+            "name": "Palak Harwani"
+          },
+          {
+            "authorId": "5556315",
+            "name": "E. Lauga"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "23183314d0ecd817572e545f16382f52661f581f",
+        "externalIds": {
+          "MAG": "2809053936",
+          "DOI": "10.1038/s41586-018-0250-8",
+          "CorpusId": 49406989,
+          "PubMed": "29942075"
+        },
+        "title": "Multifunctional ferrofluid-infused surfaces with reconfigurable multiscale topography",
+        "year": 2018,
+        "citationCount": 265,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s41586-018-0250-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s41586-018-0250-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "2962859",
+            "name": "Jaakko V. I. Timonen"
+          },
+          {
+            "authorId": "2962859",
+            "name": "Jaakko V. I. Timonen"
+          },
+          {
+            "authorId": "50259899",
+            "name": "A. Carlson"
+          },
+          {
+            "authorId": "50259899",
+            "name": "A. Carlson"
+          },
+          {
+            "authorId": "15118977",
+            "name": "D. Drotlef"
+          },
+          {
+            "authorId": "2115390234",
+            "name": "Cathy T. Zhang"
+          },
+          {
+            "authorId": "27224358",
+            "name": "Stefan Kolle"
+          },
+          {
+            "authorId": "4802389",
+            "name": "Alison Grinthal"
+          },
+          {
+            "authorId": "6960293",
+            "name": "Tak-Sing Wong"
+          },
+          {
+            "authorId": "6960293",
+            "name": "Tak-Sing Wong"
+          },
+          {
+            "authorId": "6960293",
+            "name": "Tak-Sing Wong"
+          },
+          {
+            "authorId": "4555696",
+            "name": "B. Hatton"
+          },
+          {
+            "authorId": "4555696",
+            "name": "B. Hatton"
+          },
+          {
+            "authorId": "49821864",
+            "name": "S. Kang"
+          },
+          {
+            "authorId": "49821864",
+            "name": "S. Kang"
+          },
+          {
+            "authorId": "2149309548",
+            "name": "Stephen Kennedy"
+          },
+          {
+            "authorId": "2149309548",
+            "name": "Stephen Kennedy"
+          },
+          {
+            "authorId": "50882966",
+            "name": "Joshua Chi"
+          },
+          {
+            "authorId": "50882966",
+            "name": "Joshua Chi"
+          },
+          {
+            "authorId": "50884057",
+            "name": "Robert Thomas Blough"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          },
+          {
+            "authorId": "2251776654",
+            "name": "L. Mahadevan"
+          },
+          {
+            "authorId": "2602073",
+            "name": "J. Aizenberg"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3bcf97c660f686511946b78269a6853cb647bfdc",
+        "externalIds": {
+          "MAG": "2910741691",
+          "DBLP": "conf/iros/WangKKLS18",
+          "DOI": "10.1109/IROS.2018.8593519",
+          "CorpusId": 57756230
+        },
+        "title": "Collectives of Spinning Mobile Microrobots for Navigation and Object Manipulation at the Air-Water Interface",
+        "year": 2018,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IROS.2018.8593519?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IROS.2018.8593519, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "46373330",
+            "name": "Vimal Kishore"
+          },
+          {
+            "authorId": "3828499",
+            "name": "L. Koens"
+          },
+          {
+            "authorId": "5556315",
+            "name": "E. Lauga"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": "We use multiple spinning micro-rafts at the air-water interface as mobile microrobot collectives and present here their collective behaviors, including navigating around anchored obstacles, and trapping and transporting floating objects. The 3D-printed micro-rafts are circular disKS of 100 μm in diameter and have parametrically defined undulating edge profile. The study of their local interactions, manifested by the pairwise interactions between micro-rafts, reveals competing magnetic and capillary interactions that keep the collectives in their dynamic state. Using collectives of 7, 19, and 36 micro-rafts and micro-channels between millimeter-sized posts, we demonstrate the effects of the size of the collectives, the size of the obstacles, and maneuver strategies on the collective navigation. Employing methods from information theory, we show that the pairwise mutual information of the collectives increases significantly during the channel-crossing as a result of the additional constraints of the channel walls on the collectives. Finally, we demonstrate the trapping of 1-mm-diameter polystyrene bead and the trapping and transporting of 600~μm-wide pm"
+      },
+      {
+        "paperId": "3756709392051f611715c656f3d4be89fe5e5249",
+        "externalIds": {
+          "PubMedCentral": "5443645",
+          "MAG": "2618615322",
+          "DOI": "10.1126/sciadv.1602522",
+          "CorpusId": 1880162,
+          "PubMed": "28560332"
+        },
+        "title": "Dynamic and programmable self-assembly of micro-rafts at the air-water interface",
+        "year": 2017,
+        "citationCount": 98,
+        "openAccessPdf": {
+          "url": "https://advances.sciencemag.org/content/advances/3/5/e1602522.full.pdf",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5443645, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "2288474",
+            "name": "J. Giltinan"
+          },
+          {
+            "authorId": "47314553",
+            "name": "S. Zakharchenko"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": "We built an out-of-equilibrium material system by designing competing interactions that are both dissipative and programmable. Dynamic self-assembled material systems constantly consume energy to maintain their spatiotemporal structures and functions. Programmable self-assembly translates information from individual parts to the collective whole. Combining dynamic and programmable self-assembly in a single platform opens up the possibilities to investigate both types of self-assembly simultaneously and to explore their synergy. This task is challenging because of the difficulty in finding suitable interactions that are both dissipative and programmable. We present a dynamic and programmable self-assembling material system consisting of spinning at the air-water interface circular magnetic micro-rafts of radius 50 μm and with cosinusoidal edge-height profiles. The cosinusoidal edge-height profiles not only create a net dissipative capillary repulsion that is sustained by continuous torque input but also enable directional assembly of micro-rafts. We uncover the layered arrangement of micro-rafts in the patterns formed by dynamic self-assembly and offer mechanistic insights through a physical model and geometric analysis. Furthermore, we demonstrate programmable self-assembly and show that a 4-fold rotational symmetry encoded in individual micro-rafts translates into 90° bending angles and square-based tiling in the assembled structures of micro-rafts. We anticipate that our dynamic and programmable material system will serve as a model system for studying nonequilibrium dynamics and statistical mechanics in the future."
+      },
+      {
+        "paperId": "48cc996281d5c94266871e52879cf9528bb35db2",
+        "externalIds": {
+          "CorpusId": 210987745
+        },
+        "title": "Time-resolved measurements of the free surface moti on due to spinning micro-rafts using Stereo MicroPIV",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "153910804",
+            "name": "F. Ergin"
+          },
+          {
+            "authorId": "1756858",
+            "name": "A. Tabak"
+          },
+          {
+            "authorId": "2154706478",
+            "name": "Wendong Wang"
+          },
+          {
+            "authorId": "1807006",
+            "name": "M. Sitti"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

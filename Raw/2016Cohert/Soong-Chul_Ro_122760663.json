@@ -1,0 +1,183 @@
+{
+  "name": "Soong-Chul Ro",
+  "author_ids": [
+    "122760663"
+  ],
+  "author_data": {
+    "authorId": "122760663",
+    "name": "Soong-Chul Ro",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "1e973abf1debe03aab32ac9d5050d4d10dfcdf1b",
+        "externalIds": {
+          "PubMedCentral": "7869950",
+          "DOI": "10.1007/978-981-33-4126-5_8",
+          "CorpusId": 231856123
+        },
+        "title": "Technology and Innovation to Weather the Storm?—A Case Study of the Role of Technology and Innovation for Startup Survival in Shanghai, China",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007%2F978-981-33-4126-5_8.pdf",
+          "status": "HYBRID",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7869950, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "122760663",
+            "name": "Soong-Chul Ro"
+          },
+          {
+            "authorId": "2116220736",
+            "name": "Zhigang Zhang"
+          },
+          {
+            "authorId": "2048031391",
+            "name": "Niharika Dayaneni"
+          },
+          {
+            "authorId": "2048034628",
+            "name": "Renan Chen"
+          }
+        ],
+        "abstract": "This chapter examines the challenges faced by startup companies in China during the great lockdown caused by the COVID-19 pandemic in the first quarter of 2020. A study of six startup companies in Shanghai is conducted focused on the nature of challenges they have faced, their responses to these challenges and the prospects for the post-pandemic business world in their respective area of business. Particular attention is paid to the roles of technology and entrepreneurship ecosystem involving venture capitals, incubators, and governments. The results lead to the conclusion to exercise caution regarding online technologies but highlight the importance of the entrepreneurship ecosystem for startup survival during the pandemic."
+      },
+      {
+        "paperId": "937c16a7fcbfbf6acad6677e43d239a956f956c9",
+        "externalIds": {
+          "MAG": "3156473032",
+          "DOI": "10.1049/pbhe024e_ch1",
+          "CorpusId": 234910311
+        },
+        "title": "Role of the university for sustainable development",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1049/pbhe024e_ch1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1049/pbhe024e_ch1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "122760663",
+            "name": "Soong-Chul Ro"
+          },
+          {
+            "authorId": "48488624",
+            "name": "Sohel Ahmed"
+          },
+          {
+            "authorId": "31478515",
+            "name": "An-Chi Hsiao"
+          },
+          {
+            "authorId": "46956599",
+            "name": "Yulei Fu"
+          }
+        ],
+        "abstract": "UN sustainable development goal (SDG) regards universal health coverage as integral to achieving SDG 3 'good health and well-being' and ending poverty and reducing inequalities. Yet, in responding this global challenge, UN also reports, 'the world is off-track': progress has been uneven between countries; and even within countries that have made gains, there is a significant number of people being left behind [1]. It is in this respect that mobile health (mHealth) intervention is being looked upon as a way of extending health coverage to those left behind. Applied for this purpose, mHealth intervention combines technological innovation with entrepreneurial ventures for sustainable development. As all sustainable development applications, this requires the engagement of multiple stakeholders as partners on a global scale. The world is more interconnected than ever and the mobile technology increases both the width and depth of the interconnection, making it both necessary and possible to create a multi stakeholder partnership to move the world into the sustainable future. As the Goal 17 of the SDG stipulates, sustainability is only possible when various institutions of the world work together in partnership and the same is true for the successful application of mHealth for low resource countries and regions. University, of course, has a very important role to play in the application of mHealth for sustainable development. It is as a leading institution of the world deeply involved in technological innovation and in the education of future talents and leaders. These two aspects, research and education, can be said to be the traditional roles of the university. From the 1990s, however, there has been rising discussions regarding an additional role of the university, coinciding with the rising interest in sustainability at the international level. These discussions are embedded in two different but overlapping issues of entrepreneurship and sustainable development and both issues point towards more active participation by universities to reach out to the broader society. This, in turn, calls for changes in the nature of research, education, and administration of the higher education institutions."
+      },
+      {
+        "paperId": "f9cf5f5f2b335adba6abafbbacedd7493e35cfd9",
+        "externalIds": {
+          "MAG": "2911579198",
+          "DOI": "10.2991/itmr.2018.7.2.3",
+          "CorpusId": 170012371
+        },
+        "title": "The potential scope of m-health initiative into Grameen renewable energy in Banglades",
+        "year": 2018,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://download.atlantis-press.com/article/125905628.pdf",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2991/itmr.2018.7.2.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2991/itmr.2018.7.2.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "115131578",
+            "name": "Mahfuz Ashraf"
+          },
+          {
+            "authorId": "46784339",
+            "name": "M. Hasin"
+          },
+          {
+            "authorId": "145572308",
+            "name": "A. Salahuddin"
+          },
+          {
+            "authorId": "48488624",
+            "name": "Sohel Ahmed"
+          },
+          {
+            "authorId": "122760663",
+            "name": "Soong-Chul Ro"
+          },
+          {
+            "authorId": "30219549",
+            "name": "P. Ray"
+          },
+          {
+            "authorId": "134824239",
+            "name": "Uzir Hossain Uzir"
+          }
+        ],
+        "abstract": "Sustainability or sustainable development is possible only if health issues of mother and their child and the employment or involvement of women can be ensured in society by promoting social business using the easiest technological system like mobile technology. In this paper, we demonstrate how Grameen Shakti (GS) a not-forprofit organization aiming at sustainable development by ensuring environment and technological friendly social business model. Household energy usage, air pollution, and carbon emission can be controlled by Grameen Shakti (GS) which energy saving, convenient, user friendly and cheap. The paper presents an illustration of how carbon emission, air pollution, and ensuring safe and healthy environment for mother and children are all possible through integrating mobile health (m-Health) management which is a part of sustainable development."
+      },
+      {
+        "paperId": "977c648bf46a67f0062336c03f1af449f292dc57",
+        "externalIds": {
+          "MAG": "2006442196",
+          "DOI": "10.11247/JSSDJ.60.1_51",
+          "CorpusId": 167982380
+        },
+        "title": "AN ANALYSIS OF SHANGHAI GOVERNMENT'S PROMOTION OF CREATIVE INDUSTRY CLUSTERS",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.11247/JSSDJ.60.1_51?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.11247/JSSDJ.60.1_51, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "100913696",
+            "name": "H. Yoon"
+          },
+          {
+            "authorId": "122760663",
+            "name": "Soong-Chul Ro"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fc5dd972ba2012ceaaa8a7db2f7acc07ff7b9562",
+        "externalIds": {
+          "MAG": "647515881",
+          "CorpusId": 126837555
+        },
+        "title": "Naming a people : British frontier management in eastern Bengal and the ethnic categories of the Kuki-Chin, 1760-1860",
+        "year": 2007,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "122760663",
+            "name": "Soong-Chul Ro"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

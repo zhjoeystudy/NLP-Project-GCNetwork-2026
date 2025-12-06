@@ -1,0 +1,939 @@
+{
+  "name": "T. Sun",
+  "author_ids": [
+    "2113203288"
+  ],
+  "author_data": {
+    "authorId": "2113203288",
+    "name": "T. Sun",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "5065fd3c375c1102427984f7e10da3e1cadc2b2f",
+        "externalIds": {
+          "MAG": "2793947388",
+          "PubMedCentral": "5882672",
+          "DOI": "10.1098/rsos.171272",
+          "CorpusId": 4843201,
+          "PubMed": "29657748"
+        },
+        "title": "A study of laser surface treatment in bonded repair of composite aircraft structures",
+        "year": 2018,
+        "citationCount": 36,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1098/rsos.171272",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5882672, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1390908612",
+            "name": "Shaolong Li"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "2144546000",
+            "name": "Chang Liu"
+          },
+          {
+            "authorId": "2210295743",
+            "name": "Wenfen Yang"
+          },
+          {
+            "authorId": "50775594",
+            "name": "Qingru Tang"
+          }
+        ],
+        "abstract": "Surface pre-treatment is one of the key processes in bonded repair of aircraft carbon fibre reinforced polymer composites. This paper investigates the surface modification of physical and chemical properties by laser ablation and conventional polish treatment techniques. Surface morphology analysed by laser scanning confocal microscopy and scanning electron microscopy showed that a laser-treated surface displayed higher roughness than that of a polish-treated specimen. The laser-treated laminate exhibited more functional groups in the form of O 1 s/C 1 s atomic ratio of 30.89% for laser-treated and 20.14% for polish-treated as evidenced by X-ray photoelectron spectroscopy observation. Contact angle goniometry demonstrated that laser treatment can provide increased surface free energy and wettability. In the light of mechanical interlocking, molecular bonding and thermodynamics theories on adhesion, laser etching process displayed enhanced bonding performance relative to the polishing surface treatment. These properties resulted in an increased single lap shear strength and a cohesive failure mode for laser etching while an adhesive failure mode occurred in polish-treated specimen."
+      },
+      {
+        "paperId": "5aafa9449ed59489f86cf300cb88197757de126c",
+        "externalIds": {
+          "DOI": "10.1007/s40516-018-0060-8",
+          "CorpusId": 256404976
+        },
+        "title": "Laser-Based Surface Modification of Microstructure for Carbon Fiber-Reinforced Plastics",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s40516-018-0060-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s40516-018-0060-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2210295743",
+            "name": "Wenfen Yang"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "144149886",
+            "name": "Yu Cao"
+          },
+          {
+            "authorId": "1390908612",
+            "name": "Shaolong Li"
+          },
+          {
+            "authorId": "2144546000",
+            "name": "Chang Liu"
+          },
+          {
+            "authorId": "50775594",
+            "name": "Qingru Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "92dfef66566a5cbfd3ea5b919b09a6403fcf0109",
+        "externalIds": {
+          "MAG": "2899117278",
+          "CorpusId": 140039339
+        },
+        "title": "Study on relationships between curing pressures and mechanical properties for epoxy adhesive films",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2274074492",
+            "name": "Yi Xu"
+          },
+          {
+            "authorId": "2087388391",
+            "name": "Qiang He"
+          },
+          {
+            "authorId": "2393785439",
+            "name": "Wenfeng Yang"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "50775594",
+            "name": "Qingru Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "944364fc721294a0aae6418c23525d3b7b88aa46",
+        "externalIds": {
+          "CorpusId": 202584129
+        },
+        "title": "The Microstructure Evolution and Wear Resistance of Laser Cladding M 2 High Speed Steel on Nodular Cast Iron",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2072805171",
+            "name": "N. Xu"
+          },
+          {
+            "authorId": "2144340614",
+            "name": "C. S. Liu"
+          },
+          {
+            "authorId": "48708566",
+            "name": "Z. B. Wang"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a3ab3d1513c6b9ff2e49ec6d368c7c55d9b6522a",
+        "externalIds": {
+          "MAG": "2904586027",
+          "DOI": "10.5220/0007441805840590",
+          "CorpusId": 139577893
+        },
+        "title": "The Microstructure Evolution and Wear Resistance of Laser Cladding M2 High Speed Steel on Nodular Cast Iron",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.5220/0007441805840590",
+          "status": "HYBRID",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5220/0007441805840590?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5220/0007441805840590, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2072805171",
+            "name": "N. Xu"
+          },
+          {
+            "authorId": "2370225097",
+            "name": "C. Liu"
+          },
+          {
+            "authorId": "48708566",
+            "name": "Z. B. Wang"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c7e004f219bdf61075ddbf67da5861370f4bfca6",
+        "externalIds": {
+          "MAG": "2811502027",
+          "DOI": "10.1080/00222348.2018.1480200",
+          "CorpusId": 139709853
+        },
+        "title": "Influence of Curing Pressure on the Structure and Properties of Epoxy Adhesive Films",
+        "year": 2018,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00222348.2018.1480200?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00222348.2018.1480200, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143969816",
+            "name": "Yi Xu"
+          },
+          {
+            "authorId": "2393785439",
+            "name": "Wenfeng Yang"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "118220231",
+            "name": "Longshao Li"
+          },
+          {
+            "authorId": "50775594",
+            "name": "Qingru Tang"
+          }
+        ],
+        "abstract": "Abstract The effects of different curing pressures on the structure and properties of bisphenol A type epoxy adhesive film (METLBOND 1515-4, Cytec Industries Inc. Germany) were investigated by differential scanning calorimetry (DSC), Fourier transform infrared spectroscopy (FTIR), dynamic mechanical analysis (DMA), nano-indentation analysis, and tensile testing. When the curing pressure was increased from 0 MPa to 0.5 MPa FTIR showed that more rigid carbonyl groups were found in the polymers. In addition, the microscopic and macroscopic mechanical properties of the cured adhesive films were improved. Nano-indentation analysis showed that the elastic modulus of the cured product increased significantly, from 2.92 GPa to 3.49 GPa. However, the tensile tests showed that the breaking-elongation increased only slightly, from 3.10% to 3.73%, when the curing pressure was increased from 0 MPa to 0.5 MPa. DMA results showed that the crosslinking densities of the cured epoxy films were improved by the increased curing pressure. These results indicated that a higher modulus of the cured product could be gained by increasing the curing pressure appropriately."
+      },
+      {
+        "paperId": "ddd47340183ad81c5f7bfbfca63a5195c3d2073d",
+        "externalIds": {
+          "MAG": "2799446682",
+          "DOI": "10.1007/S40516-018-0060-8",
+          "CorpusId": 139452823
+        },
+        "title": "Laser-Based Surface Modification of Microstructure for Carbon Fiber-Reinforced Plastics",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S40516-018-0060-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S40516-018-0060-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2210295743",
+            "name": "Wenfen Yang"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "144149886",
+            "name": "Yu Cao"
+          },
+          {
+            "authorId": "1390908612",
+            "name": "Shaolong Li"
+          },
+          {
+            "authorId": "2144546000",
+            "name": "Chang Liu"
+          },
+          {
+            "authorId": "50775594",
+            "name": "Qingru Tang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cd466a2d453e9393122ff8b42cf193575175c0b3",
+        "externalIds": {
+          "MAG": "2576398999",
+          "DOI": "10.1016/B978-0-323-43157-6.00004-5",
+          "CorpusId": 115095023
+        },
+        "title": "Brush Scrubbing for Post-CMP Cleaning",
+        "year": 2017,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/B978-0-323-43157-6.00004-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/B978-0-323-43157-6.00004-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "48269381",
+            "name": "Zhenxing Han"
+          },
+          {
+            "authorId": "39934162",
+            "name": "M. Keswani"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "47e83d0b8c9361f57048753edbf80c72b0190ad5",
+        "externalIds": {
+          "MAG": "2469560307",
+          "DOI": "10.4028/www.scientific.net/MSF.861.171",
+          "CorpusId": 138462418
+        },
+        "title": "Study on Titanized Layer Microstructure of T10 Steel by Double Glow Plasma Surface Alloying Technique",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/www.scientific.net/MSF.861.171?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/www.scientific.net/MSF.861.171, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46761176",
+            "name": "Xiao Hong"
+          },
+          {
+            "authorId": "145677465",
+            "name": "C. Cui"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "2318914071",
+            "name": "Xi Cheng Wei"
+          },
+          {
+            "authorId": "82476998",
+            "name": "Chengchang Ji"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dddb0d072df698fc7b8610dff13985ea7db384a5",
+        "externalIds": {
+          "MAG": "2742312540",
+          "DOI": "10.3901/JME.2015.20.128",
+          "CorpusId": 115327099
+        },
+        "title": "Influence of Nodularizing and Inoculation Treatment on the Microstructure Characteristic and Mechanical Property of Lower Bainite Cast Iron",
+        "year": 2015,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "http://www.cjmenet.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=467",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.3901/JME.2015.20.128?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3901/JME.2015.20.128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d07edaa23b0db3eb2d2c2e6cd1cda0029bb8f1f4",
+        "externalIds": {
+          "MAG": "1997460837",
+          "DOI": "10.4028/www.scientific.net/AMR.712-715.611",
+          "CorpusId": 135705912
+        },
+        "title": "Process Optimization and Properties of Laser Cladding High Vanadium High Speed Steel Coatings on Nodular Cast Iron",
+        "year": 2013,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/www.scientific.net/AMR.712-715.611?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/www.scientific.net/AMR.712-715.611, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2072805171",
+            "name": "N. Xu"
+          },
+          {
+            "authorId": "145525728",
+            "name": "J. Lv"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "2370225097",
+            "name": "C. Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e02b0fec9ac26d14156c1cc47d4aa69f2ff2278b",
+        "externalIds": {
+          "MAG": "2121014922",
+          "DOI": "10.1016/J.MEE.2012.07.107",
+          "CorpusId": 135988060
+        },
+        "title": "Investigation of eccentric PVA brush behaviors in post-Cu CMP cleaning",
+        "year": 2012,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MEE.2012.07.107?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MEE.2012.07.107, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "50135020",
+            "name": "W. Li"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0c4b40e105f584cc85ae2ede526c86769da27b88",
+        "externalIds": {
+          "MAG": "1980217421",
+          "DOI": "10.1143/JJAP.49.026501",
+          "CorpusId": 120459793
+        },
+        "title": "Investigating Effect of Conditioner Aggressiveness on Removal Rate during Interlayer Dielectric Chemical Mechanical Planarization through Confocal Microscopy and Dual Emission Ultraviolet-Enhanced Fluorescence Imaging",
+        "year": 2010,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1143/JJAP.49.026501?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1143/JJAP.49.026501, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "49026871",
+            "name": "L. Borucki"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "31156930",
+            "name": "Y. Sampurno"
+          },
+          {
+            "authorId": "3220858",
+            "name": "Fransisca Sudargho"
+          },
+          {
+            "authorId": "2115491678",
+            "name": "Xiaomin Wei"
+          },
+          {
+            "authorId": "92718619",
+            "name": "S. Anjur"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "181ae30453faa89897b9981a1017c02c2830d5ea",
+        "externalIds": {
+          "MAG": "2045806150",
+          "DOI": "10.1143/JJAP.49.066501",
+          "CorpusId": 121541794
+        },
+        "title": "Characterization of Pad–Wafer Contact and Surface Topography in Chemical Mechanical Planarization Using Laser Confocal Microscopy",
+        "year": 2010,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1143/JJAP.49.066501?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1143/JJAP.49.066501, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "49026871",
+            "name": "L. Borucki"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "33c127ee3233b11b24d4f4ec369290cfce746bc0",
+        "externalIds": {
+          "MAG": "2035791842",
+          "DOI": "10.1143/JJAP.49.046501",
+          "CorpusId": 121818965
+        },
+        "title": "Optical and Mechanical Characterization of Chemical Mechanical Planarization Pad Surfaces",
+        "year": 2010,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1143/JJAP.49.046501?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1143/JJAP.49.046501, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "49026871",
+            "name": "L. Borucki"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8226130ecff46f49fec5f04d18e90ffff0da3ed4",
+        "externalIds": {
+          "MAG": "2086299217",
+          "DOI": "10.1016/J.MEE.2009.08.007",
+          "CorpusId": 136871411
+        },
+        "title": "Investigating the effect of diamond size and conditioning force on chemical mechanical planarization pad topography",
+        "year": 2010,
+        "citationCount": 44,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MEE.2009.08.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MEE.2009.08.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "49026871",
+            "name": "L. Borucki"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "08976a9a9aab97fd03413258e66357ee094a6e0b",
+        "externalIds": {
+          "MAG": "2165510840",
+          "DOI": "10.1149/1.3058994",
+          "CorpusId": 137776365
+        },
+        "title": "Frictional Analysis of Various Poly(vinyl alcohol) Brush Roller Designs for Post-Interlevel Dielectric CMP Scrubbing Applications",
+        "year": 2009,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1149/1.3058994?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1149/1.3058994, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "580df213fe0f338309ef0a7800903f337d20e5be",
+        "externalIds": {
+          "MAG": "2334781656",
+          "DOI": "10.1557/PROC-1157-E01-02",
+          "CorpusId": 138034792
+        },
+        "title": "Pad topography, contact area and hydrodynamic lubrication in chemical-mechanical polishing",
+        "year": 2009,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-1157-E01-02?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-1157-E01-02, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49026871",
+            "name": "L. Borucki"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "102094778",
+            "name": "D. Slutz"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7b86ec51fabae6e2944926c128cef706abe1f061",
+        "externalIds": {
+          "MAG": "173918937",
+          "CorpusId": 107621297
+        },
+        "title": "Pad-wafer and brush-wafer contact characterization in planarization and post-planarization processes",
+        "year": 2009,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a63a06ddfcf7a25de2a676f79bbe02f2a3dc7445",
+        "externalIds": {
+          "MAG": "2002651588",
+          "DOI": "10.4028/www.scientific.net/SSP.145-146.363",
+          "CorpusId": 136729817
+        },
+        "title": "Effect of Various Cleaning Solutions and Brush Scrubber Kinematics on the Frictional Attributes of Post Copper CMP Cleaning Process",
+        "year": 2009,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/www.scientific.net/SSP.145-146.363?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/www.scientific.net/SSP.145-146.363, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31156930",
+            "name": "Y. Sampurno"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "115683201",
+            "name": "X. Gu"
+          },
+          {
+            "authorId": "31030626",
+            "name": "S. Theng"
+          },
+          {
+            "authorId": "69514878",
+            "name": "T. Nemoto"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "3220858",
+            "name": "Fransisca Sudargho"
+          },
+          {
+            "authorId": "48813097",
+            "name": "A. Teramoto"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          },
+          {
+            "authorId": "144150386",
+            "name": "T. Ohmi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0baa844215eae51441611ef2ff6223c236f7fa8a",
+        "externalIds": {
+          "MAG": "2023263322",
+          "DOI": "10.1149/1.2929065",
+          "CorpusId": 136969000
+        },
+        "title": "Method for Determining the Lubrication Mechanism of Post-ILD CMP Brush Scrubbing",
+        "year": 2008,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1149/1.2929065?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1149/1.2929065, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "642a9e31b1a4e06c2df0cd379c6a2a123858edd1",
+        "externalIds": {
+          "MAG": "258843805",
+          "DOI": "10.4313/TEEM.2007.8.1.015",
+          "CorpusId": 135974074
+        },
+        "title": "Diamond Conditioner Wear Characterization for a Copper CMP Process",
+        "year": 2007,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.4313/teem.2007.8.1.015",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4313/TEEM.2007.8.1.015?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4313/TEEM.2007.8.1.015, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "113210723",
+            "name": "L. Boruckia"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "92960870",
+            "name": "Ryozo Kikuma"
+          },
+          {
+            "authorId": "92959234",
+            "name": "Naoki Rikita"
+          },
+          {
+            "authorId": "2114910879",
+            "name": "T. Yamashita"
+          },
+          {
+            "authorId": "92902490",
+            "name": "K. Nagasawa"
+          },
+          {
+            "authorId": "48412555",
+            "name": "Hyosang Lee"
+          },
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "1423439865",
+            "name": "D. Rosales-Yeomans"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          },
+          {
+            "authorId": "2054346901",
+            "name": "T. Stout"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c087e5bb90c4adc8304980e517ef2c80660ceedb",
+        "externalIds": {
+          "MAG": "2321226539",
+          "DOI": "10.1557/PROC-0991-C01-07",
+          "CorpusId": 137795932
+        },
+        "title": "Investigation of Diamond Grit Size and Conditioning Force Effect on CMP Pads Topography",
+        "year": 2007,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-0991-C01-07?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-0991-C01-07, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "49026871",
+            "name": "L. Borucki"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5b37ec54d1997374daa82e9cf8b53633565cc208",
+        "externalIds": {
+          "MAG": "2600870329",
+          "DOI": "10.1149/ma2006-02/23/1160",
+          "CorpusId": 136141364
+        },
+        "title": "Surface Characterization and Flow Resistance Estimates for CMP Pads",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1149/ma2006-02/23/1160",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1149/ma2006-02/23/1160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1149/ma2006-02/23/1160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2113203288",
+            "name": "T. Sun"
+          },
+          {
+            "authorId": "49026871",
+            "name": "L. Borucki"
+          },
+          {
+            "authorId": "47114684",
+            "name": "Y. Zhuang"
+          },
+          {
+            "authorId": "92907110",
+            "name": "D. Marks"
+          },
+          {
+            "authorId": "2055223157",
+            "name": "T. Clark"
+          },
+          {
+            "authorId": "49381175",
+            "name": "A. Philipossian"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

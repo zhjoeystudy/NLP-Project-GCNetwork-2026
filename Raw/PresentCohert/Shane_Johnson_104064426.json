@@ -1,0 +1,1349 @@
+{
+  "name": "Shane Johnson",
+  "author_ids": [
+    "104064426"
+  ],
+  "author_data": {
+    "authorId": "104064426",
+    "name": "Shane Johnson",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "705033b327ba193206e8d5f79ad7fc51fcc1712d",
+        "externalIds": {
+          "DOI": "10.1177/09544062221119925",
+          "CorpusId": 251891351
+        },
+        "title": "A novel semi-active tuned mass damper with a continuously tunable stiffness",
+        "year": 2022,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/09544062221119925?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/09544062221119925, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2181203994",
+            "name": "Li Zhang"
+          },
+          {
+            "authorId": "2150203660",
+            "name": "Liu Hong"
+          },
+          {
+            "authorId": "2404200",
+            "name": "J. Dhupia"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "104117052",
+            "name": "Zude Zhou"
+          }
+        ],
+        "abstract": "A passive tuned mass damper can only be designed to have a good damping effect near the resonance frequency of the primary structure. To overcome this limitation, a novel semi-active tuned mass damper with continuously tunable stiffness is proposed in this paper. The proposed design features a compact mechanism that can vary its stiffness by changing the number of active coils in parallel and series configurations of helical springs. The real-time control of the stiffness is achieved by designing and implementing a driving system for this mechanism. The motion characteristics and required driving torque for the designed prototype are also examined during the stiffness tuning process. It is demonstrated that the novel semi-active tuned mass damper can tune its stiffness over a wide range, and consequently tune its working frequency band to a desirable region with a proper control law. The effectiveness of the proposed prototype was investigated numerically and experimentally with respect to one-degree-of-freedom harmonic excitations in the frequency ratio range of 0.8–1.2. The results indicate that the prototype preserves optimal vibration suppression performance across a broad frequency range. Thus, the proposed semi-active tuned mass damper can provide a simple and effective in-situ tunable tool for suppressing primary structure vibration in the presence of non-stationary vibratory excitations."
+      },
+      {
+        "paperId": "30557297a54204af8b6238e6cbff93a718bd0216",
+        "externalIds": {
+          "DOI": "10.1115/imece2021-71271",
+          "CorpusId": 246357690
+        },
+        "title": "A Graph Based Design Methodology for Compliant Mechanisms (Non Linear Springs) to More Fully Explore and Exploit the Design Domain",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2021-71271?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2021-71271, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9551906",
+            "name": "T. Rehman"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          },
+          {
+            "authorId": "2152258824",
+            "name": "Haiping Yi"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "\n Nonlinear springs are compliant mechanisms that may provide desired force versus displacement relations that give rise to improved energy storage, and improved accuracy in position control beneficial for applications in aerospace, automobile, MEMS, robotics, etc. Compliant mechanisms may be designed by 1) topology optimization, 2) shape optimization and 3) path optimization techniques. Some of these techniques may inherently result in exhaustive computations, stress intensities or design space inefficiencies. Path optimization techniques help in avoiding stress intensities. In this paper a new design approach that uses 1) paths from a graph based method to avoid stress intensities 2) explores these paths to reduce the computational cost and 3) exploitation with optimization of a down-selected explored path to fully utilize the design space is proposed. After proposing the design method a case study of a constant force spring (CFS) is presented in the paper where all the paths of a 9 node grid are explored using modified depth-first search M-DFS algorithm; these paths are then analyzed to show path dependencies to narrow down the paths to parent paths. A parent path represents various paths that are either 1) symmetric in geometry and loading or 2) has nodal positions that can be obtained by perturbing the nodal positions of the parent paths. Amongst the parent paths, one down selected parent path is exploited through optimization where the section properties and the nodal location are perturbed within the limits of the design space in the grid to fully utilize the design space. The optimization utilizes FEA of a 2D beam structure to analyze the structural configuration described by perturbed parent paths. Strength-based failure and interference analysis of the structure is analyzed using FEA. For the case study, the objective was to maximize the percentage of the force versus displacement relationship with constant force of the CFS. The optimized path is then validated experimentally and compared with a similar mechanism in the literature. It is observed that the proposed method results in a CFS with higher initial stiffness (2.18 times stiffer as compared to literature), a higher percentage of constant force displacement (77.6% as compared to 75%), and similar maximum displacement (83% of maximum displacement in literature) within the design space. The proposed method is also found to reduce the number of design variables required when compared with methods in the literature for path optimization resulting in a reduced computational cost design approach. The M-DFS algorithm in the proposed method defines all the paths in the grid structure of the domain, these paths are reduced during the exploration of the domain by 50 percent paths using symmetry, and in this case study; the perturbation of nodes reduced the paths further by more than 95 percent paths. This results in the exploitation of 2 percent remaining paths, such a method helps in reducing the computational cost of design that utilizes the complete domain. The proposed design method can be used to design various nonlinear springs with computation and design space efficiency while avoiding stress concentrations."
+      },
+      {
+        "paperId": "787e737635f916b62621d93dee88377b0cfeb9ad",
+        "externalIds": {
+          "DOI": "10.1109/TNSRE.2021.3109977",
+          "CorpusId": 237410707,
+          "PubMed": "34478374"
+        },
+        "title": "A Reconfigurable and Adjustable Compliance System for the Measurement of Interface Orthotic Properties",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/7333/4359219/09528375.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNSRE.2021.3109977?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNSRE.2021.3109977, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2129119718",
+            "name": "Yaru Mo"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "Custom foot orthoses (CFOs) have shown treatment effectiveness by providing improved pressure/load redistribution, skeletal support and comfort level. However, the current design methodologies of CFOs have some problems: (1) the plantar surface is captured without considering the soft tissue impedance, (2) the stiffness of the CFOs is limited to rigid, semi-rigid and soft, which ignores the potential effect of local variation of stiffness on the interface pressure/load distribution and subjective evaluations, and (3) the lack of a human-in-the-loop may lead to multiple design-to-deliver iterations. A new prescription methodology of CFOs is required to satisfy the pressure/load distribution, improve comfort level and decrease iterations. Method: A measurement system which provides INterface with Tunable Ergonomic properties using a Reconfigurable Framework with Adjustable Compliant Elements (INTERFACE system) is developed to implement the Rapid Evaluate and Adjust Device (READ) methodology. The geometry and stiffness of the Medial Longitudinal Arch (MLA) support provided by the INTERFACE system can be adjusted via linear actuators and tunable stiffness mechanisms, based on objective interface pressure/load distribution and subjective feedback evaluations. Validation tests were conducted on 13 subjects to measure the plantar pressure/load distribution and record the subjective feedback in different combinations of geometry and stiffness. Results: The interface pressure/load distribution and subjective feedback of the support level indicate the efficacy of the adjustable geometry and stiffness. As the stiffness and geometrical height increased, the plantar loadings increased in the MLA region and decreased in the rear foot. Geometrical fitting can be achieved with the reconfigurable MLA support. The integration of locally adjustable stiffness makes it possible to fine tune the plantar pressure/load and provides the subjects with options of orthotic stiffness. Conclusion: The proposed INTERFACE system can be applied to conduct the measurement of the desired orthotic properties which satisfy the interface pressure/load requirement and the subject’s comfort."
+      },
+      {
+        "paperId": "9e3c9fa817054be631004e194ef10f71c30fabd9",
+        "externalIds": {
+          "MAG": "2995565036",
+          "DOI": "10.1115/1.4045654",
+          "CorpusId": 213600104
+        },
+        "title": "Generalized Spiral Spring: A Bioinspired Tunable Stiffness Mechanism for Linear Response With High Resolution",
+        "year": 2021,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4045654?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4045654, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "\n Compliant mechanisms are typically designed for varying stiffness from nearly zero to rigid. However, targeted design for fine-tuning within an application's sensitive range of stiffness remains more desirable for practical implementation in accurate loading or positioning systems. To achieve various competing objectives, a “generalized spiral spring” (GSS) is proposed which achieves small size and other objectives by using a reduced number of parameters as provided by the spiral shape description of the components. An analytical model based on virtual work and curved beam theory is developed for accurate prediction of the stiffness. Moreover, finite element (FE) models are also developed for verification of the proposed designs. Multiobjective design optimization (MDO) is conducted to maximize the linearity in the stiffness versus control parameter (CP) response and improve resolution. The proposed analytical model is validated experimentally and computationally. This approach may be used to achieve finesse by accurate positioning with force control for industrial robots and elegant prostheses."
+      },
+      {
+        "paperId": "a778b95fea79448e695ad50824b99084ce068179",
+        "externalIds": {
+          "DOI": "10.1115/imece2021-71248",
+          "CorpusId": 246321580
+        },
+        "title": "An Extended Multi-Actuated Optimized Reconfigurable Freeform Surface (e-MORFS) Mold With Targeted Variability Capacity",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2021-71248?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2021-71248, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2120396705",
+            "name": "Kunlin Yang"
+          },
+          {
+            "authorId": "2118230336",
+            "name": "Rui Chen"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "\n Custom manufacturing of freeform surfaces, such as that of sheet metal components for automobiles, or the body panels and the composite parts of aircraft provides major challenges for traditional dedicated manufacturing systems (DMSs) due to the following factors: (1) mass customization, (2) rapid prototyping, (3) time and personnel cost, and (4) system complexity. Typically, flexible manufacturing systems (FMSs) and reconfigurable manufacturing systems (RMSs) are designed for fixed and high variability in the design parameters resulting in high system complexity. These design methodologies have many opportunities stemming from some limitations including: (1) lacking feature analysis of high variability products, (2) high system complexity, (3) reduced capacity for manufacturing of high curvature surfaces, and/or (4) low repeatability. An extended Multi-actuated Optimized Reconfigurable Freeform Surface (e-MORFS) mold is developed for a targeted application for the mass production of the freeform surfaces, e.g. custom foot orthoses (CFOs). The e-MORFS mold aims at the following goals: (1) to achieve size and shape variability for a complex product with a large population, (2) to reduce system complexity considering product features, and (3) to achieve high curvature surface reconstruction with proper boundary conditions (BCs) to avoid wrinkling and stretching. The e-MORFS mold achieves the maximum error range of 0.3–0.5mm for the whole population with only 6 actuators. This study provides the e-MORFS mold and design algorithm potentially used for targeted application of freeform surface manufacturing, e.g. CFOs. These design methodologies may guide designs of freeform surface manufacturing in applications, e.g. automobile, aerospace, biomechanics, and architecture."
+      },
+      {
+        "paperId": "af2c9d0a770951eae133921dac4be52f110fe702",
+        "externalIds": {
+          "DOI": "10.1115/imece2021-70326",
+          "CorpusId": 246320899
+        },
+        "title": "Design and Development of a Reconfigurable and Adjustable Compliance System for the Measurement of Orthotic Properties",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/imece2021-70326?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/imece2021-70326, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2129119718",
+            "name": "Yaru Mo"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "\n Custom foot orthoses (CFOs) are effective in the prevention and treatment of lower extremity injuries (LEIs). However, the current design methodologies of CFOs are not efficient due to the limited consideration of soft tissue impedance, orthotic properties and subjective feedback during the measurement. A new design methodology of CFOs is required to determine the desired orthotic properties including geometry and impedance, which satisfy pressure/load distribution, subjective comfort and reduce iterations. A measurement device which provides an Interface with Tunable Ergonomic properties using a Reconfigurable Framework with Adjustable Compliant Elements (INTERFACE) is developed. The INTERFACE system provides locally adjustable geometry and stiffness for the support of Medial Longitudinal Arch (MLA) by applying a mechanism with six degrees of freedom and three Tunable Stiffness Mechanisms (TSMs). Therefore, the Rapid Evaluate and Adjust Device (READ) Methodology can be implemented by adjusting the interface properties based on the pressure/load and subjective evaluation. The prototype of the INTERFACE system was fabricated to conduct the validation test on 10 subjects, in which the interface pressure/load distribution and subjective feedback in different combinations of geometry and stiffness were recorded. The plantar pressure/load increased with stiffness and geometrical height, and the significance has been demonstrated by a correlation analysis. Subjective comfort can be achieved with different combinations of geometry and stiffness. The proposed INTERFACE system can be employed to conduct the plantar measurement to obtain the desired orthotic properties which satisfy objective and subjective requirements."
+      },
+      {
+        "paperId": "b12d5a14c284e17ce520e0d0b12cad46c6d48d30",
+        "externalIds": {
+          "DBLP": "conf/aimech/ZhangL0DJQ21",
+          "DOI": "10.1109/AIM46487.2021.9517451",
+          "CorpusId": 237296865
+        },
+        "title": "A Novel Design of Robot Leg with Adjustable Stiffness",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/AIM46487.2021.9517451?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/AIM46487.2021.9517451, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2124813287",
+            "name": "Weilin Zhang"
+          },
+          {
+            "authorId": "30557118",
+            "name": "M. Luo"
+          },
+          {
+            "authorId": "2150203660",
+            "name": "Liu Hong"
+          },
+          {
+            "authorId": "2404200",
+            "name": "J. Dhupia"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          }
+        ],
+        "abstract": "In recent years, leg stiffness control has been a hot research area of legged robotics. Considering that the non-ideal terrain conditions will serve as limitations, the adjustment of leg stiffness is of great significance to maintain the stability of the robot and improve the energy efficiency. Taking a classical Rolling Spring Loaded Inverted Pendulum (R-SLIP) as an object of study, this paper proposes an adjustable stiffness C-shaped leg based on e-spring (a compact tunable stiffness mechanism). The stiffness conversion relationship between the C-shaped leg and e-spring was derived. The static stiffness of the C-shaped leg was tested in the cases of different touchdown conditions. The experimental results show that, with the capability for adaptive adjustment of leg stiffness through a semi-active driving mechanism, the maximum adjustable stiffness range of the presented C-shaped leg is 0.455N/mm $\\sim 3.365\\mathrm{N} /$ mm. The results also show that the design has good repeatability accuracy. The proposed adjustable stiffness C-shaped leg has the advantages of simple and reliable structure, low processing cost with a wide range of stiffness variation. Thus, this novel design has great potential in the application of practical legged robots."
+      },
+      {
+        "paperId": "79876bfc536b9d77180edfd8d3a1683619fc8bd4",
+        "externalIds": {
+          "MAG": "3041626107",
+          "DOI": "10.1109/tnsre.2020.3007668",
+          "CorpusId": 220965617,
+          "PubMed": "32746316"
+        },
+        "title": "Feasibility Study of a Rapid Evaluate and Adjust Device (READ) for Custom Foot Orthoses Prescription",
+        "year": 2020,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/tnsre.2020.3007668?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/tnsre.2020.3007668, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "48673156",
+            "name": "A. Faraz"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "Objective: Custom foot orthoses (CFOs) are typically used for the prevention and cure of lower extremity injuries (LEIs). Typically, CFOs are designed and prescribed based on iterative loops including: (1) follow-up loops between the patient and the physician, and (2) design feedback loops between the physician and the fabricator. The current prescription methodology has some deficiencies, i.e. excessive time to satisfactory treatment, and low repeatability in custom fabrication because of missing alignment, soft tissue considerations, and subjective feedback. There are significant opportunities to develop a new CFOs prescription procedure which can improve accuracy prior to the fabrication process by reducing time through minimizing iterations. Methods: First, a novel “rapid evaluate and adjust device” (READ) prescription methodology is proposed for CFO design by combining the follow-up loops with design feedback loop. To support the idea of the READ prescription method a novel 3D ergonomic measurement system (3DEMS) is developed. The 3DEMS is designed for the following key targets to: (1) improve the communication between the patient/physician and the fabricator, (2) reduce time to satisfactory treatment, (3) improve repeatability by considering the alignment and the soft tissue deformations, (4) archive digitally with minimal data, (5) reduce the system complexity, and (6) validate with plantar pressure measurements (i.e. Novel Pedar®). The design process of the 3DEMS involved the following steps: (1) 3D data collection at the desired loading, (2) nested optimization to determine optimal segment design, and (3) system fabrication considering alignment and feedback control. Results: The results show that the READ prescription method with 3DEMS can be used to recreate the medial longitudinal arch for a range of arch height indices (AHI) by using a minimal number of parameters i.e. 6 parameters, and significant increases in mean peak pressure are observed between optimized and barefoot or flat segments. Conclusion: This study establishes that the proposed READ prescription method with the 3DEMS may be used for CFOs prescription due to better communication between individuals in the follow-up and design loops, less time for satisfactory treatment, improved repeatability, archivable data, and low system complexity. Significance: The developed system may be used as measurement systems for CFOs, and in the future the proposed 3DEMS may prove highly important for the measurement of CFOs for flat feet."
+      },
+      {
+        "paperId": "da321ac063a1f8cd7b42ec63442661fbf9b790e3",
+        "externalIds": {
+          "MAG": "3094672438",
+          "DOI": "10.1115/detc2020-22307",
+          "CorpusId": 229066710
+        },
+        "title": "Design and Development of a Constant Force Non-Linear Spring (CF-NLS) for Energy Storage",
+        "year": 2020,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/detc2020-22307?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/detc2020-22307, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "\n Development of constant force non-linear softening (CF-NLS) springs has recently gained attention in the literature due to their energy storage potential in many applications including robotics, biomechanics, machining, etc. These springs are typically designed by using computationally exhaustive topology optimization techniques which have shown to produce stress concentrations significantly reducing the operational life of the spring. Furthermore, current design methodologies including spline based optimizations are not exploiting the design space efficiently. There is a need of a computationally efficient design methodology capable of producing mechanisms without stress concentrations while more fully exploiting the design space. A new graph based design methodology is proposed by using a modified-depth first search (M-DFS) algorithm with 2D finite element analysis. A detailed parametric study is also conducted to design a mechanism by maximizing of the stored strain energy on a general stiffest-softening behavior. The proposed CF-NLS is validated experimentally and compared with mechanisms in the literature. It is observed that the proposed CF-NLS is providing more displacement capacity without stress concentrations and with less expensive materials due to improved exploitation of the design space. This proposed CF-NLS is beneficial for dynamic activities like walking, running and jumping robots or biomechanics where high energy storage capacity is required."
+      },
+      {
+        "paperId": "3e6dec45a0e2c687319c1e44dc7a3a71f4687ead",
+        "externalIds": {
+          "MAG": "2963583014",
+          "DOI": "10.1016/j.medengphy.2019.06.022",
+          "CorpusId": 198134198,
+          "PubMed": "31327658"
+        },
+        "title": "Development of a simplified, reproducible, parametric 3D model of the talus.",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.medengphy.2019.06.022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.medengphy.2019.06.022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          },
+          {
+            "authorId": "46176166",
+            "name": "Jialiang Su"
+          },
+          {
+            "authorId": "15526890",
+            "name": "Shouren Lan"
+          },
+          {
+            "authorId": "40367852",
+            "name": "Lisheng Wang"
+          },
+          {
+            "authorId": "47158504",
+            "name": "Xiangyang Xu"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4920bba9fc60c122793f6d107cd119e65c10e410",
+        "externalIds": {
+          "MAG": "2966290580",
+          "DOI": "10.1080/19424280.2019.1606060",
+          "CorpusId": 201237736
+        },
+        "title": "Plantar pressure relief in pes cavus and pes planus: smart passive gait retraining using deformable insoles",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/19424280.2019.1606060?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/19424280.2019.1606060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51100190",
+            "name": "Fatemeh Farhadi"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "Introduction Progressive pes planus and pes cavus are common lower extremity deformities. One potential non-invasive intervention for both pes planus and pes cavus is gait retraining through plantar pressure such that the load transmission from the foot to the ground is altered by gait retraining. There is a considerable amount of literature on gait retraining mainly included excessive electronics which might be impractical for the patients’ daily life and may also lack long-term effectiveness (Liu, Inoue, & Shibata, 2009; Shull, Lurie, Cutkosky, & Besier, 2011). Therefore, we designed simple footwear and investigated the effect of the novel method in gait retraining on sufferers with supination and/or pronation problems."
+      },
+      {
+        "paperId": "691025c9acf2898df076f7882e4d2b7d52342a2a",
+        "externalIds": {
+          "MAG": "2911465396",
+          "DOI": "10.1016/J.MECHMACHTHEORY.2019.02.002",
+          "CorpusId": 126663335
+        },
+        "title": "The inherent power efficiency of continuous tunable stiffness mechanisms",
+        "year": 2019,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MECHMACHTHEORY.2019.02.002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MECHMACHTHEORY.2019.02.002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144012572",
+            "name": "A. Jafari"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ca62f02e8f1951574cc594850a1f78888bae9e04",
+        "externalIds": {
+          "MAG": "2925911394",
+          "DOI": "10.1007/978-981-13-3663-8_89",
+          "CorpusId": 133410658
+        },
+        "title": "Automated Box Buckling Strength Analyses with Finite Element Modeling",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-981-13-3663-8_89?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-981-13-3663-8_89, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          },
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "108225292",
+            "name": "Jorge Macort"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d7fa5f7bdd53b2cc327db60586a1450450acd933",
+        "externalIds": {
+          "MAG": "2968653387",
+          "DOI": "10.1016/J.MECHMACHTHEORY.2019.103585",
+          "CorpusId": 202130559
+        },
+        "title": "Tuning bifurcation loads in bistable composites with tunable stiffness mechanisms",
+        "year": 2019,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MECHMACHTHEORY.2019.103585?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MECHMACHTHEORY.2019.103585, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9551906",
+            "name": "T. Rehman"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1f5fb7f5e4cdbf17e174df55a7308fb157d2debc",
+        "externalIds": {
+          "MAG": "2792866951",
+          "DOI": "10.1007/S12204-018-1918-9",
+          "CorpusId": 125697763
+        },
+        "title": "Effect of Skin on Finite Element Modeling of Foot and Ankle During Balanced Standing",
+        "year": 2018,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-018-1918-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-018-1918-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "476302a85db0cad8030c0d8ce27df6a6646a3831",
+        "externalIds": {
+          "MAG": "2804727686",
+          "DOI": "10.1007/s10237-018-1032-9",
+          "CorpusId": 44122361,
+          "PubMed": "29797113"
+        },
+        "title": "Region-specific constitutive modeling of the plantar soft tissue",
+        "year": 2018,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s10237-018-1032-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s10237-018-1032-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          },
+          {
+            "authorId": "35470297",
+            "name": "P. Zhan"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          },
+          {
+            "authorId": "46176166",
+            "name": "Jialiang Su"
+          },
+          {
+            "authorId": "2374172960",
+            "name": "Xiaodong Hu"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8bca1f63a9a5d1113fbcfc65477a0ef217e3c493",
+        "externalIds": {
+          "MAG": "2802924781",
+          "DOI": "10.1115/1.4040248",
+          "CorpusId": 51704879,
+          "PubMed": "30029238"
+        },
+        "title": "An Ergonomic Testing System for the First Metatarsophalangeal Joint Stiffness.",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4040248?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4040248, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51100190",
+            "name": "Fatemeh Farhadi"
+          },
+          {
+            "authorId": "2312560600",
+            "name": "Muhammad Faraz"
+          },
+          {
+            "authorId": "4308128",
+            "name": "M. Heng"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "Osteoarthritis sufferers commonly have first metatarsophalangeal joint (MTPJ) problems in which articular surfaces are changed permanently due to fatigue. Therefore, medical devices for early diagnosis would increase the opportunity for prevention of disease progression. In previous studies on stiffness of the first MTPJ many details, although functionally of great importance, have not been fully considered including: design and size of the device, tribology consideration, and errors from device. Therefore, the motivation of our research was to enhance the device design by reducing the size of the device, and device design was enhanced by minimizing measurement errors through development of a new ergonomic left and right foot instrument located medial to the first MTPJ (instead of beneath the foot). The first MTPJ stiffness (N mm/kg radian) measurement was taken on 28 subjects with two replicates per subject by the same tester. The first MTPJ stiffness ranged from 3.49 to 14.42 N mm/kg radian with the mean (SD) value of 8.28 (3.15) N mm/kg radian for the left feet and 3.91 to 11.90 N mm/kg radian with the mean (SD) value of 7.65 (2.07) N mm/kg radian for the right feet. Reliability evaluation was measured using intraclass correlation coefficient and described an excellent reliability between two tests."
+      },
+      {
+        "paperId": "99afc8ce4d20928411b79e007b1d4abba8435ffc",
+        "externalIds": {
+          "MAG": "2810881650",
+          "DOI": "10.1016/J.MECHMACHTHEORY.2018.06.007",
+          "CorpusId": 125982113
+        },
+        "title": "e-Spring: Circular arch mechanism for large and linear tunable stiffness control based on tuning deformation mode contributions",
+        "year": 2018,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MECHMACHTHEORY.2018.06.007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MECHMACHTHEORY.2018.06.007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          },
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ff9d241ad15a4de03bc8815a915c669c42f66656",
+        "externalIds": {
+          "MAG": "2890861484",
+          "DBLP": "conf/aimech/ZhangHDJQZ18",
+          "DOI": "10.1109/AIM.2018.8452301",
+          "CorpusId": 52165869
+        },
+        "title": "A novel semi-active tuned mass damper with tunable stiffness",
+        "year": 2018,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/AIM.2018.8452301?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/AIM.2018.8452301, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152827508",
+            "name": "Li Zhang"
+          },
+          {
+            "authorId": "2150203660",
+            "name": "Liu Hong"
+          },
+          {
+            "authorId": "2404200",
+            "name": "J. Dhupia"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "104117052",
+            "name": "Zude Zhou"
+          }
+        ],
+        "abstract": "The effectiveness of the classical tuned mass damper is usually limited because of the narrow bandwidth of its working frequency and the mistuning from its optimal parameters. Therefore, a novel semi-active tuned mass damper is proposed herein, which is capable to extend its working frequency band through the stiffness tuning. The characteristic feature of this proposed tuned mass damper is that it employs a compact tunable stiffness mechanism, which can vary its stiffness by changing the number of active coils of springs in parallel and in series configurations. Moreover, the prototype presented in this paper is also able to achieve the real-time stiffness tuning during vibration by the implementation of a proper control law. The potential of the proposed tuned mass damper is investigated numerically under harmonic excitations. Simulated results indicate the presented prototype persists its damping properties in a wide range of vibration frequencies."
+      },
+      {
+        "paperId": "33a02590df78b12227dfd7789c142db134d8e96c",
+        "externalIds": {
+          "MAG": "2581311968",
+          "DOI": "10.1007/s12204-017-1792-x",
+          "CorpusId": 255526727
+        },
+        "title": "Separation and visualization of arteries and heart in 3D computed tomography angiography images",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-017-1792-x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-017-1792-x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "15526890",
+            "name": "Shouren Lan"
+          },
+          {
+            "authorId": "13691682",
+            "name": "Chaoyi Cui"
+          },
+          {
+            "authorId": "2146074769",
+            "name": "Xin Liu"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "46176166",
+            "name": "Jialiang Su"
+          },
+          {
+            "authorId": "2108382138",
+            "name": "Benzhi Chen"
+          },
+          {
+            "authorId": "40367852",
+            "name": "Lisheng Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "41785b806881cc0f42a95e2c0dc2307bb230b528",
+        "externalIds": {
+          "MAG": "2767013080",
+          "DOI": "10.1115/DETC2017-67346",
+          "CorpusId": 140013398
+        },
+        "title": "Optimization for Large or Linear Tunable Stiffness Control With a Concentric Circular Tapered Beam Design",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2017-67346?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2017-67346, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "102137778",
+            "name": "A. V. Beek"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6a6c339ea6574e3b7dbbc5154f24c1989b2ec5e2",
+        "externalIds": {
+          "MAG": "2567546052",
+          "DOI": "10.1016/J.MECHMACHTHEORY.2016.12.003",
+          "CorpusId": 113609264
+        },
+        "title": "Design of a bioinspired tunable stiffness robotic foot",
+        "year": 2017,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MECHMACHTHEORY.2016.12.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MECHMACHTHEORY.2016.12.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e84e6f44c1ab7402ef19037a6d48a192e46a8afe",
+        "externalIds": {
+          "MAG": "2766224310",
+          "DOI": "10.1115/DETC2017-67677",
+          "CorpusId": 139614920
+        },
+        "title": "Concentric Helical Axial Spring Tunable Stiffness Mechanism: Analytical Modeling, Design Optimization and Experimental Validation",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/DETC2017-67677?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/DETC2017-67677, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f20ab089c3f6867ade08ea11688493989b18097f",
+        "externalIds": {
+          "MAG": "2612786794",
+          "DOI": "10.1080/19424280.2017.1313888",
+          "CorpusId": 114188483
+        },
+        "title": "Experimental and computational analysis of orthotic medial longitudinal arch support height",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/19424280.2017.1313888?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/19424280.2017.1313888, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          },
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "518cbda408ce43bb9234bc51075216e8510faa0f",
+        "externalIds": {
+          "MAG": "1439476844",
+          "DOI": "10.1016/J.JMMM.2015.08.124",
+          "CorpusId": 118039474
+        },
+        "title": "Theoretical study of moving magnetic beads on an inclined plane and its application in the ratchet separation technique",
+        "year": 2016,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JMMM.2015.08.124?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JMMM.2015.08.124, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145466174",
+            "name": "Mohammad Mehdi Rashidi"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "87816314",
+            "name": "Z. Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "68240eea56457e751c9be0364e19c9837d513ce8",
+        "externalIds": {
+          "MAG": "2555873826",
+          "CorpusId": 138998386
+        },
+        "title": "THE EFFECT OF THE PLANTAR PLATE ON PLANTAR APONEUROSIS STRAIN: 3D FlNlTE ELEMENT MODELING OF FOOT AND ANKLE",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "2362449534",
+            "name": "Ou Hai Hua"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6bd88cebd7d4246e0372eb282e4a58161205ec4c",
+        "externalIds": {
+          "MAG": "2197061418",
+          "DOI": "10.1016/J.TWS.2015.11.005",
+          "CorpusId": 124266975
+        },
+        "title": "Thin walled circular beams with sinusoidal embedded patterns under axial impacts",
+        "year": 2016,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.TWS.2015.11.005?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.TWS.2015.11.005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51236025",
+            "name": "Zeeshan Qaiser"
+          },
+          {
+            "authorId": "14922661",
+            "name": "Omer Masood Qureshi"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "1399941497",
+            "name": "A. Khan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a0617b3fa4416564676ba6cc758a4dd18575cf48",
+        "externalIds": {
+          "MAG": "2292056149",
+          "DOI": "10.1016/J.COMPOSITESB.2015.12.052",
+          "CorpusId": 138958251
+        },
+        "title": "Mechanical behavior of jute hybrid bio-composites",
+        "year": 2016,
+        "citationCount": 45,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S1359836816000834",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COMPOSITESB.2015.12.052?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COMPOSITESB.2015.12.052, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          },
+          {
+            "authorId": "50045509",
+            "name": "H. Akil"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b095b1c0471e5ab8a4d6e642164fc1e24facfb21",
+        "externalIds": {
+          "MAG": "2418048416",
+          "DOI": "10.1016/J.FAS.2016.05.096",
+          "CorpusId": 78041615
+        },
+        "title": "Multi-scale constitutive region specific modelling of the plantar soft tissue",
+        "year": 2016,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.FAS.2016.05.096?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.FAS.2016.05.096, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "35470297",
+            "name": "P. Zhan"
+          },
+          {
+            "authorId": "50311493",
+            "name": "Liping Kang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e31e3a7517916126abab92f91c5d45d1b835d7c4",
+        "externalIds": {
+          "MAG": "2295123894",
+          "DOI": "10.1590/1679-78252437",
+          "CorpusId": 56241534
+        },
+        "title": "Analytical Approximation of Nonlinear Vibration of Euler-Bernoulli Beams",
+        "year": 2016,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1590/1679-78252437",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1590/1679-78252437?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1590/1679-78252437, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93784616",
+            "name": "S. Jafari"
+          },
+          {
+            "authorId": "145466174",
+            "name": "Mohammad Mehdi Rashidi"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": "In this paper, the Homotopy Analysis Method (HAM) with two auxiliary parameters and Differential Transform Method (DTM) are employed to solve the geometric nonlinear vibration of Euler-Bernoulli beams subjected to axial loads. A second auxiliary parameter is applied to the HAM to improve convergence in nonlinear systems with large deformations. The results from HAM and DTM are compared with another popular numerical method, the shooting method, to validate these two analytical methods. HAM and DTM show excellent agreement with numerical results (the maximum errors in our calculations are about 0.002%), and they additionally provide a simple way to conduct a parametric analysis with different physical parameters in Euler-Bernoulli beams. To show the benefits of this method, the effect of different physical parameters on the amplitude is discussed for a cantilever beam with a cyclically varying axial load."
+      },
+      {
+        "paperId": "dac88385e196cc4e9fb2ddfc311830238338c9e2",
+        "externalIds": {
+          "MAG": "1979539629",
+          "DOI": "10.1016/J.IJADHADH.2015.02.003",
+          "CorpusId": 135882717
+        },
+        "title": "Corrugated board bonding defect visualization and characterization",
+        "year": 2015,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJADHADH.2015.02.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJADHADH.2015.02.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "95249525",
+            "name": "R. Popil"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4a092ea6bbe14dfb5bd3c92f3ce95234bf5ec0ae",
+        "externalIds": {
+          "PubMedCentral": "4101441",
+          "MAG": "2171762690",
+          "DOI": "10.1186/1757-1146-7-S1-A38",
+          "CorpusId": 6687370
+        },
+        "title": "Effects of boundary conditions on foot behaviour in the standing position in 3D finite element foot model",
+        "year": 2014,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://jfootankleres.biomedcentral.com/track/pdf/10.1186/1757-1146-7-S1-A38",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4101441, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "25301137",
+            "name": "Haihua Ou"
+          }
+        ],
+        "abstract": "The most common physical injuries are injuries of the lower extremity. In fact, controlled studies on highly physically active groups such as athletes and military personnel show that five injury types are repeatedly cited as accounting for over 50 percent of all training injuries: stress fractures, overuse injuries of the knee, Plantar Fasciitis, Achilles Tendonitis, and ankle sprains [1-5]. \n \nThree-dimensional finite element analysis (3D FEA) of the foot in the standing position allows researchers to analyze the relationship between foot behavior and orthotic designs, which may help to relieve or prevent such injuries. Various 3D FEA models of the foot in the standing position show very different boundary conditions, including: fixing the fibula and tibia at different points between the ankle and knee, fixing the talus, and applying slip/no-slip conditions in the articular surfaces [6-12]. This may have a large effect on overall foot stiffness and the strain of the Plantar Aponeurosis. \n \nThis study is developed to investigate the influence of these boundary conditions on the overall foot stiffness and strain in the Plantar Aponeurosis in the standing position."
+      },
+      {
+        "paperId": "df4487c795016b3f7a91c13792660f8791a24447",
+        "externalIds": {
+          "MAG": "2116304648",
+          "DOI": "10.1016/J.COMPOSITESB.2013.09.014",
+          "CorpusId": 137486059
+        },
+        "title": "Thermoelastic stress analysis for detecting and characterizing static damage initiation in composite lap shear joints",
+        "year": 2014,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COMPOSITESB.2013.09.014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COMPOSITESB.2013.09.014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0457bdf7c20a8e38dacfea975fd79fa5364af693",
+        "externalIds": {
+          "MAG": "2323342091",
+          "DOI": "10.2514/6.2010-3102",
+          "CorpusId": 138025735
+        },
+        "title": "Influence of free-edge delamination on the strength of composite joints",
+        "year": 2010,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2514/6.2010-3102?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2514/6.2010-3102, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31232426",
+            "name": "X. Tan"
+          },
+          {
+            "authorId": "96560365",
+            "name": "E. Armanios"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "145577392",
+            "name": "Bo-Siou Wei"
+          },
+          {
+            "authorId": "1405747390",
+            "name": "R. Haj-Ali"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3ba1a76fae73c6d4e725ef8f7435050a8cf1024c",
+        "externalIds": {
+          "MAG": "2293100749",
+          "CorpusId": 138498344
+        },
+        "title": "Computational modeling, stochastic and experimental analysis with thermoelastic stress analysis for fiber reinforced polymeric composite material systems",
+        "year": 2010,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7fe383a384bdde884820bc45d2bdfc72200e8e5e",
+        "externalIds": {
+          "MAG": "2070830906",
+          "DOI": "10.1016/J.IJFATIGUE.2009.07.010",
+          "CorpusId": 135664135
+        },
+        "title": "A stochastic fatigue damage method for composite materials based on Markov chains and infrared thermography",
+        "year": 2010,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IJFATIGUE.2009.07.010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IJFATIGUE.2009.07.010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145577392",
+            "name": "Bo-Siou Wei"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "1405747390",
+            "name": "R. Haj-Ali"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cf525166264d2d11fcad19cdaf7c441c9e40d906",
+        "externalIds": {
+          "MAG": "2170775697",
+          "DOI": "10.1111/J.1460-2695.2010.01531.X",
+          "CorpusId": 138416836
+        },
+        "title": "A stochastic fatigue damage model for composite single lap shear joints based on Markov chains and thermoelastic stress analysis",
+        "year": 2010,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/J.1460-2695.2010.01531.X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/J.1460-2695.2010.01531.X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "145577392",
+            "name": "Bo-Siou Wei"
+          },
+          {
+            "authorId": "1405747390",
+            "name": "R. Haj-Ali"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dcb811b05eeb07ac4a8ec5eaf44a2e3498942c13",
+        "externalIds": {
+          "MAG": "2011111823",
+          "DOI": "10.1016/J.ENGFRACMECH.2007.02.014",
+          "CorpusId": 136706392
+        },
+        "title": "Thermoelastic and infrared-thermography methods for surface strains in cracked orthotropic composite materials",
+        "year": 2008,
+        "citationCount": 44,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENGFRACMECH.2007.02.014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENGFRACMECH.2007.02.014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1405747390",
+            "name": "R. Haj-Ali"
+          },
+          {
+            "authorId": "145577392",
+            "name": "Bo-Siou Wei"
+          },
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          },
+          {
+            "authorId": "4102529",
+            "name": "Rani Elhajjar"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d241f6bd62cd96dd3b974933f7a2cccf7bdfe566",
+        "externalIds": {
+          "MAG": "2486874719",
+          "CorpusId": 139034675
+        },
+        "title": "Infrared thermography and thermoelastic stress analysis of composite materials and structural systems",
+        "year": 2006,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "104064426",
+            "name": "Shane Johnson"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

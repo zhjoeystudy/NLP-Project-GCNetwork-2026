@@ -7,7 +7,7 @@
 [Huai Sun | Semantic Scholar](https://www.semanticscholar.org/author/Huai-Sun/144571028)
 [Huei Peng | Semantic Scholar](https://www.semanticscholar.org/author/H.-Peng/145406976)
 [Jianjun Shi | Semantic Scholar](https://www.semanticscholar.org/author/Jianjun-Shi/145475495)
-[[J. Mao | Semantic Scholar](https://www.semanticscholar.org/author/J.-Mao/145539075) && [Junfa Mao | Semantic Scholar](https://www.semanticscholar.org/author/Junfa-Mao/143744555)](https://www.semanticscholar.org/author/Junfa-Mao/143744555)
+[J. Mao | Semantic Scholar](https://www.semanticscholar.org/author/J.-Mao/145539075) && [Junfa Mao | Semantic Scholar](https://www.semanticscholar.org/author/Junfa-Mao/143744555)
 [Jyoti Mazumder | Semantic Scholar](https://www.semanticscholar.org/author/J.-Mazumder/2799811)
 [Levi T.Thompson | Semantic Scholar](https://www.semanticscholar.org/author/L.-Thompson/50405592)
 [Li Mei | Semantic Scholar](https://www.semanticscholar.org/author/L.-Mei/93283112)
@@ -23,3 +23,5 @@
 [Xinmin Lai | Semantic Scholar](https://www.semanticscholar.org/author/X.-Lai/145312899)
 [Yoram Koren | Semantic Scholar](https://www.semanticscholar.org/author/Y.-Koren/1687718)
 [Ke Lu | Semantic Scholar](https://www.semanticscholar.org/author/K.-Lu/144106250)
+
+[J. Ni | Semantic Scholar](https://www.semanticscholar.org/author/J.-Ni/49313805)

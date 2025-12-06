@@ -1,0 +1,3888 @@
+{
+  "name": "W. Wan",
+  "author_ids": [
+    "25087362"
+  ],
+  "author_data": {
+    "authorId": "25087362",
+    "name": "W. Wan",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "465a929a2ac9a09c0981863219fd4c43f41240d7",
+        "externalIds": {
+          "PubMedCentral": "11405782",
+          "DOI": "10.1038/s41467-024-52064-4",
+          "CorpusId": 272691810,
+          "PubMed": "39285203"
+        },
+        "title": "Storing light near an exceptional point",
+        "year": 2024,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1038/s41467-024-52064-4",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11405782, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283953973",
+            "name": "Yicheng Zhu"
+          },
+          {
+            "authorId": "2182528435",
+            "name": "Jiankun Hou"
+          },
+          {
+            "authorId": "2321436781",
+            "name": "Qi Geng"
+          },
+          {
+            "authorId": "2283764716",
+            "name": "Boyi Xue"
+          },
+          {
+            "authorId": "2179302801",
+            "name": "Yuping Chen"
+          },
+          {
+            "authorId": "2283837383",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "2283764257",
+            "name": "Li Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Photons with zero rest mass are impossible to be stopped. However, a pulse of light can be slowed down and even halted through strong light-matter interaction in a dispersive medium in atomic systems. Exceptional point (EP), a non-Hermitian singularity point, can introduce an abrupt transition in dispersion. Here we experimentally observe room-temperature storing light near an exceptional point induced by nonlinear Brillouin scattering in a chip-scale 90-μm-radius optical microcavity, the smallest platform up to date to store light. Through nonlinear coupling, a Parity-Time (PT) symmetry can be constructed in optical-acoustical hybrid modes, where Brillouin scattering-induced absorption (BSIA) can lead to both slow light and fast light of incoming pulses. A subtle transition of slow-to-fast light reveals a critical point for storing a light pulse up to half a millisecond. This compact and room-temperature scheme of storing light paves the way for practical applications in all-optical communications and quantum information processing. Exceptional point introduces the ability to control and tune light propagation. Here the authors demonstrate a 90-μm-radius optical microcavity to store light, induced by nonlinear Brillouin scattering at room temperature."
+      },
+      {
+        "paperId": "48d7c664413775b6cd0fb9199860c5a44c0553cf",
+        "externalIds": {
+          "ArXiv": "2402.08930",
+          "DOI": "10.1002/lpor.202301351",
+          "CorpusId": 267658110
+        },
+        "title": "Subwavelength Photorefractive Grating in a Thin‐Film Lithium Niobate Microcavity",
+        "year": 2024,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2402.08930",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.08930, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2182528435",
+            "name": "Jiankun Hou"
+          },
+          {
+            "authorId": "2187392887",
+            "name": "Jiefu Zhu"
+          },
+          {
+            "authorId": "2284052656",
+            "name": "Ruixin Ma"
+          },
+          {
+            "authorId": "2283764716",
+            "name": "Boyi Xue"
+          },
+          {
+            "authorId": "2283953973",
+            "name": "Yicheng Zhu"
+          },
+          {
+            "authorId": "5168906",
+            "name": "Jintian Lin"
+          },
+          {
+            "authorId": "2283831030",
+            "name": "Xiaoshun Jiang"
+          },
+          {
+            "authorId": "2283837383",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "2257889133",
+            "name": "Ya Cheng"
+          },
+          {
+            "authorId": "2283764257",
+            "name": "Li Ge"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Subwavelength gratings play a fundamental and pivotal role in numerous science and applications for wave manipulation, exhibiting distinctive features such as filtering, phase manipulation, and anti‐reflection. However, conventional fabrication methods for ultrasmall periodic structures are constrained by the fundamental optical diffraction limit, making it challenging to produce subwavelength gratings for optics. Here, a novel technique is demonstrated to build a reconfigurable subwavelength photorefractive grating (SPG) in a thin‐film lithium niobate on the platform of an optical microcavity. Such SPGs are optically induced through the photorefractive effect and the subwavelength features originate from the spatial phase modulations of the pump's standing wave. The resulting SPGs lead to the mode splitting of two counter‐propagating modes inside the microcavity, exhibiting an Electromagnetically Induced Transparency (EIT)‐like transmission spectrum. Moreover, the unique subwavelength characteristic of SPGs enables first‐order quasi‐phase‐matching for backward second‐harmonic generation, a long‐standing problem in nonlinear optics. Also, free‐space‐to‐chip vertical nonlinear frequency conversion can be achieved in a similar manner. These results provide a flexible approach toward fabricating subwavelength gratings, which holds significant potential in various applications such as nonlinear frequency conversion, optical communication, sensing, and quantum technologies."
+      },
+      {
+        "paperId": "77d8372a18f5cff137a1f88e6e0754ee69eb452c",
+        "externalIds": {
+          "ArXiv": "2402.06200",
+          "DOI": "10.1103/PhysRevLett.132.256902",
+          "CorpusId": 267616769,
+          "PubMed": "38996261"
+        },
+        "title": "Enhanced Frequency Conversion in Parity-Time Symmetry Line.",
+        "year": 2024,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.06200, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2182528435",
+            "name": "Jiankun Hou"
+          },
+          {
+            "authorId": "2187392887",
+            "name": "Jiefu Zhu"
+          },
+          {
+            "authorId": "2284052656",
+            "name": "Ruixin Ma"
+          },
+          {
+            "authorId": "2283764716",
+            "name": "Boyi Xue"
+          },
+          {
+            "authorId": "2283953973",
+            "name": "Yicheng Zhu"
+          },
+          {
+            "authorId": "5168906",
+            "name": "Jintian Lin"
+          },
+          {
+            "authorId": "2283831030",
+            "name": "Xiaoshun Jiang"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "2283837383",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "2257889133",
+            "name": "Ya Cheng"
+          },
+          {
+            "authorId": "2283764257",
+            "name": "Li Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Non-Hermitian degeneracies reveal intriguing and nontrivial behaviors in open physical systems. Examples like parity-time (PT) symmetry breaking, topological encircling chirality, and enhanced sensing near an exceptional point (EP) are often associated with the abrupt nature of the phase transition around these degeneracies. Here we experimentally observe a cavity-enhanced second-harmonic frequency (SHG) conversion on a PT symmetry line, i.e., a set consisting of open-ended isofrequency or isoloss lines, both terminated at EPs on the Riemann surface in parameter space. The enhancement factor can reach as high as 300, depending on the crossing point whether in the symmetry or the broken phase of the PT line. Moreover, such enhancement of SHG enables sensitive distance sensing with a nanometer resolution. Our works may pave the way for practical applications in sensing, frequency conversion, and coherent wave control."
+      },
+      {
+        "paperId": "a5e1824fefbe065e204efad13651cc7d99da94a7",
+        "externalIds": {
+          "PubMedCentral": "11413364",
+          "DOI": "10.1038/s41377-024-01577-0",
+          "CorpusId": 272756092,
+          "PubMed": "39300111"
+        },
+        "title": "Parity-Time symmetry helps breaking a new limit",
+        "year": 2024,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1038/s41377-024-01577-0",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11413364, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2238407834",
+            "name": "Xiaoshun Jiang"
+          }
+        ],
+        "abstract": "Parity-Time (PT) symmetry is an emerging concept in quantum mechanics where non-Hermitian Hamiltonians can exhibit real eigenvalues. Now, PT symmetric optical microresonators have been demonstrated to break the bandwidth-efficiency limit for nonlinear optical signal processing. Parity-Time symmetric micro-resonators utilizing nonlinear four-wave mixing, now surpass the bandwidth-efficiency limit for optical signal processing, achieving a remarkable 100-fold efficiency boost."
+      },
+      {
+        "paperId": "ebc5d774e7cc4c3ed1b64fae70d9770aa817b663",
+        "externalIds": {
+          "PubMedCentral": "10772088",
+          "DOI": "10.1038/s41377-023-01347-4",
+          "CorpusId": 266843061,
+          "PubMed": "38185633"
+        },
+        "title": "Exceptional dynamics at exceptional points",
+        "year": 2024,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41377-023-01347-4.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10772088, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Exceptional points (EPs), singularities of non-Hermitian systems, often exhibit exotic behaviors by engineering the balance between the system gain and loss. Now, EPs have been demonstrated to enable unidirectional perfect absorption/reflection at the visible light spectrum."
+      },
+      {
+        "paperId": "a7c7f93ac60d0abb2f7f781820cd40c575e518d1",
+        "externalIds": {
+          "DOI": "10.1364/oe.494238",
+          "CorpusId": 259822244,
+          "PubMed": "37475370"
+        },
+        "title": "Multi-color complex spatial light modulation with a single digital micromirror device.",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.494238",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/oe.494238?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/oe.494238, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "121686181",
+            "name": "Hengzhe Yan"
+          },
+          {
+            "authorId": "2373981030",
+            "name": "Yuncong Sun"
+          },
+          {
+            "authorId": "2127623287",
+            "name": "Yiqiao Lin"
+          },
+          {
+            "authorId": "2281758825",
+            "name": "F. Chu"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Spatial light modulators enabling complex light field manipulation has opened up many opportunities in biomedical imaging, holographic display, and adaptive optics. However, traditional spatial light modulators do not allow multi-color operations simultaneously due to their physical constraints, while multi-color modulations are highly desirable in many applications. To overcome this limitation, we demonstrate a multi-color spatial complex light field modulation with a single binary hologram on digital micromirror devices (DMD). This method combines several neighboring micro-mirror pixels into a giant single superpixel, in which the light field's amplitude and phase can be individually determined by internal pixel combinations, and the dynamic range of phase modulation can exceed 2π for the single wavelength. As a result, this extra phase modulation range offers an additional degree of freedom for independent multi-wavelength light modulation. Based on this scheme, multi-color light modulations have been demonstrated in a 2D plane as well as in multiple 3D holographic planes. Moreover, a dual-colored Airy beam has been realized using the same technique. These results bring complex light modulation into a multi-color regime, paving the way for practical applications in information display, imaging, and optical trapping."
+      },
+      {
+        "paperId": "c5aac01843259ff49ffd5c4c7d92db4d7e0d69be",
+        "externalIds": {
+          "DOI": "10.3788/col202321.041901",
+          "CorpusId": 257571632
+        },
+        "title": "Smith–Purcell radiation-like photoacoustic phased array",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.3788/col202321.041901",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3788/col202321.041901?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3788/col202321.041901, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "2111397544",
+            "name": "Guolin Zhao"
+          },
+          {
+            "authorId": "2145269079",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c681888ca9536f795ea99b37f697b7426c8d6312",
+        "externalIds": {
+          "DOI": "10.1364/ol.482912",
+          "CorpusId": 256458858,
+          "PubMed": "36723581"
+        },
+        "title": "Controllable EIT-like mode splitting in a chiral microcavity.",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/ol.482912?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/ol.482912, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111397544",
+            "name": "Guolin Zhao"
+          },
+          {
+            "authorId": "2187392887",
+            "name": "Jiefu Zhu"
+          },
+          {
+            "authorId": "2182528435",
+            "name": "Jiankun Hou"
+          },
+          {
+            "authorId": "2155436929",
+            "name": "Yao Chen"
+          },
+          {
+            "authorId": "5168906",
+            "name": "Jintian Lin"
+          },
+          {
+            "authorId": "2146291814",
+            "name": "Yanfeng Cheng"
+          },
+          {
+            "authorId": "2135089275",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Two coupled resonance modes can lead to exotic transmission spectra due to internal interference processes. Examples include electromagnetically induced transparency (EIT) in atoms and mode splitting in optics. The ability to control individual modes plays a crucial role in controlling such transmission spectra for practical applications. Here we experimentally demonstrate a controllable EIT-like mode splitting in a single microcavity using a double-port excitation. The mode splitting caused by internal coupling between two counter-propagating resonances can be effectively controlled by varying the power of the two inputs, as well as their relative phase. Moreover, the presence of asymmetric scattering in the microcavity leads to chiral behaviors in the mode splitting in the two propagating directions, manifesting itself in terms of a Fano-like resonance mode. These results may offer a compact platform for a tunable device in all-optical information processing."
+      },
+      {
+        "paperId": "d5dd8fbc62f358ebebe3c70276ab870976d9d800",
+        "externalIds": {
+          "DOI": "10.1038/s42005-023-01205-0",
+          "CorpusId": 258343485
+        },
+        "title": "Topological resonances in a Möbius ring resonator",
+        "year": 2023,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s42005-023-01205-0.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s42005-023-01205-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s42005-023-01205-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155436929",
+            "name": "Yao Chen"
+          },
+          {
+            "authorId": "2182528435",
+            "name": "Jiankun Hou"
+          },
+          {
+            "authorId": "2111397544",
+            "name": "Guolin Zhao"
+          },
+          {
+            "authorId": "2135089275",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "The Möbius strip exhibits unique topological resonances, which are fundamental for topology-based signal processing. The authors realise a Möbius ring resonator via polarization-maintaining fibers, observing topological resonances emerging from the coupling between the two polarization modes along the fast and slow axes of the ring. A Möbius strip, fascinating for its unique topological property of being a one-side nonorientable surface, has inspired mathematicians, physicists, engineers, and artists for many centuries. In a coherent system, coherent waves on the nonorientable surfaces reveal rich topological dynamics due to the interplay of coherence and topology. Here we experimentally observe topological resonances in a Möbius ring resonator formed in a twisted optical fiber loop. The twisted polarization-maintaining fiber ring encourages the hybridization of two polarization states, giving rise to the crucial Berry phase. This geometrical phase leads to the frequency shifts of fiber resonant modes with a non-trivial fractional mode number. Moreover, the resonant modes are topological, only resonating with certain polarized modes with circular chirality. These topological features introduce geometrical factors into coherent wave resonances, paving the way for topological information processing for quantum information, and coherent wave dynamics."
+      },
+      {
+        "paperId": "f5a49be3f5c0264844c1cbcc7912f41f7379f30c",
+        "externalIds": {
+          "PubMedCentral": "9935867",
+          "DOI": "10.1038/s41598-023-29621-w",
+          "CorpusId": 256875436,
+          "PubMed": "36797346"
+        },
+        "title": "Wavefront shaping with nonlinear four-wave mixing",
+        "year": 2023,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41598-023-29621-w.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9935867, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Wavefront manipulations have enabled wide applications across many interdisciplinary fields ranging from optics and microwaves to acoustics. However, the realizations of such functional surfaces heavily rely on micro/nanofabrication to define the structured surfaces, which are fixed and only work within a limited spectrum. To address these issues, previous attempts combining tunable materials like liquid crystal or phase-change ones onto the metasurfaces have permitted extra tunability and working spectra, however, these additional layers bring in inevitable loss and complicate the fabrication. Here we demonstrate a fabrication-free tunable flat slab using a nonlinear four-wave mixing process. By wavefront-shaping the pump onto the flat slab, we can successfully tune the effective nonlinear refraction angle of the emitting FWM beams according to the phase-matching condition. In this manner, a focusing and a defocusing nonlinear of FWM beam through the flat slab have been demonstrated with a converging and a diverging pump wavefronts, respectively. Furthermore, a beam steering scheme over a 20° angle has been realized through a non-degenerate four-wave mixing process by introducing a second pump. These features open up a door to manipulating light propagation in an all-optical manner, paving the way to more functional and tunable flat slab devices in the applications of imaging and all-optical information."
+      },
+      {
+        "paperId": "096ce3fa043f5c732ae79a1c9f91ad530d07a1b2",
+        "externalIds": {
+          "DOI": "10.1364/optica.456977",
+          "CorpusId": 251753275
+        },
+        "title": "Exceptional points with memory in a microcavity Brillouin laser",
+        "year": 2022,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/optica.456977",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/optica.456977?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/optica.456977, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155436929",
+            "name": "Yao Chen"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "2111397544",
+            "name": "Guolin Zhao"
+          },
+          {
+            "authorId": "2182528435",
+            "name": "Jiankun Hou"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "51515628",
+            "name": "Licheng Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Exceptional points (EPs), universally present in non-Hermitian systems, often reveal some critical behaviors such as topological encircling chirality and ultrahigh enhanced sensing near such singularities. However, most of the experimental realizations of EPs have been limited to the linear regime, where system nonlinearity has been omitted. Here, we experimentally observe two distinct EPs with opposite hermiticities and demonstrate a parity–time phase transition with exotic memory effects near the EPs in a nonlinear and non-Hermitian system based on a stimulated Brillouin laser in an optical microcavity. The self-phase modulation induced nonlinearity effectively alters the EP location, surprisingly, in an asymmetric manner, resulting in a bistable memory effect. Moreover, two EPs with opposite hermiticities in the same system are found to show quite distinct behaviors in such a memory effect. This scheme completes the studies of non-Hermitian physics in a more general scenario by including nonlinearity and paves the way toward optical memory for all-optical signal processing and quantum information."
+      },
+      {
+        "paperId": "29039403f78f82d0e11716ef7d5303fced768387",
+        "externalIds": {
+          "DOI": "10.1109/lpt.2022.3164462",
+          "CorpusId": 247964977
+        },
+        "title": "Spatial Narrowing of Two-Photon Imaging in a Silicon CCD Camera",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/lpt.2022.3164462?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/lpt.2022.3164462, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "9302437",
+            "name": "Guolin Zhao"
+          },
+          {
+            "authorId": "121686181",
+            "name": "Hengzhe Yan"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Imaging based on nonlinear two-photon absorption can offer an attractive alternative for the traditional one-photon imaging scheme with many potential benefits of imaging resolution, speed, and ability to image through scattering media. Here we experimentally demonstrate a direct imaging scheme based on two-photon absorption in the conventional silicon CCD camera and observe a spatial narrowing effect in its imaging. This technique, compared with its one-photon counterpart, exhibits a better imaging resolution and signal-to-noise ratio, thanks to the nonlinear nature of the two-photon absorption process. This nonlinear imaging scheme opens up an avenue for rapid real-time and high-resolution imaging through scattering media like rain, fog, and biomedical samples."
+      },
+      {
+        "paperId": "39cc3f95776f717503c8243669823afdc6f355b6",
+        "externalIds": {
+          "DOI": "10.1117/12.2649523",
+          "CorpusId": 255364454
+        },
+        "title": "Non-Hermitian optics in a single nonlinear microcavity",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2649523?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2649523, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cbd7b3b8f6a6d24c66eaf7536c1ac927033f006e",
+        "externalIds": {
+          "DOI": "10.1186/s43074-022-00068-y",
+          "CorpusId": 252783852
+        },
+        "title": "Self-induced transparency in a perfectly absorbing chiral second-harmonic generator",
+        "year": 2022,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://photonix.springeropen.com/counter/pdf/10.1186/s43074-022-00068-y",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1186/s43074-022-00068-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1186/s43074-022-00068-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2182528435",
+            "name": "Jiankun Hou"
+          },
+          {
+            "authorId": "5168906",
+            "name": "Jintian Lin"
+          },
+          {
+            "authorId": "2187392887",
+            "name": "Jiefu Zhu"
+          },
+          {
+            "authorId": "2111397544",
+            "name": "Guolin Zhao"
+          },
+          {
+            "authorId": "2155436929",
+            "name": "Yao Chen"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "2135089275",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "2146291814",
+            "name": "Yanfeng Cheng"
+          },
+          {
+            "authorId": "51515628",
+            "name": "Licheng Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Transparency and perfect absorption are two contradictory terms; a perfect absorber never permits waves to transmit through. However, this statement only remains true in the linear regime, where the nonlinearity has been omitted and the physical system like the perfect absorber is not affected by the incoming waves. Here we experimentally demonstrate an intriguing self-induced transparency effect in a perfectly absorbing optical microcavity, which perfectly absorbs any incoming waves at the low power level, but allows a portion of waves to be transmitted at the higher power due to the nonlinear coupling between the fundamental and its second harmonic modes. Moreover, the asymmetric scattering nature of the microcavity enables a chiral and unidirectional reflection in one of the input ports, this leads to asymmetric and chiral coherent control of the perfect absorption states through phase varying. More importantly, such chiral behaviors also empower the chiral emission of second-harmonic generation with a high distinct ratio in the transparency state. These results pave the way for controllable transparency in a wide range of fields in optics, microwaves, acoustics, mechanics, and matter waves."
+      },
+      {
+        "paperId": "e750e2efdd65ef805ba0a3460b0b12348286ea9e",
+        "externalIds": {
+          "DOI": "10.1117/1.ap.4.4.045001",
+          "CorpusId": 250364428
+        },
+        "title": "Nonlinear thermal emission and visible thermometry",
+        "year": 2022,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/journals/advanced-photonics/volume-4/issue-4/045001/Nonlinear-thermal-emission-and-visible-thermometry/10.1117/1.AP.4.4.045001.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.ap.4.4.045001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.ap.4.4.045001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "121686181",
+            "name": "Hengzhe Yan"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": ". The control of thermal emission is of great importance for emerging applications in energy conversion and thermometric sensing. Usually, thermal emission at ambient temperature is limited to the mid-to far-infrared, according to the linear theory of Planck ’ s law. We experimentally demonstrate a broadband nonlinear thermal emission in the visible-NIR spectrum within a quadradic nonlinear medium, which emits visible thermal radiation through a pump-driven nonlinear upconversion from its mid-IR components even at room temperature, unlike its linear counterpart which requires ultrahigh temperature. The broadband emission is enabled by the crucial random quasi-phase-matching condition in our nonlinear nanocrystal powders. Moreover, nonlinear thermal emission also permits visible thermometry using traditional optical cameras instead of thermal ones. This scheme paves the way to understand thermal radiation dynamics with nonlinearity in many fields, such as nonlinear heat transfer and nonlinear thermodynamics."
+      },
+      {
+        "paperId": "0a9dd7034dd4d54545b9e39bc96c0e7d718c9768",
+        "externalIds": {
+          "DOI": "10.1364/OL.420957",
+          "CorpusId": 232230973,
+          "PubMed": "33720217"
+        },
+        "title": "Label-free plasmonic assisted optical trapping of single DNA molecules.",
+        "year": 2021,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.420957?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.420957, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "1604960501",
+            "name": "Yuehan Liu"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "DNA molecules are hard to catch using traditional optical trapping due to the nanometer width of their chains. Here we experimentally demonstrate a label-free optical trapping of a single micrometer λ-DNA in solution by the aid of plasmonic gold nanoparticles (GNPs), where a double-laser trap induces strong optical interparticle forces for the tweezer. We examine such sub-resolved interparticle forces by tracking the GNP dynamics in solution. Moreover, surface-enhanced Raman scattering signals of trapped λ-DNA have also been measured simultaneously in the same setup. In comparison with prior works, ours benefit from the excitation in a dynamic configuration without fabrication. This technique opens a new avenue for all-optical manipulation of biomolecules, as well as ultra-sensitive bio-medical sensing applications."
+      },
+      {
+        "paperId": "176deeae2e40eb5f0fd7cb07c6ad452717e37289",
+        "externalIds": {
+          "MAG": "3193972718",
+          "DOI": "10.21203/rs.3.rs-798552/v1",
+          "CorpusId": 238673004
+        },
+        "title": "Observation of photoacoustic Smith-Purcell radiation",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.21203/rs.3.rs-798552/v1",
+          "status": "GREEN",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.21203/rs.3.rs-798552/v1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21203/rs.3.rs-798552/v1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "2111397544",
+            "name": "Guolin Zhao"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "\n Relativistic electrons moving over a periodic metal grating can lead to an intriguing emission of light, known as Smith-Purcell radiation (SPR), the precursor of the free-electron laser. During the radiation process, the speed of light plays a critical role in determining the emitted angle and frequency spectrum. Inspired by the photonic SPR, here we experimentally demonstrate a photoacoustic version of the Smith-Purcell effect using laser-induced surface shock waves generation. We observe similar acoustic radiation pattern and their associated frequency spectrum in the far-field, perfectly predicted by a universal theory working for both the photonic and acoustic SPR. Moreover, our numerical studies reveal non-constant frequency components due to the supersonic traveling of the shock waves in the near field, greatly contrasting its photonic counterpart. This scheme extends the SPR into the acoustic domain by levitating the wave’s speed limit, paves the way towards coherent acoustic wave generation and microstructure metrology."
+      },
+      {
+        "paperId": "60c59e8ffd4fea5a3ef0b95edc0623b7af0c550e",
+        "externalIds": {
+          "DOI": "10.1103/PhysRevLett.127.134301",
+          "CorpusId": 238529474,
+          "PubMed": "34623858"
+        },
+        "title": "Generation of Optical Frequency Comb via Giant Optomechanical Oscillation.",
+        "year": 2021,
+        "citationCount": 35,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PhysRevLett.127.134301?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PhysRevLett.127.134301, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155453814",
+            "name": "Yong Hu"
+          },
+          {
+            "authorId": "98744502",
+            "name": "Shulin Ding"
+          },
+          {
+            "authorId": "29363725",
+            "name": "Yingchun Qin"
+          },
+          {
+            "authorId": "2156225945",
+            "name": "Jiaxin Gu"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2089075458",
+            "name": "Min Xiao"
+          },
+          {
+            "authorId": "34308939",
+            "name": "Xiaoshun Jiang"
+          }
+        ],
+        "abstract": "Optical frequency combs (OFCs) are essential in precision metrology, spectroscopy, distance measurement, and optical communications. Significant advances have been made recently in achieving micro-OFC devices based on parametric frequency conversion or electro-optic phase modulation. Here, we demonstrate a new kind of microcomb using a cavity optomechanical system with giant oscillation amplitude. We observe both optical and microwave frequency combs in a microtoroid resonator, which feature a flat OFC with 938 comb lines and a repetition rate as low as 50.22 MHz, as well as a flat microwave frequency comb with 867 comb lines. To generate such giant oscillation amplitude, we excite an overcoupled optical mode with a large blue detuning that is assisted with the thermo-optic nonlinearity. A new type of nonlinear oscillation, induced by competition between the optomechanical oscillation and thermo-optic nonlinearity, is also observed."
+      },
+      {
+        "paperId": "75e8a611fd99c7d15ea30c764d60b5f910254d1d",
+        "externalIds": {
+          "ArXiv": "2101.05493",
+          "MAG": "3147737235",
+          "DOI": "10.1117/1.AP.3.2.025001",
+          "CorpusId": 231603090
+        },
+        "title": "Far-field super-resolution imaging by nonlinearly excited evanescent waves",
+        "year": 2021,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/journals/advanced-photonics/volume-3/issue-2/025001/Far-field-super-resolution-imaging-by-nonlinearly-excited-evanescent-waves/10.1117/1.AP.3.2.025001.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2101.05493, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "50774854",
+            "name": "Jiajing He"
+          },
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "2115606853",
+            "name": "Xin Luo"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Abbe’s resolution limit, one of the best-known physical limitations, poses a great challenge for any wave system in imaging, wave transport, and dynamics. Originally formulated in linear optics, the Abbe limit can be broken using nonlinear optical interactions. We extend the Abbe theory into a nonlinear regime and experimentally demonstrate a far-field, label-free, and scan-free super-resolution imaging technique based on nonlinear four-wave mixing to retrieve near-field scattered evanescent waves, achieving a sub-wavelength resolution of λ  /  5.6. This method paves the way for numerous new applications in biomedical imaging, semiconductor metrology, and photolithography."
+      },
+      {
+        "paperId": "a7631f4a4956aef414a78ecb50783db609e95db1",
+        "externalIds": {
+          "DOI": "10.1088/2040-8986/ac1320",
+          "CorpusId": 237292560
+        },
+        "title": "Tunable and plasmon-enhanced four-wave mixing on an aluminum grating",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/2040-8986/ac1320?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/2040-8986/ac1320, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "2124555493",
+            "name": "Shannan Geng"
+          },
+          {
+            "authorId": "2115661230",
+            "name": "Meng Wu"
+          },
+          {
+            "authorId": "1708252299",
+            "name": "Siqi Long"
+          },
+          {
+            "authorId": "39996678",
+            "name": "N. Xu"
+          },
+          {
+            "authorId": "47357487",
+            "name": "Shumei Gao"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "We report on wavelength-tunable and plasmon-enhanced four-wave mixing (4WM) on an Al grating. When surface plasmons (SPs) are excited at the first and second pump wavelengths, the electromagnetic fields near the grating surface are dramatically enhanced and the corresponding 4WM signals are enhanced by factors of 177 and 42 compared with off resonant conditions. The maximum output power of the 4WM signal is as high as 25 nW. Moreover, by fixing the first pump beam to the SP excitation angle and tuning the second pump beam from 1200 to 1550 nm, we obtain a tunable and enhanced 4WM output from 539 to 600 nm. This setup can potentially be applied to frequency conversion, beam steering and dispersion control."
+      },
+      {
+        "paperId": "e577e9829e30fcc7bd0c5f8d60da81c4f7d19951",
+        "externalIds": {
+          "DOI": "10.1364/OE.433513",
+          "CorpusId": 238420853,
+          "PubMed": "34614730"
+        },
+        "title": "Imaging through dynamical scattering media by two-photon absorption detectors.",
+        "year": 2021,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.433513",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.433513?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.433513, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "2115606853",
+            "name": "Xin Luo"
+          },
+          {
+            "authorId": "1604960501",
+            "name": "Yuehan Liu"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Imaging through a dynamical opaque scattering medium is an almost impossible task, where strong multiple light scattering from moving scatters dynamically prevents imaging formations even with state-of-art techniques like correlation imaging or adaptive optics. Meanwhile, a small number of ballistic photons can still penetrate through but require demanding detection in terms of a ultrashort time gate and high sensitivity. However, visible light is strongly scattered for most of scattering media. Here we experimentally demonstrate a non-invasive coherent imaging scheme based on two-photon absorption capable of imaging through dynamical scattering media with a length equivalent to 28 times mean free paths for single photon transport, where two-photon absorption in a conventional semiconductor photodetector when phase matching is not required works over a wide bandwidth so it can support a fast time gate down to femtosecond level, short enough to distinguish ballistic photons from scattering background, and allows accessing longer wavelengths for deeper penetration. This technique combined with successful optical coherence tomography may pave a new way for imaging through fog, storm, and rain as well as biomedical imaging applications."
+      },
+      {
+        "paperId": "f2fee47918231ad8c78490f610572e652f27baad",
+        "externalIds": {
+          "DOI": "10.1364/OL.434930",
+          "CorpusId": 237534189,
+          "PubMed": "34525058"
+        },
+        "title": "Vibrational modes in an optically levitated droplet.",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.434930?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.434930, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2115606853",
+            "name": "Xin Luo"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "121686181",
+            "name": "Hengzhe Yan"
+          },
+          {
+            "authorId": "2127623287",
+            "name": "Yiqiao Lin"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "08fb31f1786dd88c022d506d37d8f45802e2a36d",
+        "externalIds": {
+          "DOI": "10.1038/s42005-020-0386-3",
+          "CorpusId": 257114030
+        },
+        "title": "Fast- and slow-light-enhanced light drag in a moving microcavity",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s42005-020-0386-3.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s42005-020-0386-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s42005-020-0386-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "2155436929",
+            "name": "Yao Chen"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "34308939",
+            "name": "Xiaoshun Jiang"
+          },
+          {
+            "authorId": "2135089275",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Fizeau’s experiment, inspiring Einstein’s special theory of relativity, reveals a small dragging effect acting on light inside a moving medium. Dispersion can enhance such light drag according to Lorentz’s predication. Here fast- and slow-light-enhanced light drag is demonstrated experimentally in a moving optical microcavity through stimulated Brillouin scattering induced transparency and absorption. The strong dispersion provides an enhancement factor up to ~104, greatly reducing the system size down to the micrometer range. These results may offer a unique platform for a compact, integrated solution to motion sensing and ultrafast signal processing applications. In accordance with the relativistic addition of velocities, the Fizeau experiment shows the dragging of light inside a moving medium which can be enhanced in dispersive medium. Here a strong dispersion, induced by stimulated Brillouin scattering, is shown to significantly enhance the light drag effect in a moving optical microcavity."
+      },
+      {
+        "paperId": "3021ac5fdbc10a0291a14bf41f5476167d1d51b0",
+        "externalIds": {
+          "MAG": "3047265769",
+          "DOI": "10.1016/j.snr.2020.100016",
+          "CorpusId": 224868875
+        },
+        "title": "Grating coupled SPR sensors using off the shelf compact discs and sensitivity dependence on grating period",
+        "year": 2020,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.snr.2020.100016",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.snr.2020.100016?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.snr.2020.100016, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1708252299",
+            "name": "Siqi Long"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "2310791116",
+            "name": "Yueke Wang"
+          },
+          {
+            "authorId": "47357487",
+            "name": "Shumei Gao"
+          },
+          {
+            "authorId": "39996678",
+            "name": "N. Xu"
+          },
+          {
+            "authorId": "46930043",
+            "name": "Jin-song Gao"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "368c8749e8a863b71768a8a75c4cee0a7d6e94db",
+        "externalIds": {
+          "MAG": "3029813464",
+          "DOI": "10.1007/978-3-030-44992-6_10",
+          "CorpusId": 219881991
+        },
+        "title": "Nonlinear and Novel Phenomena in Non-Hermitian Photonics",
+        "year": 2020,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-44992-6_10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-44992-6_10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2701147",
+            "name": "L. Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5870c9417e463d6855be70b97b526d31f334f57c",
+        "externalIds": {
+          "MAG": "3008227390",
+          "DOI": "10.1364/oe.388472",
+          "CorpusId": 213123241,
+          "PubMed": "32225425"
+        },
+        "title": "Controllable coupling between an ultra-high-Q microtoroid cavity and a graphene monolayer for optical filtering and switching applications.",
+        "year": 2020,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.388472",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/oe.388472?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/oe.388472, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9798275",
+            "name": "H. Fan"
+          },
+          {
+            "authorId": "2108144459",
+            "name": "Xun Zhang"
+          },
+          {
+            "authorId": "2109857803",
+            "name": "Jinyi Zhao"
+          },
+          {
+            "authorId": "2024596817",
+            "name": "Shengjun Li"
+          },
+          {
+            "authorId": "4069164",
+            "name": "Shiyue Hua"
+          },
+          {
+            "authorId": "2152527982",
+            "name": "Mingming Zhao"
+          },
+          {
+            "authorId": "2155453814",
+            "name": "Yong Hu"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "5519447",
+            "name": "Yanhua Zhai"
+          },
+          {
+            "authorId": "5745809",
+            "name": "J. Wen"
+          },
+          {
+            "authorId": "34308939",
+            "name": "Xiaoshun Jiang"
+          },
+          {
+            "authorId": "2089075458",
+            "name": "Min Xiao"
+          }
+        ],
+        "abstract": "Whispering-gallery-mode optical microresonators have found impactful applications in various areas due to their remarkable properties such as ultra-high quality factor (Q-factor), small mode volume, and strong evanescent field. Among these applications, controllable tuning of the optical Q-factor is vital for on-chip optical modulation and various opto-electronic devices. Here, we report an experimental demonstration with a hybrid structure formed by an ultra-high-Q microtoroid cavity and a graphene monolayer. Thanks to the strong interaction of the evanescent wave with the graphene, the structure allows the Q-factor to be controllably varied in the range of 3.9 × 105 ∼ 6.2 × 107 by engineering optical absorption via changing the gap distance in between. At the same time, a resonant wavelength shift of 32 pm was also observed. Besides, the scheme enables us to approach the critical coupling with a coupling depth of 99.6%. As potential applications in integrated opto-electronic devices, we further use the system to realize a tunable optical filter with tunable bandwidth from 116.5 MHz to 2.2 GHz as well as an optical switch with a maximal extinction ratio of 31 dB and response time of 21 ms."
+      },
+      {
+        "paperId": "5b0efb25cb7220853cd54cdcf025730d1ee969a1",
+        "externalIds": {
+          "MAG": "3037883021",
+          "DOI": "10.1038/s42005-020-0386-3",
+          "CorpusId": 220509756
+        },
+        "title": "Fast- and slow-light-enhanced light drag in a moving microcavity",
+        "year": 2020,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s42005-020-0386-3.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s42005-020-0386-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s42005-020-0386-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "2155436929",
+            "name": "Yao Chen"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "34308939",
+            "name": "Xiaoshun Jiang"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Fizeau’s experiment, inspiring Einstein’s special theory of relativity, reveals a small dragging effect acting on light inside a moving medium. Dispersion can enhance such light drag according to Lorentz’s predication. Here fast- and slow-light-enhanced light drag is demonstrated experimentally in a moving optical microcavity through stimulated Brillouin scattering induced transparency and absorption. The strong dispersion provides an enhancement factor up to ~10 4 , greatly reducing the system size down to the micrometer range. These results may offer a unique platform for a compact, integrated solution to motion sensing and ultrafast signal processing applications. In accordance with the relativistic addition of velocities, the Fizeau experiment shows the dragging of light inside a moving medium which can be enhanced in dispersive medium. Here a strong dispersion, induced by stimulated Brillouin scattering, is shown to significantly enhance the light drag effect in a moving optical microcavity."
+      },
+      {
+        "paperId": "5f84bb06211fde8d5026b783a3f1dc119f55594d",
+        "externalIds": {
+          "MAG": "3191147164",
+          "DOI": "10.1142/s0218863520500083",
+          "CorpusId": 238968653
+        },
+        "title": "Terahertz wave detection by plasmonic-antenna enhanced sum frequency generation",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1142/s0218863520500083?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/s0218863520500083, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2143845276",
+            "name": "Jie Sun"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "2130536705",
+            "name": "Qiao Kang"
+          },
+          {
+            "authorId": "2115606853",
+            "name": "Xin Luo"
+          },
+          {
+            "authorId": "2111397544",
+            "name": "Guolin Zhao"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "We propose a scheme of terahertz (THz) indirect detection via plasmonic-antenna enhanced sum frequency generation process, where the THz wave is converted to optical wave that is detected by photodetector. The gold antenna built in the structure can improve the conversion efficiency by enhancing both the optical wave and THz wave. The numerical simulations show that the field enhancement is influenced by the geometry of the antenna, so the conversion efficiency can be improved highly by optimizing the antenna. Compared with commercial detectors, our detection system has a much lower noise equivalent power (NEP) of 15.4[Formula: see text]pW/[Formula: see text] at 5[Formula: see text]THz."
+      },
+      {
+        "paperId": "94fe19d209f23d9751bcf55327443873894f03eb",
+        "externalIds": {
+          "MAG": "3089087638",
+          "DOI": "10.1364/OL.396780",
+          "CorpusId": 222819977,
+          "PubMed": "33057262"
+        },
+        "title": "Resolution enhanced photothermal imaging by high-order correlation.",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.396780?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.396780, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103146212",
+            "name": "Xiaobing Sunian"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "1604960501",
+            "name": "Yuehan Liu"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Laser scanning photothermal imaging offers a powerful non-destructive testing tool to visualize subsurface structures of opaque materials, but it suffers the resolution limit imposed by thermal diffusion. To overcome this physical obstacle, a tightly focused excitation beam with a high repetition rate is usually used to improve the spatial resolution. Here, we demonstrate that the resolution of photothermal imaging could be enhanced using the high-order correlation imaging method inspired by correlated optical imaging. By carefully designing the laser scanning and modulation behavior, we can individually control the statistical properties of isolated hotspots induced by lasers. Imaging reconstructions of subsurface structures are performed afterward by reading out time-fluctuated thermal images. Moreover, the resolution can be further enhanced by using the high-order correlation, which enables a new way for highly resolved thermal imaging and metrology applications."
+      },
+      {
+        "paperId": "9afcda88bba49adb57b7c6b5009ccb8816d73e12",
+        "externalIds": {
+          "MAG": "3186527318",
+          "DOI": "10.1142/s0218863520500101",
+          "CorpusId": 238065361
+        },
+        "title": "Optical brake induced by laser shock waves",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1142/s0218863520500101?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1142/s0218863520500101, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2130536705",
+            "name": "Qiao Kang"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "2143845276",
+            "name": "Jie Sun"
+          },
+          {
+            "authorId": "2115606853",
+            "name": "Xin Luo"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "2144290096",
+            "name": "Y. Zhang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "We demonstrate an optical method to modify friction forces between two close-contact surfaces through laser-induced shock waves, which can strongly enhance surface friction forces in a sandwiched confinement with/without lubricant, due to the increase of pressure arising from excited shock waves. Such enhanced friction can even lead to a rotating rotor’s braking effect. Meanwhile, this shock wave-modified friction force is found to decrease under a free-standing configuration. This technique of optically controllable friction may pave the way for applications in optical levitation, transportation, and microfluidics."
+      },
+      {
+        "paperId": "aa82b85496679b143a93a3cae22b8a0c6a4bde5a",
+        "externalIds": {
+          "MAG": "3037719467",
+          "DOI": "10.1515/nanoph-2020-0176",
+          "CorpusId": 220922124
+        },
+        "title": "Multiphysical sensing of light, sound and microwave in a microcavity Brillouin laser",
+        "year": 2020,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "https://www.degruyter.com/document/doi/10.1515/nanoph-2020-0176/pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1515/nanoph-2020-0176?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1515/nanoph-2020-0176, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "34308939",
+            "name": "Xiaoshun Jiang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Abstract Light, sound, and microwave are important tools for many interdisciplinary applications in a multi-physical environment, and they usually are inefficient to be detected simultaneously in the same physical platform. However, at the microscopic scale, these waves can unexpectedly interact with the same microstructure through resonant enhancement, making it a unique hybrid micro-system for new applications across multiple physical channels. Here we experimentally demonstrate an optomechanical microdevice based on Brillouin lasing operation in an optical microcavity as a sensitive unit to sense external light, sound, and microwave signals in the same platform. These waves can induce modulations to the microcavity Brillouin laser (MBL) in a resonance-enhanced manner through either the pressure forces including radiation pressure force or thermal absorption, allowing several novel applications such as broadband non-photovoltaic detection of light, sound-light wave mixing, and deep-subwavelength microwave imaging. These results pave the way towards on-chip integrable optomechanical solutions for sensing, free-space secure communication, and microwave imaging."
+      },
+      {
+        "paperId": "ff019646049b27bd0d3a76eb1fc22f6b758a7a25",
+        "externalIds": {
+          "ArXiv": "2008.03010",
+          "MAG": "3048053654",
+          "DOI": "10.1364/optica.429945",
+          "CorpusId": 225413053
+        },
+        "title": "Phonon-induced anomalous gauge potential for photonic isolation in frequency space",
+        "year": 2020,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/optica.429945",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2008.03010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "4129177",
+            "name": "Luqi Yuan"
+          },
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "2155436929",
+            "name": "Yao Chen"
+          },
+          {
+            "authorId": "34308939",
+            "name": "Xiaoshun Jiang"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "144567568",
+            "name": "S. Fan"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Photonic gauge potentials are crucial for manipulating charge-neutral photons like their counterpart electrons in the electromagnetic field, allowing analogous Aharonov-Bohm effect in photonics and paving the way for critical applications like photonic isolation. Normally, a gauge potential exhibits phase inversion along two opposite propagation paths. Here we experimentally demonstrate phonon-induced anomalous gauge potentials with non-inverted gauge phases in a spatial-frequency space, where quasi-phase-matched nonlinear Brillouin scatterings enable such unique direction-dependent gauge phases. Based on this scheme, we construct photonic isolators in the frequency domain permitting nonreciprocal propagation of light along the frequency axis, where coherent phase control in the photonic isolator allows switching completely the directionality through an Aharonov-Bohm interferometer. Moreover, similar coherent controlled unidirectional frequency conversions are also illustrated. These results may offer a unique platform for a compact, integrated solution to implement synthetic-dimension devices for on-chip optical signal processing."
+      },
+      {
+        "paperId": "0577fd9391fdd9699424f99134a00549cbcc4867",
+        "externalIds": {
+          "MAG": "2964325874",
+          "DOI": "10.1364/NLO.2019.NM3B.3",
+          "CorpusId": 199848170
+        },
+        "title": "Light, Sound and Microwave Induced Modulation in Microcavity Brillouin Laser",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/NLO.2019.NM3B.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/NLO.2019.NM3B.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "We experimentally observe light, sound and microwave induced modulation in an optomechanical microcavity Brillouin laser system. Unique applications as dual-channel communication and microwave subwavelength imaging have been demonstrated in such hybrid platform."
+      },
+      {
+        "paperId": "2030d4dff8218f131aca988b55ac312b417ffcc1",
+        "externalIds": {
+          "MAG": "2942414713",
+          "DOI": "10.1364/OL.44.002270",
+          "CorpusId": 141502070,
+          "PubMed": "31042201"
+        },
+        "title": "Coherent control of acoustic phonons by seeded Brillouin scattering in polarization-maintaining fibers.",
+        "year": 2019,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.44.002270?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.44.002270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Coherent excitation of phonons by optical waves, one of the most important channels for light-matter interactions, provides a promising route for optical manipulation of microscopic acoustic phonons for quantum opto-mechanic and phononic devices. Prior research, such as stimulated Brillouin scattering (SBS) in fibers, mainly emphasized phonon amplitude modulation; however, coherent phase control of these phonons has not yet been well explored. Here we experimentally demonstrate a new mechanism to coherently control acoustic phonon phases by a seeded SBS scheme in an optical fiber. Interference between acoustic phonons enables either nearly total transmission or enhanced reflection of optical waves, effectively controlled by phase modulation. This new technique addresses the crucial problem of phase-controlled phonon generation, paving the way for important applications in quantum opto-mechanic and phononic devices."
+      },
+      {
+        "paperId": "5a778020d92cef8b1d2574802217968100c080fe",
+        "externalIds": {
+          "MAG": "2955035853",
+          "ArXiv": "1907.03294",
+          "DOI": "10.1103/PhysRevLett.124.053901",
+          "CorpusId": 195833121,
+          "PubMed": "32083913"
+        },
+        "title": "Synthetic Anti-PT Symmetry in a Single Microcavity.",
+        "year": 2019,
+        "citationCount": 101,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1907.03294",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1907.03294, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "2701147",
+            "name": "L. Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Non-Hermitian systems based on parity-time (PT) and anti-PT symmetry reveal rich physics beyond the Hermitian regime. So far, realizations of such symmetric systems have been limited to the spatial domain. Here we theoretically and experimentally demonstrate synthetic anti-PT symmetry in a spectral dimension induced by nonlinear Brillouin scattering in a single optical microcavity, where Brillouin scattering induced transparency or absorption in two spectral resonances provides the optical gain and loss to observe a phase transition between two symmetry regimes. This scheme provides a new paradigm towards the investigation of non-Hermitian physics in a synthetic photonic dimension for all-optical signal processing and quantum information science."
+      },
+      {
+        "paperId": "676d77faf7faf1b26288ea14325c1891a8166a44",
+        "externalIds": {
+          "MAG": "2921661958",
+          "DOI": "10.1063/1.5085923",
+          "CorpusId": 128064118
+        },
+        "title": "Passive fine-tuning of microcavity whispering gallery mode for nonlinear optics by thermo-optical effect",
+        "year": 2019,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.5085923?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.5085923, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Whispering-gallery-mode (WGM) microcavities strongly enhance nonlinear optical processes like optical frequency comb (OFC), Raman scattering, and optomechanics, which nowadays enable cutting-edge applications in microwave synthesis, optical sensing spectroscopy, and integrated photonics. Yet, tunability of their resonances, mostly via coarse and complicated mechanisms through temperature, electrical, or mechanical means, still poses a major challenge for precision applications as above. Here, we introduce a passive scheme to finely tune resonances of WGMs at MHz precision with an external probe. Such a probe remotely transfers heat through a gap from an optical microcavity, effectively tuning its resonances by thermal-optic nonlinearity. Moreover, we explore this unique technique in microcavity nonlinear optics, demonstrating the generation of a tunable OFC and backward stimulated Brillouin scattering with variable beating frequencies. This technique addresses the core problem of WGM microcavity's fine-tuning, paving the way for important applications like spectroscopy and frequency synthesis.Whispering-gallery-mode (WGM) microcavities strongly enhance nonlinear optical processes like optical frequency comb (OFC), Raman scattering, and optomechanics, which nowadays enable cutting-edge applications in microwave synthesis, optical sensing spectroscopy, and integrated photonics. Yet, tunability of their resonances, mostly via coarse and complicated mechanisms through temperature, electrical, or mechanical means, still poses a major challenge for precision applications as above. Here, we introduce a passive scheme to finely tune resonances of WGMs at MHz precision with an external probe. Such a probe remotely transfers heat through a gap from an optical microcavity, effectively tuning its resonances by thermal-optic nonlinearity. Moreover, we explore this unique technique in microcavity nonlinear optics, demonstrating the generation of a tunable OFC and backward stimulated Brillouin scattering with variable beating frequencies. This technique addresses the core problem of WGM microcavity's fine-tu..."
+      },
+      {
+        "paperId": "af89991612eb839dbc35127cf13ddc64be2ffa6a",
+        "externalIds": {
+          "MAG": "2946044700",
+          "ArXiv": "1905.07736",
+          "CorpusId": 159041301
+        },
+        "title": "Slow and fast light enhanced light drag in a moving microcavity",
+        "year": 2019,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.07736, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "2155436929",
+            "name": "Yao Chen"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Fizeau experiment, inspiring Einstein's special theory of relativity, reveals a small dragging effect of light inside a moving medium. Dispersion can enhance such light drag according to Lorentz's predication. Here we experimentally demonstrate slow and fast light enhanced light drag in a moving optical microcavity through stimulated Brillouin scattering induced transparency and absorption. The strong dispersion provides an enhancement factor up to ~10^4, greatly reducing the system size down to the micrometer range. These results may offer a unique platform for a compact, integrated solution to motion sensing and ultrafast signal processing applications."
+      },
+      {
+        "paperId": "c1cf669693c1ccd8d78751d6ceeaad88fe3af50b",
+        "externalIds": {
+          "MAG": "2954562555",
+          "DOI": "10.1039/c9nr04906a",
+          "CorpusId": 195872469,
+          "PubMed": "31290520"
+        },
+        "title": "All-optical tunable plasmonic nano-aggregations for surface-enhanced Raman scattering.",
+        "year": 2019,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c9nr04906a?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c9nr04906a, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "3335247",
+            "name": "Wei Liu"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "1604960501",
+            "name": "Yuehan Liu"
+          },
+          {
+            "authorId": "1520596283",
+            "name": "Zhihao Zhou"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Interparticle forces play a crucial role in nanoparticle-based nanoscience and nanoengineering for synthesizing new materials, manipulating nanoscale structures, understanding biological processes and ultrasensitive sensing. Complicated by the fluid-dynamical and chemical nature of the liquid environment of nanoparticles, previous attempts are limited to electromagnetic and chemical methods. Alternatively, optically induced forces provide a convenient and fabrication-free route to manipulate nanoparticles at the nanoscale. Here we demonstrate a new double laser trapping scheme for metallic nano-aggregation by inducing strong near-field optical interparticle forces without any chemical agents or complicated fabrication processes. These induced optical forces arising from strong localized plasmon resonance strongly depend on the interparticle separation well beyond the diffraction limit and the polarization of the incident laser field. We examine such sub-resolved interparticle separation in trapped nanoaggregates by measuring surface-enhanced Raman scattering, and further demonstrate the single-molecule sensitivity by implementing such nanostructures. This new technique opens a new avenue for all-optical manipulation of nanomaterials as well as ultra-sensitive bio-chemical sensing applications."
+      },
+      {
+        "paperId": "d1ddb60770e58259ddd9acc85888515935233f5c",
+        "externalIds": {
+          "MAG": "2920924516",
+          "DOI": "10.1364/AO.58.002350",
+          "CorpusId": 127121340,
+          "PubMed": "31044932"
+        },
+        "title": "Resolution-enhanced imaging through scattering media by high-order correlation.",
+        "year": 2019,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/AO.58.002350?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/AO.58.002350, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1604960501",
+            "name": "Yuehan Liu"
+          },
+          {
+            "authorId": "2146072155",
+            "name": "Lei Chen"
+          },
+          {
+            "authorId": "46641573",
+            "name": "W. Liu"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Super-resolution optical imaging is a rapidly emerging technology enabling many applications. Recently, correlation imaging has shown its capability in imaging beyond the diffraction limit, relying on quantum and statistical properties of light. High-order correlation imaging can further enhance resolution, however, at the expense of complicated algorithms. Here, we experimentally demonstrate a resolution-enhanced method of imaging through scattering media by exploiting high-order correlation of fluorescence light. Based on this method, individual fluorophores' temporal fluctuations are recorded and computed for their distinguished high-order correlations that enable super-resolution. Special designed time sequences are chosen to reduce computation time and memory. Such high-order correlation imaging exhibits reliable performance through scattering media with significant resolution enhancement and background noise reduction. This efficient imaging method paves the way for new biomedical applications."
+      },
+      {
+        "paperId": "b91f4fe046b24b84a1272bf4493927745fb51011",
+        "externalIds": {
+          "MAG": "2903885291",
+          "ArXiv": "1812.08372",
+          "CorpusId": 119513120
+        },
+        "title": "Passive thermal fine-tuning of whispering gallery mode for nonlinear optics in a microcavity",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1812.08372, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "12223801",
+            "name": "Fangxing Zhang"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Whispering gallery mode (WGM) microcavities strongly enhance nonlinear optical processes like optical frequency comb, Raman scattering and optomechanics, which nowadays enable cutting-edge applications in microwave synthesis, optical sensing spectroscopy, and integrated photonics. Yet, tunability of their resonances, mostly via coarse and complicated mechanism through temperature, electrical or mechanical means, still poses a major challenge for precision applications as above. Here we introduce a new passive scheme to finely tune resonances of WGMs at MHz precision with an external probe. Such probe remotely transfers heat through a gap from an optical microcavity, effectively tuning its resonances by thermal-optic nonlinearity. Moreover, we explore this unique technique in microcavity nonlinear optics, demonstrating the generation of a tunable optical frequency comb and backward stimulated Brillouin scattering with variable beating frequencies. This new technique addresses the core problem of WGM microcavity's fine-tuning, paving the way for important applications like spectroscopy and frequency synthesis."
+      },
+      {
+        "paperId": "3a8bc8ea0c1864e0409b5aaa667ad368a36b28ff",
+        "externalIds": {
+          "MAG": "2735476058",
+          "DOI": "10.1364/NLO.2017.NM1A.3",
+          "CorpusId": 126003784
+        },
+        "title": "Observation of Transient Nonlinear Dynamics of Optical Frequency Comb in a Microcavity",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/NLO.2017.NM1A.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/NLO.2017.NM1A.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "2701147",
+            "name": "L. Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3f26f67598bc3a2a6f683c97e1c5394f1a319ca7",
+        "externalIds": {
+          "MAG": "2760097812",
+          "DOI": "10.1364/OE.25.024272",
+          "CorpusId": 46863784,
+          "PubMed": "29041372"
+        },
+        "title": "Subwavelength imaging by a nonlinear negative refraction lens through four wave mixing.",
+        "year": 2017,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.25.024272",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.25.024272?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.25.024272, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "145131477",
+            "name": "Yan Kong"
+          },
+          {
+            "authorId": "47357487",
+            "name": "Shumei Gao"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "We propose a new approach for subwavelength imaging using a nonlinear negative refraction lens based on four wave mixing process. Here a thin metal film is implemented as the nonlinear negative refraction lens to bend the incident signal waves to negatively refracted FWM ones according to the partial phase matching along its surface. The imaging process can be described by the nonlinear optical transfer function over the entire spatial spectra including the evanescent ones. Analytical calculations and numerical simulations are performed to demonstrate the capability of such imaging. Compared with the existing techniques, our method works on non-resonant condition over a broad range of spectrum, therefore, it may open up a new avenue for super-resolution imaging applications."
+      },
+      {
+        "paperId": "4f92c38f7208bfcd6ed887718ace0b40ad4ee1fd",
+        "externalIds": {
+          "ArXiv": "1703.10876",
+          "MAG": "3098818359",
+          "DOI": "10.1364/OE.25.031140",
+          "CorpusId": 46738703,
+          "PubMed": "29245791"
+        },
+        "title": "Observation of gain spiking of optical frequency comb in a microcavity.",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.25.031140",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1703.10876, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "49725946",
+            "name": "Tian Qin"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "2701147",
+            "name": "L. Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Optical frequency combs are crucial for both fundamental science and applications that demand a wide frequency range and ultra-high resolution. Recent advances in optical frequency combs based on the nonlinear Kerr effect in microcavities have opened up new opportunities with such compact platforms. Although optical frequency combs have previously been well studied in the steady state, some fundamental perspectives such as nonlinear phase modulation during comb generations are yet explored. Here we demonstrate transient nonlinear dynamics during the formation of optical frequency combs inside a Kerr microcavity. We show that gain spiking forms due to nonlinear phase modulation causing comb lines' self-detuning from nearby cavity resonances, which provides one key mechanism to stabilize optical frequency combs. Moreover, we have observed nonlinear beating by injecting an external probe to examine nonlinear cross-phase modulation between comb lines. These nonlinear dynamics reveal the hidden features of self-stabilization and cross modulation during transient comb generations, which may enable new applications in mode-locking comb and tunable comb generation in microcavities."
+      },
+      {
+        "paperId": "a38eb1967bafe354fc6ab282629d9c24ddc9d89d",
+        "externalIds": {
+          "MAG": "2603843197",
+          "DOI": "10.1088/1555-6611/aa637b",
+          "CorpusId": 53658436
+        },
+        "title": "Femtosecond OPO based on MgO:PPLN synchronously pumped by a 532 nm fiber laser",
+        "year": 2017,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1555-6611/aa637b?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1555-6611/aa637b, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "145131477",
+            "name": "Yan Kong"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a45eb7a1a1ab8c5a056b1646f08d58e60b4a4fc3",
+        "externalIds": {
+          "MAG": "2582554023",
+          "DOI": "10.1021/acssensors.6b00795",
+          "CorpusId": 26225899,
+          "PubMed": "28723149"
+        },
+        "title": "Cyclewise Operation of Printed MoS2 Transistor Biosensors for Rapid Biomolecule Quantification at Femtomolar Levels.",
+        "year": 2017,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acssensors.6b00795?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acssensors.6b00795, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "16285655",
+            "name": "B. Ryu"
+          },
+          {
+            "authorId": "6468565",
+            "name": "Hongsuk Nam"
+          },
+          {
+            "authorId": "4698931",
+            "name": "B. Oh"
+          },
+          {
+            "authorId": "11977706",
+            "name": "Yujing Song"
+          },
+          {
+            "authorId": "1819752",
+            "name": "Pengyu Chen"
+          },
+          {
+            "authorId": "8108838",
+            "name": "Younggeun Park"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2436543",
+            "name": "K. Kurabayashi"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ab9c16973260ff67bbcc1012afbf50dda83db49c",
+        "externalIds": {
+          "MAG": "2613760894",
+          "DOI": "10.1088/1555-6611/aa6e7f",
+          "CorpusId": 125868163
+        },
+        "title": "Optical velocimeter by second order correlation",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1555-6611/aa6e7f?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1555-6611/aa6e7f, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103694607",
+            "name": "Yaji Suo"
+          },
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "2124907752",
+            "name": "Dan Xu"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2190bf2a89742876e20bfdcbdc32e7af3e4a6b43",
+        "externalIds": {
+          "MAG": "2551782036",
+          "DOI": "10.1116/1.4967748",
+          "CorpusId": 137965930
+        },
+        "title": "Nanofluidic flow assisted assembly of dispersed plasmonic nanostructures into shallow nanochannel sensors",
+        "year": 2016,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1116/1.4967748?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1116/1.4967748, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6468565",
+            "name": "Hongsuk Nam"
+          },
+          {
+            "authorId": "21638617",
+            "name": "J. Yoon"
+          },
+          {
+            "authorId": "118458892",
+            "name": "H. Izuoka"
+          },
+          {
+            "authorId": "4698931",
+            "name": "B. Oh"
+          },
+          {
+            "authorId": "2436543",
+            "name": "K. Kurabayashi"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5f0c3495b705ac0ea8ec3117b6476c22e3608fcc",
+        "externalIds": {
+          "MAG": "2554992122",
+          "DOI": "10.1109/PIERS.2016.7734804",
+          "CorpusId": 35944175
+        },
+        "title": "Time-reversed nonlinear optical wave mixing",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PIERS.2016.7734804?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PIERS.2016.7734804, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b97f02e65d32d7319ef607464a351c90de92a8b0",
+        "externalIds": {
+          "MAG": "2288929942",
+          "DOI": "10.1364/JOSAB.33.000105",
+          "CorpusId": 123700475
+        },
+        "title": "Phase-controlled two-wave mixing in a moving grating",
+        "year": 2016,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/JOSAB.33.000105?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/JOSAB.33.000105, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "48272270",
+            "name": "Ce Shang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e38b128a63bb3eb02943625be72424b084b750c2",
+        "externalIds": {
+          "MAG": "2300855318",
+          "DOI": "10.1117/12.2211622",
+          "CorpusId": 124112284
+        },
+        "title": "Observation of optically induced transparency in a micro-cavity",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2211622?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2211622, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ee1e5ba866e3810ad6c90c6c2586abcf69cb07b5",
+        "externalIds": {
+          "MAG": "2297926544",
+          "ArXiv": "1603.05624",
+          "CorpusId": 119105777
+        },
+        "title": "Pseudo-Hermitian Transition in Degenerate Nonlinear Four-Wave Mixing",
+        "year": 2016,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1603.05624, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2701147",
+            "name": "L. Ge"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "We show that degenerate four-wave mixing (FWM) in nonlinear optics can be described by an effective Hamiltonian that is pseudo-Hermitian, which enables a transition between a pseudo-Hermitian phase with real eigenvalues and a broken pseudo-Hermitian phase with complex conjugate eigenvalues. While bearing certain similarity to that in Parity-Time symmetric systems, this transition is in stark contrast because of the absence of gain and loss in the effective Hamiltonian. The latter is real after factoring out the system decay, and the onset of non-Hermiticity in degenerate FWM is due to the total phase change of the signal wave and the idler wave. This property underlines the intrinsic coherence in FWM, which opens the door to probe quantum implications of exceptional points."
+      },
+      {
+        "paperId": "0412e995fe3506b5662747adec1d201d73fef080",
+        "externalIds": {
+          "MAG": "2294518833",
+          "CorpusId": 124026846
+        },
+        "title": "Optically Induced Transparency",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "6942540",
+            "name": "Zhenhua Shen"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0eea1029ec5fa16e5017b96725505e7f38de9410",
+        "externalIds": {
+          "CorpusId": 207995989
+        },
+        "title": "Observation of Optically Induced Transparency",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0f309e4f02fa663025819fc331a912e701f2893b",
+        "externalIds": {
+          "MAG": "3101233674",
+          "ArXiv": "1512.08615",
+          "DOI": "10.1063/1.4948974",
+          "CorpusId": 118540392
+        },
+        "title": "Nonlinear negative refraction by difference frequency generation",
+        "year": 2015,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/1512.08615",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1512.08615, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "102536811",
+            "name": "Dongyi Shen"
+          },
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Negative refraction has attracted much interest for its promising capability in imaging applications. Such an effect can be implemented by negative index meta-materials, however, which are usually accompanied by high loss and demanding fabrication processes. Recently, alternative nonlinear approaches like phase conjugation and four wave mixing have shown advantages of low-loss and easy-to-implement, but associated problems like narrow accepting angles can still halt their practical applications. Here, we demonstrate theoretically and experimentally a scheme to realize negative refraction by nonlinear difference frequency generation with wide tunability, where a thin Beta barium borate slice serves as a negative refraction layer bending the input signal beam to the idler beam at a negative angle. Furthermore, we realize optical focusing effect using such nonlinear negative refraction, which may enable many potential applications in imaging science."
+      },
+      {
+        "paperId": "2d0b97d5598d74fd84dc0bdc8f291a0239b4784b",
+        "externalIds": {
+          "MAG": "2313815301",
+          "DOI": "10.1364/NLO.2015.NF2A.4",
+          "CorpusId": 124716388
+        },
+        "title": "Metal-Free Optical-Controllable Lens by Nonlinear Negative Refraction",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/NLO.2015.NF2A.4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/NLO.2015.NF2A.4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3a1b55dab47b24d95fccc36cab66821c2dc40ffa",
+        "externalIds": {
+          "MAG": "365642850",
+          "PubMedCentral": "4444958",
+          "DOI": "10.1038/srep10546",
+          "CorpusId": 2430706,
+          "PubMed": "26014289"
+        },
+        "title": "Multiple MoS2 Transistors for Sensing Molecule Interaction Kinetics",
+        "year": 2015,
+        "citationCount": 70,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/srep10546.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4444958, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6468565",
+            "name": "Hongsuk Nam"
+          },
+          {
+            "authorId": "4698931",
+            "name": "B. Oh"
+          },
+          {
+            "authorId": "1819752",
+            "name": "Pengyu Chen"
+          },
+          {
+            "authorId": "116014026",
+            "name": "Mikai Chen"
+          },
+          {
+            "authorId": "33669170",
+            "name": "Sungjin Wi"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2436543",
+            "name": "K. Kurabayashi"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          }
+        ],
+        "abstract": "Atomically layered transition metal dichalcogenides (TMDCs) exhibit a significant potential to enable next-generation low-cost transistor biosensors that permit single-molecule-level quantification of biomolecules. To realize such potential biosensing capability, device-oriented research is needed for calibrating the sensor responses to enable the quantification of the affinities/kinetics of biomolecule interactions. In this work, we demonstrated MoS2-based transistor biosensors capable of detecting tumor necrosis factor – alpha (TNF-α) with a detection limit as low as 60 fM. Such a detection limit was achieved in both linear and subthreshold regimes of MoS2 transistors. In both regimes, all sets of transistors exhibited consistent calibrated responses with respect to TNF-α concentration and they resulted in a standard curve, from which the equilibrium constant of the antibody-(TNF-α) pair was extracted to be KD = 369 ± 48 fM. Based on this calibrated sensor model, the time-dependent binding kinetics was also measured and the association/dissociation rates of the antibody-(TNF-α) pair were extracted to be (5.03 ± 0.16) × 108 M−1s−1 and (1.97 ± 0.08) × 10−4 s−1, respectively. This work advanced the critical device physics for leveraging the excellent electronic/structural properties of TMDCs in biosensing applications as well as the research capability in analyzing the biomolecule interactions with fM-level sensitivities."
+      },
+      {
+        "paperId": "79e163c83b62d782d88a2ac04fe59ab26120d6b7",
+        "externalIds": {
+          "MAG": "2312636020",
+          "DOI": "10.1364/NLO.2015.NTH2A.3",
+          "CorpusId": 124918343
+        },
+        "title": "Observation of Optically Induced Transparency in a Microcavity",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/NLO.2015.NTH2A.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/NLO.2015.NTH2A.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "6942540",
+            "name": "Zhenhua Shen"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c5ff2c93e350c70803b3afc0bdb3d855cc3ee7d1",
+        "externalIds": {
+          "ArXiv": "1504.03491",
+          "PubMedCentral": "6059932",
+          "MAG": "2783559279",
+          "DOI": "10.1038/lsa.2016.72",
+          "CorpusId": 52131124,
+          "PubMed": "30167162"
+        },
+        "title": "Optically induced transparency in a micro-cavity",
+        "year": 2015,
+        "citationCount": 63,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/lsa201672.pdf",
+          "status": "GOLD",
+          "license": "CCBYNCSA",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1504.03491, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "32020186",
+            "name": "Jianfan Yang"
+          },
+          {
+            "authorId": "6942540",
+            "name": "Zhenhua Shen"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "Electromagnetically induced transparency has the unique ability to optically control transparency windows with low light in atomic systems. However, its practical applications in quantum physics and information science are limited due to rigid experimental requirements. Here we demonstrate a new mechanism of optically induced transparency in a micro-cavity by introducing a four-wave mixing gain to nonlinearly couple two separated resonances of the micro-cavity in an ambient environment. A signature Fano-like resonance was observed owing to the nonlinear interference of the two coupled resonances. Moreover, we show that the unidirectional gain of the four-wave mixing can lead to the remarkable effect of non-reciprocal transmission at the transparency windows. Optically induced transparency may offer a unique platform for a compact, integrated solution to all-optical and quantum information. Scientists have used light to make a micro-cavity transparent to light, which may lead to compact components for all-optical processing. Since its discovery in 1991, the phenomenon of electromagnetically induced transparency in atomic systems has generated much excitement due to its potential for all-optical and quantum information processing. But it is hard to incorporate in chips because it generally uses atoms in the gaseous phase. Now, Wenjie Wan at Shanghai Jiao Tong University in China and co-workers in China and the United States have realized the equivalent effect—optically induced transparency (OIT) —in a micro-cavity by using a nonlinear optical effect known as four-wave mixing. The researchers anticipate that OIT may offer a new avenue for compact all-optical and quantum information processing."
+      },
+      {
+        "paperId": "96c01fa9d3f1e0c90043490721ada2ee9b39e5d8",
+        "externalIds": {
+          "MAG": "1993318746",
+          "DOI": "10.1364/JOSAB.31.001533",
+          "CorpusId": 32281967
+        },
+        "title": "Terahertz wave generation by plasmonic-enhanced difference-frequency generation",
+        "year": 2014,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/JOSAB.31.001533?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/JOSAB.31.001533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145537181",
+            "name": "Yuanxun Ge"
+          },
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "6942540",
+            "name": "Zhenhua Shen"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce126a9589c0ab6df56307ab639a855bb78f91a8",
+        "externalIds": {
+          "MAG": "2953267354",
+          "ArXiv": "1411.6325",
+          "PubMedCentral": "4493703",
+          "DOI": "10.1038/srep11892",
+          "CorpusId": 3237934,
+          "PubMed": "26149952"
+        },
+        "title": "Dielectric Optical-Controllable Magnifying Lens by Nonlinear Negative Refraction",
+        "year": 2014,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/srep11892.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1411.6325, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "48272270",
+            "name": "Ce Shang"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "6292800",
+            "name": "Xiaogan Liang"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "A simple optical lens plays an important role for exploring the microscopic world in science and technology by refracting light with tailored spatially varying refractive indices. Recent advancements in nanotechnology enable novel lenses, such as, superlens and hyperlens, with sub-wavelength resolution capabilities by specially designed materials’ refractive indices with meta-materials and transformation optics. However, these artificially nano- or micro-engineered lenses usually suffer high losses from metals and are highly demanding in fabrication. Here, we experimentally demonstrate, for the first time, a nonlinear dielectric magnifying lens using negative refraction by degenerate four-wave mixing in a plano-concave glass slide, obtaining magnified images. Moreover, we transform a nonlinear flat lens into a magnifying lens by introducing transformation optics into the nonlinear regime, achieving an all-optical controllable lensing effect through nonlinear wave mixing, which may have many potential applications in microscopy and imaging science."
+      },
+      {
+        "paperId": "f753d99dde71276dfb1720c176f0421abb7df236",
+        "externalIds": {
+          "MAG": "1996720557",
+          "ArXiv": "1405.4959",
+          "DOI": "10.1117/12.2060998",
+          "CorpusId": 9565337,
+          "PubMed": "25479522"
+        },
+        "title": "Metal-free flat lens using negative refraction by nonlinear four-wave mixing",
+        "year": 2014,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1405.4959",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1405.4959, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47470458",
+            "name": "Jianjun Cao"
+          },
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "49771700",
+            "name": "Yaming Feng"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": "A perfect lens with unlimited resolution has always posed a challenge to both theoretical and experimental physicists. Recent developments in optical meta-materials promise an attractive approach towards perfect lenses using negative refraction to overcome the diffraction limit, improving resolution. However, those artificially engineered meta-materials usually company by high losses from metals and are extremely difficult to fabricate. An alternative proposal on using negative refraction by four-wave mixing has attracted much interests recently, though most of existing experiments still require metals and none of them has been implemented for an optical lens. Here we experimentally demonstrate a metalfree flat lens for the first time using negative refraction by degenerate four-wave mixing with a simple thin glass slide. We realize optical lensing utilizing a nonlinear refraction law, which may have potential applications in infrared microscopy and super-resolution imaging."
+      },
+      {
+        "paperId": "9d142683ba5f35e7e773dcea03548e5675220b50",
+        "externalIds": {
+          "MAG": "2306828932",
+          "CorpusId": 124766366
+        },
+        "title": "Time-reversed wave mixing in nonlinear",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "4345742",
+            "name": "Huaijin Ren"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dbc8af08b1085e90f778702599551a43a50aa281",
+        "externalIds": {
+          "MAG": "2045076032",
+          "ArXiv": "1301.2882",
+          "PubMedCentral": "3832849",
+          "DOI": "10.1038/srep03245",
+          "CorpusId": 17273388,
+          "PubMed": "24247906"
+        },
+        "title": "Time-reversed wave mixing in nonlinear optics",
+        "year": 2013,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/srep03245.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1301.2882, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "4345742",
+            "name": "Huaijin Ren"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          }
+        ],
+        "abstract": "Time-reversal symmetry is important to optics. Optical processes can run in a forward or backward direction through time when such symmetry is preserved. In linear optics, a time-reversed process of laser emission can enable total absorption of coherent light fields inside an optical cavity of loss by time-reversing the original gain medium. Nonlinearity, however, can often destroy such symmetry in nonlinear optics, making it difficult to study time-reversal symmetry with nonlinear optical wave mixings. Here we demonstrate time-reversed wave mixings for optical second harmonic generation (SHG) and optical parametric amplification (OPA) by exploring this well-known but underappreciated symmetry in nonlinear optics. This allows us to observe the annihilation of coherent beams. Our study offers new avenues for flexible control in nonlinear optics and has potential applications in efficient wavelength conversion, all-optical computing."
+      },
+      {
+        "paperId": "f20e33cb021d46192b11d34118f34abc5bd6fb9f",
+        "externalIds": {
+          "MAG": "2046422665",
+          "DOI": "10.1117/12.2007174",
+          "CorpusId": 122015750
+        },
+        "title": "Coherent perfect absorption in nonlinear optics",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2007174?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2007174, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "14688725",
+            "name": "Yuanlin Zheng"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "123655458",
+            "name": "Xianfeng Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4b6950e21b4db490e24ca9194f1f60227fdc08b0",
+        "externalIds": {
+          "CorpusId": 51846793
+        },
+        "title": "Abstract Submitted for the MAR07 Meeting of The American Physical Society Degenerate four-wave mixing with defocusing nonlinearity JASON FLEISCHER,",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7cdf4c9bfddc638238b1c0023299817227bb4fcb",
+        "externalIds": {
+          "MAG": "94366703",
+          "DOI": "10.1007/978-1-4614-3538-9_9",
+          "CorpusId": 116409428
+        },
+        "title": "Spatially Dispersive Shock Waves in Nonlinear Optics",
+        "year": 2012,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-4614-3538-9_9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-4614-3538-9_9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "11636d8cfac80493430fd8c0d8012eca85352e51",
+        "externalIds": {
+          "MAG": "2087513617",
+          "DOI": "10.1063/1.3619840",
+          "CorpusId": 32266760
+        },
+        "title": "Morphology-induced plasmonic resonances in silver-aluminum alloy thin films",
+        "year": 2011,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.3619840?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.3619840, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "16101643",
+            "name": "S. Auer"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "143713761",
+            "name": "Xu Huang"
+          },
+          {
+            "authorId": "24569807",
+            "name": "A. Ramirez"
+          },
+          {
+            "authorId": "144468751",
+            "name": "H. Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "72e9e13632b28a42444de5e8a0a4b5352e1776a7",
+        "externalIds": {
+          "MAG": "2024786641",
+          "DOI": "10.1126/science.1200735",
+          "CorpusId": 206531272,
+          "PubMed": "21330539"
+        },
+        "title": "Time-Reversed Lasing and Interferometric Control of Absorption",
+        "year": 2011,
+        "citationCount": 729,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1126/science.1200735?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1126/science.1200735, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "145313812",
+            "name": "Y. Chong"
+          },
+          {
+            "authorId": "2054614451",
+            "name": "Lipeng Ge"
+          },
+          {
+            "authorId": "2585601",
+            "name": "H. Noh"
+          },
+          {
+            "authorId": "2160588",
+            "name": "A. Stone"
+          },
+          {
+            "authorId": "144468751",
+            "name": "H. Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e75472c19cd4239ea59c4f2eee18e4a1ce008f55",
+        "externalIds": {
+          "MAG": "2159510848",
+          "DOI": "10.1364/QELS.2011.QTHS6",
+          "CorpusId": 17212020
+        },
+        "title": "Time-reversed lasing and control of absorption in a two-channel coherent perfect absorber",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/QELS.2011.QTHS6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/QELS.2011.QTHS6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2147395544",
+            "name": "Y. Chong"
+          },
+          {
+            "authorId": "2701147",
+            "name": "L. Ge"
+          },
+          {
+            "authorId": "2585601",
+            "name": "H. Noh"
+          },
+          {
+            "authorId": "2160588",
+            "name": "A. Stone"
+          },
+          {
+            "authorId": "144468751",
+            "name": "H. Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4766de6145cfbf597eb00e4630d4b73ea82237cc",
+        "externalIds": {
+          "MAG": "2018022886",
+          "DOI": "10.1364/OL.35.002819",
+          "CorpusId": 35545793,
+          "PubMed": "20717468"
+        },
+        "title": "Diffraction from an edge in a self-focusing medium.",
+        "year": 2010,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.35.002819?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.35.002819, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "9454279",
+            "name": "D. Dylov"
+          },
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "47a107e7d5cee3592a93bce4b8df584ac7692e97",
+        "externalIds": {
+          "MAG": "2053702532",
+          "DOI": "10.1364/FIO.2010.PDPC11",
+          "CorpusId": 121250786
+        },
+        "title": "Observation of Two-Port Coherent Perfect Absorber",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2010.PDPC11?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2010.PDPC11, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "145313812",
+            "name": "Y. Chong"
+          },
+          {
+            "authorId": "2701147",
+            "name": "L. Ge"
+          },
+          {
+            "authorId": "2585601",
+            "name": "H. Noh"
+          },
+          {
+            "authorId": "2160588",
+            "name": "A. Stone"
+          },
+          {
+            "authorId": "144468751",
+            "name": "H. Cao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4ca6c93e04661d4e8b67613c8b3761cd92fa38c1",
+        "externalIds": {
+          "MAG": "155511239",
+          "CorpusId": 118432393
+        },
+        "title": "Optical hydrodynamics: A shock wave perspective",
+        "year": 2010,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2ec6ba12c1e2c2db3a74f2814e070f14d4bb9507",
+        "externalIds": {
+          "MAG": "2109181773",
+          "DOI": "10.1364/IQEC.2009.ITHM5",
+          "CorpusId": 38092898
+        },
+        "title": "Dispersive shock waves with negative pressure",
+        "year": 2009,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/IQEC.2009.ITHM5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/IQEC.2009.ITHM5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "9454279",
+            "name": "D. Dylov"
+          },
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "60e083dbb0feb47a276893082f4c49823eeb2ecc",
+        "externalIds": {
+          "MAG": "2157738169",
+          "DOI": "10.1364/CLEO.2009.CTUHH2",
+          "CorpusId": 21039240,
+          "PubMed": "20366886"
+        },
+        "title": "Wave tunneling and hysteresis in nonlinear junctions",
+        "year": 2009,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/CLEO.2009.CTUHH2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/CLEO.2009.CTUHH2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2282484",
+            "name": "Stefan Muenzel"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "baafe70424fd55cd634567f79a3827ff0e37a45d",
+        "externalIds": {
+          "MAG": "2329273812",
+          "DOI": "10.1364/FIO.2009.FMF1",
+          "CorpusId": 125053556
+        },
+        "title": "Nonlinear diffraction from a straight edge",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2009.FMF1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2009.FMF1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "9454279",
+            "name": "D. Dylov"
+          },
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f643d6249501b50d859a4cdfc8bae2822712b36e",
+        "externalIds": {
+          "MAG": "1980707168",
+          "DOI": "10.1038/NPHOTON.2009.29",
+          "CorpusId": 53352706
+        },
+        "title": "Imaging through nonlinear media using digital holography",
+        "year": 2009,
+        "citationCount": 116,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/NPHOTON.2009.29?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/NPHOTON.2009.29, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "09655a781b5a9846394b8fb173d3745e102ab14d",
+        "externalIds": {
+          "MAG": "2170100564",
+          "DOI": "10.1109/QELS.2008.4553072",
+          "CorpusId": 35046594
+        },
+        "title": "Optical shock waves on a partially-incoherent background",
+        "year": 2008,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/QELS.2008.4553072?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/QELS.2008.4553072, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "9454279",
+            "name": "D. Dylov"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4be10448c3332ff2204700fce8fa7b94915a0261",
+        "externalIds": {
+          "MAG": "2106522661",
+          "DOI": "10.1109/CLEO.2008.4551319",
+          "CorpusId": 10995310
+        },
+        "title": "Digital reconstruction of nonlinear beam propagation",
+        "year": 2008,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLEO.2008.4551319?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLEO.2008.4551319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "72dc1edc0f1ab549fa974d51cbd36c48a48f388d",
+        "externalIds": {
+          "MAG": "2013001617",
+          "DOI": "10.1364/FIO.2008.FTHD4",
+          "CorpusId": 120919128
+        },
+        "title": "Nonlinear wave scattering by small barrier potentials",
+        "year": 2008,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2008.FTHD4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2008.FTHD4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "5628760",
+            "name": "A. Avidan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "905b5a1d66b29e82f02df8ad888ee33afbe17443",
+        "externalIds": {
+          "MAG": "1976756140",
+          "DOI": "10.1364/DH.2008.PDPJMA3",
+          "CorpusId": 120515447
+        },
+        "title": "Digital Reconstruction of Optical Fields in Nonlinear Media",
+        "year": 2008,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/DH.2008.PDPJMA3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/DH.2008.PDPJMA3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4457a381b5a2ebbd7c6eca44db32e9e2f3d80b91",
+        "externalIds": {
+          "MAG": "1623261995",
+          "CorpusId": 118843671
+        },
+        "title": "Dispersive, superfluid-like shock waves in optics",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "50cb517249e169e6650808c8760a8aeee8c45cf8",
+        "externalIds": {
+          "MAG": "2060726625",
+          "DOI": "10.1103/PHYSREVLETT.99.223901",
+          "CorpusId": 19824898,
+          "PubMed": "18233285"
+        },
+        "title": "Dispersive shock waves in nonlinear arrays.",
+        "year": 2007,
+        "citationCount": 55,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVLETT.99.223901?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVLETT.99.223901, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "53daa4fe43539969e607320300bd860a52548ee8",
+        "externalIds": {
+          "MAG": "2010390496",
+          "DOI": "10.1364/OL.32.001668",
+          "CorpusId": 39438635,
+          "PubMed": "17572741"
+        },
+        "title": "Forward four-wave mixing with defocusing nonlinearity.",
+        "year": 2007,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.32.001668?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.32.001668, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8ee472b025a98289fe942345d79ec7eb2b9b79f4",
+        "externalIds": {
+          "MAG": "1963751515",
+          "ArXiv": "0707.1910",
+          "DOI": "10.1038/nphys486",
+          "CorpusId": 10503120
+        },
+        "title": "Dispersive, superfluid-like shock waves in nonlinear optics: Properties & interactions",
+        "year": 2007,
+        "citationCount": 299,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/0707.1910",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/0707.1910, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": "We experimentally demonstrate dispersive optical shock waves in ID and 21), characterize their nonlinear properties, and observe the complex interactions when two such shocks collide."
+      },
+      {
+        "paperId": "9494d779900c82631b555b001062bdc386ad6e9d",
+        "externalIds": {
+          "MAG": "2078636777",
+          "ArXiv": "0707.1911",
+          "DOI": "10.1364/OL.32.002930",
+          "CorpusId": 35975422,
+          "PubMed": "17938656"
+        },
+        "title": "Dispersive shock waves with nonlocal nonlinearity.",
+        "year": 2007,
+        "citationCount": 65,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/0707.1911",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/0707.1911, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "49322014",
+            "name": "Can Sun"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": "We consider dispersive optical shock waves in nonlocal nonlinear media. Experiments are performed using spatial beams in a thermal liquid cell, and results agree with a hydrodynamic theory of propagation."
+      },
+      {
+        "paperId": "97f10d4a18e2ddbd44171e3a9edc55d03c1955cf",
+        "externalIds": {
+          "MAG": "1972088628",
+          "DOI": "10.1109/CLEO.2007.4452628",
+          "CorpusId": 35279306
+        },
+        "title": "Degenerate four-wave mixing with defocusing nonlinearity",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLEO.2007.4452628?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLEO.2007.4452628, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b031192580e2a5dcf735487c4142d84a7b15ad11",
+        "externalIds": {
+          "MAG": "2279255375",
+          "DOI": "10.1364/BGPP.2007.JMD28",
+          "CorpusId": 124307247
+        },
+        "title": "Dispersive Shock Waves in Nonlocal Nonlinear Media",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/BGPP.2007.JMD28?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/BGPP.2007.JMD28, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "27080596",
+            "name": "C. Barsi"
+          },
+          {
+            "authorId": "49322014",
+            "name": "Can Sun"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e57588aac0ff8022d3f58916b10f3804368d9ffd",
+        "externalIds": {
+          "MAG": "1967284303",
+          "DOI": "10.1364/NP.2007.NWB5",
+          "CorpusId": 120997985
+        },
+        "title": "Lattice Shock Waves in Nonlinear Waveguide Arrays",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/NP.2007.NWB5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/NP.2007.NWB5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e5b86139d89d161884d4ba9aeb1df8331c5e4976",
+        "externalIds": {
+          "MAG": "2084859475",
+          "DOI": "10.1364/NP.2007.NWB4",
+          "CorpusId": 123301573
+        },
+        "title": "Nonlinear Optical Shock Waves: Properties and Interactions",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/NP.2007.NWB4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/NP.2007.NWB4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ec17bd7f1c2c6125d40175e7e9916f948ce66209",
+        "externalIds": {
+          "MAG": "2328194992",
+          "DOI": "10.1364/BGPP.2007.JMD29",
+          "CorpusId": 124590191
+        },
+        "title": "Forward Four-Wave Mixing With Defocusing Nonlinearity",
+        "year": 2007,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/BGPP.2007.JMD29?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/BGPP.2007.JMD29, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4441501",
+            "name": "Shu Jia"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "212820cb0513f0378aa010fe96cf80d72495f141",
+        "externalIds": {
+          "MAG": "2101967309",
+          "DOI": "10.1109/CLEO.2006.4628872",
+          "CorpusId": 43189143
+        },
+        "title": "Superfluid-like shock waves in nonlinear optics",
+        "year": 2006,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLEO.2006.4628872?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLEO.2006.4628872, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "84f946be38c0ed9a49b2e755f755e18c72aac62e",
+        "externalIds": {
+          "MAG": "1639293160",
+          "CorpusId": 117321110
+        },
+        "title": "All-optical modeling of superfluid shock waves",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2411008",
+            "name": "J. Fleischer"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ec1e321dcdf4ed30e766416314815600f5a63df",
+        "externalIds": {
+          "MAG": "2536873509",
+          "DOI": "10.1109/COS.2003.1278204",
+          "CorpusId": 138544266
+        },
+        "title": "Single order resonances of square micro-pillar cavities by prism coupling",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/COS.2003.1278204?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/COS.2003.1278204, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46900766",
+            "name": "Ho Lee"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "21721413",
+            "name": "A. Poon"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ff0e56e6d702cdb55e2e99a76510855d9325903d",
+        "externalIds": {
+          "MAG": "2334767650",
+          "DOI": "10.1364/FIO.2003.MH2",
+          "CorpusId": 124316191
+        },
+        "title": "Angle-resolved prism coupling to whispering-gallery modes of a square micro-pillar cavity",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2003.MH2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2003.MH2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46900766",
+            "name": "Ho Lee"
+          },
+          {
+            "authorId": "98739438",
+            "name": "N. Ma"
+          },
+          {
+            "authorId": "25087362",
+            "name": "W. Wan"
+          },
+          {
+            "authorId": "21721413",
+            "name": "A. Poon"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

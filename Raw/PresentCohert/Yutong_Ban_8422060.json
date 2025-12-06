@@ -1,0 +1,1734 @@
+{
+  "name": "Yutong Ban",
+  "author_ids": [
+    "8422060"
+  ],
+  "author_data": {
+    "authorId": "8422060",
+    "name": "Yutong Ban",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "14546e67d46c7b71c156f5ac39ff72e084d08c10",
+        "externalIds": {
+          "PubMedCentral": "12365181",
+          "DOI": "10.1016/j.csbj.2025.07.056",
+          "CorpusId": 280598864,
+          "PubMed": "40842946"
+        },
+        "title": "Enhancing surgical object detection in laparoscopic cholecystectomy with explicit positional relationship modeling",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC12365181, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2376634214",
+            "name": "Yinan Xu"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2242758270",
+            "name": "Yue Zhao"
+          },
+          {
+            "authorId": "2375442538",
+            "name": "Dolores Krauss"
+          },
+          {
+            "authorId": "2249469838",
+            "name": "Christiane J. Bruns"
+          },
+          {
+            "authorId": "2268188457",
+            "name": "Jennifer A. Eckhoff"
+          },
+          {
+            "authorId": "2375570686",
+            "name": "Hans Fuchs"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "32261dad21866816c148aa3742939b5ee5ad6c91",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2509-17100",
+          "ArXiv": "2509.17100",
+          "DOI": "10.48550/arXiv.2509.17100",
+          "CorpusId": 281421413
+        },
+        "title": "The SAGES Critical View of Safety Challenge: A Global Benchmark for AI-Assisted Surgical Quality Assessment",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.17100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "29926739",
+            "name": "Deepak Alapatt"
+          },
+          {
+            "authorId": "2156583904",
+            "name": "J. Eckhoff"
+          },
+          {
+            "authorId": "2111959984",
+            "name": "Zhiliang Lyu"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2239498597",
+            "name": "J. Mazellier"
+          },
+          {
+            "authorId": "2184430885",
+            "name": "Sarah Choksi"
+          },
+          {
+            "authorId": "2338359231",
+            "name": "Kunyi Yang"
+          },
+          {
+            "authorId": "2381373067",
+            "name": "2024 Cvs Challenge Consortium"
+          },
+          {
+            "authorId": "2210054417",
+            "name": "Quanzheng Li"
+          },
+          {
+            "authorId": "2345516569",
+            "name": "Filippo Filicori"
+          },
+          {
+            "authorId": "2324249770",
+            "name": "Xiang Li"
+          },
+          {
+            "authorId": "2254289472",
+            "name": "Pietro Mascagni"
+          },
+          {
+            "authorId": "2366171253",
+            "name": "Daniel A. Hashimoto"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "2655297",
+            "name": "N. Padoy"
+          }
+        ],
+        "abstract": "Advances in artificial intelligence (AI) for surgical quality assessment promise to democratize access to expertise, with applications in training, guidance, and accreditation. This study presents the SAGES Critical View of Safety (CVS) Challenge, the first AI competition organized by a surgical society, using the CVS in laparoscopic cholecystectomy, a universally recommended yet inconsistently performed safety step, as an exemplar of surgical quality assessment. A global collaboration across 54 institutions in 24 countries engaged hundreds of clinicians and engineers to curate 1,000 videos annotated by 20 surgical experts according to a consensus-validated protocol. The challenge addressed key barriers to real-world deployment in surgery, including achieving high performance, capturing uncertainty in subjective assessment, and ensuring robustness to clinical variability. To enable this scale of effort, we developed EndoGlacier, a framework for managing large, heterogeneous surgical video and multi-annotator workflows. Thirteen international teams participated, achieving up to a 17\\% relative gain in assessment performance, over 80\\% reduction in calibration error, and a 17\\% relative improvement in robustness over the state-of-the-art. Analysis of results highlighted methodological trends linked to model performance, providing guidance for future research toward robust, clinically deployable AI for surgical quality assessment."
+      },
+      {
+        "paperId": "68997ed5d214aadc9c0f8132361e9df9f7356d24",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2506-21330",
+          "ArXiv": "2506.21330",
+          "DOI": "10.48550/arXiv.2506.21330",
+          "CorpusId": 280011948
+        },
+        "title": "Holistic Surgical Phase Recognition with Hierarchical Input Dependent State Space Models",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.21330, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2371326689",
+            "name": "Haoyang Wu"
+          },
+          {
+            "authorId": "2287789326",
+            "name": "Tsun-Hsuan Wang"
+          },
+          {
+            "authorId": "39083616",
+            "name": "Mathias Lechner"
+          },
+          {
+            "authorId": "8252176",
+            "name": "Ramin M. Hasani"
+          },
+          {
+            "authorId": "2156583904",
+            "name": "J. Eckhoff"
+          },
+          {
+            "authorId": "2371073008",
+            "name": "Paul Pak"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2238950615",
+            "name": "Daniela Rus"
+          }
+        ],
+        "abstract": "Surgical workflow analysis is essential in robot-assisted surgeries, yet the long duration of such procedures poses significant challenges for comprehensive video analysis. Recent approaches have predominantly relied on transformer models; however, their quadratic attention mechanism restricts efficient processing of lengthy surgical videos. In this paper, we propose a novel hierarchical input-dependent state space model that leverages the linear scaling property of state space models to enable decision making on full-length videos while capturing both local and global dynamics. Our framework incorporates a temporally consistent visual feature extractor, which appends a state space model head to a visual feature extractor to propagate temporal information. The proposed model consists of two key modules: a local-aggregation state space model block that effectively captures intricate local dynamics, and a global-relation state space model block that models temporal dependencies across the entire video. The model is trained using a hybrid discrete-continuous supervision strategy, where both signals of discrete phase labels and continuous phase progresses are propagated through the network. Experiments have shown that our method outperforms the current state-of-the-art methods by a large margin (+2.8% on Cholec80, +4.3% on MICCAI2016, and +12.9% on Heichole datasets). Code will be publicly available after paper acceptance."
+      },
+      {
+        "paperId": "37fc85c4aa551cdc2b550dcd876a1ad8499188b3",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2402-01974",
+          "ArXiv": "2402.01974",
+          "DOI": "10.1109/ICRA55743.2025.11127325",
+          "CorpusId": 267413091
+        },
+        "title": "Hypergraph-Transformer (HGT) for Interaction Event Prediction in Laparoscopic and Robotic Surgery",
+        "year": 2024,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.01974, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2257446823",
+            "name": "Lianhao Yin"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2156583904",
+            "name": "J. Eckhoff"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "2180400226",
+            "name": "Daniela Rus"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          }
+        ],
+        "abstract": "Understanding and anticipating events and actions is critical for intraoperative assistance and decision-making during minimally invasive surgery. We propose a predictive neural network that is capable of understanding and predicting critical interaction aspects of surgical workflow based on endoscopic, intracorporeal video data, while flexibly leveraging surgical knowledge graphs. The approach incorporates a hypergraph-transformer (HGT) structure that encodes expert knowledge into the network design and predicts the hidden embedding of the graph. We verify our approach on established surgical datasets and applications, including the prediction of action-triplets, and the achievement of the Critical View of Safety (CVS), which is a critical safety measure. Moreover, we address specific, safety-related forecasts of surgical processes, such as predicting the clipping of the cystic duct or artery without prior achievement of the CVS. Our results demonstrate improvement in prediction of interactive event when incorporating with our approach compared to unstructured alternatives."
+      },
+      {
+        "paperId": "08d517c2f93ed3b9419aad1e7dd06b5065605977",
+        "externalIds": {
+          "CorpusId": 263917538
+        },
+        "title": "Poster Session Abstracts Using Machine Learning to Classify Trees",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2257410123",
+            "name": "Mohammad Arbab"
+          },
+          {
+            "authorId": "32557240",
+            "name": "M. Gharib"
+          },
+          {
+            "authorId": "2374841980",
+            "name": "Julian Humml"
+          },
+          {
+            "authorId": "2257402002",
+            "name": "Nishka Arora"
+          },
+          {
+            "authorId": "2180400226",
+            "name": "Daniela Rus"
+          },
+          {
+            "authorId": "2257557577",
+            "name": "Xiao Li"
+          },
+          {
+            "authorId": "2257413847",
+            "name": "Johnson Wang"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2257409738",
+            "name": "Sebastian Banuelos"
+          },
+          {
+            "authorId": "2090319462",
+            "name": "Scott A Bollt"
+          },
+          {
+            "authorId": "2257410130",
+            "name": "Diego F. Barcenas"
+          },
+          {
+            "authorId": "1777111",
+            "name": "G. Helou"
+          },
+          {
+            "authorId": "98509479",
+            "name": "F. Masci"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "84a2719338a1f1db73aaa7b5bd61ca507c63da8e",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2310-17642",
+          "ArXiv": "2310.17642",
+          "DOI": "10.1109/ICRA57147.2024.10611590",
+          "CorpusId": 264490392
+        },
+        "title": "Drive Anywhere: Generalizable End-to-end Autonomous Driving with Multi-modal Foundation Models",
+        "year": 2023,
+        "citationCount": 65,
+        "openAccessPdf": {
+          "url": "http://arxiv.org/pdf/2310.17642",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.17642, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "40897201",
+            "name": "Tsun-Hsuan Wang"
+          },
+          {
+            "authorId": "2261733618",
+            "name": "Alaa Maalouf"
+          },
+          {
+            "authorId": "2261736830",
+            "name": "Wei Xiao"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2056330",
+            "name": "Alexander Amini"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "143612763",
+            "name": "S. Karaman"
+          },
+          {
+            "authorId": "2238950615",
+            "name": "Daniela Rus"
+          }
+        ],
+        "abstract": "As autonomous driving technology matures, end-to-end methodologies have emerged as a leading strategy, promising seamless integration from perception to control via deep learning. However, existing systems grapple with challenges such as unexpected open set environments and the complexity of black-box models. At the same time, the evolution of deep learning introduces larger, multimodal foundational models, offering multi-modal visual and textual understanding. In this paper, we harness these multimodal foundation models to enhance the robustness and adaptability of autonomous driving systems. We introduce a method to extract nuanced spatial features from transformers and the incorporation of latent space simulation for improved training and policy debugging. We use pixel/patch-aligned feature descriptors to expand foundational model capabilities to create an end-to-end multimodal driving model, demonstrating unparalleled results in diverse tests. Our solution combines language with visual perception and achieves significantly greater robustness on out-of-distribution situations."
+      },
+      {
+        "paperId": "d87c5df272001251237b72fbaf98861b8a1f91c6",
+        "externalIds": {
+          "DBLP": "conf/icra/BuckmanSLBHKR23",
+          "ArXiv": "2303.12224",
+          "DOI": "10.1109/ICRA48891.2023.10161536",
+          "CorpusId": 257663726
+        },
+        "title": "Infrastructure-based End-to-End Learning and Prevention of Driver Failure",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2303.12224",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.12224, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50983754",
+            "name": "Noam Buckman"
+          },
+          {
+            "authorId": "2212154472",
+            "name": "Shiva Sreeram"
+          },
+          {
+            "authorId": "39083616",
+            "name": "Mathias Lechner"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "8252176",
+            "name": "Ramin M. Hasani"
+          },
+          {
+            "authorId": "143612763",
+            "name": "S. Karaman"
+          },
+          {
+            "authorId": "2064605577",
+            "name": "Daniela Rus"
+          }
+        ],
+        "abstract": "Intelligent intersection managers can improve safety by detecting dangerous drivers or failure modes in autonomous vehicles, warning oncoming vehicles as they approach an intersection. In this work, we present FailureNet, a recurrent neural network trained end-to-end on trajectories of both nominal and reckless drivers in a scaled miniature city. FailureNet observes the poses of vehicles as they approach an intersection and detects whether a failure is present in the autonomy stack, warning cross-traffic of potentially dangerous drivers. FailureNet can accurately identify control failures, upstream perception errors, and speeding drivers, distinguishing them from nominal driving. The network is trained and deployed with autonomous vehicles in the MiniCity. Compared to speed or frequency-based predictors, FailureNet's recurrent neural network structure provides improved predictive power, yielding upwards of 84% accuracy when deployed on hardware."
+      },
+      {
+        "paperId": "f550bf244e8bb93a9822aaad5c49177f0b09b63e",
+        "externalIds": {
+          "PubMedCentral": "10616217",
+          "DOI": "10.1007/s00464-023-10288-3",
+          "CorpusId": 260315580,
+          "PubMed": "37516693"
+        },
+        "title": "SAGES consensus recommendations on surgical video data use, structure, and exploration (for research in artificial intelligence, clinical quality improvement, and surgical education)",
+        "year": 2023,
+        "citationCount": 25,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/s00464-023-10288-3.pdf",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10616217, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2156583904",
+            "name": "J. Eckhoff"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "1695201",
+            "name": "M. Altieri"
+          },
+          {
+            "authorId": "47515221",
+            "name": "S. Speidel"
+          },
+          {
+            "authorId": "144102331",
+            "name": "D. Stoyanov"
+          },
+          {
+            "authorId": "1442000193",
+            "name": "Mehran Anvari"
+          },
+          {
+            "authorId": "1742220294",
+            "name": "L. Meier-Hein"
+          },
+          {
+            "authorId": "2500824",
+            "name": "K. März"
+          },
+          {
+            "authorId": "1791709",
+            "name": "P. Jannin"
+          },
+          {
+            "authorId": "2075188103",
+            "name": "Carla M. Pugh"
+          },
+          {
+            "authorId": "145472146",
+            "name": "M. Wagner"
+          },
+          {
+            "authorId": "11865016",
+            "name": "E. Witkowski"
+          },
+          {
+            "authorId": "2225966838",
+            "name": "Paresh Shaw"
+          },
+          {
+            "authorId": "13533044",
+            "name": "A. Madani"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40122563",
+            "name": "F. Filicori"
+          },
+          {
+            "authorId": "2298142593",
+            "name": "N. Padoy"
+          },
+          {
+            "authorId": "2046333",
+            "name": "M. Talamini"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          }
+        ],
+        "abstract": "Surgery generates a vast amount of data from each procedure. Particularly video data provides significant value for surgical research, clinical outcome assessment, quality control, and education. The data lifecycle is influenced by various factors, including data structure, acquisition, storage, and sharing; data use and exploration, and finally data governance, which encompasses all ethical and legal regulations associated with the data. There is a universal need among stakeholders in surgical data science to establish standardized frameworks that address all aspects of this lifecycle to ensure data quality and purpose. Working groups were formed, among 48 representatives from academia and industry, including clinicians, computer scientists and industry representatives. These working groups focused on: Data Use, Data Structure, Data Exploration, and Data Governance. After working group and panel discussions, a modified Delphi process was conducted. The resulting Delphi consensus provides conceptualized and structured recommendations for each domain related to surgical video data. We identified the key stakeholders within the data lifecycle and formulated comprehensive, easily understandable, and widely applicable guidelines for data utilization. Standardization of data structure should encompass format and quality, data sources, documentation, metadata, and account for biases within the data. To foster scientific data exploration, datasets should reflect diversity and remain adaptable to future applications. Data governance must be transparent to all stakeholders, addressing legal and ethical considerations surrounding the data. This consensus presents essential recommendations around the generation of standardized and diverse surgical video databanks, accounting for multiple stakeholders involved in data generation and use throughout its lifecycle. Following the SAGES annotation framework, we lay the foundation for standardization of data use, structure, and exploration. A detailed exploration of requirements for adequate data governance will follow."
+      },
+      {
+        "paperId": "47b9d4205650aea0d4e50fb2801ca3184c2b0ce2",
+        "externalIds": {
+          "DOI": "10.1007/s00464-022-09009-z",
+          "CorpusId": 245935905,
+          "PubMed": "35031869"
+        },
+        "title": "Artificial intelligence prediction of cholecystectomy operative course from automated identification of gallbladder inflammation",
+        "year": 2022,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00464-022-09009-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00464-022-09009-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a3decbfdbd072f98cb8a116305a98aa102d2da19",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2202-13402",
+          "ArXiv": "2202.13402",
+          "DOI": "10.1109/TMI.2023.3299518",
+          "CorpusId": 247158448,
+          "PubMed": "37498757"
+        },
+        "title": "Concept Graph Neural Networks for Surgical Video Understanding",
+        "year": 2022,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2202.13402",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2202.13402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2156583904",
+            "name": "J. Eckhoff"
+          },
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "2064605577",
+            "name": "Daniela Rus"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          }
+        ],
+        "abstract": "Analysis of relations between objects and comprehension of abstract concepts in the surgical video is important in AI-augmented surgery. However, building models that integrate our knowledge and understanding of surgery remains a challenging endeavor. In this paper, we propose a novel way to integrate conceptual knowledge into temporal analysis tasks using temporal concept graph networks. In the proposed networks, a knowledge graph is incorporated into the temporal video analysis of surgical notions, learning the meaning of concepts and relations as they apply to the data. We demonstrate results in surgical video data for tasks such as verification of the critical view of safety, estimation of the Parkland grading scale as well as recognizing instrument-action-tissue triplets. The results show that our method improves the recognition and detection of complex benchmarks as well as enables other analytic applications of interest."
+      },
+      {
+        "paperId": "dd3ff72c22885a86139e66d1b250f1252932f5e1",
+        "externalIds": {
+          "DBLP": "conf/icra/Ban0RGMKR22",
+          "DOI": "10.1109/icra46639.2022.9811567",
+          "CorpusId": 249878846
+        },
+        "title": "A Deep Concept Graph Network for Interaction-Aware Trajectory Prediction",
+        "year": 2022,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/icra46639.2022.9811567?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/icra46639.2022.9811567, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2108786992",
+            "name": "Xiao Li"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "2072248",
+            "name": "Igor Gilitschenski"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "143612763",
+            "name": "S. Karaman"
+          },
+          {
+            "authorId": "2064605577",
+            "name": "Daniela Rus"
+          }
+        ],
+        "abstract": "Temporal patterns (how vehicles behave in our observed past) underline our reasoning of how people drive on the road, and can explain why we make certain predictions about interactions among road agents. In this paper we propose the ConceptNet trajectory predictor - a novel prediction framework that is able to incorporate agent interactions as explicit edges in a temporal knowledge graph. We demonstrate the sample efficiency and the overall accuracy of the proposed approach, and show that using the graphical structure to explicitly model interactions enables better detection of agent interactions and improved trajectory predictions on a large real-world driving dataset."
+      },
+      {
+        "paperId": "389d9a31b7c221be63433d50dd9c8125cd8fb6f9",
+        "externalIds": {
+          "DBLP": "journals/ral/BanREWHKIMR22",
+          "ArXiv": "2105.04642",
+          "DOI": "10.1109/lra.2022.3156856",
+          "CorpusId": 247304174
+        },
+        "title": "SUPR-GAN: SUrgical PRediction GAN for Event Anticipation in Laparoscopic and Robotic Surgery",
+        "year": 2021,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2105.04642",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2105.04642, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "2156583904",
+            "name": "J. Eckhoff"
+          },
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          },
+          {
+            "authorId": "9411171",
+            "name": "Taisei Kondo"
+          },
+          {
+            "authorId": "2068511",
+            "name": "Hidekazu Iwaki"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "145944286",
+            "name": "D. Rus"
+          }
+        ],
+        "abstract": "Comprehension of surgical workflow is the foundation upon which artificial intelligence (AI) and machine learning (ML) holds the potential to assist intraoperative decision making and risk mitigation. In this work, we move beyond mere identification of past surgical phases, into prediction of future surgical steps and specification of the transitions between them. We use a novel Generative Adversarial Network (GAN) formulation to sample future surgical phases trajectories conditioned on past video frames from laparoscopic cholecystectomy (LC) videos and compare it to state-of-the-art approaches for surgical video analysis and alternative prediction methods. We demonstrate the GAN formulation’s effectiveness through inferring and predicting the progress of LC videos. We quantify the horizon-accuracy trade-off and explored average performance, as well as the performance on the more challenging, and clinically relevant transitions between phases. Furthermore, we conduct a survey, asking 16 surgeons of different specialties and educational levels to qualitative evaluate predicted surgery phases."
+      },
+      {
+        "paperId": "3c10acf0c6010c398817a43ad7da8780b7298515",
+        "externalIds": {
+          "DBLP": "journals/caaitrit/YangDBLL22",
+          "MAG": "3154706661",
+          "DOI": "10.1049/CIT2.12024",
+          "CorpusId": 234853381
+        },
+        "title": "Enhancing direct-path relative transfer function using deep neural network for robust sound source localization",
+        "year": 2021,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cit2.12024",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1049/CIT2.12024?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1049/CIT2.12024, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2118582132",
+            "name": "Bing Yang"
+          },
+          {
+            "authorId": "2705961",
+            "name": "Runwei Ding"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "50079006",
+            "name": "Xiaofei Li"
+          },
+          {
+            "authorId": "10114692",
+            "name": "Hong Liu"
+          }
+        ],
+        "abstract": "National Natural Science Foundation of China, Grant/Award Numbers: No.61673030, U1613209; National Natural Science Foundation of Shenzhen, Grant/Award Number: No. JCYJ20200109140410340 Abstract This article proposes a deep neural network (DNN)‐based direct‐path relative transfer function (DP‐RTF) enhancement method for robust direction of arrival (DOA) estimation in noisy and reverberant environments. The DP‐RTF refers to the ratio between the direct‐ path acoustic transfer functions of the two microphone channels. First, the complex‐value DP‐RTF is decomposed into the inter‐channel intensity difference, and sinusoidal functions of the inter‐channel phase difference in the time‐frequency domain. Then, the decomposed DP‐RTF features from a series of temporal context frames are utilized to train a DNN model, which maps the DP‐RTF features contaminated by noise and reverberation to the clean ones, and meanwhile provides a time‐frequency (TF) weight to indicate the reliability of the mapping. The DP‐RTF enhancement network can help to enhance the DP‐RTF against noise and reverberation. Finally, the DOA of a sound source can be estimated by integrating the weighted matching between the enhanced DP‐RTF features and the DP‐RTF templates. Experimental results on simulated data show the superiority of the proposed DP‐RTF enhancement network for estimating the DOA of the sound source in the environments with various levels of noise and reverberation."
+      },
+      {
+        "paperId": "7597f147963709945396b6e4b33856d5a5e099f2",
+        "externalIds": {
+          "DBLP": "journals/pami/XuBDGRA23",
+          "ArXiv": "2103.15145",
+          "DOI": "10.1109/TPAMI.2022.3225078",
+          "CorpusId": 248427277,
+          "PubMed": "36441894"
+        },
+        "title": "TransCenter: Transformers With Dense Representations for Multiple-Object Tracking",
+        "year": 2021,
+        "citationCount": 138,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2103.15145",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2103.15145, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145571618",
+            "name": "Yihong Xu"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "104823998",
+            "name": "Guillaume Delorme"
+          },
+          {
+            "authorId": "144158271",
+            "name": "Chuang Gan"
+          },
+          {
+            "authorId": "2064605577",
+            "name": "Daniela Rus"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          }
+        ],
+        "abstract": "Transformers have proven superior performance for a wide variety of tasks since they were introduced. In recent years, they have drawn attention from the vision community in tasks such as image classification and object detection. Despite this wave, an accurate and efficient multiple-object tracking (MOT) method based on transformers is yet to be designed. We argue that the direct application of a transformer architecture with quadratic complexity and insufficient noise-initialized sparse queries – is not optimal for MOT. We propose TransCenter, a transformer-based MOT architecture with dense representations for accurately tracking all the objects while keeping a reasonable runtime. Methodologically, we propose the use of image-related dense detection queries and efficient sparse tracking queries produced by our carefully designed query learning networks (QLN). On one hand, the dense image-related detection queries allow us to infer targets’ locations globally and robustly through dense heatmap outputs. On the other hand, the set of sparse tracking queries efficiently interacts with image features in our TransCenter Decoder to associate object positions through time. As a result, TransCenterexhibits remarkable performance improvements and outperforms by a large margin the current state-of-the-art methods in two standard MOT benchmarks with two tracking settings (public/private). TransCenter is also proven efficient and accurate by an extensive ablation study and, comparisons to more naive alternatives and concurrent works. The code is made publicly available at https://github.com/yihongxu/transcenter."
+      },
+      {
+        "paperId": "c906fdc8b79eeec6a155d44dbaf5192f2d44cb2f",
+        "externalIds": {
+          "DOI": "10.1080/24699322.2021.1937320",
+          "CorpusId": 235439230,
+          "PubMed": "34126014"
+        },
+        "title": "Challenges in surgical video annotation",
+        "year": 2021,
+        "citationCount": 50,
+        "openAccessPdf": {
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/24699322.2021.1937320?needAccess=true",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/24699322.2021.1937320?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/24699322.2021.1937320, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "48954275",
+            "name": "Danyal M. Fer"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          }
+        ],
+        "abstract": "Abstract Annotation of surgical video is important for establishing ground truth in surgical data science endeavors that involve computer vision. With the growth of the field over the last decade, several challenges have been identified in annotating spatial, temporal, and clinical elements of surgical video as well as challenges in selecting annotators. In reviewing current challenges, we provide suggestions on opportunities for improvement and possible next steps to enable translation of surgical data science efforts in surgical video analysis to clinical research and practice."
+      },
+      {
+        "paperId": "d0277df2d090a63940c9deb569f195dbf5da4e99",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2103-15145",
+          "CorpusId": 232404633
+        },
+        "title": "TransCenter: Transformers with Dense Queries for Multiple-Object Tracking",
+        "year": 2021,
+        "citationCount": 142,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2145571618",
+            "name": "Yihong Xu"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "104823998",
+            "name": "Guillaume Delorme"
+          },
+          {
+            "authorId": "2056157586",
+            "name": "Chuang Gan"
+          },
+          {
+            "authorId": "145944286",
+            "name": "D. Rus"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f15b7d444a05ad97513e6e7625057bde4898e717",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2105-04642",
+          "CorpusId": 234357898
+        },
+        "title": "SUrgical PRediction GAN for Events Anticipation",
+        "year": 2021,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          },
+          {
+            "authorId": "9411171",
+            "name": "Taisei Kondo"
+          },
+          {
+            "authorId": "2068511",
+            "name": "Hidekazu Iwaki"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "145944286",
+            "name": "D. Rus"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1ea9e818fba3da414364025bd444112a08823635",
+        "externalIds": {
+          "MAG": "3131118566",
+          "DBLP": "conf/icpr/DelormeBSA20",
+          "DOI": "10.1007/978-3-030-68780-9_60",
+          "CorpusId": 232051143
+        },
+        "title": "ODANet: Online Deep Appearance Network for Identity-Consistent Multi-person Tracking",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://hal.inria.fr/hal-03188744v2/file/main.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-030-68780-9_60?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-030-68780-9_60, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104823998",
+            "name": "Guillaume Delorme"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2084668236",
+            "name": "Guillaume Sarrazin"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "51fbbff0164811e8c20ba127f5bde46fdbfc2cea",
+        "externalIds": {
+          "MAG": "3089534011",
+          "DOI": "10.1016/J.JAMCOLLSURG.2020.08.540",
+          "CorpusId": 224993090
+        },
+        "title": "Training with Pooled Annotations from Multiple Surgeons Has No Effect on a Deep Learning Artificial Intelligence Model's Performance",
+        "year": 2020,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "http://www.journalacs.org/article/S107275152031869X/pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JAMCOLLSURG.2020.08.540?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JAMCOLLSURG.2020.08.540, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "11865016",
+            "name": "E. Witkowski"
+          },
+          {
+            "authorId": "4208092",
+            "name": "K. Lillemoe"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "520b28e4a03123b6081ff3b1d137c2b395842ac0",
+        "externalIds": {
+          "MAG": "3110385255",
+          "DOI": "10.1016/j.surg.2020.10.039",
+          "CorpusId": 227283686,
+          "PubMed": "33272610"
+        },
+        "title": "Computer vision in surgery.",
+        "year": 2020,
+        "citationCount": 125,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.surg.2020.10.039?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.surg.2020.10.039, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "104492007",
+            "name": "P. Mascagni"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "2655297",
+            "name": "N. Padoy"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8773cd983da312d92b0e0c1b1663d98aaf196fac",
+        "externalIds": {
+          "MAG": "3043843026",
+          "DOI": "10.1007/s00464-020-07833-9",
+          "CorpusId": 220808735,
+          "PubMed": "32720177"
+        },
+        "title": "Automated operative phase identification in peroral endoscopic myotomy",
+        "year": 2020,
+        "citationCount": 70,
+        "openAccessPdf": {
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854950",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00464-020-07833-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00464-020-07833-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "22117216",
+            "name": "D. Rattner"
+          },
+          {
+            "authorId": "6970688",
+            "name": "H. Inoue"
+          },
+          {
+            "authorId": "4208092",
+            "name": "K. Lillemoe"
+          },
+          {
+            "authorId": "145944286",
+            "name": "D. Rus"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a0f8784090df9e7c42eb34b9792c905b7aab1675",
+        "externalIds": {
+          "MAG": "3082073570",
+          "DBLP": "journals/corr/abs-2009-00681",
+          "CorpusId": 221447222
+        },
+        "title": "Aggregating Long-Term Context for Learning Surgical Workflows",
+        "year": 2020,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          },
+          {
+            "authorId": "9411171",
+            "name": "Taisei Kondo"
+          },
+          {
+            "authorId": "2068511",
+            "name": "Hidekazu Iwaki"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "145944286",
+            "name": "D. Rus"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "faa837bf5b3a3cc2b27174ad8cf3160c25bad65b",
+        "externalIds": {
+          "DBLP": "conf/icra/BanRWHKIMR21",
+          "MAG": "3110000427",
+          "ArXiv": "2009.00681",
+          "DOI": "10.1109/ICRA48506.2021.9561770",
+          "CorpusId": 227261671
+        },
+        "title": "Aggregating Long-Term Context for Learning Laparoscopic and Robot-Assisted Surgical Workflows",
+        "year": 2020,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2009.00681",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2009.00681, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2116952",
+            "name": "G. Rosman"
+          },
+          {
+            "authorId": "144308911",
+            "name": "Thomas M. Ward"
+          },
+          {
+            "authorId": "40564183",
+            "name": "D. Hashimoto"
+          },
+          {
+            "authorId": "9411171",
+            "name": "Taisei Kondo"
+          },
+          {
+            "authorId": "2068511",
+            "name": "Hidekazu Iwaki"
+          },
+          {
+            "authorId": "11009166",
+            "name": "O. Meireles"
+          },
+          {
+            "authorId": "145944286",
+            "name": "D. Rus"
+          }
+        ],
+        "abstract": "Analyzing surgical workflow is crucial for surgical assistance robots to understand surgeries. With the understanding of the complete surgical workflow, the robots are able to assist the surgeons in intra-operative events, such as by giving a warning when the surgeon is entering specific keys or high-risk phases. Deep learning techniques have recently been widely applied to recognizing surgical workflows. Many of the existing temporal neural network models are limited in their capability to handle long-term dependencies in the data, instead, relying upon the strong performance of the underlying per-frame visual models. We propose a new temporal network structure that leverages task-specific network representation to collect long-term sufficient statistics that are propagated by a sufficient statistics model (SSM). We implement our approach within an LSTM backbone for the task of surgical phase recognition and explore several choices for propagated statistics. We demonstrate superior results over existing and novel state-of-the-art segmentation techniques on two laparoscopic cholecystectomy datasets: the publicly available Cholec80 dataset and MGH100, a novel dataset with more challenging and clinically meaningful segment labels."
+      },
+      {
+        "paperId": "21b2e8702df2c2e3bd7ce760709bc221ea2cd52f",
+        "externalIds": {
+          "MAG": "2998188391",
+          "ArXiv": "1906.06618",
+          "DBLP": "conf/cvpr/XuOBHLA20",
+          "DOI": "10.1109/CVPR42600.2020.00682",
+          "CorpusId": 209461023
+        },
+        "title": "How to Train Your Deep Multi-Object Tracker",
+        "year": 2019,
+        "citationCount": 212,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1906.06618",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1906.06618, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145571618",
+            "name": "Yihong Xu"
+          },
+          {
+            "authorId": "3331304",
+            "name": "Aljosa Osep"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          },
+          {
+            "authorId": "1388407684",
+            "name": "L. Leal-Taixé"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          }
+        ],
+        "abstract": "The recent trend in vision-based multi-object tracking (MOT) is heading towards leveraging the representational power of deep learning to jointly learn to detect and track objects. However, existing methods train only certain sub-modules using loss functions that often do not correlate with established tracking evaluation measures such as Multi-Object Tracking Accuracy (MOTA) and Precision (MOTP). As these measures are not differentiable, the choice of appropriate loss functions for end-to-end training of multi-object tracking methods is still an open research problem. In this paper, we bridge this gap by proposing a differentiable proxy of MOTA and MOTP, which we combine in a loss function suitable for end-to-end training of deep multi-object trackers. As a key ingredient, we propose a Deep Hungarian Net (DHN) module that approximates the Hungarian matching algorithm. DHN allows estimating the correspondence between object tracks and ground truth objects to compute differentiable proxies of MOTA and MOTP, which are in turn used to optimize deep trackers directly. We experimentally demonstrate that the proposed differentiable framework improves the performance of existing multi-object trackers, and we establish a new state of the art on the MOTChallenge benchmark. Our code is publicly available from https://github.com/yihongXU/deepMOT."
+      },
+      {
+        "paperId": "26b4923406e6352a4d512f2cc54b23200c5fbc1d",
+        "externalIds": {
+          "MAG": "2981873231",
+          "DBLP": "conf/mm/Alameda-PinedaA19",
+          "DOI": "10.1145/3343031.3350590",
+          "CorpusId": 204837546
+        },
+        "title": "Audio-Visual Variational Fusion for Multi-Person Tracking with Robots",
+        "year": 2019,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://hal.inria.fr/hal-02354514/file/avtracking_demo.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3343031.3350590?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3343031.3350590, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "2301795",
+            "name": "S. Arias"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "104823998",
+            "name": "Guillaume Delorme"
+          },
+          {
+            "authorId": "1780746",
+            "name": "Laurent Girin"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          },
+          {
+            "authorId": "50079006",
+            "name": "Xiaofei Li"
+          },
+          {
+            "authorId": "51240459",
+            "name": "Bastien Mourgue"
+          },
+          {
+            "authorId": "2084668236",
+            "name": "Guillaume Sarrazin"
+          }
+        ],
+        "abstract": "Robust multi-person tracking with robots opens the door to analysing engagement and social signals in real-world environments. Multi-person scenarios are charaterised by (i) a time-varying number of people, (ii) intermittent auditory (\\eg speech turns) and visual cues (\\eg person appearing/disappearing) and (iii) impact of the robot actions in perception. The various sensors (cameras and microphones) available for perception, provide a rich flow of information of intermittent and complementary nature. How to jointly exploit these cues to tackle the multi-person tracking problem with an autonomous system has been an intense research line of the Perception Team in the past few years. In this demo we want to present our, now mature, achievements in the field, and demonstrate two robotic systems able to track multiple persons using auditory and visual cues, when they are available. We will bring the two robots and the necessary computing resources with us, as well as the required presentation materials to discuss the models, methods and tools supporting this technology with the attendants."
+      },
+      {
+        "paperId": "a1bbe29ebe5e42211b752c3a2b959cf6020556e6",
+        "externalIds": {
+          "MAG": "2950507236",
+          "DBLP": "journals/corr/abs-1906-06618",
+          "CorpusId": 189928189
+        },
+        "title": "DeepMOT: A Differentiable Framework for Training Multiple Object Trackers",
+        "year": 2019,
+        "citationCount": 51,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2145571618",
+            "name": "Yihong Xu"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "601090226279f09b6a4868bfba63ebf76026d77c",
+        "externalIds": {
+          "MAG": "2795437830",
+          "DBLP": "conf/icassp/BanLAGH18",
+          "DOI": "10.1109/ICASSP.2018.8462100",
+          "CorpusId": 52285187
+        },
+        "title": "Accounting for Room Acoustics in Audio-Visual Multi-Speaker Tracking",
+        "year": 2018,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "https://hal.inria.fr/hal-01718114/file/Ban-ICASSP18.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICASSP.2018.8462100?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICASSP.2018.8462100, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "50079006",
+            "name": "Xiaofei Li"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "1780746",
+            "name": "Laurent Girin"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c04394a81b9e2758b1e2fe5e2dab34cc9822f0ca",
+        "externalIds": {
+          "MAG": "3105567157",
+          "DBLP": "journals/corr/abs-1812-08246",
+          "ArXiv": "1812.08246",
+          "DOI": "10.1109/LSP.2019.2908376",
+          "CorpusId": 56517474
+        },
+        "title": "Tracking Multiple Audio Sources With the von Mises Distribution and Variational EM",
+        "year": 2018,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1812.08246",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1812.08246, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "1789068",
+            "name": "C. Evers"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": "In this letter, we address the problem of simultaneously tracking several moving audio sources, namely the problem of estimating source trajectories from a sequence of observed features. We propose to use the von Mises distribution to model audio-source directions of arrival with circular random variables. This leads to a Bayesian filtering formulation, which is intractable because of the combinatorial explosion of associating observed variables with latent variables, over time. We propose a variational approximation of the filtering distribution. We infer a variational expectation-maximization algorithm that is both computationally tractable and time efficient. We propose an audio-source birth method that favors smooth source trajectories and which is used both to initialize the number of active sources and to detect new sources. We perform experiments with the recently released LOCATA dataset comprising two moving sources and a moving microphone array mounted onto a robot."
+      },
+      {
+        "paperId": "d1263c5b58a2591eb3c1e35eebd78f3caf0a3716",
+        "externalIds": {
+          "MAG": "2892396998",
+          "DBLP": "journals/corr/abs-1809-10961",
+          "ArXiv": "1809.10961",
+          "DOI": "10.1109/TPAMI.2019.2953020",
+          "CorpusId": 52892777,
+          "PubMed": "31751223"
+        },
+        "title": "Variational Bayesian Inference for Audio-Visual Tracking of Multiple Speakers",
+        "year": 2018,
+        "citationCount": 52,
+        "openAccessPdf": {
+          "url": "https://hal.inria.fr/hal-01950866/file/BAN_PAMI_V3%20%281%29.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1809.10961, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "1780746",
+            "name": "Laurent Girin"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": "In this article, we address the problem of tracking multiple speakers via the fusion of visual and auditory information. We propose to exploit the complementary nature and roles of these two modalities in order to accurately estimate smooth trajectories of the tracked persons, to deal with the partial or total absence of one of the modalities over short periods of time, and to estimate the acoustic status–either speaking or silent–of each tracked person over time. We propose to cast the problem at hand into a generative audio-visual fusion (or association) model formulated as a latent-variable temporal graphical model. This may well be viewed as the problem of maximizing the posterior joint distribution of a set of continuous and discrete latent variables given the past and current observations, which is intractable. We propose a variational inference model which amounts to approximate the joint distribution with a factorized distribution. The solution takes the form of a closed-form expectation maximization procedure. We describe in detail the inference algorithm, we evaluate its performance and we compare it with several baseline methods. These experiments show that the proposed audio-visual tracker performs well in informal meetings involving a time-varying number of people."
+      },
+      {
+        "paperId": "de7df5708966cadcad8c285c177ece3f66945de8",
+        "externalIds": {
+          "ArXiv": "1812.04417",
+          "MAG": "2904686932",
+          "DBLP": "journals/corr/abs-1812-04417",
+          "CorpusId": 54577763
+        },
+        "title": "A cascaded multiple-speaker localization and tracking system",
+        "year": 2018,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1812.04417, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50079006",
+            "name": "Xiaofei Li"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1780746",
+            "name": "Laurent Girin"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": "This paper presents an online multiple-speaker localization and tracking method, as the INRIA-Perception contribution to the LOCATA Challenge 2018. First, the recursive least-square method is used to adaptively estimate the direct-path relative transfer function as an interchannel localization feature. The feature is assumed to associate with a single speaker at each time-frequency bin. Second, a complex Gaussian mixture model (CGMM) is used as a generative model of the features. The weight of each CGMM component represents the probability that this component corresponds to an active speaker, and is adaptively estimated with an online optimization algorithm. Finally, taking the CGMM component weights as observations, a Bayesian multiple-speaker tracking method based on the variational expectation maximization algorithm is used. The tracker accounts for the variation of active speakers and the localization miss measurements, by introducing speaker birth and sleeping processes. The experiments carried out on the development dataset of the challenge are reported."
+      },
+      {
+        "paperId": "edea0eecdb3af425eb98d35f58468005f80bf057",
+        "externalIds": {
+          "MAG": "2893728996",
+          "DBLP": "journals/jstsp/LiBGAH19",
+          "ArXiv": "1809.10936",
+          "DOI": "10.1109/JSTSP.2019.2903472",
+          "CorpusId": 52894094
+        },
+        "title": "Online Localization and Tracking of Multiple Moving Speakers in Reverberant Environments",
+        "year": 2018,
+        "citationCount": 51,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1809.10936",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1809.10936, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50079006",
+            "name": "Xiaofei Li"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1780746",
+            "name": "Laurent Girin"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": "We address the problem of online localization and tracking of multiple moving speakers in reverberant environments. This paper has the following contributions. We use the direct-path relative transfer function (DP-RTF), an interchannel feature that encodes acoustic information robust against reverberation, and we propose an online algorithm well suited for estimating DP-RTFs associated with moving audio sources. Another crucial ingredient of the proposed method is its ability to properly assign DP-RTFs to audio-source directions. Toward this goal, we adopt a maximum-likelihood formulation and we propose to use exponentiated gradient to efficiently update source-direction estimates starting from their currently available values. The problem of multiple speaker tracking is computationally intractable because the number of possible associations between observed source directions and physical speakers grows exponentially with time. We adopt a Bayesian framework and we propose a variational approximation of the posterior filtering distribution associated with multiple speaker tracking, as well as an efficient variational expectation maximization solver. The proposed online localization and tracking method is thoroughly evaluated using two datasets that contain recordings performed in real environments."
+      },
+      {
+        "paperId": "f46840f8823d720781f2949c62574d673714f5d5",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-1805-00638",
+          "ArXiv": "1805.00638",
+          "MAG": "2798947149",
+          "CorpusId": 13746800
+        },
+        "title": "A Deep Network for Arousal-Valence Emotion Prediction with Acoustic-Visual Cues",
+        "year": 2018,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1805.00638, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49009409",
+            "name": "Songyou Peng"
+          },
+          {
+            "authorId": "2108005521",
+            "name": "Le Zhang"
+          },
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "2048866427",
+            "name": "Mengsha Fang"
+          },
+          {
+            "authorId": "29810094",
+            "name": "Stefan Winkler"
+          }
+        ],
+        "abstract": "In this paper, we comprehensively describe the methodology of our submissions to the One-Minute Gradual-Emotion Behavior Challenge 2018."
+      },
+      {
+        "paperId": "226f07b76d6327690e5903a7d73dcb1d13dd6b46",
+        "externalIds": {
+          "DBLP": "conf/iccvw/BanGAH17",
+          "MAG": "2752604219",
+          "DOI": "10.1109/ICCVW.2017.60",
+          "CorpusId": 4739766
+        },
+        "title": "Exploiting the Complementarity of Audio and Visual Data in Multi-speaker Tracking",
+        "year": 2017,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://hal.inria.fr/hal-01577965/file/ICCVW_submission.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCVW.2017.60?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCVW.2017.60, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1780746",
+            "name": "Laurent Girin"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "886694ddd01af65814e01deeac05c444f4c387ec",
+        "externalIds": {
+          "DBLP": "conf/iros/BanABBH17",
+          "MAG": "2675830001",
+          "DOI": "10.1109/IROS.2017.8206274",
+          "CorpusId": 19725771
+        },
+        "title": "Tracking a varying number of people with a visually-controlled robotic head",
+        "year": 2017,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://hal.inria.fr/hal-01542987/file/revision%20%281%29.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IROS.2017.8206274?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IROS.2017.8206274, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "2963588",
+            "name": "Fabien Badeig"
+          },
+          {
+            "authorId": "1684507",
+            "name": "Silèye O. Ba"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1454ead95a69cd33e8d5ae5eac1be155a71b111a",
+        "externalIds": {
+          "MAG": "2510977782",
+          "DBLP": "conf/eccv/BanBAH16",
+          "DOI": "10.1007/978-3-319-48881-3_5",
+          "CorpusId": 34696351
+        },
+        "title": "Tracking Multiple Persons Based on a Variational Bayesian Model",
+        "year": 2016,
+        "citationCount": 77,
+        "openAccessPdf": {
+          "url": "https://hal.inria.fr/hal-01359559/file/eccv2016submission.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-319-48881-3_5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-319-48881-3_5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8422060",
+            "name": "Yutong Ban"
+          },
+          {
+            "authorId": "1684507",
+            "name": "Silèye O. Ba"
+          },
+          {
+            "authorId": "1382657362",
+            "name": "Xavier Alameda-Pineda"
+          },
+          {
+            "authorId": "1794229",
+            "name": "R. Horaud"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

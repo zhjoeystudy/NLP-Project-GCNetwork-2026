@@ -1,0 +1,4042 @@
+{
+  "name": "Yuljae Cho",
+  "author_ids": [
+    "4485749"
+  ],
+  "author_data": {
+    "authorId": "4485749",
+    "name": "Yuljae Cho",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "4b7380925cc1b467d25fda51b7c67fec3ea6ae51",
+        "externalIds": {
+          "DOI": "10.1002/smll.202510367",
+          "CorpusId": 282375237,
+          "PubMed": "41137576"
+        },
+        "title": "Enhanced Stability and Efficiency of Quasi-2D Perovskite Self-Powered Photodetectors Enabled by Sulfur-Doped Inorganic Hole Transport Layer.",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/smll.202510367?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/smll.202510367, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321907495",
+            "name": "Yujian Du"
+          },
+          {
+            "authorId": "2343727665",
+            "name": "Sungsan Kang"
+          },
+          {
+            "authorId": "2345717019",
+            "name": "Zhaoyue Yang"
+          },
+          {
+            "authorId": "2340507681",
+            "name": "Jinhyeok Pyo"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "Self-powered photodetectors (SPPDs) offer significant advantages for next-generation optoelectronic applications, attributed to their bias-free operation character. Copper-based hole transport layers (HTL) are a promising inorganic candidate due to high stability and low cost compared to their organic counterparts. However, issues involving low visible-range transmittance and fine-tuning energy band levels restrict compatibility with diverse active layers such as emerging quasi-2D perovskite (Q2D PVK). To address these challenges, sulfur-doped CuI (S-CuI) is introduced as a promising inorganic HTL for PVK SPPDs. Through a vapor-phase synthesis approach, uniform S-CuI films with tunable energy band levels and optoelectronic properties are achieved. Systematic sulfur doping enhances hole mobility, reduces interfacial defects, and improves energy band alignment with Q2D PVKs, leading to efficient charge extraction and suppressed nonradiative recombination. The optimized S-CuI-based SPPD demonstrates a peak responsivity of 0.357 A W-1, a detectivity of 4.7 × 1012 Jones, and fast response times of tr = 4.34 µs and tf = 1.87 µs. Notably, the device retains 93.4% of its initial photocurrent after 3 h of continuous operation in ambient air, outperforming its counterparts. This work highlights the potential of S-CuI as a stable, high-performance HTL for PVK SPPDs, paving the way for durable, energy-efficient optoelectronic devices."
+      },
+      {
+        "paperId": "4c57c4851d07d39174439b65b780c4dcfc908353",
+        "externalIds": {
+          "DOI": "10.1021/acsami.5c00355",
+          "CorpusId": 276394028,
+          "PubMed": "39952910"
+        },
+        "title": "Solvent Engineering-Induced Dual Effect on Enhanced Spontaneous Polarization and Charge Transport in Ferroelectric P(VDF-TrFE)-Doped Quasi-2D Perovskites.",
+        "year": 2025,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.5c00355?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.5c00355, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321815222",
+            "name": "Sijia Miao"
+          },
+          {
+            "authorId": "2345717019",
+            "name": "Zhaoyue Yang"
+          },
+          {
+            "authorId": "2321907495",
+            "name": "Yujian Du"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "Incorporation of ferroelectric materials into perovskite solar cells (PSCs) has been demonstrated as an effective approach to elevating the device performance. Dipole polarization of the ferroelectric material can be tuned by an external bias, facilitating the charge transport of PSCs. However, fundamental challenges still exist to utilize the ferroelectric effect in PSCs because the external bias leads to ion migration of the perovskites, deteriorating the performance and long-term stability of the devices. In this study, we report an effective method to improve the spontaneous polarization of the ferroelectric polymer incorporated in a quasi-two-dimensional (2D) perovskite without utilizing the external bias. The solvent engineering strategy effectively enhances the ferroelectric phase and crystallinity of the ferroelectric polymer, improving the local electric field and consequently enhancing charge transport. In addition, the solvent strategy offers the formation of a smooth surface as well as a favorable crystal orientation, leading to a reduced defect density in the quasi-2D perovskite films. Attributed to the dual effects, a significant improvement of the power conversion efficiency is achieved from 6.27 to 14.83%, and it is further improved to 16.65% through fine-tuning of the functional layers' thickness. We believe that the method reported offers an avenue for designing the quasi-2D perovskite without the requirement for structural modification of the PSCs."
+      },
+      {
+        "paperId": "5208713f3f800a39664180d2174676acccd49ab4",
+        "externalIds": {
+          "DOI": "10.1021/acsami.5c18488",
+          "CorpusId": 283069206,
+          "PubMed": "41243183"
+        },
+        "title": "Light-Mediated Electrification Enabled Noncontact Mode Quasi-2D Perovskite Triboelectric Nanogenerator for Motion Detection.",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.5c18488?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.5c18488, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2256947610",
+            "name": "Zhangsiyuan Jin"
+          },
+          {
+            "authorId": "2343158808",
+            "name": "Hening Xing"
+          },
+          {
+            "authorId": "2256797480",
+            "name": "Yian Hu"
+          },
+          {
+            "authorId": "2392995224",
+            "name": "Qinqin Huang"
+          },
+          {
+            "authorId": "2136176748",
+            "name": "Jaeyeon Lee"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "The rapid expansion of the Internet of Things (IoT) has intensified the demand for durable, self-powered systems that can simultaneously harvest energy and sense environmental stimuli. Triboelectric nanogenerators (TENGs) have gained significant attention for their versatility in harnessing various environmental energy sources. However, conventional TENGs suffer from interfacial wear and lack photoresponsiveness, limiting their wide applicability. We report a photoenhanced, noncontact TENG based on quasi-2D perovskite (PVK) that combines robust stability and modulated output performance under light illumination. The vertically oriented quasi-2D PVK architecture facilitates balanced carrier mobility, enabling efficient charge generation, transport, and accumulation. Operated in a noncontact configuration, the device eliminates mechanical degradation, maintaining structural and functional integrity under thermal stress at 80 °C and prolonged operation. Under illumination, light-mediated electrification boosts output by 75%, validating the synergistic interaction between optical and mechanical inputs. The device further functions as a self-powered sensor, capable of detecting both regular and irregular motions with enhanced sensitivity under light. This design strategy overcomes the durability-efficiency trade-off that has long constrained TENG development and establishes quasi-2D PVKs as a promising platform for resilient, self-powered systems. These findings open new pathways for adaptive energy harvesting and integrated sensing for the future connected society."
+      },
+      {
+        "paperId": "9af16398732f26c2884545dd4632587d6852cac2",
+        "externalIds": {
+          "DOI": "10.3390/nanoenergyadv5010002",
+          "CorpusId": 276026280
+        },
+        "title": "Perovskite-Based Triboelectric Nanogenerator and Its Application Towards Self-Powered Devices",
+        "year": 2025,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.3390/nanoenergyadv5010002",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/nanoenergyadv5010002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/nanoenergyadv5010002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2256947610",
+            "name": "Zhangsiyuan Jin"
+          },
+          {
+            "authorId": "2343158808",
+            "name": "Hening Xing"
+          },
+          {
+            "authorId": "2256797480",
+            "name": "Yian Hu"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "Research on triboelectric nanogenerators (TENGs) and self-powered devices has rapidly grown in recent years since its first report in 2012 by Prof. Wang’s group. Triboelectric polymers have been a frontier of the research, attributed to their high surface potential and consequently high voltage output. To further advance the field, in recent years, photoactive semiconductor materials have been introduced which offer an additional current generation mechanism under light excitation, boosting the output current of the TENG. In addition, the semiconductor-based TENG further provides an ability to detect photo-signals beyond mechanical signals, adding high value towards advanced multi-functional sensor applications. In this regard, this article aims to review the recent progress in semiconductor-based TENGs, particularly on metal-halide perovskites, and their applications to self-powered electronics. Finally, the prospects and challenges of the perovskite-based TENG are discussed."
+      },
+      {
+        "paperId": "c5539afecec6b86f082c6aa8561bebc1b22e2081",
+        "externalIds": {
+          "DOI": "10.1038/s41586-025-09785-3",
+          "CorpusId": 282396808,
+          "PubMed": "41145171"
+        },
+        "title": "A matrix-confined molecular layer for perovskite photovoltaic modules",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s41586-025-09785-3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s41586-025-09785-3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2267853326",
+            "name": "Yugang Liang"
+          },
+          {
+            "authorId": "2388837026",
+            "name": "Guodong Chen"
+          },
+          {
+            "authorId": "2167662469",
+            "name": "Yao Wang"
+          },
+          {
+            "authorId": "2153727609",
+            "name": "Yu Zou"
+          },
+          {
+            "authorId": "2167546964",
+            "name": "Menglei Feng"
+          },
+          {
+            "authorId": "2143399434",
+            "name": "Yanming Wang"
+          },
+          {
+            "authorId": "2348739354",
+            "name": "Bowei Li"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "2333329282",
+            "name": "Yide Chang"
+          },
+          {
+            "authorId": "2327294115",
+            "name": "Tianle Liu"
+          },
+          {
+            "authorId": "3821692",
+            "name": "Taiyang Zhang"
+          },
+          {
+            "authorId": "2266550560",
+            "name": "Yongbing Lou"
+          },
+          {
+            "authorId": "2392381793",
+            "name": "Ranran Xu"
+          },
+          {
+            "authorId": "2263343072",
+            "name": "Lei Lu"
+          },
+          {
+            "authorId": "2347603248",
+            "name": "Ni Zhang"
+          },
+          {
+            "authorId": "2387943838",
+            "name": "Ke Meng"
+          },
+          {
+            "authorId": "2323101010",
+            "name": "Chen Zhu"
+          },
+          {
+            "authorId": "2262365063",
+            "name": "Chuying Ouyang"
+          },
+          {
+            "authorId": "15742948",
+            "name": "Yanfeng Miao"
+          },
+          {
+            "authorId": "2275764203",
+            "name": "Yongsheng Guo"
+          },
+          {
+            "authorId": "1945932337",
+            "name": "Yuetian Chen"
+          },
+          {
+            "authorId": "49339658",
+            "name": "Yixin Zhao"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4929bb73850cf6978ad9f15f09a57b042237675a",
+        "externalIds": {
+          "DOI": "10.1039/d4ta04985c",
+          "CorpusId": 272733005
+        },
+        "title": "A modulated heterojunction interface via ferroelectric P(VDF-TrFE) towards high performance quasi-2D perovskite self-powered photodetectors",
+        "year": 2024,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/d4ta04985c?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/d4ta04985c, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321907495",
+            "name": "Yujian Du"
+          },
+          {
+            "authorId": "2321815222",
+            "name": "Sijia Miao"
+          },
+          {
+            "authorId": "2256947610",
+            "name": "Zhangsiyuan Jin"
+          },
+          {
+            "authorId": "2256797480",
+            "name": "Yian Hu"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "By incorporating P(VDF-TrFE) into quasi-2D perovskites, favorable energy band alignment is achieved at the junction. This leads to reduced dark current and facilitated charge transport, thereby achieving high performance self-powered photodetector."
+      },
+      {
+        "paperId": "10f7e3c2d0cc06491d6994ea520115d915945c62",
+        "externalIds": {
+          "DOI": "10.1002/sstr.202200274",
+          "CorpusId": 255891649
+        },
+        "title": "Electronic Modulation of Semimetallic Electrode for 2D van der Waals Devices",
+        "year": 2023,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sstr.202200274",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/sstr.202200274?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/sstr.202200274, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111275100",
+            "name": "Taehun Kim"
+          },
+          {
+            "authorId": "1474799442",
+            "name": "Jungmoon Lim"
+          },
+          {
+            "authorId": "2188633772",
+            "name": "Junsung Byeon"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "40893386",
+            "name": "W. Kim"
+          },
+          {
+            "authorId": "35148268",
+            "name": "Jinpyo Hong"
+          },
+          {
+            "authorId": "2138812489",
+            "name": "Su Jin Heo"
+          },
+          {
+            "authorId": "2201172986",
+            "name": "Jae Eun Jang"
+          },
+          {
+            "authorId": "2158636683",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": "The 2D semimetallic electrodes have been employed to show outstanding contact properties with 2D semiconducting transition‐metal dichalcogenides (TMDCs) channel, leading to large enhancement of 2D transistor and phototransistor performance. Herein, an innovative concept is established for a unique 2D semimetallic electrode‐2D TMDC channel (2D–2D) device configuration where the electronic structures of 2D semimetallic electrodes are systematically modulated to improve the contact properties with 2D monolayer molybdenum disulfide (MoS2) channel. The 2D semimetallic copper sulfide (CuS) electrodes are doped with iodine atoms by a direct exposure of iodine gas. The contact properties and charge‐transport behavior in the 2D–2D field‐effect transistors (FETs) are highly improved, which is attributed to the favorable energy band alignment and associated material properties between the iodine‐doped CuS (CuS–I) electrodes and 2D channel. The 2D–2D FETs show a high on current, high on/off ratio, and twofold improvement in mobility. Furthermore, 2D–2D phototransistors and flexible/transparent photodetectors are fabricated using the CuS–I/MoS2, which also performed outstanding photoresponsivity characteristics and mechanical durability under external bending strain conditions. These findings demonstrate a promising pathway that under the 2D–2D configuration, the electronic modulation by the iodine atoms may enable the development of future 2D electronic applications."
+      },
+      {
+        "paperId": "aa3f715ee8357e207e3ce6a7a6651ef7cbd3d134",
+        "externalIds": {
+          "PubMedCentral": "10561672",
+          "DOI": "10.1039/d3ra05932d",
+          "CorpusId": 263800124,
+          "PubMed": "37818271"
+        },
+        "title": "Recent development of piezoelectric biosensors for physiological signal detection and machine learning assisted cardiovascular disease diagnosis",
+        "year": 2023,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2023/ra/d3ra05932d",
+          "status": "GOLD",
+          "license": "CCBYNC",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10561672, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2256788100",
+            "name": "Shunyao Huang"
+          },
+          {
+            "authorId": "2256799435",
+            "name": "Yujia Gao"
+          },
+          {
+            "authorId": "2256797480",
+            "name": "Yian Hu"
+          },
+          {
+            "authorId": "2256732230",
+            "name": "Fengyi Shen"
+          },
+          {
+            "authorId": "2256947610",
+            "name": "Zhangsiyuan Jin"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "As cardiovascular disease stands as a global primary cause of mortality, there has been an urgent need for continuous and real-time heart monitoring to effectively identify irregular heart rhythms and to offer timely patient alerts. However, conventional cardiac monitoring systems encounter challenges due to inflexible interfaces and discomfort during prolonged monitoring. In this review article, we address these issues by emphasizing the recent development of the flexible, wearable, and comfortable piezoelectric passive sensor assisted by machine learning technology for diagnosis. This innovative device not only harmonizes with the dynamic mechanical properties of human skin but also facilitates continuous and real-time collection of physiological signals. Addressing identified challenges and constraints, this review provides insights into recent advances in piezoelectric cardiac sensors, from devices to circuit systems. Furthermore, this review delves into the integration of machine learning technologies, showcasing their pivotal role in facilitating continuous and real-time assessment of cardiac status. The synergistic combination of flexible piezoelectric sensor design and machine learning holds substantial potential in automating the detection of cardiac irregularities with minimal human intervention. This transformative approach has the power to revolutionize patient care paradigms."
+      },
+      {
+        "paperId": "aef65bdc52af2d1880ef8c14ec5533274d10a34c",
+        "externalIds": {
+          "DOI": "10.1155/2023/2213988",
+          "CorpusId": 265437979
+        },
+        "title": "Patchable Transparent Standalone Piezoelectric P(VDF-TrFE) Film for Radial Artery Pulse Detection",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://downloads.hindawi.com/journals/ijer/2023/2213988.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1155/2023/2213988?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1155/2023/2213988, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2256797480",
+            "name": "Yian Hu"
+          },
+          {
+            "authorId": "2256788100",
+            "name": "Shunyao Huang"
+          },
+          {
+            "authorId": "2256799435",
+            "name": "Yujia Gao"
+          },
+          {
+            "authorId": "2136176748",
+            "name": "Jaeyeon Lee"
+          },
+          {
+            "authorId": "2256947610",
+            "name": "Zhangsiyuan Jin"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "Wearable or patchable biosensors have attracted tremendous attention due to their continuous health-monitoring capabilities. In particular, self-powered passive biosensors based on a piezoelectric nanogenerator (PENG) have demonstrated measurements of physiological signals from which cardiovascular information can be analyzed such as heart rate and blood pressure. However, challenges still remain with regard to both material and device aspects. For the effective and accurate measurement of extremely weak physiological signals, various methods have been introduced, including employment of inorganic lead-based piezoelectric materials and design of a complex material or device structure. In spite of their effectiveness in enhancing the piezoelectric output response, the introduced methods brought concomitant issues, such as toxicity and complexity. We present unique methods to produce a transparent standalone piezoelectric polymer film which can be directly transferred to any surface such as the human skin. Through a room temperature solvent vapor annealing process, we further enhance the crystallinity and a portion of the ferroelectric β-phase of the transparent standalone polymer film, resulting in an improved piezoelectric output response. Based on these two new methods introduced, we demonstrate a simple sandwich-structured, transparent, and patchable biosensor based on PENG for radial artery detection with significantly reduced complex manufacturing processes, providing great practical value."
+      },
+      {
+        "paperId": "af7c3f1aa2cc438e6bbd84383f5c514657a90413",
+        "externalIds": {
+          "ArXiv": "2306.02352",
+          "CorpusId": 259076432
+        },
+        "title": "Mechanical transistors for logic-with-memory computing",
+        "year": 2023,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.02352, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2123906864",
+            "name": "Huyue Chen"
+          },
+          {
+            "authorId": "2116334055",
+            "name": "Chao Song"
+          },
+          {
+            "authorId": "2109165012",
+            "name": "Jiahao Wu"
+          },
+          {
+            "authorId": "2120933964",
+            "name": "Bihui Zou"
+          },
+          {
+            "authorId": "2109086588",
+            "name": "Zhihan Zhang"
+          },
+          {
+            "authorId": "2218802242",
+            "name": "An Zou"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "1876809314",
+            "name": "Zhaoguang Wang"
+          },
+          {
+            "authorId": "2218856190",
+            "name": "Wenming Zhang"
+          },
+          {
+            "authorId": "2067609804",
+            "name": "L. Shao"
+          },
+          {
+            "authorId": "47771603",
+            "name": "Jaehyung Ju"
+          }
+        ],
+        "abstract": "As a potential revolutionary topic in future information processing, mechanical computing has gained tremendous attention for replacing or supplementing conventional electronics vulnerable to power outages, security attacks, and harsh environments. Despite its potential for constructing intelligent matter towards nonclassical computing systems beyond the von Neumann architecture, most works on mechanical computing demonstrated that the ad hoc design of simple logic gates cannot fully realize a universal mechanical processing framework involving interconnected arithmetic logic components and memory. However, such a logic-with-memory computing architecture is critical for complex and persistent state-dependent computations such as sequential logic. Here we propose a mechanical transistor (M-Transistor), abstracting omnipresent temperatures as the input-output mechanical bits, which consists of a metamaterial thermal channel as the gate terminal driving a nonlinear bistable soft actuator to selectively connect the output terminal to two other variable thermal sources. This M-Transistor is an elementary unit to modularly form various combinational and sequential circuits, such as complex logic gates, registers (volatile memory), and long-term memories (non-volatile memory) with much fewer units than the electronic counterparts. Moreover, they can establish a universal processing core comprising an arithmetic circuit and a register in a compact, reprogrammable network involving periodic read, write, memory, and logic operations of the mechanical bits. Our work contributes to realizing a non-electric universal mechanical computing architecture that combines multidisciplinary engineering with structural mechanics, materials science, thermal engineering, physical intelligence, and computational science."
+      },
+      {
+        "paperId": "c7e66e575d4beafead2e341ff0dcd0e1e1d81bee",
+        "externalIds": {
+          "PubMedCentral": "10037336",
+          "DOI": "10.1021/acs.nanolett.2c04851",
+          "CorpusId": 257507101,
+          "PubMed": "36913627"
+        },
+        "title": "Evolution of Local Structural Motifs in Colloidal Quantum Dot Semiconductor Nanocrystals Leading to Nanofaceting",
+        "year": 2023,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1021/acs.nanolett.2c04851",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10037336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "41050557",
+            "name": "F. Mocanu"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "48208160",
+            "name": "Jongchul Lim"
+          },
+          {
+            "authorId": "11931075",
+            "name": "Jiangtao Feng"
+          },
+          {
+            "authorId": "2144138059",
+            "name": "Jingchao Zhang"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "2294310007",
+            "name": "Jong Bae Park"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "2158636683",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "Colloidal nanocrystals (NCs) have shown remarkable promise for optoelectronics, energy harvesting, photonics, and biomedical imaging. In addition to optimizing quantum confinement, the current challenge is to obtain a better understanding of the critical processing steps and their influence on the evolution of structural motifs. Computational simulations and electron microscopy presented in this work show that nanofaceting can occur during nanocrystal synthesis from a Pb-poor environment in a polar solvent. This could explain the curved interfaces and the olivelike-shaped NCs observed experimentally when these conditions are employed. Furthermore, the wettability of the PbS NCs solid film can be further modified via stoichiometry control, which impacts the interface band bending and, therefore, processes such as multiple junction deposition and interparticle epitaxial growth. Our results suggest that nanofaceting in NCs can become an inherent advantage when used to modulate band structures beyond what is traditionally possible in bulk crystals."
+      },
+      {
+        "paperId": "5ff2a4b0fbf1770e8f59f523578aa2831431fef8",
+        "externalIds": {
+          "PubMedCentral": "9228184",
+          "DOI": "10.3390/nano12122100",
+          "CorpusId": 249877274,
+          "PubMed": "35745439"
+        },
+        "title": "2D Material and Perovskite Heterostructure for Optoelectronic Applications",
+        "year": 2022,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2079-4991/12/12/2100/pdf?version=1655788968",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9228184, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1380694144",
+            "name": "Sijia Miao"
+          },
+          {
+            "authorId": "2149904510",
+            "name": "Tianle Liu"
+          },
+          {
+            "authorId": "2944053",
+            "name": "Yujian Du"
+          },
+          {
+            "authorId": "2148927773",
+            "name": "Xinyi Zhou"
+          },
+          {
+            "authorId": "30948320",
+            "name": "Jingnan Gao"
+          },
+          {
+            "authorId": "2171379957",
+            "name": "Yichu Xie"
+          },
+          {
+            "authorId": "2028950389",
+            "name": "Fengyi Shen"
+          },
+          {
+            "authorId": "2171499371",
+            "name": "Yihua Liu"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "Optoelectronic devices are key building blocks for sustainable energy, imaging applications, and optical communications in modern society. Two-dimensional materials and perovskites have been considered promising candidates in this research area due to their fascinating material properties. Despite the significant progress achieved in the past decades, challenges still remain to further improve the performance of devices based on 2D materials or perovskites and to solve stability issues for their reliability. Recently, a novel concept of 2D material/perovskite heterostructure has demonstrated remarkable achievements by taking advantage of both materials. The diverse fabrication techniques and large families of 2D materials and perovskites open up great opportunities for structure modification, interface engineering, and composition tuning in state-of-the-art optoelectronics. In this review, we present comprehensive information on the synthesis methods, material properties of 2D materials and perovskites, and the research progress of optoelectronic devices, particularly solar cells and photodetectors which are based on 2D materials, perovskites, and 2D material/perovskite heterostructures with future perspectives."
+      },
+      {
+        "paperId": "ada0615f1f2da4ec8e9d57c556ea398f2621612d",
+        "externalIds": {
+          "DOI": "10.1088/1361-6528/ac952f",
+          "CorpusId": 252844879,
+          "PubMed": "36222531"
+        },
+        "title": "Facile one-pot iodine gas phase doping on 2D MoS2/CuS FET at room temperature",
+        "year": 2022,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1361-6528/ac952f?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1361-6528/ac952f, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "2093134652",
+            "name": "Jiwon Son"
+          },
+          {
+            "authorId": "2111275100",
+            "name": "Taehun Kim"
+          },
+          {
+            "authorId": "1474799442",
+            "name": "Jungmoon Lim"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "152890579",
+            "name": "Younhee Lim"
+          },
+          {
+            "authorId": "93146988",
+            "name": "Chul‐Joon Heo"
+          },
+          {
+            "authorId": "31405065",
+            "name": "Kyung‐Bae Park"
+          },
+          {
+            "authorId": "2187669209",
+            "name": "Yong Wang Jin"
+          },
+          {
+            "authorId": "2152040397",
+            "name": "K. Park"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": "Electronic devices composed of semiconducting two-dimensional (2D) materials and ultrathin 2D metallic electrode materials, accompanying synergistic interactions and extraordinary properties, are becoming highly promising for future flexible and transparent electronic and optoelectronic device applications. Unlike devices with bulk metal electrode and 2D channel materials, devices with ultrathin 2D electrode and 2D channel are susceptible to chemical reactions in both channel and electrode surface due to the high surface to volume ratio of the 2D structures. However, so far, the effect of doping was primary concerned on the channel component, and there is lack of understanding in terms of how to modulate electrical properties of devices by engineering electrical properties of both the metallic electrode and the semiconducting channel. Here, we propose the novel, one-pot doping of the field-effect transistor (FET) based on 2D molybdenum disulfide (MoS2) channel and ultrathin copper sulfide (CuS) electrodes under mild iodine gas environment at room temperature, which simultaneously modulates electrical properties of the 2D MoS2 channel and 2D CuS electrode in a facile and cost-effective way. After one-pot iodine doping, effective p-type doping of the channel and electrode was observed, which was shown through decreased off current level, improved I on/I off ratio and subthreshold swing value. Our results open up possibility for effectively and conveniently modulating electrical properties of FETs made of various 2D semiconductors and ultrathin contact materials without causing any detrimental damage."
+      },
+      {
+        "paperId": "f150cc638797156c2e924bdbd9cd94104e193605",
+        "externalIds": {
+          "DOI": "10.2139/ssrn.4178129",
+          "CorpusId": 251302515
+        },
+        "title": "Enhanced Spontaneous Self-Charging Through Scalable Template-Free Surface Engineering at Building Block Fiber Scale for Wearable Electronics",
+        "year": 2022,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2139/ssrn.4178129?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/ssrn.4178129, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2136176748",
+            "name": "Jaeyeon Lee"
+          },
+          {
+            "authorId": "93383718",
+            "name": "Feng-xia Shen"
+          },
+          {
+            "authorId": "1380694144",
+            "name": "Sijia Miao"
+          },
+          {
+            "authorId": "34819022",
+            "name": "G. Ryu"
+          },
+          {
+            "authorId": "92144707",
+            "name": "Byoungyong Im"
+          },
+          {
+            "authorId": "93835260",
+            "name": "D. Kim"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0cabc20ae140fa0dabb4735f54c7f809ea29f976",
+        "externalIds": {
+          "MAG": "3207869791",
+          "DOI": "10.1002/adma.202170323",
+          "CorpusId": 244617837
+        },
+        "title": "Electrode‐Induced Self‐Healed Monolayer MoS2 for High Performance Transistors and Phototransistors (Adv. Mater. 41/2021)",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202170323",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adma.202170323?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adma.202170323, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "2154301",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "20808810",
+            "name": "Taehun Kim"
+          },
+          {
+            "authorId": "1474799442",
+            "name": "Jungmoon Lim"
+          },
+          {
+            "authorId": "153079878",
+            "name": "Jaeseok Hwang"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "5355349",
+            "name": "Hyunju Chang"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "2152041713",
+            "name": "Kyungho Park"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3b3efde5b5f0889c86730d210dd8987e188d009d",
+        "externalIds": {
+          "DOI": "10.1021/acsami.1c04821",
+          "CorpusId": 235217614,
+          "PubMed": "34039003"
+        },
+        "title": "Balanced Charge Carrier Transport Mediated by Quantum Dot Film Post-organization for Light-Emitting Diode Applications.",
+        "year": 2021,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/141690/1/10.1021_acsami.1c04821%20-%20B%20Hou.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.1c04821?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.1c04821, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "48208160",
+            "name": "Jongchul Lim"
+          },
+          {
+            "authorId": "31289209",
+            "name": "Meng Li"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "1998780",
+            "name": "Zhaokui Wang"
+          },
+          {
+            "authorId": "2686516",
+            "name": "Yingguo Yang"
+          },
+          {
+            "authorId": "143738794",
+            "name": "A. Abate"
+          },
+          {
+            "authorId": "2047440700",
+            "name": "Zhe Li"
+          },
+          {
+            "authorId": "92640251",
+            "name": "H. Snaith"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": "In light-emitting diodes (LEDs), balanced electron and hole transport is of particular importance to achieve high rates of radiative recombination. Most quantum dot (QD)-based LEDs, however, employ infinitesimal core-shell QDs which inherently have different electron and hole mobilities. As QDs are the core building blocks of QD-LEDs, the inherent mobility difference in the core-shell QDs causes significantly unbalanced charge carrier transport, resulting in detrimental effects on performances of QD-LEDs. Herein, we introduce a post-chemical treatment to reconstruct the QD films through the solvent-mediated self-organization process. The treatment using various poly-alkyl alcohol groups enables QD ensembles to transform from disordered solid dispersion into an ordered superlattice and effectively modulate electron and hole mobilities, which leads to the balanced charge carrier transport. In particular, ethanol-treated QD films exhibit enhanced charge carrier lifetime and reduced hysteresis due to the balanced charge carrier transport, which is attributed to the preferential-facet-oriented QD post-organization. As a result, 63, 78, and 54% enhancements in the external quantum efficiency were observed in red, green, and blue QD-LEDs, respectively. These results are of fundamental importance to understand both solvent-mediated QD film reconstruction and the effect of balanced electron and hole transport in QD-LEDs."
+      },
+      {
+        "paperId": "633a8dd3c9a08cec00af73ebabb32968ba00fc34",
+        "externalIds": {
+          "MAG": "3183550525",
+          "DOI": "10.1002/adfm.202104239",
+          "CorpusId": 237643533
+        },
+        "title": "Enhanced Direct White Light Emission Efficiency in Quantum Dot Light‐Emitting Diodes via Embedded Ferroelectric Islands Structure",
+        "year": 2021,
+        "citationCount": 31,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/170789/1/adfm202104239.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adfm.202104239?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adfm.202104239, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "30905073",
+            "name": "Benxuan Li"
+          },
+          {
+            "authorId": "2065169047",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": "White light emission is of great importance in our daily life as it is the primary source of light indoor and outdoor as well as day and night. Among various materials and lighting technologies, intensive efforts have been made to quantum dots based‐light‐emitting diode (QD‐LEDs, or QLEDs) because of outstanding optical properties, facile synthesis, and bandgap tunability of QDs. Despite the fact that QLEDs are able to present various colors in a visible range, realizing efficient direct white light emission is a challenge as white light emission can only be achievable through stacking and patterning of QD films or mixing of different sizes of QDs. This inevitably involves energy band mismatch at interfaces, leading to degradation of device performance. Here, a new effective method to improve white QLED performances through embedding a ferroelectric islands structure is introduced, which induces an electric field to effectively modulate the energy band at the junction interface. The formation of a favorable energy landscape leads to efficient charge transport, improved radiative recombination, and consequently high external quantum efficiency in the white QLEDs. In addition, it is demonstrated that this new approach is proved to be effective in different color temperatures ranging from 3000 to over 120 000 K."
+      },
+      {
+        "paperId": "7335932a7d82be3019b5cba586a70294190e1589",
+        "externalIds": {
+          "MAG": "3122705702",
+          "DOI": "10.3390/CATAL11010142",
+          "CorpusId": 234209865
+        },
+        "title": "Emerging Energy Harvesting Technology for Electro/Photo-Catalytic Water Splitting Application",
+        "year": 2021,
+        "citationCount": 38,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2073-4344/11/1/142/pdf?version=1611122122",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/CATAL11010142?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/CATAL11010142, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8053338",
+            "name": "Jian-Hong Tang"
+          },
+          {
+            "authorId": "121698256",
+            "name": "Tianle Liu"
+          },
+          {
+            "authorId": "1380694144",
+            "name": "Sijia Miao"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "In recent years, we have experienced extreme climate changes due to the global warming, continuously impacting and changing our daily lives. To build a sustainable environment and society, various energy technologies have been developed and introduced. Among them, energy harvesting, converting ambient environmental energy into electrical energy, has emerged as one of the promising technologies for a variety of energy applications. In particular, a photo (electro) catalytic water splitting system, coupled with emerging energy harvesting technology, has demonstrated high device performance, demonstrating its great social impact for the development of the new water splitting system. In this review article, we introduce and discuss in detail the emerging energy-harvesting technology for photo (electro) catalytic water splitting applications. The article includes fundamentals of photocatalytic and electrocatalytic water splitting and water splitting applications coupled with the emerging energy-harvesting technologies using piezoelectric, piezo-phototronic, pyroelectric, triboelectric, and photovoltaic effects. We comprehensively deal with different mechanisms in water splitting processes with respect to the energy harvesting processes and their effect on the water splitting systems. Lastly, new opportunities in energy harvesting-assisted water splitting are introduced together with future research directions that need to be investigated for further development of new types of water splitting systems."
+      },
+      {
+        "paperId": "b2b0db4dc5dedd27d3970f0fc089266af7378865",
+        "externalIds": {
+          "MAG": "3210713442",
+          "DOI": "10.1021/ACSAEM.1C01525",
+          "CorpusId": 244975842
+        },
+        "title": "Ferroelectric Field Effect Induced Charge Carrier Transport Modulation at Quantum Dot Solar Cell Heterojunction Interface",
+        "year": 2021,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/145638/1/101021acsaem1c01525_bh.pdf",
+          "status": "GREEN",
+          "license": "mit",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACSAEM.1C01525?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACSAEM.1C01525, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cd7024f61bcbd9b1f858c2e4fc2816677ab998c5",
+        "externalIds": {
+          "DOI": "10.1021/acsami.0c21957",
+          "CorpusId": 231613222,
+          "PubMed": "33448802"
+        },
+        "title": "Room Temperature Wafer-Scale Synthesis of Highly Transparent, Conductive CuS Nanosheet Films via a Simple Sulfur Adsorption-Corrosion Method.",
+        "year": 2021,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/137657/1/acsami0c21957_bh.pdf",
+          "status": "GREEN",
+          "license": "mit",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.0c21957?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.0c21957, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "20808810",
+            "name": "Taehun Kim"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": "The development of highly conductive electrodes with robust mechanical durability and clear transmittance in the visible to IR spectral range is of great importance for future wearable/flexible electronic applications. In particular, low resistivity, robust flexibility, and wide spectral transparency have a significant impact on optoelectronic performance. Herein, we introduce a new class of covellite copper monosulfide (CuS) nanosheet films as a promising candidate for soft transparent conductive electrodes (TCEs). An atmospheric sulfur adsorption-corrosion phenomenon represents a key approach in our work for the achievement of wafer-scale CuS nanosheet films through systematic control of the neat Cu layer thickness ranging from 2 to 10 nm multilayers at room temperature. These nanosheet films provide outstanding conductivity (∼25 Ω sq-1) and high transparency (> 80%) in the visible to infrared region as well as distinct flexibility and long stability under air exposure, yielding a high figure-of-merit (∼60) that is comparable to that of conventional rigid metal oxide material-based TCEs. Our unique room temperature synthesis process delivers high quality CuS nanosheets on any arbitrary substrates in a short time (< 1 min) scale, thus guaranteeing the widespread use of highly producible and scalable device fabrication."
+      },
+      {
+        "paperId": "d8d759424ef089df3744cf58611707e5e8327dcf",
+        "externalIds": {
+          "DOI": "10.1002/adma.202102091",
+          "CorpusId": 237410365,
+          "PubMed": "34480507"
+        },
+        "title": "Electrode‐Induced Self‐Healed Monolayer MoS2 for High Performance Transistors and Phototransistors",
+        "year": 2021,
+        "citationCount": 46,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adma.202102091?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adma.202102091, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "2154301",
+            "name": "S. Jang"
+          },
+          {
+            "authorId": "20808810",
+            "name": "Taehun Kim"
+          },
+          {
+            "authorId": "1474799442",
+            "name": "Jungmoon Lim"
+          },
+          {
+            "authorId": "153079878",
+            "name": "Jaeseok Hwang"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "5355349",
+            "name": "Hyunju Chang"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "2152040397",
+            "name": "K. Park"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": "Contact engineering for monolayered transition metal dichalcogenides (TMDCs) is considered to be of fundamental challenge for realizing high‐performance TMDCs‐based (opto) electronic devices. Here, an innovative concept is established for a device configuration with metallic copper monosulfide (CuS) electrodes that induces sulfur vacancy healing in the monolayer molybdenum disulfide (MoS2) channel. Excess sulfur adatoms from the metallic CuS electrodes are donated to heal sulfur vacancy defects in MoS2 that surprisingly improve the overall performance of its devices. The electrode‐induced self‐healing mechanism is demonstrated and analyzed systematically using various spectroscopic analyses, density functional theory (DFT) calculations, and electrical measurements. Without any passivation layers, the self‐healed MoS2 (photo)transistor with the CuS contact electrodes show outstanding room temperature field effect mobility of 97.6 cm2 (Vs)−1, On/Off ratio > 108, low subthreshold swing of 120 mV per decade, high photoresponsivity of 1 × 104 A W−1, and detectivity of 1013 jones, which are the best among back‐gated transistors that employ 1L MoS2. Using ultrathin and flexible 2D CuS and MoS2, mechanically flexible photosensor is also demonstrated, which shows excellent durability under mechanical strain. These findings demonstrate a promising strategy in TMDCs or other 2D material for the development of high performance and functional devices including self‐healable sulfide electrodes."
+      },
+      {
+        "paperId": "f9f5c5b479d844ebc543ff5848d2fad3410748e1",
+        "externalIds": {
+          "DOI": "10.3389/fenrg.2021.666534",
+          "CorpusId": 235441567
+        },
+        "title": "Toward Green Optoelectronics: Environmental-Friendly Colloidal Quantum Dots Photodetectors",
+        "year": 2021,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "https://www.frontiersin.org/articles/10.3389/fenrg.2021.666534/pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3389/fenrg.2021.666534?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3389/fenrg.2021.666534, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1380694144",
+            "name": "Sijia Miao"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": "Colloidal quantum dots (CQDs) have attracted tremendous research interests in future-generation energy, electronic, optoelectronic, and bio-imaging applications due to their fascinating material properties, such as solution processability at room temperature and under ambient conditions, compatibility with various functional materials, and high photostability as well as photosensitivity. Among the various optoelectronic applications of CQDs, optical light sensors, which convert photonic energy into electrical signals, have been of particular interest because they are one of the key building blocks for modern communication and imaging applications, including medical X-ray and near-infrared imaging, visible light cameras, and machine vision. However, CQDs, which have been widely researched for photodetectors (PDs) so far, contain toxic and hazardous heavy metals, namely, lead (Pb), cadmium (Cd), and mercury (Hg). These substances are extremely toxic and harmful to the environment as well as human beings. Therefore, it is highly desirable to substitute CQDs containing heavy metals with nontoxic and environmentally friendly ones to realize green optoelectronics. In this review article, we introduce various kinds of heavy metal–free CQDs and their PD applications. This article comprehensively includes working mechanisms of PDs, various kinds of nontoxic and environmentally friendly CQD-based PDs, advanced heterojunction PDs, and discussion for future perspectives."
+      },
+      {
+        "paperId": "2bc2502fe1d704a132d18050ba789af9b40c62b0",
+        "externalIds": {
+          "MAG": "3048862536",
+          "DOI": "10.1002/adfm.202004563",
+          "CorpusId": 225509660
+        },
+        "title": "Multiphoton Absorption Stimulated Metal Chalcogenide Quantum Dot Solar Cells under Ambient and Concentrated Irradiance",
+        "year": 2020,
+        "citationCount": 40,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/162790/2/adfm202004563.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adfm.202004563?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adfm.202004563, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "31926335",
+            "name": "H. K. Lee"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "3157041",
+            "name": "Mengxia Liu"
+          },
+          {
+            "authorId": "2144138059",
+            "name": "Jingchao Zhang"
+          },
+          {
+            "authorId": "34950619",
+            "name": "M. Davies"
+          },
+          {
+            "authorId": "1925404",
+            "name": "J. Durrant"
+          },
+          {
+            "authorId": "14667814",
+            "name": "W. C. Tsoi"
+          },
+          {
+            "authorId": "2047440700",
+            "name": "Zhe Li"
+          },
+          {
+            "authorId": "7023380",
+            "name": "S. Dimitrov"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "Colloidal metal chalcogenide quantum dots (QDs) have excellent quantum efficiency in light–matter interactions and good device stability. However, QDs have been brought to the forefront as viable building blocks in bottom‐up assembling semiconductor devices, the development of QD solar cell (QDSC) is still confronting considerable challenges compared to other QD technologies due to their low performance under natural sunlight, as a consequence of untapped potential from their quantized density‐of‐state and inorganic natures. This report is designed to address this long‐standing challenge by accessing the feasibility of using QDSC for indoor and concentration PV (CPV) applications. This work finds that above bandgap photon energy irradiation of QD solids can generate high densities of excitons via multi‐photon absorption (MPA), and these excitons are not limited to diffuse by Auger recombination up to 1.5 × 1019 cm−3 densities. Based on these findings, a 19.5% (2000 lux indoor light) and an 11.6% efficiency (1.5 Suns) have been facilely realized from ordinary QDSCs (9.55% under 1 Sun). To further illustrate the potential of the MPA in QDSCs, 21.29% efficiency polymer lens CPVs (4.08 Suns) and viable sensor networks powered by indoor QDSCs matrix have been demonstrated."
+      },
+      {
+        "paperId": "462f98c1960538aa33f2ad3dc1bf6347bca8e5d3",
+        "externalIds": {
+          "MAG": "3003366901",
+          "DOI": "10.1002/adfm.201908479",
+          "CorpusId": 214059494
+        },
+        "title": "Hybrid Smart Fiber with Spontaneous Self‐Charging Mechanism for Sustainable Wearable Electronics",
+        "year": 2020,
+        "citationCount": 82,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adfm.201908479?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adfm.201908479, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "51208356",
+            "name": "Young‐Geun Lee"
+          },
+          {
+            "authorId": "153079878",
+            "name": "Jaeseok Hwang"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": "Smart wearable electronics that are fabricated on light‐weight fabrics or flexible substrates are considered to be of next‐generation and portable electronic device systems. Ideal wearable and portable applications not only require the device to be integrated into various fiber form factors, but also desire self‐powered system in such a way that the devices can be continuously supplied with power as well as simultaneously save the acquired energy for their portability and sustainability. Nevertheless, most of all self‐powered wearable electronics requiring both the generation of the electricity and storing of the harvested energy, which have been developed so far, have employed externally connected individual energy generation and storage fiber devices using external circuits. In this work, for the first time, a hybrid smart fiber that exhibits a spontaneous energy generation and storage process within a single fiber device that does not need any external electric circuit/connection is introduced. This is achieved through the employment of asymmetry coaxial structure in an electrolyte system of the supercapacitor that creates potential difference upon the creation of the triboelectric charges. This development in the self‐charging technology provides great opportunities to establish a new device platform in fiber/textile‐based electronics."
+      },
+      {
+        "paperId": "67401d8946b193c2a2b43d15e27e30fe882ef75d",
+        "externalIds": {
+          "MAG": "2999174075",
+          "DOI": "10.1002/adom.201901362",
+          "CorpusId": 213571615
+        },
+        "title": "Waterproof Flexible InP@ZnSeS Quantum Dot Light‐Emitting Diode",
+        "year": 2020,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1002/adom.201901362",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adom.201901362?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adom.201901362, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "80015005",
+            "name": "D. Shin"
+          },
+          {
+            "authorId": "13359757",
+            "name": "Y. Suh"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "2143833071",
+            "name": "S. Han"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "134879875",
+            "name": "Xiang-Bing Fan"
+          },
+          {
+            "authorId": "8786492",
+            "name": "Sang Yun Bang"
+          },
+          {
+            "authorId": "1412010540",
+            "name": "Shijie Zhan"
+          },
+          {
+            "authorId": "1471722762",
+            "name": "Jiajie Yang"
+          },
+          {
+            "authorId": "49253626",
+            "name": "H. Choi"
+          },
+          {
+            "authorId": "2024129",
+            "name": "Sung-Min Jung"
+          },
+          {
+            "authorId": "41050557",
+            "name": "F. Mocanu"
+          },
+          {
+            "authorId": "6324318",
+            "name": "Hanleem Lee"
+          },
+          {
+            "authorId": "2725322",
+            "name": "L. Occhipinti"
+          },
+          {
+            "authorId": "34574009",
+            "name": "Youngtea Chun"
+          },
+          {
+            "authorId": "144818588",
+            "name": "G. Amaratunga"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "The development of flexible displays for wearable electronics applications has created demand for high‐performance quantum dot (QD) light‐emitting diodes (QLEDs) based on QD core@shell structures. Emerging indium phosphide (InP)‐based core@shell QDs show promise as lighting material in the field of optoelectronics because they are environmentally friendly material, can be produced in a cost‐effective manner, and are capable of tunable emission. While efforts have been made to enhance the performance of InP‐based QLED, the stabilities of InP@ZnSeS QDs film and InP@ZnSeS‐based QLED in water/air are not yet fully understood, limiting their practical applications. Herein, a highly durable, flexible InP@ZnSeS QLED encapsulated in an ultrathin film of CYTOP, a solution‐based amorphous fluoropolymer, is demonstrated. The CYTOP‐encapsulated green flexible QLED shows an external quantum efficiency (EQE) of 0.904% and a high luminescence of 1593 cd m−2 as well as outstanding waterproof performance. The flexible device emits strong luminescence after being immersed in water for ≈20 min. Even when subjected to continuous tensile stress with a 5 mm bending radius, the high luminescence is preserved. This waterproof architecture can be a promising strategy for wearable electronics applications."
+      },
+      {
+        "paperId": "70859d48e50d2ae85bc33f70a41456f964b7bdd4",
+        "externalIds": {
+          "MAG": "3001242261",
+          "DOI": "10.1002/aenm.202070010",
+          "CorpusId": 213294239
+        },
+        "title": "Zn‐Ion Supercapacitors: 2D Metal Zn Nanostructure Electrodes for High‐Performance Zn Ion Supercapacitors (Adv. Energy Mater. 3/2020)",
+        "year": 2020,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/aenm.202070010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/aenm.202070010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7961d064b91ce8ac75788e0982555019b4c387d6",
+        "externalIds": {
+          "MAG": "3013699806",
+          "DOI": "10.1002/adfm.202070081",
+          "CorpusId": 216370967
+        },
+        "title": "Hybrid Smart Fibers: Hybrid Smart Fiber with Spontaneous Self‐Charging Mechanism for Sustainable Wearable Electronics (Adv. Funct. Mater. 13/2020)",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adfm.202070081",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adfm.202070081?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adfm.202070081, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "51208356",
+            "name": "Young‐Geun Lee"
+          },
+          {
+            "authorId": "153079878",
+            "name": "Jaeseok Hwang"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce8c8b1414a88e521d0e4677c84333435a9362a6",
+        "externalIds": {
+          "MAG": "3002814784",
+          "DOI": "10.1007/s11468-020-01120-y",
+          "CorpusId": 210864162
+        },
+        "title": "Plasmonic Effects of Dual-Metal Nanoparticle Layers for High-Performance Quantum Dot Solar Cells",
+        "year": 2020,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/id/eprint/129556/1/101007s11468-020-01120-y_BH.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11468-020-01120-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11468-020-01120-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "2152575547",
+            "name": "Sang Hyo Lee"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0536975c2467827f72cfa556319abeb350936d83",
+        "externalIds": {
+          "MAG": "2990029186",
+          "DOI": "10.1002/aenm.201902981",
+          "CorpusId": 213508157
+        },
+        "title": "2D Metal Zn Nanostructure Electrodes for High‐Performance Zn Ion Supercapacitors",
+        "year": 2019,
+        "citationCount": 241,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/129563/1/aenm201902981-BH.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/aenm.201902981?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/aenm.201902981, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": "Recent supercapacitors show a high power density with long‐term cycle life time in energy‐powering applications. A supercapacitor based on a single metal electrode accompanying multivalent cations, multiple charging/discharging kinetics, and high electrical conductivity is a promising energy‐storing system that replaces conventionally used oxide and sulfide materials. Here, a hierarchically nanostructured 2D‐Zn metal electrode‐ion supercapacitor (ZIC) is reported which significantly enhances the ion diffusion ability and overall energy storage performance. Those nanostructures can also be successfully plated on various flat‐type and fiber‐type current collectors by a controlled electroplating method. The ZIC exhibits excellent pseudocapacitive performance with a high energy density of 208 W h kg−1 and a power density from 500 W kg−1, which are significantly higher than those of previously reported supercapacitors with oxide and sulfide materials. Furthermore, the fiber‐type ZIC also shows high energy‐storing performance, outstanding mechanical flexibility, and waterproof characteristics, without any significant capacitance degradation during bending tests. These results highlight the promising possibility of nanostructured 2D Zn metal electrodes with the controlled electroplating method for future energy storage applications."
+      },
+      {
+        "paperId": "51e56c7dfcc90b3c5ff26dad160eccdca493db0f",
+        "externalIds": {
+          "MAG": "2947846361",
+          "DOI": "10.1002/IJCH.201900035",
+          "CorpusId": 191183339
+        },
+        "title": "Quantum Dots for Hybrid Energy Harvesting: From Integration to Piezo‐Phototronics",
+        "year": 2019,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/129567/1/ijch201900029-BH.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/IJCH.201900035?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/IJCH.201900035, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          }
+        ],
+        "abstract": ": Energy harvesting, which converts wasted environmental energy into electricity by utilizing various physical effects, has been attracted to tremendous research interests as is one of the key technologies to realize advanced electronics in the future. In this review, we introduce recent progress in the field of hybrid energy harvesting technology. In particular, we focus on a quantum dots (QD)-based hybrid energy harvesting device. Attributed to fascinating material properties that QD possess, employment of QDs into hybrid energy harvesting has shown great potential for independent and sustainable energy supply. First, an integration of a QD solar cell into a mechanical energy harvester is discussed to harness different types of environmental energy sources simultaneously. Second, a comprehensive explanation of a piezotronic and piezo-phototronic effect is provided, which is followed by QD-based piezo-phototronic applications. Finally, we summarize recent progress that has been made in energy harvesting technology involving a photovoltaic and piezo/triboelectric effect."
+      },
+      {
+        "paperId": "6004cb287735f6ae20d0de72b527002d760bd6ee",
+        "externalIds": {
+          "MAG": "2977621346",
+          "DOI": "10.1063/1.5118337",
+          "CorpusId": 207826461
+        },
+        "title": "Poly(2-alkyl-2-oxazoline) electrode interlayers for improved n-type organic field effect transistor performance",
+        "year": 2019,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.5118337?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.5118337, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "38572587",
+            "name": "Sungho Nam"
+          },
+          {
+            "authorId": "3671589",
+            "name": "V. R. de la Rosa"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "48309826",
+            "name": "R. Hamilton"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "3781646",
+            "name": "R. Hoogenboom"
+          },
+          {
+            "authorId": "145242361",
+            "name": "D. Bradley"
+          }
+        ],
+        "abstract": "Thin film interlayer materials inserted at the metal/semiconductor interface provide an effective means to improve charge injection and reduce the threshold voltage for organic field-effect transistors. Here, we report the use of poly(2-alkyl-2-oxazoline) interlayers for gold electrodes within n-type poly[[N,N′-bis(2-octyldodecyl)-naphthalene-1,4,5,8-bis(dicarboximide)-2,6-diyl]-alt-5,5′-(2,2′-bithiophene)] field-effect transistors. We specifically show that the use of poly(2-ethyl-2-oxazoline) yields a reduction in the work function from 5.07 to 4.73 eV (ΔE = 0.34 eV), an increase in the electron mobility from 0.04 to 0.15 cm2/V s (3.75 times), and a reduction in the threshold voltage from 27.5 to 16.5 V (ΔV = 11 V) relative to bare gold. The alkyl side chain of the poly(2-alkyl-2-oxazoline) has a significant influence on the film microstructure and, as a consequence, also device performance.Thin film interlayer materials inserted at the metal/semiconductor interface provide an effective means to improve charge injection and reduce the threshold voltage for organic field-effect transistors. Here, we report the use of poly(2-alkyl-2-oxazoline) interlayers for gold electrodes within n-type poly[[N,N′-bis(2-octyldodecyl)-naphthalene-1,4,5,8-bis(dicarboximide)-2,6-diyl]-alt-5,5′-(2,2′-bithiophene)] field-effect transistors. We specifically show that the use of poly(2-ethyl-2-oxazoline) yields a reduction in the work function from 5.07 to 4.73 eV (ΔE = 0.34 eV), an increase in the electron mobility from 0.04 to 0.15 cm2/V s (3.75 times), and a reduction in the threshold voltage from 27.5 to 16.5 V (ΔV = 11 V) relative to bare gold. The alkyl side chain of the poly(2-alkyl-2-oxazoline) has a significant influence on the film microstructure and, as a consequence, also device performance."
+      },
+      {
+        "paperId": "63c315c98214967fb7904c7afb60842ce54b4bd6",
+        "externalIds": {
+          "MAG": "2917498711",
+          "DOI": "10.1039/c8nr07655c",
+          "CorpusId": 73495294,
+          "PubMed": "30839971"
+        },
+        "title": "Surface functionalization-induced photoresponse characteristics of monolayer MoS2 for fast flexible photodetectors.",
+        "year": 2019,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c8nr07655c?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c8nr07655c, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "2110597803",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "5516872",
+            "name": "H. Shin"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "Monolayered, semiconducting molybdenum disulfide (MoS2) is of considerable interest for its potential applications in next-generation flexible, wearable, and transparent photodetectors because it has outstanding physical properties coupled with unique atomically thin dimensions. However, there is still a lack of understanding in terms of the underlying mechanisms responsible for the photoresponse dynamics, which makes it difficult to identify the appropriate device design strategy for achieving a fast photoresponse time in MoS2 photodetectors. In this study, we investigate the importance of surface functionalization on controlling the charge carrier densities in a MoS2 monolayer and in turn the corresponding behavior of the photoresponse in relation to the position of the Fermi-level and the energy band structure. We find that the p-doping and n-doping, which is achieved through the surface functionalization of the MoS2 monolayer, leads to devices with different photoresponse behavior. Specifically, the MoS2 devices with surface functional groups contributing to p-doping exhibited a faster response time as well as higher sensitivity compared to that observed for the MoS2 devices with surface functional groups contributing to n-doping. We attribute this difference to the degree of bending in the energy bands at the metal-semiconductor junction as a result of shifting in the Fermi-level position, which influences the optoelectronic transport properties as well as the recombination dynamics leading to a low dark and thus high detectivity and fast decay time. Based upon these findings, we have also demonstrated the broad applicability of surface functionalization by fabricating a flexible MoS2 photodetector that shows an outstanding decay time of 0.7 s, which is the fastest response time observed in flexible MoS2 detectors ever reported."
+      },
+      {
+        "paperId": "82a6f55467db389124f87048b7fcabdc81c81cd3",
+        "externalIds": {
+          "MAG": "2910283737",
+          "DOI": "10.1039/C8TA10743B",
+          "CorpusId": 104320128
+        },
+        "title": "Chalcogenide solution-mediated activation protocol for scalable and ultrafast synthesis of single-crystalline 1-D copper sulfide for supercapacitors",
+        "year": 2019,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C8TA10743B?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C8TA10743B, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "5200563",
+            "name": "Seungmo Yang"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "52167132",
+            "name": "Dongwoon Kang"
+          },
+          {
+            "authorId": "5516872",
+            "name": "H. Shin"
+          },
+          {
+            "authorId": "2152094209",
+            "name": "J. Hong"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "One-dimensional Cu2S nanostructures via a facile and room-temperature sulfur activation for supercapacitors."
+      },
+      {
+        "paperId": "bdae8e2a041ec7eab2a16b3608f408768fde9b7c",
+        "externalIds": {
+          "MAG": "2964175271",
+          "DOI": "10.1089/soro.2018.0049",
+          "CorpusId": 198193886,
+          "PubMed": "31335257"
+        },
+        "title": "Electronic Skin to Feel “Pain”: Detecting “Prick” and “Hot” Pain Sensations",
+        "year": 2019,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1089/soro.2018.0049?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1089/soro.2018.0049, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39592538",
+            "name": "Minkyung Sim"
+          },
+          {
+            "authorId": "2145202128",
+            "name": "K. Lee"
+          },
+          {
+            "authorId": "41074760",
+            "name": "Kwonsik Shin"
+          },
+          {
+            "authorId": "2368095",
+            "name": "J. Shin"
+          },
+          {
+            "authorId": "2178074",
+            "name": "Ji-Woong Choi"
+          },
+          {
+            "authorId": "7386639",
+            "name": "Hongsoo Choi"
+          },
+          {
+            "authorId": "47974846",
+            "name": "C. Moon"
+          },
+          {
+            "authorId": "2115442676",
+            "name": "Hyun Sik Kim"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "90696956",
+            "name": "J. Jung"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          }
+        ],
+        "abstract": "An artificial tactile system has attracted tremendous interest and intensive study, since it can be applied as a new functional interface between humans and electronic devices. Unfortunately, most previous works focused on improving the sensitivity of sensors. However, humans also respond to psychological feelings for sensations such as pain, softness, or roughness, which are important factors for interacting with others and objects. Here, we present an electronic skin concept that generates a “pain” warning signal, specifically, to sharp “prick” and “hot” sensations. To simplify the sensor structure for these two feelings, a single-body tactile sensor design is proposed. By exploiting “hot” feeling based on the Seebeck effect instead of the pyroelectric property, it is possible to distinguish points registering a “hot” feeling from those generating a “prick” feeling, which is based on the piezoelectric effect. The control of free carrier concentration in nanowire induced the appropriate level of Seebeck current, which enabled the sensor system to be more reliable. The first derivatives of the piezo and Seebeck output signals are the key factors for the signal processing of the “pain” feeling. The main idea can be applied to mimic other psychological tactile feelings."
+      },
+      {
+        "paperId": "c38265d5747bf0ede1ade6b77e38f7f682497555",
+        "externalIds": {
+          "MAG": "2998372428",
+          "PubMedCentral": "6937256",
+          "DOI": "10.1038/s41598-019-56940-8",
+          "CorpusId": 209501585,
+          "PubMed": "31889155"
+        },
+        "title": "Modeling Electrical Percolation to optimize the Electromechanical Properties of CNT/Polymer Composites in Highly Stretchable Fiber Strain Sensors",
+        "year": 2019,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41598-019-56940-8.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6937256, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2755574",
+            "name": "Sung-Rok Jung"
+          },
+          {
+            "authorId": "49253626",
+            "name": "H. Choi"
+          },
+          {
+            "authorId": "41050557",
+            "name": "F. Mocanu"
+          },
+          {
+            "authorId": "80015005",
+            "name": "D. Shin"
+          },
+          {
+            "authorId": "1471762002",
+            "name": "Mohamed Chowdhury"
+          },
+          {
+            "authorId": "2143833071",
+            "name": "S. Han"
+          },
+          {
+            "authorId": "13359757",
+            "name": "Y. Suh"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "6324318",
+            "name": "Hanleem Lee"
+          },
+          {
+            "authorId": "134879875",
+            "name": "Xiang-Bing Fan"
+          },
+          {
+            "authorId": "8786492",
+            "name": "Sang Yun Bang"
+          },
+          {
+            "authorId": "1412010540",
+            "name": "Shijie Zhan"
+          },
+          {
+            "authorId": "1471722762",
+            "name": "Jiajie Yang"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "34574009",
+            "name": "Youngtea Chun"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "2725322",
+            "name": "L. Occhipinti"
+          },
+          {
+            "authorId": "2135586410",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "A simulation model of electrical percolation through a three-dimensional network of curved CNTs is developed in order to analyze the electromechanical properties of a highly stretchable fiber strain sensor made of a CNT/polymer composite. Rigid-body movement of the curved CNTs within the polymer matrix is described analytically. Random arrangements of CNTs within the composite are generated by a Monte-Carlo simulation method and a union-find algorithm is utilized to investigate the network percolation. Consequently, the strain-induced resistance change curves are obtained in a wide strain range of the composite. In order to compare our model with experimental results, two CNT/polymer composite fibers were fabricated and tested as strain sensors. Their effective CNT volume fractions are estimated by comparing the experimental data with our simulation model. The results confirm that the proposed simulation model reproduces well the experimental data and is useful for predicting and optimizing the electromechanical characteristics of highly stretchable fiber strain sensors based on CNT/polymer composites."
+      },
+      {
+        "paperId": "da98be643e5394412a329e8b923a6de56ab1df46",
+        "externalIds": {
+          "MAG": "2981201748",
+          "DOI": "10.1021/acsnano.9b05722",
+          "CorpusId": 204755167,
+          "PubMed": "31618016"
+        },
+        "title": "Direct Epitaxial Synthesis of Selective Two-Dimensional Lateral Heterostructures.",
+        "year": 2019,
+        "citationCount": 63,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/129565/1/acsnano9b05722-BH.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsnano.9b05722?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsnano.9b05722, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "145081187",
+            "name": "Youngsin Park"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "2136389698",
+            "name": "H. Jeong"
+          },
+          {
+            "authorId": "5516872",
+            "name": "H. Shin"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "Two-dimensional (2D) heterostructured or alloyed monolayers composed of transition metal dichalcogenides (TMDCs) have recently emerged as promising materials with great potential for atomically thin electronic applications. However, fabrication of such artificial TMDC heterostructures with a sharp interface and a large crystal size still remains a challenge because of the difficulty in controlling various growth parameters simultaneously during the growth process. Here, a facile synthetic protocol designed for the production of the lateral TMDC heterostructured and alloyed monolayers is presented. A chemical vapor deposition approach combined with solution-processed precursor deposition makes it possible to accurately control the sequential introduction time and the supersaturation levels of the vaporized precursors, and thus reliably and exclusively produces selective and heterogeneous epitaxial growth of TMDC monolayer crystals. In addition, unique TMDC core/shell heterostructured (MoS2/alloy, alloy/WS2) or alloyed (Mo1-xWxS2) monolayers are also easily obtained with precisely controlled growth parameters, such as sulfur introduction timing and growth temperature. These results represent a significant step toward the development of unique 2D materials with interesting properties."
+      },
+      {
+        "paperId": "0ba4c2e69ae9118aa6a93234557d89cd34315b03",
+        "externalIds": {
+          "PubMedCentral": "6483318",
+          "MAG": "2898056891",
+          "DOI": "10.1021/acsami.8b14408",
+          "CorpusId": 53019456,
+          "PubMed": "30338974"
+        },
+        "title": "Consecutive Junction-Induced Efficient Charge Separation Mechanisms for High-Performance MoS2/Quantum Dot Phototransistors",
+        "year": 2018,
+        "citationCount": 67,
+        "openAccessPdf": {
+          "url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.8b14408",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6483318, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "2045696",
+            "name": "H. Im"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "Phototransistors that are based on a hybrid vertical heterojunction structure of two-dimensional (2D)/quantum dots (QDs) have recently attracted attention as a promising device architecture for enhancing the quantum efficiency of photodetectors. However, to optimize the device structure to allow for more efficient charge separation and transfer to the electrodes, a better understanding of the photophysical mechanisms that take place in these architectures is required. Here, we employ a novel concept involving the modulation of the built-in potential within the QD layers for creating a new hybrid MoS2/PbS QDs phototransistor with consecutive type II junctions. The effects of the built-in potential across the depletion region near the type II junction interface in the QD layers are found to improve the photoresponse as well as decrease the response times to 950 μs, which is the faster response time (by orders of magnitude) than that recorded for previously reported 2D/QD phototransistors. Also, by implementing an electric-field modulation of the MoS2 channel, our experimental results reveal that the detectivity can be as large as 1 × 1011 jones. This work demonstrates an important pathway toward designing hybrid phototransistors and mixed-dimensional van der Waals heterostructures."
+      },
+      {
+        "paperId": "32f37e946ac9e1a04ef1744650bfc4e13ee93d21",
+        "externalIds": {
+          "MAG": "2793845557",
+          "DOI": "10.1002/AENM.201870012",
+          "CorpusId": 102690299
+        },
+        "title": "Flexible Solar Cells: Charge Transport Modulation of a Flexible Quantum Dot Solar Cell Using a Piezoelectric Effect (Adv. Energy Mater. 3/2018)",
+        "year": 2018,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.201870012",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/AENM.201870012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/AENM.201870012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "401f1a3d0c77356b766d53c4746034831df3ffbf",
+        "externalIds": {
+          "PubMedCentral": "5951602",
+          "MAG": "2795372490",
+          "DOI": "10.1021/acsenergylett.8b00130",
+          "CorpusId": 21655930,
+          "PubMed": "29774242"
+        },
+        "title": "Balancing Charge Carrier Transport in a Quantum Dot P–N Junction toward Hysteresis-Free High-Performance Solar Cells",
+        "year": 2018,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "https://pubs.acs.org/doi/pdf/10.1021/acsenergylett.8b00130",
+          "status": "HYBRID",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5951602, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "48208160",
+            "name": "Jongchul Lim"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "92640251",
+            "name": "H. Snaith"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "In a quantum dot solar cell (QDSC) that has an inverted structure, the QD layers form two different junctions between the electron transport layer (ETL) and the other semiconducting QD layer. Recent work on an inverted-structure QDSC has revealed that the junction between the QD layers is the dominant junction, rather than the junction between the ETL and the QD layers, which is in contrast to the conventional wisdom. However, to date, there have been a lack of systematic studies on the role and importance of the QD heterojunction structure on the behavior of the solar cell and the resulting device performance. In this study, we have systematically controlled the structure of the QD junction to balance charge transport, which demonstrates that the position of the junction has a significant effect on the hysteresis effect, fill factor, and solar cell performance and is attributed to balanced charge transport."
+      },
+      {
+        "paperId": "44aedb377c0296387981aa16b435e428ebe51367",
+        "externalIds": {
+          "MAG": "2807763237",
+          "DOI": "10.1039/C8TA03870H",
+          "CorpusId": 262892135
+        },
+        "title": "Sustainable hybrid energy harvester based on air stable quantum dot solar cells and triboelectric nanogenerator",
+        "year": 2018,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/129545/1/C8TA03870H-BH.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C8TA03870H?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C8TA03870H, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "2045696",
+            "name": "H. Im"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2135586410",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b098ac61707c8425a33feeb151da09dfae25d7a4",
+        "externalIds": {
+          "MAG": "2883015220",
+          "DOI": "10.1039/C8TA04616F",
+          "CorpusId": 104734022
+        },
+        "title": "Synergistic effects of engineered spinel hetero-metallic cobaltites on electrochemical pseudo-capacitive behaviors",
+        "year": 2018,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1039/C8TA04616F?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/C8TA04616F, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b62997daabb6448dcb963e8f512e57d048b2ff4d",
+        "externalIds": {
+          "MAG": "2802232928",
+          "DBLP": "conf/haptics/ShinSPCSCJ18",
+          "DOI": "10.1109/HAPTICS.2018.8357159",
+          "CorpusId": 13704544
+        },
+        "title": "The study of sensor structure to sense a surface information for intelligent tactile sensor",
+        "year": 2018,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/HAPTICS.2018.8357159?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/HAPTICS.2018.8357159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "41074760",
+            "name": "Kwonsik Shin"
+          },
+          {
+            "authorId": "39592538",
+            "name": "Minkyung Sim"
+          },
+          {
+            "authorId": "2145098005",
+            "name": "Hyunchul Park"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d0158670b4ffe05e2d99310bb2c4c569b3d71306",
+        "externalIds": {
+          "MAG": "2758596787",
+          "DOI": "10.1002/aenm.201700809",
+          "CorpusId": 102609280
+        },
+        "title": "Charge Transport Modulation of a Flexible Quantum Dot Solar Cell Using a Piezoelectric Effect",
+        "year": 2018,
+        "citationCount": 48,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aenm.201700809",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/aenm.201700809?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/aenm.201700809, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "2107091779",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2135586410",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ecb577bfa8b2ded9022b39ebea255423234fb275",
+        "externalIds": {
+          "MAG": "2891372393",
+          "DOI": "10.1109/TMECH.2018.2870917",
+          "CorpusId": 56169023
+        },
+        "title": "Artificial Tactile Sensor Structure for Surface Topography Through Sliding",
+        "year": 2018,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TMECH.2018.2870917?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TMECH.2018.2870917, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "41074760",
+            "name": "Kwonsik Shin"
+          },
+          {
+            "authorId": "39592538",
+            "name": "Minkyung Sim"
+          },
+          {
+            "authorId": "9230775",
+            "name": "Eunmin Choi"
+          },
+          {
+            "authorId": "2145098005",
+            "name": "Hyunchul Park"
+          },
+          {
+            "authorId": "2178074",
+            "name": "Ji-Woong Choi"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          }
+        ],
+        "abstract": "Tactile sensors mimicking the human sense of touch have been studied and various technologies for the sensing of external stimuli have been suggested as well. Humans detect certain external stimuli and become aware of related sensations, such as roughness or smoothness. Among the various physical parameters, surface information is the most informative type of perception to impart these sensations onto an electromechanical system, such as an android robot or a smart phone. Here, an array sensor, which uses a sliding method for the precise perception of surface information, such as shapes and structures, is demonstrated. The suggested array sensor design with the excellent dynamic response of a piezoelectric material results in enhanced spatial resolutions with sliding motions and detects variable sliding speeds. A soft material was employed to the sensor to enhance the capability of shape distinction. Color mapping was applied to translate surface patterns into visual images. The reconfigured surface information had high accuracy compared to actual information. The demonstrated sliding speed, pattern detection, and shape detection capabilities as well as the higher spatial resolutions allow the sensor to be utilized as an artificial tactile sensor."
+      },
+      {
+        "paperId": "1976d223f4b1a579a82c214ce5408b1a5b42c078",
+        "externalIds": {
+          "PubMedCentral": "5376667",
+          "MAG": "2601705989",
+          "DOI": "10.1038/ncomms14734",
+          "CorpusId": 14132456,
+          "PubMed": "28337979"
+        },
+        "title": "Monolayer optical memory cells based on artificial trap-mediated charge storage and release",
+        "year": 2017,
+        "citationCount": 211,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/ncomms14734.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5376667, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "5516872",
+            "name": "H. Shin"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "Monolayer transition metal dichalcogenides are considered to be promising candidates for flexible and transparent optoelectronics applications due to their direct bandgap and strong light-matter interactions. Although several monolayer-based photodetectors have been demonstrated, single-layered optical memory devices suitable for high-quality image sensing have received little attention. Here we report a concept for monolayer MoS2 optoelectronic memory devices using artificially-structured charge trap layers through the functionalization of the monolayer/dielectric interfaces, leading to localized electronic states that serve as a basis for electrically-induced charge trapping and optically-mediated charge release. Our devices exhibit excellent photo-responsive memory characteristics with a large linear dynamic range of ∼4,700 (73.4 dB) coupled with a low OFF-state current (<4 pA), and a long storage lifetime of over 104 s. In addition, the multi-level detection of up to 8 optical states is successfully demonstrated. These results represent a significant step toward the development of future monolayer optoelectronic memory devices. Memory devices are key building blocks of image sensing circuitry. Here, the authors demonstrate a MoS2monolayer optoelectronic memory device based on charge trapping and subsequent optically-induced charge release, capable of 12-bit operation."
+      },
+      {
+        "paperId": "212101cf92ef5ecfb2f8a88ff8591f74d584200b",
+        "externalIds": {
+          "MAG": "2902517268",
+          "CorpusId": 134740852
+        },
+        "title": "Hybrid energy harvesting towards a sustainable energy system",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3d31cb91578dfdc4a45be443258369f5ae0cd958",
+        "externalIds": {
+          "MAG": "2600480081",
+          "DOI": "10.1016/J.SOLMAT.2017.03.006",
+          "CorpusId": 99863620
+        },
+        "title": "Highly efficient electro-optically tunable smart-supercapacitors using an oxygen-excess nanograin tungsten oxide thin film",
+        "year": 2017,
+        "citationCount": 102,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/id/eprint/129338/1/Manuscript-2017.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.SOLMAT.2017.03.006?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.SOLMAT.2017.03.006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6478350",
+            "name": "A. Inamdar"
+          },
+          {
+            "authorId": "2242512116",
+            "name": "Jong Min Kim"
+          },
+          {
+            "authorId": "39301633",
+            "name": "Y. Jo"
+          },
+          {
+            "authorId": "6095268",
+            "name": "H. Woo"
+          },
+          {
+            "authorId": "4675755",
+            "name": "Sangeun Cho"
+          },
+          {
+            "authorId": "35169165",
+            "name": "S. Pawar"
+          },
+          {
+            "authorId": "2242395776",
+            "name": "Seongwoo Lee"
+          },
+          {
+            "authorId": "46806430",
+            "name": "J. Gunjakar"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "41176255",
+            "name": "J. Kwak"
+          },
+          {
+            "authorId": "145081187",
+            "name": "Youngsin Park"
+          },
+          {
+            "authorId": "8186214",
+            "name": "Hyungsang Kim"
+          },
+          {
+            "authorId": "2045696",
+            "name": "H. Im"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "51b03077d422ea77ad3fc89ebaa1d6c019f12af1",
+        "externalIds": {
+          "MAG": "2740217414",
+          "PubMedCentral": "5552375",
+          "DOI": "10.1016/j.dib.2017.07.051",
+          "CorpusId": 41809581,
+          "PubMed": "28831407"
+        },
+        "title": "Dataset on electro-optically tunable smart-supercapacitors based on oxygen-excess nanograin tungsten oxide thin film",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1016/j.dib.2017.07.051",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5552375, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6478350",
+            "name": "A. Inamdar"
+          },
+          {
+            "authorId": "4064821",
+            "name": "Jongmin Kim"
+          },
+          {
+            "authorId": "39301633",
+            "name": "Y. Jo"
+          },
+          {
+            "authorId": "6095268",
+            "name": "H. Woo"
+          },
+          {
+            "authorId": "4675755",
+            "name": "Sangeun Cho"
+          },
+          {
+            "authorId": "35169165",
+            "name": "S. Pawar"
+          },
+          {
+            "authorId": "3076308",
+            "name": "Seongwoo Lee"
+          },
+          {
+            "authorId": "46806430",
+            "name": "J. Gunjakar"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "41176255",
+            "name": "J. Kwak"
+          },
+          {
+            "authorId": "145081187",
+            "name": "Youngsin Park"
+          },
+          {
+            "authorId": "8186214",
+            "name": "Hyungsang Kim"
+          },
+          {
+            "authorId": "2045696",
+            "name": "H. Im"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "663319bc6260e65ec64e2d630782ea994427bea8",
+        "externalIds": {
+          "MAG": "2597557640",
+          "DOI": "10.1039/c7tc00576h",
+          "CorpusId": 51629691,
+          "PubMed": "30009027"
+        },
+        "title": "Red green blue emissive lead sulfide quantum dots: heterogeneous synthesis and applications.",
+        "year": 2017,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2017/tc/c7tc00576h",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/c7tc00576h?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/c7tc00576h, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "39895364",
+            "name": "Docheon Ahn"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "2109284300",
+            "name": "J. Park"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "2045696",
+            "name": "H. Im"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "Visible emission colloidal quantum dots (QDs) have shown promise in optical and optoelectronic applications. These QDs are typically composed of relatively expensive elements in the form of indium, cadmium, and gallium since alternative candidate materials exhibiting similar properties are yet to be realized. Herein, for the first time, we report red green blue (RGB) photoluminescences with quantum yields of 18% from earth-abundant lead sulfide (PbS) QDs. The visible emissive property is mainly attributed to a high degree of crystallinity even for the extremely small QD sizes (1-3 nm), which is realized by employing a heterogeneous reaction methodology at high growth temperatures (>170 °C). We demonstrate that the proposed heterogeneous synthetic method can be extended to the synthesis of other metal chalcogenide QDs, such as zinc sulfide and zinc selenide, which are promising for future industrial applications. More importantly, benefiting from the enlarged band gaps, the as-prepared PbS solar cells show an impressive open circuit voltage (∼0.8 V) beyond that reported to date."
+      },
+      {
+        "paperId": "8901eb9cd078c13caf21226832bc9634d92ed1c0",
+        "externalIds": {
+          "MAG": "2735662311",
+          "DOI": "10.1002/adma.201702206",
+          "CorpusId": 24052922,
+          "PubMed": "28692787"
+        },
+        "title": "Thermodynamically Stable Synthesis of Large‐Scale and Highly Crystalline Transition Metal Dichalcogenide Monolayers and their Unipolar n–n Heterojunction Devices",
+        "year": 2017,
+        "citationCount": 123,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.201702206",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/adma.201702206?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/adma.201702206, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "39176706",
+            "name": "Hee-Suk Chung"
+          },
+          {
+            "authorId": "6822711",
+            "name": "Woong-Ki Hong"
+          },
+          {
+            "authorId": "2136389698",
+            "name": "H. Jeong"
+          },
+          {
+            "authorId": "5516872",
+            "name": "H. Shin"
+          },
+          {
+            "authorId": "2725322",
+            "name": "L. Occhipinti"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2135586410",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a4c1d874bf7b072fccb73a9c99676578631cf05d",
+        "externalIds": {
+          "MAG": "2729069157",
+          "DOI": "10.1016/J.NANOEN.2017.07.010",
+          "CorpusId": 102916920
+        },
+        "title": "Highly stable 3D porous heterostructures with hierarchically-coordinated octahedral transition metals for enhanced performance supercapacitors",
+        "year": 2017,
+        "citationCount": 70,
+        "openAccessPdf": {
+          "url": "https://orca.cardiff.ac.uk/id/eprint/129514/1/jnanoen201707010-bh.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.NANOEN.2017.07.010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.NANOEN.2017.07.010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "39895364",
+            "name": "Docheon Ahn"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "5516872",
+            "name": "H. Shin"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e01f5abaaeea16f140ff03069536172a8817fa2f",
+        "externalIds": {
+          "PubMedCentral": "5959243",
+          "MAG": "2746676457",
+          "DOI": "10.1021/acs.nanolett.7b02513",
+          "CorpusId": 8043354,
+          "PubMed": "28832158"
+        },
+        "title": "Strain-Mediated Interlayer Coupling Effects on the Excitonic Behaviors in an Epitaxially Grown MoS2/WS2 van der Waals Heterobilayer",
+        "year": 2017,
+        "citationCount": 192,
+        "openAccessPdf": {
+          "url": "https://pubs.acs.org/doi/pdf/10.1021/acs.nanolett.7b02513",
+          "status": "GREEN",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5959243, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "8867558",
+            "name": "Seongjoon Ahn"
+          },
+          {
+            "authorId": "16305598",
+            "name": "Kyung Yeol Ma"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "2136389698",
+            "name": "H. Jeong"
+          },
+          {
+            "authorId": "2045696",
+            "name": "H. Im"
+          },
+          {
+            "authorId": "5516872",
+            "name": "H. Shin"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "van der Waals heterostructures composed of two different monolayer crystals have recently attracted attention as a powerful and versatile platform for studying fundamental physics, as well as having great potential in future functional devices because of the diversity in the band alignments and the unique interlayer coupling that occurs at the heterojunction interface. However, despite these attractive features, a fundamental understanding of the underlying physics accounting for the effect of interlayer coupling on the interactions between electrons, photons, and phonons in the stacked heterobilayer is still lacking. Here, we demonstrate a detailed analysis of the strain-dependent excitonic behavior of an epitaxially grown MoS2/WS2 vertical heterostructure under uniaxial tensile and compressive strain that enables the interlayer interactions to be modulated along with the electronic band structure. We find that the strain-modulated interlayer coupling directly affects the characteristic combined vibrational and excitonic properties of each monolayer in the heterobilayer. It is further revealed that the relative photoluminescence intensity ratio of WS2 to MoS2 in our heterobilayer increases monotonically with tensile strain and decreases with compressive strain. We attribute the strain-dependent emission behavior of the heterobilayer to the modulation of the band structure for each monolayer, which is dictated by the alterations in the band gap transitions. These findings present an important pathway toward designing heterostructures and flexible devices."
+      },
+      {
+        "paperId": "edcfa8f199a613435d4638c7ffddf3fa650c62cf",
+        "externalIds": {
+          "MAG": "2753204763",
+          "DOI": "10.1002/ADMA.201770236",
+          "CorpusId": 103666642
+        },
+        "title": "Monolayers: Thermodynamically Stable Synthesis of Large‐Scale and Highly Crystalline Transition Metal Dichalcogenide Monolayers and their Unipolar n–n Heterojunction Devices (Adv. Mater. 33/2017)",
+        "year": 2017,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.201770236",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/ADMA.201770236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/ADMA.201770236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "4471061",
+            "name": "A. Jang"
+          },
+          {
+            "authorId": "39176706",
+            "name": "Hee-Suk Chung"
+          },
+          {
+            "authorId": "6822711",
+            "name": "Woong-Ki Hong"
+          },
+          {
+            "authorId": "2136389698",
+            "name": "H. Jeong"
+          },
+          {
+            "authorId": "5516872",
+            "name": "H. Shin"
+          },
+          {
+            "authorId": "2725322",
+            "name": "L. Occhipinti"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1bdb25e02e346356203995bac824be0ca5fe727a",
+        "externalIds": {
+          "MAG": "2511472625",
+          "DOI": "10.1002/aelm.201600225",
+          "CorpusId": 138760418
+        },
+        "title": "Enhanced Ferroelectric Property of P(VDF‐TrFE‐CTFE) Film Using Room‐Temperature Crystallization for High‐Performance Ferroelectric Device Applications",
+        "year": 2016,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "https://ora.ox.ac.uk/objects/uuid:c826b75a-dc5c-4420-8602-f7b2fc671e94/files/m17e098e7ef696c5374c05319d839f139",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/aelm.201600225?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/aelm.201600225, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "39895364",
+            "name": "Docheon Ahn"
+          },
+          {
+            "authorId": "2294310007",
+            "name": "Jong Bae Park"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "32004253",
+            "name": "B. Jun"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "2157262504",
+            "name": "S. Lee"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "35148268",
+            "name": "Jinpyo Hong"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2160254270",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "73f4cb43563ea498b3d03da4db1e1616127e490f",
+        "externalIds": {
+          "CorpusId": 264667900
+        },
+        "title": "Enhanced ferroelectric property of P(VDF-TrFE-CTFE) film using room temperature crystallization for high performance ferroelectric device applications",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "2243576818",
+            "name": "Docheon Ahn"
+          },
+          {
+            "authorId": "2294310007",
+            "name": "Jong Bae Park"
+          },
+          {
+            "authorId": "92038650",
+            "name": "Sang-Yong Pak"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "32004253",
+            "name": "B. Jun"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "2280391435",
+            "name": "Su Yong Lee"
+          },
+          {
+            "authorId": "2264340478",
+            "name": "Jae Eun Jang"
+          },
+          {
+            "authorId": "2263695642",
+            "name": "Jinpyo Hong"
+          },
+          {
+            "authorId": "2251389814",
+            "name": "Stephen M. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2247305670",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2242512116",
+            "name": "Jong Min Kim"
+          },
+          {
+            "authorId": "2262989922",
+            "name": "Mr"
+          },
+          {
+            "authorId": "2262991609",
+            "name": "Mr. Sangyeon Pak"
+          },
+          {
+            "authorId": "2262922239",
+            "name": "M. Stephen"
+          },
+          {
+            "authorId": "2262864254",
+            "name": "Morris"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7cb4f830c681d24794c3b474eb96b72793f08ec0",
+        "externalIds": {
+          "MAG": "2538894198",
+          "DOI": "10.1002/AELM.201670054",
+          "CorpusId": 138903515
+        },
+        "title": "Ferroelectrics: Enhanced Ferroelectric Property of P(VDF‐TrFE‐CTFE) Film Using Room‐Temperature Crystallization for High‐Performance Ferroelectric Device Applications (Adv. Electron. Mater. 10/2016)",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aelm.201670054",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/AELM.201670054?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/AELM.201670054, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "39895364",
+            "name": "Docheon Ahn"
+          },
+          {
+            "authorId": "2109284300",
+            "name": "J. Park"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "32004253",
+            "name": "B. Jun"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "2157262504",
+            "name": "S. Lee"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "2152094209",
+            "name": "J. Hong"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "97d758ea454c2fd50871905d141d50c9185aece7",
+        "externalIds": {
+          "MAG": "2524094374",
+          "PubMedCentral": "5180466",
+          "DOI": "10.1021/acsenergylett.6b00294",
+          "CorpusId": 18186499,
+          "PubMed": "28035335"
+        },
+        "title": "Highly Monodispersed PbS Quantum Dots for Outstanding Cascaded-Junction Solar Cells",
+        "year": 2016,
+        "citationCount": 101,
+        "openAccessPdf": {
+          "url": "https://www.repository.cam.ac.uk/bitstreams/3086473d-6ebb-43fa-b26a-acb9fa8fe2d0/download",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5180466, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "2109284300",
+            "name": "J. Park"
+          },
+          {
+            "authorId": "2112150469",
+            "name": "S. Ahn"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "High-performance cascaded-junction quantum dot solar cells (CJQDSCs) are fabricated from as-prepared highly monodispersed lead sulfide QDs. The cells have a high power conversion of 9.05% and a short-circuit current density of 32.51 mA cm–2. A reliable and effective stratagem for fabricating high-quality lead sulfide quantum dots (QD) is explored through a “monomer” concentration-controlled experiment. Robust QDSC performances with different band gaps are demonstrated from the as-proposed synthesis and processing stratagems. Various potential CJQDSCs can be envisioned from the band edge evolution of the QDs as a function of size and ligands reported here."
+      },
+      {
+        "paperId": "b08f49fe16b71d27536764fa75fe39b61297a06e",
+        "externalIds": {
+          "CorpusId": 207792059
+        },
+        "title": "carrier transport properties in colloidal quantum dot solar cells via organic and inorganic hybrid surface passivation †",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "48208160",
+            "name": "Jongchul Lim"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "2109284300",
+            "name": "J. Park"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "92640251",
+            "name": "H. Snaith"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2234704525",
+            "name": "Jong Min Kimd"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d584e8b6b292b5531ab58039a2e2b2cfe2936ccf",
+        "externalIds": {
+          "PubMedCentral": "5735354",
+          "MAG": "2528165590",
+          "DOI": "10.1039/c6ta06835a",
+          "CorpusId": 206054152,
+          "PubMed": "29308200"
+        },
+        "title": "Enhanced charge carrier transport properties in colloidal quantum dot solar cells via organic and inorganic hybrid surface passivation† †Electronic supplementary information (ESI) available. See DOI: 10.1039/c6ta06835a Click here for additional data file.",
+        "year": 2016,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "https://pubs.rsc.org/en/content/articlepdf/2016/ta/c6ta06835a",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5735354, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "48208160",
+            "name": "Jongchul Lim"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "2109284300",
+            "name": "J. Park"
+          },
+          {
+            "authorId": "32617302",
+            "name": "S. Morris"
+          },
+          {
+            "authorId": "92640251",
+            "name": "H. Snaith"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "We report a PbS QD hybrid passivation structure to eliminate trap sites while increasing charge extraction in QD solar cells."
+      },
+      {
+        "paperId": "edb59dd1e9b34d0d5348b5203c99e4bfcfce2423",
+        "externalIds": {
+          "MAG": "2399645778",
+          "PubMedCentral": "4928821",
+          "DOI": "10.1021/acsami.6b02544",
+          "CorpusId": 13943987,
+          "PubMed": "27213219"
+        },
+        "title": "High Performance PbS Quantum Dot/Graphene Hybrid Solar Cell with Efficient Charge Extraction",
+        "year": 2016,
+        "citationCount": 72,
+        "openAccessPdf": {
+          "url": "https://pubs.acs.org/doi/pdf/10.1021/acsami.6b02544",
+          "status": "BRONZE",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4928821, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "7854088",
+            "name": "D. Neo"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "2109284300",
+            "name": "J. Park"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "47899340",
+            "name": "Nanlin Zhang"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "50112210",
+            "name": "Sanghyo Lee"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "91479244",
+            "name": "H. Assender"
+          },
+          {
+            "authorId": "112881803",
+            "name": "A. Watt"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "Hybrid colloidal quantum dot (CQD) solar cells are fabricated from multilayer stacks of lead sulfide (PbS) CQD and single layer graphene (SG). The inclusion of graphene interlayers is shown to increase power conversion efficiency by 9.18%. It is shown that the inclusion of conductive graphene enhances charge extraction in devices. Photoluminescence shows that graphene quenches emission from the quantum dot suggesting spontaneous charge transfer to graphene. CQD photodetectors exhibit increased photoresponse and improved transport properties. We propose that the CQD/SG hybrid structure is a route to make CQD thin films with improved charge extraction, therefore resulting in improved solar cell efficiency."
+      },
+      {
+        "paperId": "f1b0db32e19c4c9092e01467c9f55cb8a7242f3f",
+        "externalIds": {
+          "MAG": "2469508543",
+          "DOI": "10.1021/acsami.6b03866",
+          "CorpusId": 206423199,
+          "PubMed": "27322927"
+        },
+        "title": "Synergistic Effects of a Multifunctional Graphene Based Interlayer on Electrochemical Behavior and Structural Stability.",
+        "year": 2016,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "https://ora.ox.ac.uk/objects/uuid:fd2d4a10-b747-484a-b3cf-21d6f559f89d/files/me371f77b06255121b82e27e8f78cf765",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsami.6b03866?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsami.6b03866, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145411351",
+            "name": "Young‐Woo Lee"
+          },
+          {
+            "authorId": "35431218",
+            "name": "Geon‐Hyoung An"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "152442262",
+            "name": "S. Pak"
+          },
+          {
+            "authorId": "12311243",
+            "name": "Eun-Hwan Lee"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "34917654",
+            "name": "Paul Giraud"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "7288917",
+            "name": "H. Ahn"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f8522a32840c791d964b869c806719d5129ec0ad",
+        "externalIds": {
+          "MAG": "2505621719",
+          "DOI": "10.1063/1.4960645",
+          "CorpusId": 100451384
+        },
+        "title": "Inorganic-ligand exchanging time effect in PbS quantum dot solar cell",
+        "year": 2016,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "https://aip.scitation.org/doi/pdf/10.1063/1.4960645",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4960645?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4960645, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "1774226",
+            "name": "John Hong"
+          },
+          {
+            "authorId": "49764192",
+            "name": "Bo Hou"
+          },
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": "We investigate time-dependent inorganic ligand exchanging effect and photovoltaic performance of lead sulfide (PbS) nanocrystal films. With optimal processing time, volume shrinkage induced by residual oleic acid of the PbS colloidal quantum dot (CQD) was minimized and a crack-free film was obtained with improved flatness. Furthermore, sufficient surface passivation significantly increased the packing density by replacing from long oleic acid to a short iodide molecule. It thus facilities exciton dissociation via enhanced charge carrier transport in PbS CQD films, resulting in the improved power conversion efficiency from 3.39% to 6.62%. We also found that excess iodine ions on the PbS surface rather hinder high photovoltaic performance of the CQD solar cell."
+      },
+      {
+        "paperId": "e39e23c47f26db845742d09a6c908004c34ba2be",
+        "externalIds": {
+          "MAG": "917512476",
+          "DOI": "10.1016/J.NANOEN.2015.07.006",
+          "CorpusId": 136845040
+        },
+        "title": "Enhanced energy harvesting based on surface morphology engineering of P(VDF-TrFE) film",
+        "year": 2015,
+        "citationCount": 66,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.NANOEN.2015.07.006?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.NANOEN.2015.07.006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4485749",
+            "name": "Yuljae Cho"
+          },
+          {
+            "authorId": "2109284300",
+            "name": "J. Park"
+          },
+          {
+            "authorId": "122904969",
+            "name": "Byung-Sung Kim"
+          },
+          {
+            "authorId": "48174427",
+            "name": "Juwon Lee"
+          },
+          {
+            "authorId": "6822711",
+            "name": "Woong-Ki Hong"
+          },
+          {
+            "authorId": "36731436",
+            "name": "I. Park"
+          },
+          {
+            "authorId": "32613177",
+            "name": "J. Jang"
+          },
+          {
+            "authorId": "6366800",
+            "name": "J. Sohn"
+          },
+          {
+            "authorId": "7030421",
+            "name": "S. Cha"
+          },
+          {
+            "authorId": "2110931383",
+            "name": "Jong Min Kim"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

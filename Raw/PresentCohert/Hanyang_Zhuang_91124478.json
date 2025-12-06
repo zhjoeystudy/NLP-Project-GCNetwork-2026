@@ -1,0 +1,1934 @@
+{
+  "name": "Hanyang Zhuang",
+  "author_ids": [
+    "91124478"
+  ],
+  "author_data": {
+    "authorId": "91124478",
+    "name": "Hanyang Zhuang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "10b61a11c857e3e3023264e0ad53ad6c17da839e",
+        "externalIds": {
+          "ArXiv": "2511.00060",
+          "DBLP": "journals/corr/abs-2511-00060",
+          "DOI": "10.48550/arXiv.2511.00060",
+          "CorpusId": 282739946
+        },
+        "title": "Which LiDAR scanning pattern is better for roadside perception: Repetitive or Non-repetitive?",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2511.00060, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2394201448",
+            "name": "Zhiqi Qi"
+          },
+          {
+            "authorId": "2381806124",
+            "name": "Runxin Zhao"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "2320859699",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "LiDAR-based roadside perception is a cornerstone of advanced Intelligent Transportation Systems (ITS). While considerable research has addressed optimal LiDAR placement for infrastructure, the profound impact of differing LiDAR scanning patterns on perceptual performance remains comparatively under-investigated. The inherent nature of various scanning modes - such as traditional repetitive (mechanical/solid-state) versus emerging non-repetitive (e.g. prism-based) systems - leads to distinct point cloud distributions at varying distances, critically dictating the efficacy of object detection and overall environmental understanding. To systematically investigate these differences in infrastructure-based contexts, we introduce the\"InfraLiDARs'Benchmark,\"a novel dataset meticulously collected in the CARLA simulation environment using concurrently operating infrastructure-based LiDARs exhibiting both scanning paradigms. Leveraging this benchmark, we conduct a comprehensive statistical analysis of the respective LiDAR scanning abilities and evaluate the impact of these distinct patterns on the performance of various leading 3D object detection algorithms. Our findings reveal that non-repetitive scanning LiDAR and the 128-line repetitive LiDAR were found to exhibit comparable detection performance across various scenarios. Despite non-repetitive LiDAR's limited perception range, it's a cost-effective option considering its low price. Ultimately, this study provides insights for setting up roadside perception system with optimal LiDAR scanning patterns and compatible algorithms for diverse roadside applications, and publicly releases the\"InfraLiDARs'Benchmark\"dataset to foster further research."
+      },
+      {
+        "paperId": "18f42521811922a4c005c0f1df9c98d1fec55062",
+        "externalIds": {
+          "DBLP": "journals/tits/ZhaoSZQWY25",
+          "DOI": "10.1109/TITS.2025.3591676",
+          "CorpusId": 280516985
+        },
+        "title": "CrossGLoc: Cross-Modal Global Localization Leveraging Pretrained Diffusion Models and Semantic Cues for Intelligent Vehicles",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TITS.2025.3591676?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TITS.2025.3591676, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2046635726",
+            "name": "Hengwang Zhao"
+          },
+          {
+            "authorId": "2267337259",
+            "name": "Qiyuan Shen"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2310826338",
+            "name": "Tong Qin"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "2320859699",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Cross-modal global localization matches visual information with pre-built LiDAR maps, which has attracted more and more attention for its low cost and potential robustness. However, the inherent modality difference between images and point clouds makes it challenging. This paper proposes a novel cross-modal global localization system, named CrossGLoc, which leverages pre-trained diffusion models and semantic cues to address this challenge. The main idea is leveraging the semantic cues shared between different modalities to bridge the modality gap, and utilizing pre-trained diffusion models to extract modality-consistent high-dimensional features guided by these semantic cues. To achieve this, ControlNet is used to generate intermediate feature maps from semantic images and semantic map projections, and a semantic categories-based feature aggregation algorithm is proposed to aggregate these feature maps into global descriptors. Furthermore, a semantic edge key points-based pose estimation algorithm is proposed to estimate the pose of retrieved image and point cloud pairs. Extensive experiments on the KITTI dataset, the KITTI360 dataset and the self-collected dataset demonstrate that the proposed method achieves state-of-the-art performance in cross-modal global localization."
+      },
+      {
+        "paperId": "1aab3ff7530122f024832a4b7cf070abbd8a8d26",
+        "externalIds": {
+          "DOI": "10.1109/IV64158.2025.11097546",
+          "CorpusId": 280539518
+        },
+        "title": "Pose Tracking of Leading Vehicle Using Mass-Produced Sensors",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IV64158.2025.11097546?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IV64158.2025.11097546, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2375279738",
+            "name": "Haoran Wu"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Vehicle-following presents significant advantages in flexible scenarios such as platooning and valet parking, where a human-driven leader navigates complex environments, and an autonomous follower replicates the leader's trajectory. The key objective is accurate, robust, long-term pose tracking of the leader. This paper proposes a framework using mass-produced sensors, including a front fisheye camera, front millimeter-wave radar, and wireless communication. The framework consists of three modules: 1) a Visual Feature Tracking module using a DiMP tracker for robust taillight feature tracking; 2) a Visual-radar Fusion module to estimate the rear center of the leader vehicle for reference point tracking; 3) a Leader Pose Tracking module combining sensor data and vehicle-to-vehicle communication in a particle filter framework for precise pose tracking in three degrees of freedom. Real-world experiments show lateral and longitudinal errors of 0.056 meters and 0.165 meters, respectively."
+      },
+      {
+        "paperId": "1dcf191e8d6f44e12e33a0e1eb0bb615f98de9de",
+        "externalIds": {
+          "DOI": "10.1109/JSEN.2025.3596067",
+          "CorpusId": 281334456
+        },
+        "title": "VR-DataAug: An Efficient Data Augmentation Method for Multicamera Vehicle Tracking",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JSEN.2025.3596067?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JSEN.2025.3596067, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "22187872",
+            "name": "Yeqiang Qian"
+          },
+          {
+            "authorId": "2380710520",
+            "name": "Minghu Wu"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "35d0452ffaee444487e60cefea7313e138bcf00c",
+        "externalIds": {
+          "DOI": "10.1088/2631-8695/ae0f79",
+          "CorpusId": 281825819
+        },
+        "title": "Arbitrary vehicle localization in indoor parking lots using infrastructure-based RGB-D camera",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/2631-8695/ae0f79?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/2631-8695/ae0f79, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283074547",
+            "name": "Yuesheng He"
+          },
+          {
+            "authorId": "2315754982",
+            "name": "Fei Wang"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2289800610",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Automated valet parking is an important application scenario of intelligent driving technology. The core challenge of this application is to achieve accurate and robust vehicle localization and perception in the parking lot. In recent years, vehicle-road collaboration technology has developed rapidly. Compared to the agent-based approach, the infrastructure-based intelligent solution equipped with uncentralized sensing devices and computing platforms has the advantages of low overall cost and unobstructed view, which makes it widely concerned in the field of intelligent driving in limited scenarios represented by indoor parking lots. In this paper, we use the method of arranging RGB-D camera arrays on the infrastructure to build an indoor parking lot localization system and then focus on the two difficult problems of vehicle online 3D modeling and vehicle pose estimation. Firstly, aiming at the cumbersome offline generation of vehicle models, we propose an online automatic generation method of vehicle point cloud models based on LiDAR with non-repetitive scanning. Secondly, aiming at the problem that the 3D object detection method is difficult to achieve accurate vehicle pose estimation, we propose a local template registration method for conditions where RGB-D cameras cannot measure low-reflectivity objects. Finally, a complete hardware system is built to verify the feasibility of our solution in the real-world environment. The experiments in an indoor parking lot demonstrate the universality and accuracy of the proposed vehicle localization system."
+      },
+      {
+        "paperId": "84e9237b1c4c67a45e7d802af19caf261221c823",
+        "externalIds": {
+          "DBLP": "journals/corr/abs-2509-15583",
+          "ArXiv": "2509.15583",
+          "DOI": "10.48550/arXiv.2509.15583",
+          "CorpusId": 281410932
+        },
+        "title": "Bench-RNR: Dataset for Benchmarking Repetitive and Non-repetitive Scanning LiDAR for Infrastructure-based Vehicle Localization",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.15583, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2381806124",
+            "name": "Runxin Zhao"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2320859699",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Vehicle localization using roadside LiDARs can provide centimeter-level accuracy for cloud-controlled vehicles while simultaneously serving multiple vehicles, enhanc-ing safety and efficiency. While most existing studies rely on repetitive scanning LiDARs, non-repetitive scanning LiDAR offers advantages such as eliminating blind zones and being more cost-effective. However, its application in roadside perception and localization remains limited. To address this, we present a dataset for infrastructure-based vehicle localization, with data collected from both repetitive and non-repetitive scanning LiDARs, in order to benchmark the performance of different LiDAR scanning patterns. The dataset contains 5,445 frames of point clouds across eight vehicle trajectory sequences, with diverse trajectory types. Our experiments establish base-lines for infrastructure-based vehicle localization and compare the performance of these methods using both non-repetitive and repetitive scanning LiDARs. This work offers valuable insights for selecting the most suitable LiDAR scanning pattern for infrastruc-ture-based vehicle localization. Our dataset is a signifi-cant contribution to the scientific community, supporting advancements in infrastructure-based perception and vehicle localization. The dataset and source code are publicly available at: https://github.com/sjtu-cyberc3/BenchRNR."
+      },
+      {
+        "paperId": "0a497056546466f8a5dc2095f34f631e81fbe7e7",
+        "externalIds": {
+          "DBLP": "conf/rcar/Yu0ZZ024",
+          "DOI": "10.1109/RCAR61438.2024.10670746",
+          "CorpusId": 272604592
+        },
+        "title": "GOGICP: A Real-time Gaussian Octree-based GICP Method for Faster Point Cloud Registration",
+        "year": 2024,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/RCAR61438.2024.10670746?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/RCAR61438.2024.10670746, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2321330717",
+            "name": "Zhitao Yu"
+          },
+          {
+            "authorId": "2114108942",
+            "name": "Wei Yuan"
+          },
+          {
+            "authorId": "2046635726",
+            "name": "Hengwang Zhao"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2320859699",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Point cloud registration algorithms are crucial for robot localization based on prior maps. Classical methods often struggle to achieve both high accuracy and real-time performance simultaneously, as these two goals can conflict. This limitation impedes the application of point cloud registration in high-speed scenarios, such as the LiDAR localization of fast-moving robots, where both precision and real-time capabilities are essential. This paper proposes a real-time Gaussian Octree-based Generalized Iterative Closest Point (GICP) method, which leverages the censoring properties of the Gaussian Octree to expedite the nearest neighbor search and incorporates an incremental calculation of the Gaussian distribution to hasten the tree-building process. Experimental results show that the proposed method can achieve a 61.8% improvement in speed over GICP while maintaining accuracy comparable to that of GICP. The average registration accuracy is up to 5 cm, with an angular error of less than 0.2°, and the average registration time for a single frame is 77 ms, which satisfies the demands of practical application scenarios."
+      },
+      {
+        "paperId": "5877b9da3c4d731e18caf5427a7662080f98e913",
+        "externalIds": {
+          "DBLP": "conf/iros/WangHZY24",
+          "DOI": "10.1109/IROS58592.2024.10802407",
+          "CorpusId": 275019443
+        },
+        "title": "An Online Automatic Calibration Method for Infrastructure-Based LiDAR-Camera via Cross-modal Object Matching",
+        "year": 2024,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IROS58592.2024.10802407?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IROS58592.2024.10802407, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2337127380",
+            "name": "Tao Wang"
+          },
+          {
+            "authorId": "2283074547",
+            "name": "Yuesheng He"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2320859699",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "In indoor environments where the Global Navigation Satellite System (GNSS) isn’t available, the infrastructure-based LiDAR-camera joint array can provide high-precision localization for mobile robots, such as Autonomous Valet Parking (AVP). The primary challenge in employing the infrastructure-based LiDAR-camera joint array is the extrinsic calibration between the LiDAR and the camera. Moreover, to handle interference deviation caused by vibrations or inadequate mounting stiffness during operation, the calibration’s extrinsic parameters must be automatically updated online, presenting higher demands for infrastructure-based LiDAR-camera extrinsic calibration. This paper proposes an infrastructure LiDAR-camera online automatic calibration method based on prior knowledge of cross-modal target registration. This method requires no manual targets and initial pose guesses and can achieve extrinsic calibration. The object-prior model based on a lightweight object detection algorithm can rapidly detect scenes favorable for extrinsic calibration in sub-images of camera images. This creates favorable conditions for the registration of cross-modal networks and poses optimization of the LiDAR camera. Additionally, because a lightweight algorithm is used, the process does not compromise efficiency or consume excessive computational resources. Experimental results demonstrate that the proposed calibration method is suitable for calibrating infrastructure-based LiDAR-camera, with comparable accuracy and the ability to perform online calibration. Comparative experiments also show that the object-prior model can indeed select better scenes for LiDAR-camera extrinsic calibration, thus improving the accuracy and stability of extrinsic calibration to some extent."
+      },
+      {
+        "paperId": "8ef85b894c96c478f1f43307711fc64ac5149842",
+        "externalIds": {
+          "DBLP": "conf/icra/WangHZY024",
+          "DOI": "10.1109/ICRA57147.2024.10610265",
+          "CorpusId": 271798427
+        },
+        "title": "Cross-Modal Registration Using Adaptive Modeling in Infrastructure-based Vehicle Localization*",
+        "year": 2024,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICRA57147.2024.10610265?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICRA57147.2024.10610265, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2315754982",
+            "name": "Fei Wang"
+          },
+          {
+            "authorId": "2283074547",
+            "name": "Yuesheng He"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2315570428",
+            "name": "Chenxi Yang"
+          },
+          {
+            "authorId": "2289800610",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Infrastructure-based vehicle localization, in comparison to single-agent approaches, offers several advantages including reduced system cost, extended perception range, enhanced data fusion capabilities, and energy savings. Many conventional approaches impose limitations on the types of objects due to the need for specific object-end modifications, such as applying perceptual markers like color-labeled plates and reflective balls. LiDAR presents a solution in terms of object arbitrariness, as it addresses the challenges of feature-free object modeling and continuous registration. However, achieving complete environmental coverage with LiDAR remains prohibitively expensive, particularly in extensive areas. Hence, this study proposes a cross-modal localization approach using adaptive modeling, employing LiDAR for object modeling and cost-effective sensor cameras for object tracking through image-point-cloud registration. Accurate correspondence between the model and observation can be estimated in real-time. The experiments are conducted in a typical scenario that requires adaptive modeling: Autonomous Valet Parking (AVP). Results demonstrate that the proposed system achieves comparable performance with significantly reduced system costs, highlighting its potential for large-scale deployment."
+      },
+      {
+        "paperId": "ab3f2787ad14b54b0e5026da5f8109da376b1a64",
+        "externalIds": {
+          "DBLP": "conf/iros/WuYGZWY24",
+          "DOI": "10.1109/IROS58592.2024.10802042",
+          "CorpusId": 275019830
+        },
+        "title": "Active Vehicle Re-localization Based on Non-repetitive LiDAR with Gimbal Motion Strategy",
+        "year": 2024,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IROS58592.2024.10802042?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IROS58592.2024.10802042, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2337210141",
+            "name": "Xin’Ao Wu"
+          },
+          {
+            "authorId": "2315570428",
+            "name": "Chenxi Yang"
+          },
+          {
+            "authorId": "2311854606",
+            "name": "Yiyang Guo"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "2320859699",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "The installation of a multi-layer 3D LiDAR atop the vehicle is a widely adopted hardware configuration for map-matching-based localization in intelligent driving. By offering a comprehensive 360° horizontal Field of View (FoV), this setup aims to achieve precise matching outcomes through the imposition of substantial geometric constraints against dynamic interferences and structural degradation. However, several factors limit its environmental adaptability, such as sparse point cloud density at distances, insufficient maximum sensing range, and notably, the restricted beam elevation angle, limiting the perception of the environment beyond obstacles. The rapid advancement of non-repetitive scanning LiDARs shows promise in mitigating such limitations. Nevertheless, their narrow FoV remains a challenge to overcome. In this study, we propose a solution by mounting such one single LiDAR on a two-axis rotating gimbal, enabling the vehicle to surpass the ranges and vertical FoV limitations of traditional setups actively. The corresponding gimbal motion strategy has been designed to automatically focus on the environment component with the most robust geometric constraints. Experimental results validate that the proposed method achieves superior robustness under high dynamic interference while delivering sufficient performance under standard conditions."
+      },
+      {
+        "paperId": "ae5f0546446407ea71aa9079e30411610cb22986",
+        "externalIds": {
+          "DOI": "10.1109/OJITS.2024.3361842",
+          "CorpusId": 267446721
+        },
+        "title": "An Extrinsic Calibration Method for Multiple Infrastructure RGB-D Camera Networks With Small FOV",
+        "year": 2024,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/8784355/8957420/10418976.pdf",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/OJITS.2024.3361842?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/OJITS.2024.3361842, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2283074547",
+            "name": "Yuesheng He"
+          },
+          {
+            "authorId": "2282634192",
+            "name": "Wang Tao"
+          },
+          {
+            "authorId": "2282692442",
+            "name": "Chen Long"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2282742240",
+            "name": "Yang Ming"
+          }
+        ],
+        "abstract": "Multiple infrastructure RGB-D cameras can be used for localizing autonomous vehicles in Automated Valet Parking. The accurate calibration of these cameras’ extrinsic parameters is crucial. However, due to the sparse and distributed placement of the cameras, the field of view (FOV) between them is very small. This makes the calibration process complex and dependent on human expertise. To address this, this paper proposes an automatic extrinsic calibration method for multiple infrastructure cameras with a small FOV. The method introduces an auxiliary camera to enhance the association between the multiple infrastructure cameras. A moving checkerboard placed within the public FOV is utilized as a reference for calibration. The optimization method involves constructing a pose graph to store the poses of the cameras and checkerboard, and it solves the pose graph by calculating the reprojection errors of the checkerboard. The experimental results demonstrate that the proposed method achieves a calibration accuracy of two centimeters. It outperforms other calibration methods when applied to a constructed multiple RGB-D camera system. Furthermore, the proposed method is simple and efficient in the real calibration procedure."
+      },
+      {
+        "paperId": "b5568d3ec23a1df7e8681aa0b42a90340540409e",
+        "externalIds": {
+          "DBLP": "conf/rcar/ZhuangCLWLWY24",
+          "DOI": "10.1109/RCAR61438.2024.10671316",
+          "CorpusId": 272604261
+        },
+        "title": "A Real-time Framework of Multi-Camera Vehicle Tracking System*",
+        "year": 2024,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/RCAR61438.2024.10671316?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/RCAR61438.2024.10671316, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2267429272",
+            "name": "Xingyuan Chen"
+          },
+          {
+            "authorId": "2283185488",
+            "name": "Jianglin Lan"
+          },
+          {
+            "authorId": "2155515173",
+            "name": "Ying Wang"
+          },
+          {
+            "authorId": "2321046674",
+            "name": "Zhaoxuan Lu"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "2320859699",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Multi-camera vehicle tracking (MCVT) system is a key technology to build an intelligent city and intelligent transportation system. The MCVT system utilizes roadside monitoring devices and computing platforms to achieve city-level road traffic perception at a finer scale by tracking each vehicle on the road to obtain the trajectory. The existing MCVT system mainly focuses on dealing with the algorithm modules separately, without studying the real-time performance and system architecture of the entire pipeline. However, in real-world applications, many of the tricks in improving evaluation metrics are not applicable since there is endless traffic flow running all the time. Therefore, this paper proposes a real-time framework of the MCVT system to streamline all the algorithm modules with proper data flow. Firstly, a multi-threaded multi-vehicle tracking (MVT) module is developed to detect vehicles in each camera. Re-identification is implemented during MVT to provide the feature for tracking in the same camera and across different cameras. Then, after the vehicle leaves the camera field of view, the feature of vehicle trajectory is calculated by averaging the feature at each frame. Meanwhile, a background thread runs continuously to match the incoming feature of vehicle trajectory with past features by conducting a topology searching method. In the end, the vehicle trajectories with well-matched features are considered to be the same vehicle. The entire pipeline has been validated on two different datasets, the precision is 0.64 in the CityFlow dataset which uses 6 cameras simultaneously. In the customized dataset, the same method can still reach real-time when using 16 cameras at the same time with smaller network modules."
+      },
+      {
+        "paperId": "073a86397a8089d8e081eda326a098393f9ab5c2",
+        "externalIds": {
+          "DOI": "10.1007/s12204-023-2569-z",
+          "CorpusId": 256618746
+        },
+        "title": "Infrastructure-Based Vehicle Localization System for Indoor Parking Lots Using RGB-D Cameras",
+        "year": 2023,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-023-2569-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-023-2569-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2204591092",
+            "name": "Bingquan Cao"
+          },
+          {
+            "authorId": "2982665",
+            "name": "Yuesheng He"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2150428298",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1fc00b7cd47c5b990a3c3fd5f8208efb9124bc7e",
+        "externalIds": {
+          "DOI": "10.1109/OJITS.2023.3283768",
+          "CorpusId": 259235969
+        },
+        "title": "3-D Vehicle Detection Enhancement Using Tracking Feedback in Sparse Point Clouds Environments",
+        "year": 2023,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/8784355/9999144/10147030.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/OJITS.2023.3283768?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/OJITS.2023.3283768, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "22187872",
+            "name": "Yeqiang Qian"
+          },
+          {
+            "authorId": "47119100",
+            "name": "Xiaoliang Wang"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367281",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "In recent years, vehicle detection in intelligent transportation systems using 3D LIDAR point clouds based on deep neural networks has made substantial progress. However, when the point clouds are very sparse, the detection model cannot generate proposals efficiently, resulting in false negative results. Considering that the object tracking technology accurately predicts vehicles based on historical measurements and motion models, and these prediction results can become proposals for object detection. Therefore, this paper proposes a novel object detection paradigm based on tracking feedback to address the false negative problem based on sparse point clouds. According to the distribution of the state vector from the Kalman prediction, multiple proposals are sampled and fed back to the second stage of two-stage detection models. After regression and non-maximum suppression, the false negative results can be effectively reduced. This method enhances the vehicle detection capability of classical neural networks. Comparing the recall metric of multiple detection models at different distances in the public KITTI and nuSences datasets, the proposed method can promote up to 5.31% compared to the previous method, which reflects the effectiveness and versatility of the proposed method."
+      },
+      {
+        "paperId": "4966c226b05bc3c6b712f34b17c43b99096e18d6",
+        "externalIds": {
+          "DBLP": "journals/tits/YangZZWY23",
+          "DOI": "10.1109/TITS.2023.3241210",
+          "CorpusId": 256660287
+        },
+        "title": "Global Pose Initialization Based on Gridded Gaussian Distribution With Wasserstein Distance",
+        "year": 2023,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TITS.2023.3241210?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TITS.2023.3241210, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154170279",
+            "name": "Chenxi Yang"
+          },
+          {
+            "authorId": "1962329893",
+            "name": "Zhibo Zhou"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Feature descriptors, as abstraction of the critical information in the lidar point clouds, are often used in global pose initialization in large-area to provide a pose reference for intelligent driving system. The current state-of-the-art method Scan Context descriptor is generated based on points’ maximum height and, therefore, designed especially for outdoor scenarios without a ceiling. This study proposes a generic descriptor for both outdoor and indoor scenarios based on the point cloud’s Gridded Gaussian Distribution (GGD). Wasserstein distance is introduced to this field to evaluate the proposed GGD descriptors’ matching performance because it not only has a solid mathematical foundation in comparing two Gaussian distributions but also shows excellent time efficiency via a straightforward analytical solution without enumeration or iteration. We construct a multi-step error function to initialize the vehicle pose using conventional cosine similarity, and Wasserstein distance. Two experiments are designed for this study. The first experiment compares the pose initialization performances under various multi-frame superimposition distance in space to find an efficient GGD descriptor extraction setting. The second experiment verifies that the proposed method achieves a better pose initialization success rate than the mainstream methods."
+      },
+      {
+        "paperId": "5a170feb4013e1718fe8c965ea665551688a98b6",
+        "externalIds": {
+          "DBLP": "journals/tits/YangHZWY23",
+          "DOI": "10.1109/TITS.2022.3223219",
+          "CorpusId": 253901584
+        },
+        "title": "Pseudo-Anchors: Robust Semantic Features for Lidar Mapping in Highly Dynamic Scenarios",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TITS.2022.3223219?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TITS.2022.3223219, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154170279",
+            "name": "Chenxi Yang"
+          },
+          {
+            "authorId": "73535530",
+            "name": "Leinan He"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Dynamic environments are challenging for anchor-free mapping using lidar in intelligent driving. This study imitates anchor-based approaches such as magnetic nails by applying novel Static Confidence Criteria (SCC) to the point-cloud semantic candidates to ensure their robustness. We name such verified features Pseudo-Anchors (P-A) as they hold similar properties to the anchor nodes: The P-A nodes are improbably formed by dynamic objects, and nodes’ blockage state can be immediately noticed once they are occluded. Another major challenge for mapping is improving large-scale global performance without sacrificing local consistency. Unrecognized GNSS pose drift may deteriorate local trajectory accuracy through post-processing such as graph optimization. In this study, we use the road network to provide the intersection information as a prior so that the GNSS can be better regarded as a reliable anchor factor. Three experiments are designed for this study. The first is ablations to verify the P-A concept; The second proves that the P-A-based lidar odometry outperformed the LOAM-based mainstream methods in highly dynamic scenarios; The third shows that our usage of the GNSS strengthens large-scale maps’ global consistency while causing less deterioration towards the local one. As a knowledge-based method, the P-A concept shows a high deployment efficiency, indicating the potential for migration to other features or even other sensors."
+      },
+      {
+        "paperId": "84a9367be54e251853627fee4275f0de1b875c44",
+        "externalIds": {
+          "DBLP": "conf/rcar/ZhuangGQWY23",
+          "DOI": "10.1109/RCAR58764.2023.10249982",
+          "CorpusId": 262074532
+        },
+        "title": "Spatial-Temporal-Rule-based Traffic Movement Status Interpretation at Intersections *",
+        "year": 2023,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/RCAR58764.2023.10249982?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/RCAR58764.2023.10249982, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2243176301",
+            "name": "Liyang Gao"
+          },
+          {
+            "authorId": "22187872",
+            "name": "Yeqiang Qian"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367281",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Traffic light is the most significant component of road transportation. Traffic lights control the traffic movement at intersections by allowing the movement of some lanes and forbidding that of the others to ensure safety and efficiency. It is important for intelligent vehicles to understand the meaning of traffic lights. Conventional research works on traffic light detection and tracking consider each light independently, so the occlusion of some lights may mislead the decision of the vehicle. Since all traffic lights at an intersection work together, it is more essential to understand the traffic movement status controlled by the traffic lights rather than the perception of a single light. Therefore, this paper proposes a spatial-temporal-rule-based framework to interpret the current traffic movement status and predict the next status. The spatial information, including position and class, is obtained by traffic light detection. The temporal information is perceived by the proposed topologic-feature-based tracking method. The rule information is recognized by combination of spatial and temporal information. A dual-view camera system consisting of a telephoto camera and a wide-angle camera is adopted to ensure long perception distance and wide coverage simultaneously. The successful tracking of traffic lights from 200 m to 10 m away provides enough data to recognize the phase-change rule, which leads to correct interpretation and prediction. A customized dataset was collected, and experiments were conducted to illustrate the capability of the proposed method."
+      },
+      {
+        "paperId": "8df34ba5b10b42d8440be8e98fa047dfa3d03b85",
+        "externalIds": {
+          "DOI": "10.1109/OJITS.2023.3340174",
+          "CorpusId": 266121884
+        },
+        "title": "Fast Bidirectional Motion Planning for Self-Driving General N-Trailers Vehicle Maneuvering in Narrow Space",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://ieeexplore.ieee.org/ielx7/8784355/8957420/10347483.pdf",
+          "status": "GOLD",
+          "license": "CCBYNCND",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/OJITS.2023.3340174?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/OJITS.2023.3340174, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2147268628",
+            "name": "Qiyue Shen"
+          },
+          {
+            "authorId": "22187872",
+            "name": "Yeqiang Qian"
+          },
+          {
+            "authorId": "2114108942",
+            "name": "Wei Yuan"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Self-driving General N-trailers (GNT) vehicles are one of the future solutions to build intelligent factory due to its flexibility and large load. Maneuvering of GNT vehicle to its destination requires accurate and robust motion planning. But the narrow operating environment causes nonlinear nonconvex constraints which are challenging. Furthermore, the nonholonomic constraints in GNT kinematics elevate the complexity in state space. Therefore, motion planning of GNT vehicle maneuvering in narrow space within a reasonable time and high success rate is a critical problem. This paper proposes a fast bidirectional motion planning algorithm to generate trajectories for GNT vehicles to maneuver in a narrow space. A coarse-to-fine motion planning paradigm has been proposed to balance the robustness and time. In the coarse step, an initial guess is generated through a bidirectional-sampled closed-loop Rapidly-exploring Random Tree, and a spatial-temporal safety corridor has been constructed to convert nonlinear nonconvex constraints to linear convex constraints. In the fine step, an optimal control problem is defined accordingly and solved to obtain feasible trajectory. Four different scenarios have been conducted with forward and reverse GNT vehicle maneuvering in a narrow environment. The results show that the proposed method outperforms state-of-the-art sampling-based and optimization-based motion planning methods."
+      },
+      {
+        "paperId": "a6ed8f6bbe5e23d9be05f9db0cd223ec9577eed3",
+        "externalIds": {
+          "ArXiv": "2401.08604",
+          "DBLP": "journals/corr/abs-2401-08604",
+          "DOI": "10.1109/TIV.2023.3344754",
+          "CorpusId": 266462294
+        },
+        "title": "SAM4UDASS: When SAM Meets Unsupervised Domain Adaptive Semantic Segmentation in Intelligent Vehicles",
+        "year": 2023,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/2401.08604",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.08604, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2267432741",
+            "name": "Weihao Yan"
+          },
+          {
+            "authorId": "22187872",
+            "name": "Yeqiang Qian"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2265423969",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Semantic segmentation plays a critical role in enabling intelligent vehicles to comprehend their surrounding environments. However, deep learning-based methods usually perform poorly in domain shift scenarios due to the lack of labeled data for training. Unsupervised domain adaptation (UDA) techniques have emerged to bridge the gap across different driving scenes and enhance model performance on unlabeled target environments. Although self-training UDA methods have achieved state-of-the-art (SOTA) results, the challenge of generating precise pseudo-labels persists. These pseudo-labels tend to favor majority classes, consequently sacrificing the performance of rare classes or small objects like traffic lights and signs. To address this challenge, we introduce SAM4UDASS, a novel approach that incorporates the Segment Anything Model (SAM) into self-training UDA methods for refining pseudo-labels. It involves Semantic-Guided Mask Labeling, which assigns semantic labels to unlabeled SAM masks using UDA pseudo-labels. Furthermore, we devise fusion strategy aimed at mitigating semantic granularity inconsistency between SAM masks and the target domain. SAM4UDASS innovatively integrate segmentation foundation model SAM with UDA for semantic segmentation in driving scenes and seamlessly complements self-training UDA methods. Extensive experiments on synthetic-to-real, normal-to-adverse, and pinhole-to-panoramic driving datasets demonstrate its effectiveness. It brings more than 3% mIoU gains on GTA5-to-Cityscapes, SYNTHIA-to-Cityscapes, and Cityscapes-to-ACDC when using DAFormer and achieves SOTA when using MIC."
+      },
+      {
+        "paperId": "133c8af2105cad0aac9295adecc6a1db9633476a",
+        "externalIds": {
+          "DOI": "10.1109/CAC57257.2022.10055976",
+          "CorpusId": 257511127
+        },
+        "title": "Parking Dispatch System for Infrastructure-based Automated Valet Parking",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CAC57257.2022.10055976?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CAC57257.2022.10055976, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2211602372",
+            "name": "Qizhe Xu"
+          },
+          {
+            "authorId": "2210862636",
+            "name": "Dongxi Lu"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Automated valet parking (AVP) contributes to the reduction in the shortage of the parking resources, which has a significant impact on the efficiency of city transportation. However, in the current situation most AVP systems are implemented through vehicle-based intelligence approaches, leading to not only the problem of high cost in onboard sensor installation but also less global parking efficiency. Therefore, recent research works focusing on infrastructure-based AVP system have become a popular direction. The information of all vehicles is obtained so that the parking of each vehicle can be considered from a global perspective. This paper aims at proposing an intelligent Parking Dispatch System (PDS) to systematically tackle these issues. The PDS is developed to allocate parking space of each vehicle, generate vehicle trajectory to the parking space, compute control commands and also take care of potential collisions and conflicts. The target of this system is to minimize the average waiting time. A simulation platform has been developed to validate the system on the basis of a existent parking lot. The experiment results have shown that the PDS can achieve a high efficiency in coordinating the vehicles in the parking lot."
+      },
+      {
+        "paperId": "2836357fc613cebc6e1005469f2692c9f2a87fa7",
+        "externalIds": {
+          "DBLP": "conf/robio/YangCYZY22",
+          "DOI": "10.1109/ROBIO55434.2022.10011727",
+          "CorpusId": 255996934
+        },
+        "title": "Recognition of Degradation Scenarios for LiDAR SLAM Applications",
+        "year": 2022,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ROBIO55434.2022.10011727?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ROBIO55434.2022.10011727, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2154170445",
+            "name": "Chenglin Yang"
+          },
+          {
+            "authorId": "2190946289",
+            "name": "Zihao Chai"
+          },
+          {
+            "authorId": "2112078192",
+            "name": "Xiaoxiao Yang"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "The SLAM system, which uses 3D LiDAR as the only sensor, is prone to degradation when facing a scenario with sparse structure and fewer constraints. It cannot solve the robot pose based on limited LiDAR constraint information, which leads to the localization failure and mapping failure of the SLAM system. Due to the limitations of LiDAR, it is difficult to only rely on the point cloud data provided by LiDAR to solve the problem of localization and mapping of degraded scenarios. Currently, the mainstream is to provide additional information through multi-sensor fusion and other schemes to restrict and correct the system's attitude. In the multi-source fusion system, it is still essential to determine the information reliability of each sensor source in different directions. Hence, the recognition of the degradation scenario has significant research value. In this paper, three schemes, geometric information, constraint distur-bance, and residual disturbance, are designed to quantitatively identify the degradation state of the system and estimate the degradation direction. Through experimental verification, the proposed schemes have a favorable recognition effect in the degradation scenario of the simulation environment and real environment."
+      },
+      {
+        "paperId": "3d26efb1046a1af8d56ebc6854c5c66658ce8348",
+        "externalIds": {
+          "DBLP": "conf/itsc/LiYZWY22",
+          "DOI": "10.1109/ITSC55140.2022.9921788",
+          "CorpusId": 253251452
+        },
+        "title": "Cooperative Mapping Using Small FoV LiDARs from Multiple Vehicles",
+        "year": 2022,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ITSC55140.2022.9921788?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ITSC55140.2022.9921788, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2189500054",
+            "name": "Zhugang Li"
+          },
+          {
+            "authorId": "2154170279",
+            "name": "Chenxi Yang"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Point cloud maps play an important role in many autonomous driving tasks. Generally, the professional mapping vehicles with various devices are used for mapping. It is inefficient and high cost in the case of large-scale mapping. Meanwhile, with the development of intelligent vehicles, more and more vehicles are equipped with low-cost and small field of view (FoV) Light Detection and Ranging (LiDAR) sensors. If these vehicles could be used for mapping, there is a great possibility to improve the scale and efficiency of mapping. In this paper, we propose a cooperative mapping method based on multiple vehicles each equipped with a small FoV LiDAR, a low-cost Global Positioning System (GPS), and an Inertial Measurement Unit (IMU) to perform an efficient and consistent point cloud map. The proposed solution adopts the multi-sensor fusion method to build the local maps and uses ground alignment and FoV maps to solve the place recognition across different local maps gotten by different vehicles. The comparative experiment in real practice demonstrates the potential and advantages of the proposed cooperative mapping method in terms of efficiency and consistency of the mapping."
+      },
+      {
+        "paperId": "d70f5f2ae99f78a6002a5fd8dfd6054af35ad4e5",
+        "externalIds": {
+          "DBLP": "journals/tits/YuanZWY22",
+          "DOI": "10.1109/TITS.2022.3147248",
+          "CorpusId": 246720239
+        },
+        "title": "AGBM: An Adaptive Gradient Balanced Mechanism for the End-to-End Steering Estimation",
+        "year": 2022,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TITS.2022.3147248?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TITS.2022.3147248, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2114108942",
+            "name": "Wei Yuan"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "End-to-end steering estimation is one of the important deep regression tasks. However, driving datasets are always imbalanced on the distribution of the steering value, which makes end-to-end learning models perform bad steering estimation accuracy, especially for the sharp steering value estimation, which finally, leads to an imbalanced training problem. In this paper, the essential reason for the imbalanced training problem for the deep regression task is first revealed as the gradient disharmony. To hedge the gradient disharmony, a general gradient balanced mechanism for the deep regression task is proposed in this paper. Meanwhile, the general gradient balanced mechanism is applied for the steering estimation task. According to the steering distribution, a novel Adaptive Gradient Balanced Mechanism (AGBM) is proposed to hedge the gradient disharmony based on the Laplace distribution with the general gradient balanced mechanism theory. Further, a new loss function embedding with AGBM is proposed to balance the gradient disharmony for the training process. AGBM makes the process of gradient hedging with adaptive style without parameters finetuning. Based on five driving datasets, four experiments are conducted for demonstrations. The experiment results show the AGBM enables the end-to-end models to perform the best accuracy of the steering estimation, including the sharp steering samples. Meanwhile, AGBM is generalized with different end-to-end learning models."
+      },
+      {
+        "paperId": "da150230a48011330c35f1f77bdc3a1cff637509",
+        "externalIds": {
+          "DBLP": "conf/icra/WuLZWY22",
+          "DOI": "10.1109/icra46639.2022.9812400",
+          "CorpusId": 250504882
+        },
+        "title": "HR-Planner: A Hierarchical Highway Tactical Planner based on Residual Reinforcement Learning",
+        "year": 2022,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/icra46639.2022.9812400?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/icra46639.2022.9812400, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2155133999",
+            "name": "Haoran Wu"
+          },
+          {
+            "authorId": "115621597",
+            "name": "Yueyuan Li"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Tactical planning is crucial for safe and efficient driving on the highway. However, the problem is complicated by the uncertain intention of surrounding vehicles, as well as observation noise caused by measurement noise and perception errors. Rule-based tactical planning methods are ineffective in handling dynamic scenarios with uncertainty, and susceptible to observation noise. To tackle this problem, we propose a hierarchical tactical planning framework based on residual reinforcement learning. Besides, a new reinforcement learning from demonstrations scheme that views rule-based methods as soft guidance is developed to combine prior knowledge with data-driven methods. Based on the framework and the training scheme, rule-based methods not only can be improved in highway scenarios with uncertainty and observation noise, but also will guide the training procedure for increased sampling efficiency. Additionally, to boost in-depth and consistent exploration in a vehicle system with inertia, we employ noisy networks to explore the optimal policy. The proposed method is validated in a stochastic and uncertain simulation environment, and the results reveal that our method outperforms both rule-based methods and pure data-driven methods in terms of safety and driving efficiency under noisy observations and uncertainty."
+      },
+      {
+        "paperId": "e29d26ca02473c5710605bc6389b1f0656ff9e75",
+        "externalIds": {
+          "DBLP": "journals/ral/ZhaoZWY22",
+          "DOI": "10.1109/lra.2022.3142733",
+          "CorpusId": 245953011
+        },
+        "title": "G3DOA: Generalizable 3D Descriptor With Overlap Attention for Point Cloud Registration",
+        "year": 2022,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/lra.2022.3142733?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/lra.2022.3142733, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2046635726",
+            "name": "Hengwang Zhao"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Point cloud registration (PCR) is a key problem for robotics, autonomous driving, and other applications. Constructing generalizable 3D descriptors and determining whether a 3D descriptor is in the overlapping area are challenging tasks in PCR. Despite the fast evolution of learning-based 3D descriptors, existing methods are either sensitive to rigid transformation and scenario changes, or can not find the appropriate descriptors in the overlapping area, which means their generalization and descriptive ability are not enough for practice applications. To solve these problems, we propose a novel neural network, named G3DOA, which jointly learns generalizable rotation-invariant 3D descriptors and their overlap scores (representing the probability in the overlapping area), to enhance the generalization ability of the descriptors across different data collected by various laser sensors. To ensure the rotation and scale invariance of the point cloud in the input stage, we estimate the Local Reference Frame (LRF) of local patches and normalize the coordinates. To learn generalizable and distinctive descriptors, we propose a novel Cylindrical LRF convolution module with multi-scaled cylindrical shells and neural layers, which hierarchically encodes and aggregates the geometric information in different cylindrical shells. Moreover, to estimate the probability of whether a point is in the overlapping area, we propose an overlap attention module that extracts co-contextual information between the feature encodings of the two point clouds. The experiments show that G3DOA trained only on an indoor dataset can be efficiently generalized to complex outdoor datasets, and the generalization ability of G3DOA outperforms state-of-the-art learning-based 3D descriptors."
+      },
+      {
+        "paperId": "20219a85de89c7e9e45c919488a747929bf31328",
+        "externalIds": {
+          "DBLP": "journals/ram/YuanLZWY21",
+          "DOI": "10.1109/mra.2021.3115980",
+          "CorpusId": 239159996
+        },
+        "title": "Prioritized Experience Replay-Based Deep Q Learning: Multiple-Reward Architecture for Highway Driving Decision Making",
+        "year": 2021,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/mra.2021.3115980?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/mra.2021.3115980, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2114108942",
+            "name": "Wei Yuan"
+          },
+          {
+            "authorId": "115621597",
+            "name": "Yueyuan Li"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Decision making is a fundamental component to ensure safe autonomous driving in highway scenarios. The mainstream architecture for this task is the classical deep Q learning network (DQN). However, there remain two major issues with the DQN: 1) because of its traditional experience replay mechanism, the model tends to learn bias from imbalanced data, and 2) for multiobjective tasks, the unitary reward function limits the model to learning representative domain knowledge. To address these problems, this article proposes a DQN model based on a prioritized experience replay (PER) mechanism with a multireward architecture (MRA) for highway driving decision making. For balanced training, the importance of memory samples is encoded with the error between the Q estimation and Q target. For more directional training, a single reward function is decomposed into three minor ones based on prior knowledge, emphasizing speed, overtaking, and lane changing. Experimental results indicate that the proposed prioritized MRA (PMRA) DQN is superior to the traditional DQN, with higher driving speeds, less lane changing, and safer overtaking."
+      },
+      {
+        "paperId": "2ffb29f58862e1bb56b34c9bb802b345f12f1e5b",
+        "externalIds": {
+          "DOI": "10.1007/s12204-021-2344-y",
+          "CorpusId": 240169534
+        },
+        "title": "Intelligent Connected Vehicle as the New Carrier Towards the Era of Connected World",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/s12204-021-2344-y.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-021-2344-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-021-2344-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "22187872",
+            "name": "Yeqiang Qian"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3cb73244f0de6dec967ea12d39a3f7d2a5f53b8e",
+        "externalIds": {
+          "DOI": "10.1109/CVCI54083.2021.9661166",
+          "CorpusId": 245707142
+        },
+        "title": "Lateral Control Method of the Follower Vehicle in Local Decentralized Platooning",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CVCI54083.2021.9661166?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CVCI54083.2021.9661166, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2116210025",
+            "name": "Xiaofeng Chen"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Vehicle platooning is an innovative technology for intelligent transportation systems. Each vehicle in the platoon is required to autonomously follow its front vehicle’s path unconditionally and accurately. Vehicle platooning based on global decentralized approaches relies on accurate and robust global positioning and reliable communication. However, high-precision global localization needs to be limited to a known area and communications cause problems such as security attacks. Considering the above factors, local decentralized approach for vehicle platooning is investigated as they do not rely on any infrastructure such as global localization and communications. The essential task of a follower vehicle in the platoon is to follow the path of its leader vehicle. In this paper, a path following method in this situation is developed to keep good track of the leader ’s path. A lidar is installed on the follower vehicles to measure the position and heading information the leader. A lateral control algorithm based on considering both the position and heading of the leader has been developed and verified on a three-vehicle platoon. The experiment results have shown more stable and smaller lateral error of the proposed method comparing to pure pursuit method. Moreover, the error of the heading angle has also been improved significantly on a crossing route."
+      },
+      {
+        "paperId": "a5058d3a78355072ca9f16cc7d37475d98b8a197",
+        "externalIds": {
+          "DOI": "10.1007/s12204-021-2346-9",
+          "CorpusId": 240199034
+        },
+        "title": "Wavelet Transform-Based High-Definition Map Construction From a Panoramic Camera",
+        "year": 2021,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s12204-021-2346-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s12204-021-2346-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47154981",
+            "name": "Xuejun Zhou"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "1694423902",
+            "name": "Yuhan Qian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a82efca9d155fa275da95e7c2938093b09b53dcd",
+        "externalIds": {
+          "MAG": "3209432190",
+          "DOI": "10.16183/J.CNKI.JSJTU.2020.319",
+          "CorpusId": 244987825
+        },
+        "title": "Stackelberg-Game-Based Intelligent Vehicle Decision Method for Merging Scenarios",
+        "year": 2021,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.16183/J.CNKI.JSJTU.2020.319?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.16183/J.CNKI.JSJTU.2020.319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149297794",
+            "name": "Yikai Hu"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f556507a7de5346174f8db63c52e78217852134d",
+        "externalIds": {
+          "DBLP": "conf/m2vip/ZhuangHW021",
+          "DOI": "10.1109/M2VIP49856.2021.9665044",
+          "CorpusId": 245802666
+        },
+        "title": "Model-Predictive-Control-based Simultaneous Trajectory Tracking and Speed Control for Intelligent Vehicles*",
+        "year": 2021,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/M2VIP49856.2021.9665044?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/M2VIP49856.2021.9665044, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2149297794",
+            "name": "Yikai Hu"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": "Trajectory tracking and speed control for intelligent vehicles are put forward higher requirements on accuracy by the high traffic density scenario. A standard Model Predictive Control (MPC) algorithm focuses on the trajectory tracking but ignores the speed control. This paper proposes a simultaneous trajectory tracking and speed control algorithm based on MPC approach to address fine control in both space and time dimensions for intelligent vehicles. A threefold cost function including lateral and longitudinal speed as well as comfort has been proposed to improve the control algorithm. The simulations and comparisons demonstrate that the proposed method has a better tracking and speed control performance than the existing method."
+      },
+      {
+        "paperId": "4227bdfeaefc3ff8173ef280950b0a40215995ff",
+        "externalIds": {
+          "DBLP": "conf/iccsip/ZhuangWQY20",
+          "DOI": "10.1007/978-981-16-2336-3_50",
+          "CorpusId": 235465838
+        },
+        "title": "Semantic-Based Road Segmentation for High-Definition Map Construction",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-981-16-2336-3_50?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-981-16-2336-3_50, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "1694423902",
+            "name": "Yuhan Qian"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ec15e218a56b8a4b110bcf6135a38b19d02820a4",
+        "externalIds": {
+          "CorpusId": 229348049
+        },
+        "title": "Semantic Grid Map based LiDAR Localization in Highly Dynamic Urban Scenarios",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2154170279",
+            "name": "Chenxi Yang"
+          },
+          {
+            "authorId": "73535530",
+            "name": "Leinan He"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "47073793",
+            "name": "Chunxiang Wang"
+          },
+          {
+            "authorId": "50367252",
+            "name": "Ming Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bb77423b4a254e073e2da9ce5c300ced8ae766ef",
+        "externalIds": {
+          "MAG": "2751098206",
+          "DOI": "10.1177/1468087417727192",
+          "CorpusId": 102954538
+        },
+        "title": "Topological development of homogeneous-charge and spray-guided stratified-charge flames in an internal combustion engine",
+        "year": 2018,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/1468087417727192",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/1468087417727192?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/1468087417727192, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144621932",
+            "name": "P. Lillo"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "3222287",
+            "name": "V. Sick"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bddd0a726a67bd8350c28cb06c0b81abdb954eaf",
+        "externalIds": {
+          "MAG": "2794755644",
+          "DOI": "10.4271/2018-01-0205",
+          "CorpusId": 46910140
+        },
+        "title": "Influence of Early and Late Fuel Injection on Air Flow Structure and Kinetic Energy in an Optical SIDI Engine",
+        "year": 2018,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2018-01-0205?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2018-01-0205, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "38698951",
+            "name": "D. Reuss"
+          },
+          {
+            "authorId": "3222287",
+            "name": "V. Sick"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "611e88fc264c5a61de85f24c0fbdaa4db0058b96",
+        "externalIds": {
+          "MAG": "2784755533",
+          "DOI": "10.1115/1.4039082",
+          "CorpusId": 116244386
+        },
+        "title": "Analysis of Crank Angle-Resolved Vortex Characteristics Under High Swirl Condition in a Spark-Ignition Direct-Injection Engine",
+        "year": 2017,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4039082?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4039082, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2000475661",
+            "name": "Fengnian Zhao"
+          },
+          {
+            "authorId": "101499721",
+            "name": "Penghui Ge"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": "In-cylinder air flow structure makes significant impacts on fuel spray dispersion, fuel mixture formation, and flame propagation in spark ignition direct injection (SIDI) engines. While flow vortices can be observed during the early stage of intake stroke, it is very difficult to clearly identify their transient characteristics because these vortices are of multiple length scales with very different swirl motion strength. In this study, a high-speed time-resolved two-dimensional (2D) particle image velocimetry (PIV) is applied to record the flow structure of in-cylinder flow field along a swirl plane at 30 mm below the injector tip. First, a discretized method using flow field velocity vectors is presented to identify the location, strength, and rotating direction of vortices at different crank angles. The transients of vortex formation and dissipation processes are revealed by tracing the location and motion of the vortex center during the intake and compression strokes. In addition, an analysis method known as the wind-rose diagram, which is implemented for meteorological application, has been adopted to show the velocity direction distributions of 100 consecutive cycles. Results show that there exists more than one vortex center during early intake stroke and their fluctuations between each cycle can be clearly visualized. In summary, this approach provides an effective way to identify the vortex structure and to track the motion of vortex center for both large-scale and small-scale vortices."
+      },
+      {
+        "paperId": "7490357f73f5ae0c2b76b6c42d8ed986af8ff245",
+        "externalIds": {
+          "MAG": "2586938556",
+          "DOI": "10.4271/2017-01-0618",
+          "CorpusId": 125583070
+        },
+        "title": "Impact of Fuel Sprays on In-Cylinder Flow Length Scales in a Spark-Ignition Direct-Injection Engine",
+        "year": 2017,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2017-01-0618?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2017-01-0618, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "3222287",
+            "name": "V. Sick"
+          },
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3946b5d6f21604b710aebbfc77b78c881c5abc39",
+        "externalIds": {
+          "MAG": "2189643467",
+          "DOI": "10.1016/J.ENCONMAN.2015.10.080",
+          "CorpusId": 3469563
+        },
+        "title": "Characterization of the effect of intake air swirl motion on time-resolved in-cylinder flow field using quadruple proper orthogonal decomposition",
+        "year": 2016,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S019689041501002X",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.ENCONMAN.2015.10.080?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.ENCONMAN.2015.10.080, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c737ce195b009e504a0a0c114c603cc0bbe33eec",
+        "externalIds": {
+          "MAG": "2320058093",
+          "DOI": "10.4271/2016-01-0637",
+          "CorpusId": 125002682
+        },
+        "title": "Cycle-to-Cycle Analysis of Swirl Flow Fields inside a Spark-Ignition Direct-Injection Engine Cylinder Using High-Speed Time-Resolved Particle Image Velocimetry",
+        "year": 2016,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2016-01-0637?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2016-01-0637, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46393889",
+            "name": "Yusheng Wang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "711ae24713ebfa182b6f09442194a179b4f63791",
+        "externalIds": {
+          "MAG": "2213883657",
+          "DOI": "10.1115/1.4032419",
+          "CorpusId": 110455598
+        },
+        "title": "Investigation of Swirl Ratio Impact on In-Cylinder Flow in an SIDI Optical Engine",
+        "year": 2015,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4032419?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4032419, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "2118579844",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "2055921074",
+            "name": "S. Tian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9a66aa6fdfd69b8f690acb7c6ef3b17a2bdaae42",
+        "externalIds": {
+          "MAG": "2565514743",
+          "DOI": "10.1115/ICEF2015-1160",
+          "CorpusId": 113850763
+        },
+        "title": "Investigation of Swirl Ratio Impact on In-Cylinder Flow in a SIDI Optical Engine",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/ICEF2015-1160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/ICEF2015-1160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "2118579844",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "2055921074",
+            "name": "S. Tian"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0d9508f03f6037fb2578c82fe9d618b3887e8971",
+        "externalIds": {
+          "MAG": "2050263500",
+          "DOI": "10.1016/J.EXPTHERMFLUSCI.2014.06.017",
+          "CorpusId": 122114871
+        },
+        "title": "Cycle-to-cycle variation analysis of early flame propagation in engine cylinder using proper orthogonal decomposition",
+        "year": 2014,
+        "citationCount": 97,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.EXPTHERMFLUSCI.2014.06.017?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.EXPTHERMFLUSCI.2014.06.017, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "be0bed2befd4dc29c8098412089ed1812b7904f6",
+        "externalIds": {
+          "MAG": "2563931490",
+          "CorpusId": 114396508
+        },
+        "title": "Spray Structure Variation Analysis in an Optically Accessible Spark-Ignition Direct-Injection Engine",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          },
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c1b984e16a47ffdd0120146092b736d043e3a96c",
+        "externalIds": {
+          "MAG": "2003813249",
+          "DOI": "10.1007/s00348-014-1703-y",
+          "CorpusId": 119403626
+        },
+        "title": "Proper orthogonal decomposition analysis of fuel spray structure variation in a spark-ignition direct-injection optical engine",
+        "year": 2014,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s00348-014-1703-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s00348-014-1703-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "2118579844",
+            "name": "Jie Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cdd30f8773bc97e9aab05e12ec9f22cb23623de8",
+        "externalIds": {
+          "MAG": "2325573050",
+          "DOI": "10.1115/1.4029600",
+          "CorpusId": 110975695
+        },
+        "title": "Study of Time-Resolved Vortex Structure of In-Cylinder Engine Flow Fields Using Proper Orthogonal Decomposition Technique",
+        "year": 2014,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4029600?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4029600, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1902bcad68fe554ee009b4ff1952b00f936313d9",
+        "externalIds": {
+          "MAG": "2977405983",
+          "CorpusId": 113231440
+        },
+        "title": "ANALYSIS OF SPRAY STRUCTURE AND PENETRATION VARIATIONS USING PROPER ORTHOGONAL DECOMPOSITION (The 16th Conference of ILASS-Asia)",
+        "year": 2013,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3d16bf67aeea1c1d68a53b7f1a9a157b79ec3b38",
+        "externalIds": {
+          "MAG": "2562063271",
+          "DOI": "10.1115/1.4027256",
+          "CorpusId": 109217305
+        },
+        "title": "Experimental Investigation of the Variations of Early Flame Development in a Spark-Ignition Direct-Injection Optical Engine",
+        "year": 2013,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1115/1.4027256?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1115/1.4027256, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          },
+          {
+            "authorId": "2118579844",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6679bca37b249b3210a036da4c9b72ee54b8379e",
+        "externalIds": {
+          "MAG": "2307810305",
+          "CorpusId": 37889270
+        },
+        "title": "FUEL IMPINGEMENT ANALYSIS OF FLASH-BOILING SPRAY IN A SPARK-IGNITION DIRECT-INJECTION ENGINE",
+        "year": 2013,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "2118579844",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7136959636fddaa5549e193eeecb939e91098ca8",
+        "externalIds": {
+          "MAG": "2020717164",
+          "DOI": "10.4271/2013-01-2637",
+          "CorpusId": 135758823
+        },
+        "title": "Flame Area Correlations with Heat Release at Early Flame Development of Combustion Process in a Spark-Ignition Direct-Injection Engine Using Gasoline, Ethanol and Butanol",
+        "year": 2013,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2013-01-2637?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2013-01-2637, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          },
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "98430929",
+            "name": "Tie Li"
+          },
+          {
+            "authorId": "25635152",
+            "name": "Yuyin Zhang"
+          },
+          {
+            "authorId": "2118579844",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "19176132",
+            "name": "Yifan Men"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d2b02639d4e29990fbf4cd3f366617c4f34022d2",
+        "externalIds": {
+          "MAG": "2559652603",
+          "CorpusId": 99860142
+        },
+        "title": "Analysis of Spray Structure and PenetrationVariations Using Proper Orthogonal Decomposition",
+        "year": 2013,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          },
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f4745c89debdf082014387722d3b00449b1c7102",
+        "externalIds": {
+          "MAG": "2089239470",
+          "DOI": "10.4271/2013-01-2545",
+          "CorpusId": 136469842
+        },
+        "title": "Development of a POD-Based Analysis Approach for Quantitative Comparison of Spray Structure Variations in a Spark-Ignition Direct-Injection Engine",
+        "year": 2013,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4271/2013-01-2545?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4271/2013-01-2545, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2149050722",
+            "name": "Hao Chen"
+          },
+          {
+            "authorId": "143679002",
+            "name": "Min Xu"
+          },
+          {
+            "authorId": "31628342",
+            "name": "D. Hung"
+          },
+          {
+            "authorId": "2118579844",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "91124478",
+            "name": "Hanyang Zhuang"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

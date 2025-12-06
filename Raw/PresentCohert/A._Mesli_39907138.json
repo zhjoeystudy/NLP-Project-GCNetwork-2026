@@ -1,0 +1,4077 @@
+{
+  "name": "A. Mesli",
+  "author_ids": [
+    "39907138",
+    "39907138"
+  ],
+  "author_data": {
+    "authorId": "39907138",
+    "name": "A. Mesli",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "104741fae5c91ec9c42b1371562e836645959f10",
+        "externalIds": {
+          "DOI": "10.1039/d2tc04418h",
+          "CorpusId": 255703324
+        },
+        "title": "Quantification of energy transfer processes from crystalline silicon to Erbium",
+        "year": 2023,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1039/d2tc04418h?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1039/d2tc04418h, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2146398212",
+            "name": "Huan Liu"
+          },
+          {
+            "authorId": "2278532420",
+            "name": "U. Kentsch"
+          },
+          {
+            "authorId": "4434349",
+            "name": "F. Yue"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": "Erbium-implanted silicon is considered as a promising system to realize electrically-pumped light sources at communication band due to the stable luminescence of Er ions at 1536nm. However, this system suffers..."
+      },
+      {
+        "paperId": "e09ff07a426e90d644d9be9b025d454ca3399ecb",
+        "externalIds": {
+          "DOI": "10.1021/acsnano.1c08331",
+          "CorpusId": 244428835,
+          "PubMed": "34797648"
+        },
+        "title": "Analytical Transient Responses and Gain-Bandwidth Products of Low-Dimensional High-Gain Photodetectors.",
+        "year": 2021,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsnano.1c08331?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsnano.1c08331, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50774854",
+            "name": "Jiajing He"
+          },
+          {
+            "authorId": "2145488964",
+            "name": "Huayou Liu"
+          },
+          {
+            "authorId": "1490733936",
+            "name": "Chulin Huang"
+          },
+          {
+            "authorId": "2087536209",
+            "name": "Yueyang Jia"
+          },
+          {
+            "authorId": "2158261215",
+            "name": "Kai Li"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "2115429435",
+            "name": "Rui Yang"
+          },
+          {
+            "authorId": "49990569",
+            "name": "Yong-ning He"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": "Low-dimensional photodetectors, in particular those in photoconductive mode, often have extraordinarily high photogain. However, high gain always comes along with a slow frequency response. The gain-bandwidth product (GBP) is a figure of merit to evaluate the performance of a photodetector. Whether the high-gain photoconductors can outperform standard PIN photodiodes in terms of GBP remains an open question. In this article, we derived the analytical transient photoresponses of nanowire photoconductors which were validated with the simulations and experiments. Surprisingly, the fall transients do not follow a simple time-dependent exponential function except for some special cases. Given the analytical photogains that were established previously, we derived the theoretical GBP of high-gain nanowire photoconductors. Analysis of the analytical GBP indicates that nanoscale photoconductors, although having extremely high gain, will never outperform typical PIN photodiodes in terms of GBP."
+      },
+      {
+        "paperId": "10389efdbbdbd666e7d48df9d8fa7c47f63041b1",
+        "externalIds": {
+          "MAG": "2995256103",
+          "DOI": "10.1021/acsaelm.9b00748",
+          "CorpusId": 213391339
+        },
+        "title": "Full Activation of Boron in Silicon Doped by Self-Assembled Molecular Monolayers",
+        "year": 2020,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://pubs.acs.org/doi/pdf/10.1021/acsaelm.9b00748",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsaelm.9b00748?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsaelm.9b00748, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2139135377",
+            "name": "Xuejiao Gao"
+          },
+          {
+            "authorId": "80639443",
+            "name": "I. Kolevatov"
+          },
+          {
+            "authorId": "5553704",
+            "name": "Kaixiang Chen"
+          },
+          {
+            "authorId": "145109820",
+            "name": "B. Guan"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "9252503",
+            "name": "E. Monakhov"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": "Self-assembled molecular monolayer (SAMM) doping has great potential in state-of-the-art nanoelectronics with unique features of atomically precision and nondestructive doping on complex 3D surface..."
+      },
+      {
+        "paperId": "e49c7cd2e284cbf264afd2d7641fe3e44d79aad4",
+        "externalIds": {
+          "MAG": "2914705434",
+          "PubMedCentral": "6648394",
+          "DOI": "10.1021/acsomega.8b03372",
+          "CorpusId": 139235661,
+          "PubMed": "31459568"
+        },
+        "title": "Toward Defect-Free Doping by Self-Assembled Molecular Monolayers: The Evolution of Interstitial Carbon-Related Defects in Phosphorus-Doped Silicon",
+        "year": 2019,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1021/acsomega.8b03372",
+          "status": "GOLD",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6648394, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2139135377",
+            "name": "Xuejiao Gao"
+          },
+          {
+            "authorId": "145109820",
+            "name": "B. Guan"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "5553704",
+            "name": "Kaixiang Chen"
+          },
+          {
+            "authorId": "2135588896",
+            "name": "Limin Sun"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": "Self-assembled molecular monolayer (SAMM) doping on semiconductors has been widely appraised for its advantages of doping nanoelectronic devices for applications in the complementary metal-oxide-semiconductor transistor (CMOS) industry. However, defects introduced by SAMM-doping will limit the performance of the devices. Previously, we have found that SAMM-doping can bring carbon impurities into the silicon substrate and these unwanted carbon impurities can deactivate phosphorus dopants by forming an interstitial carbon (Ci)–substitutional phosphorus (Ci–Ps) complex. Herein, to develop a defect-free SAMM-doping process, the generation and annihilation of Ci-related defects are investigated by extending the thermal annealing time from 2 to 10 min using secondary ion mass spectrometry and deep-level transient spectroscopy. The results show that the concentration of Ci-related carbon defects is lower after a longer time of thermal annealing, although a longer annealing time actually introduces a higher concentration of carbon impurities into Si. This observation indicates that interstitial carbon evolves into substitutional carbon (Cs) that is electrically inactive during the thermal annealing process. A defect-free SAMM-doping process may be developed by an appropriate post-annealing process."
+      },
+      {
+        "paperId": "a0b380e7b93aa4924fa7df4886974587d5e0f350",
+        "externalIds": {
+          "MAG": "2792925034",
+          "DOI": "10.1021/acsnano.8b00004",
+          "CorpusId": 4326952,
+          "PubMed": "29553707"
+        },
+        "title": "Dynamics of Charge Carriers in Silicon Nanowire Photoconductors Revealed by Photo Hall Effect Measurements.",
+        "year": 2018,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1021/acsnano.8b00004?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/acsnano.8b00004, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5553704",
+            "name": "Kaixiang Chen"
+          },
+          {
+            "authorId": "153564180",
+            "name": "Xiaolong Zhao"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "49990569",
+            "name": "Yong-ning He"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "db1e66fcedf98bcab0c134ca29c4fc5cd1dd693b",
+        "externalIds": {
+          "PubMedCentral": "5760684",
+          "MAG": "2781786874",
+          "DOI": "10.1038/s41467-017-02564-3",
+          "CorpusId": 42573130,
+          "PubMed": "29317684"
+        },
+        "title": "Deep level transient spectroscopic investigation of phosphorus-doped silicon by self-assembled molecular monolayers",
+        "year": 2018,
+        "citationCount": 41,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/s41467-017-02564-3.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5760684, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2139135377",
+            "name": "Xuejiao Gao"
+          },
+          {
+            "authorId": "145109820",
+            "name": "B. Guan"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "5553704",
+            "name": "Kaixiang Chen"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": "It is known that self-assembled molecular monolayer doping technique has the advantages of forming ultra-shallow junctions and introducing minimal defects in semiconductors. In this paper, we report however the formation of carbon-related defects in the molecular monolayer-doped silicon as detected by deep-level transient spectroscopy and low-temperature Hall measurements. The molecular monolayer doping process is performed by modifying silicon substrate with phosphorus-containing molecules and annealing at high temperature. The subsequent rapid thermal annealing drives phosphorus dopants along with carbon contaminants into the silicon substrate, resulting in a dramatic decrease of sheet resistance for the intrinsic silicon substrate. Low-temperature Hall measurements and secondary ion mass spectrometry indicate that phosphorus is the only electrically active dopant after the molecular monolayer doping. However, during this process, at least 20% of the phosphorus dopants are electrically deactivated. The deep-level transient spectroscopy shows that carbon-related defects are responsible for such deactivation. Molecular monolayer doping has been used as an enabling method for the fabrication of shallow junctions in CMOS devices. Here, Gao et al. show that an undesirable reduced ionization rate during this process can be induced by carbon defects, which electronically deactivate phosphorus dopants in silicon."
+      },
+      {
+        "paperId": "fb59ea05dbd639a69213952f566189a7e5635310",
+        "externalIds": {
+          "MAG": "2806807044",
+          "DOI": "10.1016/J.JALLCOM.2018.05.336",
+          "CorpusId": 139452691
+        },
+        "title": "Temperature dependent transport characterization of iron on n-type (111) Si0.65Ge0.35 Schottky diodes",
+        "year": 2018,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JALLCOM.2018.05.336?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JALLCOM.2018.05.336, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "93948394",
+            "name": "D. Hamri"
+          },
+          {
+            "authorId": "93212053",
+            "name": "A. Teffahi"
+          },
+          {
+            "authorId": "97218143",
+            "name": "A. Djeghlouf"
+          },
+          {
+            "authorId": "32371551",
+            "name": "A. Saidane"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "462b04dfb749cc53a1c2bd5c4a9fd99a19c0203a",
+        "externalIds": {
+          "MAG": "2619249073",
+          "DOI": "10.1140/EPJB/E2017-70724-5",
+          "CorpusId": 125852587
+        },
+        "title": "First principle calculations of iron and iron-boron transition levels in Si1−xGex alloy",
+        "year": 2017,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1140/EPJB/E2017-70724-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1140/EPJB/E2017-70724-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46846920",
+            "name": "M. Khalafalla"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ae6e6f5fd1c91c18f0100e39e88b3f51ad72bfb6",
+        "externalIds": {
+          "DOI": "10.1140/epjb/e2017-70724-5",
+          "CorpusId": 254112530
+        },
+        "title": "First principle calculations of iron and iron-boron transition levels in Si1−xGex alloy",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1140/epjb/e2017-70724-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1140/epjb/e2017-70724-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46846920",
+            "name": "M. Khalafalla"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "10f832bce143afd9eee7ac30cfec9f1ffa56e5ca",
+        "externalIds": {
+          "MAG": "2604537887",
+          "CorpusId": 136394651
+        },
+        "title": "InAs Quantum Dots embedded in GaAs: Properties from Basic Electrical Measurements",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "50225652",
+            "name": "A. Sellai"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "65717197e9c3197cbe70604a76cc3caf7dedc68a",
+        "externalIds": {
+          "MAG": "2253235064",
+          "ArXiv": "1511.03118",
+          "DOI": "10.1021/acsphotonics.8b00805",
+          "CorpusId": 119305176
+        },
+        "title": "A Photoconductor Intrinsically Has No Gain",
+        "year": 2015,
+        "citationCount": 92,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1511.03118",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1511.03118, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          },
+          {
+            "authorId": "50061714",
+            "name": "Xingyan Zhao"
+          },
+          {
+            "authorId": "5553704",
+            "name": "Kaixiang Chen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": "In the past 50 years, the high gain in quantum efficiency of photoconductors is often explained by a widely accepted theory in which the photogain is proportional to the minority carrier lifetime and inversely proportional to the carrier transit time across the photoconductor. It occasionally misleads scientists to believe that a high-speed and high-gain photodetector can be made simply by shortening the device length. The theory is derived on the assumption that the distribution of photogenerated excess carriers is spatially uniform. In this Letter, we find that this assumption is not valid for a photoconductive semiconductor due to the metal-semiconductor boundary at the two metal electrodes inducing carrier confinement. By solving the continuity equation and performing numerical simulations, we conclude that a photoconductor intrinsically has no gain or at least no high gain, no matter how short the transit time and how long the minority lifetime is. The high gain observed in experiments comes from other extrinsic effects such as defects, surface states and surface depletion regions that localize excess minority carriers, leaving a large number of excess majority carriers accumulated in the conduction channel for the photogain. Following the Ohm's Law, a universal equation governing the photogain in a photoconductor is established at the end of this Letter."
+      },
+      {
+        "paperId": "6d115c1777541c03b434722033a600adea24ffad",
+        "externalIds": {
+          "MAG": "866182222",
+          "DOI": "10.1016/BS.SEMSEM.2015.03.001",
+          "CorpusId": 93603108
+        },
+        "title": "Electron and Proton Irradiation of Silicon",
+        "year": 2015,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/BS.SEMSEM.2015.03.001?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/BS.SEMSEM.2015.03.001, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a58b50b461672aa5881bdb2bd13deca612209f71",
+        "externalIds": {
+          "MAG": "653475077",
+          "DOI": "10.1016/J.JCRYSGRO.2015.04.039",
+          "CorpusId": 92962868
+        },
+        "title": "Effect of post-growth annealing treatment on interfacial misfit GaSb/GaAs heterostructures",
+        "year": 2015,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "http://www.locus.ufv.br/handle/123456789/21358",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.JCRYSGRO.2015.04.039?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.JCRYSGRO.2015.04.039, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48585008",
+            "name": "M. Aziz"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "34819103",
+            "name": "J. Felix"
+          },
+          {
+            "authorId": "13515709",
+            "name": "D. Jameel"
+          },
+          {
+            "authorId": "91421955",
+            "name": "N. A. Saqri"
+          },
+          {
+            "authorId": "2107396794",
+            "name": "D. Taylor"
+          },
+          {
+            "authorId": "2095039",
+            "name": "M. Henini"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b8ee7799f0950050c04e38f258e9d992c4d5aac8",
+        "externalIds": {
+          "MAG": "2562880900",
+          "PubMedCentral": "4521158",
+          "DOI": "10.1038/srep12641",
+          "CorpusId": 6283957,
+          "PubMed": "26227342"
+        },
+        "title": "Nanoscale Nitrogen Doping in Silicon by Self-Assembled Monolayers",
+        "year": 2015,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/srep12641.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4521158, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "145109820",
+            "name": "B. Guan"
+          },
+          {
+            "authorId": "6208434",
+            "name": "Hamidreza Siampour"
+          },
+          {
+            "authorId": "2113846186",
+            "name": "Zhao Fan"
+          },
+          {
+            "authorId": "49184064",
+            "name": "Shunxin Wang"
+          },
+          {
+            "authorId": "39490155",
+            "name": "X. Kong"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "2151811885",
+            "name": "Jian Zhang"
+          },
+          {
+            "authorId": "4451023",
+            "name": "Yaping Dan"
+          }
+        ],
+        "abstract": "This Report presents a nitrogen-doping method by chemically forming self-assembled monolayers on silicon. Van der Pauw technique, secondary-ion mass spectroscopy and low temperature Hall effect measurements are employed to characterize the nitrogen dopants. The experimental data show that the diffusion coefficient of nitrogen dopants is 3.66 × 10−15 cm2 s−1, 2 orders magnitude lower than that of phosphorus dopants in silicon. It is found that less than 1% of nitrogen dopants exhibit electrical activity. The analysis of Hall effect data at low temperatures indicates that the donor energy level for nitrogen dopants is located at 189 meV below the conduction band, consistent with the literature value."
+      },
+      {
+        "paperId": "f551de247504c3e26a9396c303d6366759c470ee",
+        "externalIds": {
+          "MAG": "2188727961",
+          "DOI": "10.3390/ELECTRONICS4041090",
+          "CorpusId": 15930736
+        },
+        "title": "Analysis of Deep Level Defects in GaN p-i-n Diodes after Beta Particle Irradiation",
+        "year": 2015,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "https://www.mdpi.com/2079-9292/4/4/1090/pdf?version=1449242850",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/ELECTRONICS4041090?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/ELECTRONICS4041090, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "113143541",
+            "name": "Sofiane Belhasene"
+          },
+          {
+            "authorId": "91421955",
+            "name": "N. A. Saqri"
+          },
+          {
+            "authorId": "13515709",
+            "name": "D. Jameel"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "145569874",
+            "name": "Anthony Martinez"
+          },
+          {
+            "authorId": "6945920",
+            "name": "J. Sanoit"
+          },
+          {
+            "authorId": "46830211",
+            "name": "A. Ougazzaden"
+          },
+          {
+            "authorId": "143747459",
+            "name": "J. Salvestrini"
+          },
+          {
+            "authorId": "25715170",
+            "name": "A. Ramdane"
+          },
+          {
+            "authorId": "2095039",
+            "name": "M. Henini"
+          }
+        ],
+        "abstract": "The effect of beta particle irradiation (electron energy 0.54 MeV) on the electrical characteristics of GaN p-i-n diodes is investigated by current-voltage (I-V), capacitance-voltage (C-V) and deep-level transient spectroscopy (DLTS) measurements. The experimental studies show that, for the as-grown samples, three electron traps are found with activation energies ranging from 0.06 to 0.81 eV and concentrations ranging from 1.2 × 1014 to 3.6 × 1015 cm−3, together with one hole trap with energy depth of 0.83 eV and concentration of 8 × 1014 cm−3. It has been found that the irradiation has no effect on these intrinsic defects. The irradiation affected only a shallow donor level close to Ec [0.06 eV-0.18 eV] on the p-side of the p-i-n junction."
+      },
+      {
+        "paperId": "8bbbb51ac387a1831365abdfda985813bdc63825",
+        "externalIds": {
+          "MAG": "1991009047",
+          "DOI": "10.1063/1.4865600",
+          "CorpusId": 96314326
+        },
+        "title": "Laplace DLTS investigation of transition metal-hydrogen complexes in germanium",
+        "year": 2014,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://pubs.aip.org/aip/acp/article-pdf/1583/1/37/11445571/37_1_online.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4865600?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4865600, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2265679297",
+            "name": "Y. Gurimskaya"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "03a1abf407b7d500106832ce1d59a73536798ec1",
+        "externalIds": {
+          "MAG": "2163548534",
+          "DOI": "10.1002/PSSC.201200409",
+          "CorpusId": 96564721
+        },
+        "title": "Deep level transient spectroscopy characterisation of defects in AlGaN/Si dual-band (UV/IR) detectors grown by MBE",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/PSSC.201200409?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/PSSC.201200409, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48585008",
+            "name": "M. Aziz"
+          },
+          {
+            "authorId": "144731948",
+            "name": "R. Mari"
+          },
+          {
+            "authorId": "34819103",
+            "name": "J. Felix"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "2107396794",
+            "name": "D. Taylor"
+          },
+          {
+            "authorId": "8380759",
+            "name": "M. Lemine"
+          },
+          {
+            "authorId": "2095039",
+            "name": "M. Henini"
+          },
+          {
+            "authorId": "48018237",
+            "name": "R. Pillai"
+          },
+          {
+            "authorId": "3312633",
+            "name": "D. Starikov"
+          },
+          {
+            "authorId": "40169516",
+            "name": "C. Boney"
+          },
+          {
+            "authorId": "46418848",
+            "name": "A. Bensaoula"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "192c339e1487cffebc5a3b984191016a40804f98",
+        "externalIds": {
+          "MAG": "2047999557",
+          "DOI": "10.1063/1.4824378",
+          "CorpusId": 73691295
+        },
+        "title": "Deep-level transient spectroscopy of interfacial states in “buffer-free” p-i-n GaSb/GaAs devices",
+        "year": 2013,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "https://hal.archives-ouvertes.fr/hal-01616521/file/2013%20Aziz%20JAP%202013.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4824378?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4824378, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48585008",
+            "name": "M. Aziz"
+          },
+          {
+            "authorId": "134574560",
+            "name": "P. Ferrandis"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144731948",
+            "name": "R. Mari"
+          },
+          {
+            "authorId": "34819103",
+            "name": "J. Felix"
+          },
+          {
+            "authorId": "50225652",
+            "name": "A. Sellai"
+          },
+          {
+            "authorId": "13515709",
+            "name": "D. Jameel"
+          },
+          {
+            "authorId": "91421955",
+            "name": "N. A. Saqri"
+          },
+          {
+            "authorId": "101585857",
+            "name": "A. Khatab"
+          },
+          {
+            "authorId": "2107396794",
+            "name": "D. Taylor"
+          },
+          {
+            "authorId": "2095039",
+            "name": "M. Henini"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "48c92a1e18131e8526b58869fbc528de203215fa",
+        "externalIds": {
+          "MAG": "2908383730",
+          "CorpusId": 104361233
+        },
+        "title": "Deep-level transient spectroscopy of interfacial states in “buffer-free” p-i-n",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "48585008",
+            "name": "M. Aziz"
+          },
+          {
+            "authorId": "134574560",
+            "name": "P. Ferrandis"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144731948",
+            "name": "R. Mari"
+          },
+          {
+            "authorId": "34819103",
+            "name": "J. Felix"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "927efc10f41245b7001aa787553f76b878d4f2ed",
+        "externalIds": {
+          "MAG": "2083422571",
+          "DOI": "10.1063/1.4841175",
+          "CorpusId": 123641869
+        },
+        "title": "In-growth of an electrically active defect in high-purity silicon after proton irradiation",
+        "year": 2013,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4841175?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4841175, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "47551323",
+            "name": "H. Pedersen"
+          },
+          {
+            "authorId": "46262059",
+            "name": "M. C. Petersen"
+          },
+          {
+            "authorId": "5164328",
+            "name": "V. Privitera"
+          },
+          {
+            "authorId": "2265679297",
+            "name": "Y. Gurimskaya"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3abf396bcb22ec484ecadd5f91bd08dcbbebcb29",
+        "externalIds": {
+          "MAG": "2135224128",
+          "DOI": "10.1117/1.JNP.6.060103",
+          "CorpusId": 122048135
+        },
+        "title": "Publisher’s Note: Electrical characteristics of InAs self-assembled quantum dots embedded in GaAs using admittance spectroscopy",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://www.spiedigitallibrary.org/journals/journal-of-nanophotonics/volume-6/issue-1/060103/Publishers-Note--Electrical-characteristics-of-InAs-self-assembled-quantum/10.1117/1.JNP.6.060103.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.JNP.6.060103?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.JNP.6.060103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50225652",
+            "name": "A. Sellai"
+          },
+          {
+            "authorId": "48584457",
+            "name": "P. Kruszewski"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          },
+          {
+            "authorId": "1909584",
+            "name": "M. Missous"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "68203e363e68ff231adcb554a548fe5b6d0e1cdd",
+        "externalIds": {
+          "MAG": "1987570683",
+          "DOI": "10.1117/1.JNP.6.063502",
+          "CorpusId": 54049728
+        },
+        "title": "Electrical characteristics of InAs self-assembled quantum dots embedded in GaAs using admittance spectroscopy",
+        "year": 2012,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "https://pure.manchester.ac.uk/ws/files/30156522/POST-PEER-REVIEW-PUBLISHERS.PDF",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/1.JNP.6.063502?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/1.JNP.6.063502, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50225652",
+            "name": "A. Sellai"
+          },
+          {
+            "authorId": "48584457",
+            "name": "P. Kruszewski"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          },
+          {
+            "authorId": "1909584",
+            "name": "M. Missous"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7923e477c78209821f2dd1c927978631b1076285",
+        "externalIds": {
+          "MAG": "2108861343",
+          "DOI": "10.1109/MELCON.2012.6196408",
+          "CorpusId": 27911634
+        },
+        "title": "Au/Mn5Ge3/n-Ge(111) Schottky barrier characteristics from I-V-T and C-V-T data",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MELCON.2012.6196408?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MELCON.2012.6196408, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50225652",
+            "name": "A. Sellai"
+          },
+          {
+            "authorId": "14678869",
+            "name": "V. L. Thanh"
+          },
+          {
+            "authorId": "47361524",
+            "name": "M. Petit"
+          },
+          {
+            "authorId": "31589338",
+            "name": "L. Michez"
+          },
+          {
+            "authorId": "2213972",
+            "name": "Z. Ouennoughi"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a82d5ad8fb9e4d5f5cf2a5b2a63b07ae397da1f1",
+        "externalIds": {
+          "MAG": "2109911992",
+          "DOI": "10.1088/0268-1242/27/3/035014",
+          "CorpusId": 97466173
+        },
+        "title": "Barrier height and interface characteristics of Au/Mn5Ge3/Ge (1 1 1) Schottky contacts for spin injection",
+        "year": 2012,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0268-1242/27/3/035014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0268-1242/27/3/035014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50225652",
+            "name": "A. Sellai"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "47361524",
+            "name": "M. Petit"
+          },
+          {
+            "authorId": "22169431",
+            "name": "V. Le Thanh"
+          },
+          {
+            "authorId": "2107396794",
+            "name": "D. Taylor"
+          },
+          {
+            "authorId": "2095039",
+            "name": "M. Henini"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e3e9c23e98be1e0a27c97a2514e3a58593c31253",
+        "externalIds": {
+          "MAG": "2132736989",
+          "DOI": "10.1557/OPL.2012.1472",
+          "CorpusId": 96991121
+        },
+        "title": "Competitive Role of Impurities on the Electrical Activity of as-grown Σ=13, Σ=25 and Deformed Σ=9 Grain boundaries in p-type Silicon Bi-crystals",
+        "year": 2012,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/OPL.2012.1472?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/OPL.2012.1472, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2340886941",
+            "name": "Sofia Gaiaschi"
+          },
+          {
+            "authorId": "94337460",
+            "name": "A. Boudjelthia"
+          },
+          {
+            "authorId": "93398688",
+            "name": "G. Regula"
+          },
+          {
+            "authorId": "82527293",
+            "name": "N. Burle"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "9793359",
+            "name": "T. Neisius"
+          },
+          {
+            "authorId": "3313773",
+            "name": "M. Acciarri"
+          },
+          {
+            "authorId": "9337409",
+            "name": "O. Palais"
+          },
+          {
+            "authorId": "9224051",
+            "name": "E. Ntsoenzok"
+          },
+          {
+            "authorId": "9427272",
+            "name": "B. Pichaud"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "16be34af151a69649c73f2e719da6d1c92135582",
+        "externalIds": {
+          "MAG": "1986730285",
+          "DOI": "10.4028/www.scientific.net/SSP.178-179.285",
+          "CorpusId": 96199029
+        },
+        "title": "Spectroscopic Studies of Iron and Chromium in Germanium",
+        "year": 2011,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/www.scientific.net/SSP.178-179.285?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/www.scientific.net/SSP.178-179.285, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2265679297",
+            "name": "Y. Gurimskaya"
+          },
+          {
+            "authorId": "1946740",
+            "name": "D. Mathiot"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6cc7ac00a044f34d953f6f12c26247a03af58157",
+        "externalIds": {
+          "MAG": "1968792109",
+          "DOI": "10.1117/12.897856",
+          "CorpusId": 120379362
+        },
+        "title": "Temperature and frequency dependent admittance of InAs self-assembled quantum dots embedded in GaAs",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.897856?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.897856, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50225652",
+            "name": "A. Sellai"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "48584457",
+            "name": "P. Kruszewski"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          },
+          {
+            "authorId": "153543121",
+            "name": "M. Missous"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "401e3639a4dd9941ca21d38c28aa2e2de5f83acc",
+        "externalIds": {
+          "MAG": "2077730145",
+          "DOI": "10.1103/PHYSREVB.82.075203",
+          "CorpusId": 122899969
+        },
+        "title": "Divacancy defects in germanium studied using deep-level transient spectroscopy",
+        "year": 2010,
+        "citationCount": 29,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.82.075203?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.82.075203, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46262059",
+            "name": "M. C. Petersen"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c2f2ff2da7df1b23ec65bff1a7114610c841b68c",
+        "externalIds": {
+          "MAG": "2017990555",
+          "DOI": "10.1103/PHYSREVB.81.035208",
+          "CorpusId": 121829896
+        },
+        "title": "Low-temperature irradiation-induced defects in p-type germanium",
+        "year": 2010,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.81.035208?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.81.035208, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3360056",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "46262059",
+            "name": "M. C. Petersen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f3f93ac8b3cfc26e4eaa665747b807253144f4bc",
+        "externalIds": {
+          "MAG": "2110635476",
+          "PubMedCentral": "2964494",
+          "DOI": "10.1007/s11671-010-9703-1",
+          "CorpusId": 12737353,
+          "PubMed": "21124638"
+        },
+        "title": "Self-assembly of Silver Nanoparticles and Multiwall Carbon Nanotubes on Decomposed GaAs Surfaces",
+        "year": 2010,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://link.springer.com/content/pdf/10.1007/s11671-010-9703-1.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC2964494, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2349007230",
+            "name": "SH Al-Harthi"
+          },
+          {
+            "authorId": "50660521",
+            "name": "K. Revathy"
+          },
+          {
+            "authorId": "3753856",
+            "name": "F. Gard"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "145532338",
+            "name": "AK George"
+          },
+          {
+            "authorId": "4114346",
+            "name": "J. Bartringer"
+          },
+          {
+            "authorId": "47792350",
+            "name": "M. Mamor"
+          },
+          {
+            "authorId": "143671992",
+            "name": "N. Unnikrishnan"
+          }
+        ],
+        "abstract": "Atomic Force Microscopy complemented by Photoluminescence and Reflection High Energy Electron Diffraction has been used to study self-assembly of silver nanoparticles and multiwall carbon nanotubes on thermally decomposed GaAs (100) surfaces. It has been shown that the decomposition leads to the formation of arsenic plate-like structures. Multiwall carbon nanotubes spin coated on the decomposed surfaces were mostly found to occupy the depressions between the plates and formed boundaries. While direct casting of silver nanoparticles is found to induce microdroplets. Annealing at 300°C was observed to contract the microdroplets into combined structures consisting of silver spots surrounded by silver rings. Moreover, casting of colloidal suspension consists of multiwall carbon nanotubes and silver nanoparticles is observed to cause the formation of 2D compact islands. Depending on the multiwall carbon nanotubes diameter, GaAs/multiwall carbon nanotubes/silver system exhibited photoluminescence with varying strength. Such assembly provides a possible bottom up facile way of roughness controlled fabrication of plasmonic systems on GaAs surfaces."
+      },
+      {
+        "paperId": "f79ee0f26f8ecf64df5d6e1d3807e2f3bf405a45",
+        "externalIds": {
+          "MAG": "2168366487",
+          "DOI": "10.1016/J.COLSURFA.2010.08.037",
+          "CorpusId": 96815270
+        },
+        "title": "Self-assembly of TiO2 nanoparticles on native oxide terminated silicon surfaces",
+        "year": 2010,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.COLSURFA.2010.08.037?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.COLSURFA.2010.08.037, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2329446998",
+            "name": "S. Al-Harthi"
+          },
+          {
+            "authorId": "50660521",
+            "name": "K. Revathy"
+          },
+          {
+            "authorId": "48081748",
+            "name": "A. K. George"
+          },
+          {
+            "authorId": "32415381",
+            "name": "M. Elzain"
+          },
+          {
+            "authorId": "1420299632",
+            "name": "A. Al-Hinai"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "143671992",
+            "name": "N. Unnikrishnan"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "49a6ff101559b894e47f5a87d2be5a028e83f5bd",
+        "externalIds": {
+          "MAG": "2083661630",
+          "DOI": "10.1016/J.PHYSB.2009.08.275",
+          "CorpusId": 122992531
+        },
+        "title": "Relation between photocurrent and DLTS signals observed for quantum dot systems",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSB.2009.08.275?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSB.2009.08.275, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48584457",
+            "name": "P. Kruszewski"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "145731282",
+            "name": "V. Markevich"
+          },
+          {
+            "authorId": "152803992",
+            "name": "C. Mitchell"
+          },
+          {
+            "authorId": "1909584",
+            "name": "M. Missous"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "11dc12dcd2d6a8a49c62d3a3de65f27823e6e5d9",
+        "externalIds": {
+          "MAG": "2090955761",
+          "DOI": "10.1016/J.MSEB.2008.08.003",
+          "CorpusId": 98478871
+        },
+        "title": "Irradiation-induced defects in SiGe",
+        "year": 2008,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MSEB.2008.08.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MSEB.2008.08.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "2069488246",
+            "name": "A. B. Hansen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21cb706261ee7c3d432b00e522b47d58d773a6cd",
+        "externalIds": {
+          "MAG": "2067938847",
+          "DOI": "10.1007/S10854-007-9511-2",
+          "CorpusId": 136679414
+        },
+        "title": "Point defects in SiGe alloys: structural guessing based on electronic transition analysis",
+        "year": 2008,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S10854-007-9511-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S10854-007-9511-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "48584457",
+            "name": "P. Kruszewski"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "46324891",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "12683708",
+            "name": "A. Nylandsted Larsen"
+          },
+          {
+            "authorId": "47288745",
+            "name": "N. Abrosimov"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3d6b5dc469f7df2b61da83b5b8d4d79031b8e410",
+        "externalIds": {
+          "MAG": "2070583472",
+          "DOI": "10.1103/PHYSREVB.78.233201",
+          "CorpusId": 123062493
+        },
+        "title": "Gallium interstitial in irradiated germanium: Deep level transient spectroscopy",
+        "year": 2008,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://biblio.ugent.be/publication/671102/file/677068.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.78.233201?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.78.233201, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46324891",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "46262059",
+            "name": "M. C. Petersen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "73174222",
+            "name": "J. V. Gheluwe"
+          },
+          {
+            "authorId": "49496074",
+            "name": "P. Clauws"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "63d09c3708cfd2581496c9ab27386e0b73a91ed6",
+        "externalIds": {
+          "MAG": "2011230008",
+          "DOI": "10.1016/J.MSSP.2008.07.006",
+          "CorpusId": 95604425
+        },
+        "title": "No trace of divacancies at room temperature in germanium",
+        "year": 2008,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MSSP.2008.07.006?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MSSP.2008.07.006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46324891",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "46262059",
+            "name": "M. C. Petersen"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "66b9645258da8d5aa29c99a12c85152d1598184b",
+        "externalIds": {
+          "MAG": "2040756581",
+          "DOI": "10.1103/PHYSREVB.78.165202",
+          "CorpusId": 121687669
+        },
+        "title": "Low-temperature irradiation-induced defects in germanium: In situ analysis",
+        "year": 2008,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.78.165202?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.78.165202, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "153578271",
+            "name": "K. B. Nielsen"
+          },
+          {
+            "authorId": "46324891",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "46262059",
+            "name": "M. C. Petersen"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "74fcad402cdca47e8a5c0d241ca2fd131fce427b",
+        "externalIds": {
+          "MAG": "2004436924",
+          "DOI": "10.1103/PHYSREVB.76.233203",
+          "CorpusId": 119965395
+        },
+        "title": "Alloy shift of ``no-germanium'' iron-related electronic levels in unstrained silicon-germanium alloys",
+        "year": 2007,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.76.233203?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.76.233203, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48584457",
+            "name": "P. Kruszewski"
+          },
+          {
+            "authorId": "46324891",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "47288745",
+            "name": "N. Abrosimov"
+          },
+          {
+            "authorId": "145731282",
+            "name": "V. Markevich"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9802a7255ea3c2a0d3336d4b97bac41a3c1b96d3",
+        "externalIds": {
+          "MAG": "2088800043",
+          "DOI": "10.1007/S10854-006-9104-5",
+          "CorpusId": 55558790
+        },
+        "title": "Iron-aluminium pair reconfiguration processes in SiGe alloys",
+        "year": 2007,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S10854-006-9104-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S10854-006-9104-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48584457",
+            "name": "P. Kruszewski"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "47288745",
+            "name": "N. Abrosimov"
+          },
+          {
+            "authorId": "145731282",
+            "name": "V. Markevich"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bb69598b0e37893af333f4d63c493788fb8fc7ea",
+        "externalIds": {
+          "MAG": "2000093396",
+          "DOI": "10.1016/J.PHYSB.2007.08.119",
+          "CorpusId": 120269845
+        },
+        "title": "The hidden secrets of the E-center in Si and Ge",
+        "year": 2007,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.PHYSB.2007.08.119?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.PHYSB.2007.08.119, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "311b537704a680c834b6423f386f18cf1737dfda",
+        "externalIds": {
+          "MAG": "1987968601",
+          "DOI": "10.1016/J.NIMB.2006.10.024",
+          "CorpusId": 93736449
+        },
+        "title": "The As2V complex in silicon: Band-gap levels, migration and annealing",
+        "year": 2006,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.NIMB.2006.10.024?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.NIMB.2006.10.024, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31123075",
+            "name": "H. K. Nielsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "153578271",
+            "name": "K. B. Nielsen"
+          },
+          {
+            "authorId": "120728952",
+            "name": "C. E. Lindberg"
+          },
+          {
+            "authorId": "5164328",
+            "name": "V. Privitera"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64d2134acd7b49e9af0b8c8403858602785a27e5",
+        "externalIds": {
+          "MAG": "2157646834",
+          "DOI": "10.1103/PHYSREVLETT.97.106402",
+          "CorpusId": 41245151,
+          "PubMed": "17025833"
+        },
+        "title": "E center in silicon has a donor level in the band gap.",
+        "year": 2006,
+        "citationCount": 37,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVLETT.97.106402?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVLETT.97.106402, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "153578271",
+            "name": "K. B. Nielsen"
+          },
+          {
+            "authorId": "31123075",
+            "name": "H. K. Nielsen"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "74356466",
+            "name": "J. Adey"
+          },
+          {
+            "authorId": "48368607",
+            "name": "R. Jones"
+          },
+          {
+            "authorId": "81293756",
+            "name": "D. W. Palmer"
+          },
+          {
+            "authorId": "2528655",
+            "name": "P. Briddon"
+          },
+          {
+            "authorId": "1391169567",
+            "name": "S. Oberg"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c2630ab698d29a0e88a21612c145b4ab58dd052b",
+        "externalIds": {
+          "MAG": "2115548542",
+          "CorpusId": 122435587
+        },
+        "title": "Capacitance-transient spectroscopy on irradiation-induced defects in Ge",
+        "year": 2006,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce988ac1799cfa6b6f2814a01196a3b6f20aabe3",
+        "externalIds": {
+          "MAG": "2039505123",
+          "DOI": "10.1016/J.MSSP.2006.08.050",
+          "CorpusId": 95307453
+        },
+        "title": "DLTS studies of irradiation-induced defects in p-type germanium",
+        "year": 2006,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.MSSP.2006.08.050?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.MSSP.2006.08.050, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46262059",
+            "name": "M. C. Petersen"
+          },
+          {
+            "authorId": "120728952",
+            "name": "C. E. Lindberg"
+          },
+          {
+            "authorId": "153578271",
+            "name": "K. B. Nielsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fdc04f93ecc68455ec0b5bc3777f682cd8438bae",
+        "externalIds": {
+          "MAG": "2020326677",
+          "DOI": "10.1103/PHYSREVB.74.195204",
+          "CorpusId": 121560732
+        },
+        "title": "Interaction of iron with the local environment in SiGe alloys investigated with Laplace transform deep level spectroscopy",
+        "year": 2006,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.74.195204?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.74.195204, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46324891",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "47288745",
+            "name": "N. Abrosimov"
+          },
+          {
+            "authorId": "3662752",
+            "name": "Z. Zytkiewicz"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ff982167773adf172e632200e495d8ef21baa4fa",
+        "externalIds": {
+          "MAG": "1997008460",
+          "DOI": "10.1016/J.NIMB.2006.10.025",
+          "CorpusId": 95850947
+        },
+        "title": "Defects and impurities in SiGe: The effect of alloying",
+        "year": 2006,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.NIMB.2006.10.025?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.NIMB.2006.10.025, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "46324891",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "47288745",
+            "name": "N. Abrosimov"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d668d88175f4d4c3e6c2413184aa22a00e42efe0",
+        "externalIds": {
+          "MAG": "2058034033",
+          "DOI": "10.1063/1.2112168",
+          "CorpusId": 121578748
+        },
+        "title": "The antimony-vacancy defect in p-type germanium",
+        "year": 2005,
+        "citationCount": 47,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.2112168?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.2112168, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "120728952",
+            "name": "C. E. Lindberg"
+          },
+          {
+            "authorId": "1920376945",
+            "name": "J. L. Hansen"
+          },
+          {
+            "authorId": "21237495",
+            "name": "P. Bomholt"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "153578271",
+            "name": "K. B. Nielsen"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "dd41424331d46a3b68949b937de05af5b853daa1",
+        "externalIds": {
+          "MAG": "2078771721",
+          "DOI": "10.1088/0953-8984/17/22/014",
+          "CorpusId": 98719981
+        },
+        "title": "Stable and metastable configurations of iron atoms in SiGe alloys",
+        "year": 2005,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0953-8984/17/22/014?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0953-8984/17/22/014, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46324891",
+            "name": "V. Kolkovsky"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "2092965576",
+            "name": "N. Abrosimov"
+          },
+          {
+            "authorId": "3662752",
+            "name": "Z. Zytkiewicz"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e334050265cc52275c597322165c87ee01f096d8",
+        "externalIds": {
+          "MAG": "2089033037",
+          "DOI": "10.1088/0953-8984/17/22/004",
+          "CorpusId": 122531191
+        },
+        "title": "Interstitial-carbon-related defects in relaxed SiGe alloy: the effect of alloying",
+        "year": 2005,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0953-8984/17/22/004?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0953-8984/17/22/004, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "12683708",
+            "name": "A. Nylandsted Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8337396ec294fe647c722a1c25f45f100fd32045",
+        "externalIds": {
+          "MAG": "2000193123",
+          "DOI": "10.1016/S0168-583X(03)01167-4",
+          "CorpusId": 96118041
+        },
+        "title": "Irradiation induced defects in Si1−xGex: The effect of alloying",
+        "year": 2003,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0168-583X(03)01167-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0168-583X(03)01167-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3a29b43e665bb20c9e1eb7a3c4318070b87250e7",
+        "externalIds": {
+          "MAG": "2081484582",
+          "DOI": "10.1103/PHYSREVB.66.045206",
+          "CorpusId": 123159579
+        },
+        "title": "Iron in relaxed Si1-xGex alloy: Band gap related levels, diffusion, and alloying effects",
+        "year": 2002,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.66.045206?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.66.045206, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "4590821",
+            "name": "B. Vileno"
+          },
+          {
+            "authorId": "146357536",
+            "name": "C. Eckert"
+          },
+          {
+            "authorId": "25615998",
+            "name": "A. Slaoui"
+          },
+          {
+            "authorId": "2064182959",
+            "name": "Carsten Bitsch Pedersen"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "5642562",
+            "name": "N. Abrosimov"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3f3be4e55ac511521735fcc439177cc6f25f07c0",
+        "externalIds": {
+          "MAG": "1987963589",
+          "DOI": "10.1016/S0168-583X(01)00893-X",
+          "CorpusId": 93114046
+        },
+        "title": "The di-vacancy in particle-irradiated, strain-relaxed SiGe",
+        "year": 2002,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/S0168-583X(01)00893-X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/S0168-583X(01)00893-X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "92434654",
+            "name": "H. A. Skardi"
+          },
+          {
+            "authorId": "2069488246",
+            "name": "A. B. Hansen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c7e249590eb5eff58dc676711e6915a45ddc71fc",
+        "externalIds": {
+          "MAG": "2061411133",
+          "DOI": "10.1103/PHYSREVB.65.209901",
+          "CorpusId": 121751307
+        },
+        "title": "Erratum: Interstitial-carbon defects in Si1-xGex [Phys. Rev. B 64, 233202 (2001)]",
+        "year": 2002,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "http://link.aps.org/pdf/10.1103/PhysRevB.65.209901",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.65.209901?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.65.209901, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "2069488246",
+            "name": "A. B. Hansen"
+          },
+          {
+            "authorId": "4745145",
+            "name": "D. Reitze"
+          },
+          {
+            "authorId": "102774631",
+            "name": "J. Goubet"
+          },
+          {
+            "authorId": "1398644722",
+            "name": "J. Fage-Pedersen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2fb2ffbbade74309800ef8bcfb18169f58c06979",
+        "externalIds": {
+          "MAG": "96966096",
+          "DOI": "10.1103/PHYSREVB.64.233202",
+          "CorpusId": 115473637
+        },
+        "title": "Interstitial-carbon defects inSi1−xGex",
+        "year": 2001,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.64.233202?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.64.233202, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "2069488246",
+            "name": "A. B. Hansen"
+          },
+          {
+            "authorId": "4745145",
+            "name": "D. Reitze"
+          },
+          {
+            "authorId": "101098549",
+            "name": "J.-J. Goubel"
+          },
+          {
+            "authorId": "1398644722",
+            "name": "J. Fage-Pedersen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4db481c55d37606c4e5257da4ccdd681c55b6ed0",
+        "externalIds": {
+          "MAG": "1964168101",
+          "DOI": "10.1103/PHYSREVB.62.10116",
+          "CorpusId": 119648160
+        },
+        "title": "Irradiation-induced defects in Ge studied by transient spectroscopies",
+        "year": 2000,
+        "citationCount": 123,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.62.10116?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.62.10116, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1398644722",
+            "name": "J. Fage-Pedersen"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "16cda1412376b7ee87d034c32a2c19bf7695afb9",
+        "externalIds": {
+          "MAG": "1968458680",
+          "DOI": "10.1103/PHYSREVLETT.83.148",
+          "CorpusId": 120149532
+        },
+        "title": "VACANCY IN RELAXED P-TYPE SI1-XGEX ALLOYS : EVIDENCE FOR STRONG DISORDER INDUCED RELAXATION",
+        "year": 1999,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVLETT.83.148?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVLETT.83.148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3fefaee9e9776015430e2e9b3cbc2fe4016d9405",
+        "externalIds": {
+          "MAG": "1680205354",
+          "DOI": "10.1063/1.125544",
+          "CorpusId": 119803633
+        },
+        "title": "Carbon-related defects in proton-irradiated, n-type epitaxial Si1−xGex",
+        "year": 1999,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.125544?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.125544, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7009883",
+            "name": "T. Pedersen"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4378c11b880a79097f1ab7623c757b8a3b7c79d6",
+        "externalIds": {
+          "MAG": "2266023281",
+          "DOI": "10.1557/PROC-510-89",
+          "CorpusId": 137935104
+        },
+        "title": "Point Defects in Relaxed Si 1-x Ge x Alloy Layers",
+        "year": 1998,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-510-89?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-510-89, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "65360d5b7f6c9ce221a3d165658b2b2ce808a24a",
+        "externalIds": {
+          "MAG": "2063522149",
+          "DOI": "10.1063/1.122694",
+          "CorpusId": 98470271
+        },
+        "title": "LAPLACE-TRANSFORM DEEP-LEVEL TRANSIENT SPECTROSCOPY STUDIES OF THE G4 GOLD-HYDROGEN COMPLEX IN SILICON",
+        "year": 1998,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.122694?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.122694, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31198712",
+            "name": "P. Deixler"
+          },
+          {
+            "authorId": "4853823",
+            "name": "J. Terry"
+          },
+          {
+            "authorId": "13851972",
+            "name": "I. Hawkins"
+          },
+          {
+            "authorId": "1422341378",
+            "name": "J. Evans-Freeman"
+          },
+          {
+            "authorId": "46704523",
+            "name": "A. Peaker"
+          },
+          {
+            "authorId": "9148185",
+            "name": "L. Rubaldo"
+          },
+          {
+            "authorId": "1824664",
+            "name": "D. Maude"
+          },
+          {
+            "authorId": "40466413",
+            "name": "J. Portal"
+          },
+          {
+            "authorId": "12899821",
+            "name": "L. Dobaczewski"
+          },
+          {
+            "authorId": "153578271",
+            "name": "K. B. Nielsen"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4819eef987159ac869271beb909e03228a57abcc",
+        "externalIds": {
+          "MAG": "2138419786",
+          "DOI": "10.4028/WWW.SCIENTIFIC.NET/MSF.258-263.145",
+          "CorpusId": 137872503
+        },
+        "title": "Gold-Related Levels in Relaxed Si1-xGex Alloy Layers: A Study of the Pinning Effect",
+        "year": 1997,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/WWW.SCIENTIFIC.NET/MSF.258-263.145?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/WWW.SCIENTIFIC.NET/MSF.258-263.145, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "79591198",
+            "name": "P. Kringhøj"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "99bd786290c12e598936a16b4755a099ada5dfa0",
+        "externalIds": {
+          "MAG": "133813691",
+          "DOI": "10.1063/1.364288",
+          "CorpusId": 115241153
+        },
+        "title": "MEV ION IMPLANTATION INDUCED DAMAGE IN RELAXED SI1-XGEX",
+        "year": 1997,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "https://pubs.aip.org/aip/jap/article-pdf/81/5/2208/10583531/2208_1_online.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.364288?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.364288, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          },
+          {
+            "authorId": "1410984308",
+            "name": "C. O’Raifeartaigh"
+          },
+          {
+            "authorId": "74396559",
+            "name": "R. Barklie"
+          },
+          {
+            "authorId": "32420197",
+            "name": "B. Holm"
+          },
+          {
+            "authorId": "3537627",
+            "name": "F. Priolo"
+          },
+          {
+            "authorId": "35193739",
+            "name": "G. Franzó"
+          },
+          {
+            "authorId": "8626298",
+            "name": "G. Lulli"
+          },
+          {
+            "authorId": "32706768",
+            "name": "M. Bianconi"
+          },
+          {
+            "authorId": "2152785",
+            "name": "R. Nipoti"
+          },
+          {
+            "authorId": "152916453",
+            "name": "J. Lindner"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "74465315",
+            "name": "J. Grob"
+          },
+          {
+            "authorId": "145866645",
+            "name": "F. Cristiano"
+          },
+          {
+            "authorId": "145150856",
+            "name": "P. Hemment"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b182f77a787f807817757dcdd37b4d4d323c5662",
+        "externalIds": {
+          "MAG": "1985985142",
+          "DOI": "10.1103/PHYSREVB.56.13202",
+          "CorpusId": 119854746
+        },
+        "title": "Pinning behavior of gold-related levels in Si using Si 1-x Ge x alloy layers",
+        "year": 1997,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1103/PHYSREVB.56.13202?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1103/PHYSREVB.56.13202, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "79591198",
+            "name": "P. Kringhøj"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3963855600dfcba748f25a13bff206a77c4e3e49",
+        "externalIds": {
+          "MAG": "2045764725",
+          "DOI": "10.1016/0168-583X(95)01284-2",
+          "CorpusId": 97599878
+        },
+        "title": "XTEM and IR absorption analysis of silicon carbide prepared by high temperature carbon implantation in silicon",
+        "year": 1996,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0168-583X(95)01284-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0168-583X(95)01284-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "103390666",
+            "name": "Laurent Simon"
+          },
+          {
+            "authorId": "145585833",
+            "name": "J. Fauré"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "74465315",
+            "name": "J. Grob"
+          },
+          {
+            "authorId": "14651493",
+            "name": "J. Balladore"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3bf33f66e53e398f90323baadc15623447a8b118",
+        "externalIds": {
+          "MAG": "2047165091",
+          "DOI": "10.1016/0168-583X(95)01010-6",
+          "CorpusId": 96586209
+        },
+        "title": "Ion implantation induced damage in relaxed Si0.75Ge0.25",
+        "year": 1996,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0168-583X(95)01010-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0168-583X(95)01010-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3537627",
+            "name": "F. Priolo"
+          },
+          {
+            "authorId": "3109308",
+            "name": "C. Spinella"
+          },
+          {
+            "authorId": "46513859",
+            "name": "E. Albertazzi"
+          },
+          {
+            "authorId": "32706768",
+            "name": "M. Bianconi"
+          },
+          {
+            "authorId": "8626298",
+            "name": "G. Lulli"
+          },
+          {
+            "authorId": "2152785",
+            "name": "R. Nipoti"
+          },
+          {
+            "authorId": "152916453",
+            "name": "J. Lindner"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "74396559",
+            "name": "R. Barklie"
+          },
+          {
+            "authorId": "2101628494",
+            "name": "L. Sealy"
+          },
+          {
+            "authorId": "32420197",
+            "name": "B. Holm"
+          },
+          {
+            "authorId": "33676085",
+            "name": "A. Larsen"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "75e631dca7717f460eda892a28294f15025d25ee",
+        "externalIds": {
+          "MAG": "1585855789",
+          "DOI": "10.1109/IIT.1996.586511",
+          "CorpusId": 18407826
+        },
+        "title": "Ion implantation induced damage in relaxed Si/sub 1-x/Ge/sub x/",
+        "year": 1996,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IIT.1996.586511?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IIT.1996.586511, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "74396559",
+            "name": "R. Barklie"
+          },
+          {
+            "authorId": "1410984308",
+            "name": "C. O’Raifeartaigh"
+          },
+          {
+            "authorId": "1405420556",
+            "name": "A. Nylandsted-Larsen"
+          },
+          {
+            "authorId": "3537627",
+            "name": "F. Priolo"
+          },
+          {
+            "authorId": "8626298",
+            "name": "G. Lulli"
+          },
+          {
+            "authorId": "74465315",
+            "name": "J. Grob"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "152916453",
+            "name": "J. Lindner"
+          },
+          {
+            "authorId": "145866645",
+            "name": "F. Cristiano"
+          },
+          {
+            "authorId": "145150856",
+            "name": "P. Hemment"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "db9deab2acaf25bf09ee7ff60abc1f0f9e440066",
+        "externalIds": {
+          "MAG": "1969596813",
+          "DOI": "10.4028/WWW.SCIENTIFIC.NET/DDF.131-132.89",
+          "CorpusId": 93587431
+        },
+        "title": "Interstitial Defect Reactions in Silicion: The Case of Copper",
+        "year": 1996,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/WWW.SCIENTIFIC.NET/DDF.131-132.89?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/WWW.SCIENTIFIC.NET/DDF.131-132.89, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f805cd33cf22f6caa97b198db08c6ab267451a42",
+        "externalIds": {
+          "MAG": "2041529547",
+          "DOI": "10.1063/1.116040",
+          "CorpusId": 122089725
+        },
+        "title": "Comment on ‘‘Iron diffusivity in silicon: Impact of charge state’’ [Appl. Phys. Lett. 66, 860 (1995)]",
+        "year": 1996,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "https://aip.scitation.org/doi/pdf/10.1063/1.116040",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.116040?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.116040, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "19fff017f46b70386970e8a9dd4c8ebbe5125fc3",
+        "externalIds": {
+          "MAG": "2023263522",
+          "DOI": "10.1016/0022-0248(95)00361-4",
+          "CorpusId": 95995118
+        },
+        "title": "Synthesis of epitaxial Si1−yCy alloys on Si(001) with high level of non-usual substitutional carbon incorporation",
+        "year": 1995,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0022-0248(95)00361-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0022-0248(95)00361-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144556409",
+            "name": "M. Diani"
+          },
+          {
+            "authorId": "48168975",
+            "name": "L. Kubler"
+          },
+          {
+            "authorId": "102434815",
+            "name": "J. Bischoff"
+          },
+          {
+            "authorId": "74465315",
+            "name": "J. Grob"
+          },
+          {
+            "authorId": "49761452",
+            "name": "B. Prevot"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "407f78a646872315839e0d764c2b3902c08dadf2",
+        "externalIds": {
+          "MAG": "2017831276",
+          "DOI": "10.1063/1.114142",
+          "CorpusId": 96255291
+        },
+        "title": "Investigation of fast diffusing impurities in silicon by a transient ion drift method",
+        "year": 1995,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.114142?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.114142, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91885747",
+            "name": "A. Zamouche"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "53d6cc72be6a1e350a792ef18442903571a15f72",
+        "externalIds": {
+          "MAG": "2317875021",
+          "DOI": "10.1557/PROC-378-585",
+          "CorpusId": 100719739
+        },
+        "title": "Characterization of Fast Diffusing Charged Defects in Semiconductors",
+        "year": 1995,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-378-585?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-378-585, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "91885747",
+            "name": "A. Zamouche"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6dd7cbd36fd1fd423c7a5a75813cdf21eb0231ae",
+        "externalIds": {
+          "MAG": "2005426418",
+          "DOI": "10.1016/0921-5107(94)04008-R",
+          "CorpusId": 95065043
+        },
+        "title": "Observation of Si out-diffusion related defects in SiC growth on Si(001)",
+        "year": 1995,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0921-5107(94)04008-R?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0921-5107(94)04008-R, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2065439238",
+            "name": "M. Diani"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "48168975",
+            "name": "L. Kubler"
+          },
+          {
+            "authorId": "49923933",
+            "name": "A. Claverie"
+          },
+          {
+            "authorId": "14651493",
+            "name": "J. Balladore"
+          },
+          {
+            "authorId": "50353519",
+            "name": "D. Aubel"
+          },
+          {
+            "authorId": "2073921284",
+            "name": "S. Peyre"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "102434815",
+            "name": "J. Bischoff"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e90a2b24e94203e268e361f689573f4ad6ca0f19",
+        "externalIds": {
+          "MAG": "2029972057",
+          "DOI": "10.1016/0022-0248(95)00335-5",
+          "CorpusId": 95589256
+        },
+        "title": "A particular epitaxial Si1 − yCy alloy growth mode on Si(001) evidenced by cross-sectional transmission electron microscopy",
+        "year": 1995,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0022-0248(95)00335-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0022-0248(95)00335-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49923933",
+            "name": "A. Claverie"
+          },
+          {
+            "authorId": "145585833",
+            "name": "J. Fauré"
+          },
+          {
+            "authorId": "14651493",
+            "name": "J. Balladore"
+          },
+          {
+            "authorId": "145473241",
+            "name": "L. Simon"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144556409",
+            "name": "M. Diani"
+          },
+          {
+            "authorId": "48168975",
+            "name": "L. Kubler"
+          },
+          {
+            "authorId": "50353519",
+            "name": "D. Aubel"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b185e2b5740d22e93e723adad273b5a7c25c5af2",
+        "externalIds": {
+          "MAG": "2042848833",
+          "DOI": "10.1016/0921-5107(94)90215-1",
+          "CorpusId": 95035252
+        },
+        "title": "Copper diffusivity in silicon: A re-examination",
+        "year": 1994,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0921-5107(94)90215-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0921-5107(94)90215-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "92620605",
+            "name": "E. Mulheim"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "67df0d3f858b8350257abee07cc4032ef9c4bea2",
+        "externalIds": {
+          "MAG": "2009284779",
+          "DOI": "10.1007/BF00332285",
+          "CorpusId": 96374717
+        },
+        "title": "Determination of the copper diffusion coefficient in silicon from transient ion-drift",
+        "year": 1993,
+        "citationCount": 82,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF00332285?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF00332285, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "adc939953afdf1ad37849792857eaa162458bc34",
+        "externalIds": {
+          "MAG": "1965298227",
+          "DOI": "10.4028/WWW.SCIENTIFIC.NET/MSF.83-87.161",
+          "CorpusId": 135528763
+        },
+        "title": "Copper Related Defect Reactions in P-Type Silicon",
+        "year": 1992,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/WWW.SCIENTIFIC.NET/MSF.83-87.161?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/WWW.SCIENTIFIC.NET/MSF.83-87.161, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "df18cb233b2f5afd56944c5c307a9adac506ce68",
+        "externalIds": {
+          "MAG": "2008944396",
+          "DOI": "10.4028/WWW.SCIENTIFIC.NET/MSF.83-87.173",
+          "CorpusId": 135530630
+        },
+        "title": "On the Motion of Iron in Silicon at Moderate Temperatures under High Electric Fields",
+        "year": 1992,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/WWW.SCIENTIFIC.NET/MSF.83-87.173?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/WWW.SCIENTIFIC.NET/MSF.83-87.173, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "66599566",
+            "name": "N. Amroun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e63ea10485be0490b6693eda7b73a2e944516255",
+        "externalIds": {
+          "MAG": "2479453030",
+          "CorpusId": 124120240
+        },
+        "title": "On the spatial resolution of local DLTS investigations using focused electron or laser beam excitation",
+        "year": 1992,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2076440625",
+            "name": "O. Breitenstein"
+          },
+          {
+            "authorId": "47493214",
+            "name": "J. Heydenreich"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5c1dfb769d6cf4c426358bb9a1054643bf133b76",
+        "externalIds": {
+          "MAG": "2159419821",
+          "DOI": "10.4028/WWW.SCIENTIFIC.NET/MSF.38-41.1325",
+          "CorpusId": 138532400
+        },
+        "title": "Developement of a Scanning Minority Carrier Transient Spectroscopy Method: Application to the Study of Gold Diffusion in a Silicon Bicrystal",
+        "year": 1991,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.4028/WWW.SCIENTIFIC.NET/MSF.38-41.1325?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4028/WWW.SCIENTIFIC.NET/MSF.38-41.1325, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "985d9cc0211ae7cf2dcf71c886ad215c3e4475b4",
+        "externalIds": {
+          "MAG": "1686022975",
+          "DOI": "10.1109/RADECS.1991.213550",
+          "CorpusId": 136812467
+        },
+        "title": "Heavy ions induced electrical and structural defects in thermal SiO/sub 2/ films",
+        "year": 1991,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/RADECS.1991.213550?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/RADECS.1991.213550, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2057162453",
+            "name": "M. Busch"
+          },
+          {
+            "authorId": "4066855",
+            "name": "E. Dooryhee"
+          },
+          {
+            "authorId": "97504042",
+            "name": "A. Slaoui"
+          },
+          {
+            "authorId": "49042276",
+            "name": "M. Toulemonde"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b1a58341f74efa226ccb65ca8ce2afe6a2cfc2a7",
+        "externalIds": {
+          "MAG": "2002206718",
+          "DOI": "10.1063/1.104938",
+          "CorpusId": 96097729
+        },
+        "title": "How far does the charge state affect the iron behavior in silicon",
+        "year": 1991,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.104938?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.104938, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4ad4902068f0f210577a6d0d4f6be5f6433f1026",
+        "externalIds": {
+          "MAG": "1969146554",
+          "DOI": "10.1063/1.104005",
+          "CorpusId": 120789707
+        },
+        "title": "Charge‐state‐dependent iron precipitation in silicon",
+        "year": 1990,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.104005?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.104005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "66599566",
+            "name": "N. Amroun"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e43f0668ea05259622549eb7faca33dc70dadfdb",
+        "externalIds": {
+          "MAG": "2125892848",
+          "DOI": "10.1109/PVSC.1990.111712",
+          "CorpusId": 122489070
+        },
+        "title": "Lateral distribution of metallic impurities in silicon bicrystals investigated by scanning MCTS",
+        "year": 1990,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PVSC.1990.111712?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PVSC.1990.111712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "85c39cbf53822ca025b52045c53255a2dc9ba86b",
+        "externalIds": {
+          "MAG": "2475524938",
+          "DOI": "10.1007/978-3-642-74723-6_14",
+          "CorpusId": 138301894
+        },
+        "title": "Scanning Minority Carrier Transient Spectroscopy: A Method to Investigate the Lateral Distribution of Defects in Semiconductors",
+        "year": 1989,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-3-642-74723-6_14?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-3-642-74723-6_14, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a2e5204165c12704b877a33dd13d965ed6efed9f",
+        "externalIds": {
+          "MAG": "2055804813",
+          "DOI": "10.1007/BF00617761",
+          "CorpusId": 54732155
+        },
+        "title": "Boron neutralization and hydrogen diffusion in silicon subjected to low-energy hydrogen implantation",
+        "year": 1989,
+        "citationCount": 39,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF00617761?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF00617761, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91035452",
+            "name": "T. Zundel"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "91941496",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f7354d3a35b10848869b723cb63652e3a803072a",
+        "externalIds": {
+          "MAG": "2033214637",
+          "DOI": "10.1016/0921-5107(89)90290-0",
+          "CorpusId": 95243953
+        },
+        "title": "Development of a scanning minority carrier transient spectroscopy method: Application to the study of gold diffusion in a silicon bicrystal",
+        "year": 1989,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0921-5107(89)90290-0?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0921-5107(89)90290-0, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5d55628cb13b6eca00d313ef8503b7f1459f4489",
+        "externalIds": {
+          "MAG": "2020615012",
+          "DOI": "10.1063/1.342468",
+          "CorpusId": 121381397
+        },
+        "title": "Development of a scanning minority‐carrier transient spectroscopy technique with optical injection and full transient analysis",
+        "year": 1988,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.342468?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.342468, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "8874731",
+            "name": "T. Heiser"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "3057788",
+            "name": "E. Courcelle"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0a2a28dc395d446eb6966504b98cdd0d26e6731d",
+        "externalIds": {
+          "MAG": "2080646810",
+          "DOI": "10.1007/BF00616562",
+          "CorpusId": 98671981
+        },
+        "title": "Electrical characteristics of laser-annealed silicon diodes",
+        "year": 1987,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF00616562?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF00616562, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "50041870",
+            "name": "J. Martínez"
+          },
+          {
+            "authorId": "46413597",
+            "name": "E. Fogarassy"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0cf4143300863c56252592f1024e952e173c9c2a",
+        "externalIds": {
+          "MAG": "2051848973",
+          "DOI": "10.1063/1.339446",
+          "CorpusId": 120641842
+        },
+        "title": "Al‐related recombination center in polycrystalline Si",
+        "year": 1987,
+        "citationCount": 26,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.339446?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.339446, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "31314939",
+            "name": "M. Rodot"
+          },
+          {
+            "authorId": "91373413",
+            "name": "J. Bourée"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "49383221",
+            "name": "G. Revel"
+          },
+          {
+            "authorId": "5228006",
+            "name": "R. Kishore"
+          },
+          {
+            "authorId": "92628624",
+            "name": "S. Pizzini"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "31f87b6473f1c5087536867bd05a1b7c188c190b",
+        "externalIds": {
+          "MAG": "2064079980",
+          "DOI": "10.1016/0042-207X(86)90346-5",
+          "CorpusId": 98240187
+        },
+        "title": "Electrical properties of hydrogen bombarded silicon surfaces",
+        "year": 1986,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0042-207X(86)90346-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0042-207X(86)90346-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91925758",
+            "name": "A. Barhdadi"
+          },
+          {
+            "authorId": "73040278",
+            "name": "J. Ponpon"
+          },
+          {
+            "authorId": "50444872",
+            "name": "A. Grob"
+          },
+          {
+            "authorId": "74465315",
+            "name": "J. Grob"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "71e8a1fe4dfac993010ff3018ab7d7537878f558",
+        "externalIds": {
+          "MAG": "2318042411",
+          "DOI": "10.1557/PROC-69-355",
+          "CorpusId": 138177926
+        },
+        "title": "Numerical Analysis of Transient Capacitance Data Obtained from Titanium Induced Levels in Silicon",
+        "year": 1986,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-69-355?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-69-355, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3057788",
+            "name": "E. Courcelle"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "72a7e1060292b3f08aab29ca03b35ae03e6f0953",
+        "externalIds": {
+          "MAG": "2050870962",
+          "DOI": "10.1007/BF00616479",
+          "CorpusId": 98729054
+        },
+        "title": "Field-enhanced neutralization of electrically active boron in hydrogen implanted Schottky diodes",
+        "year": 1986,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF00616479?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF00616479, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91035452",
+            "name": "T. Zundel"
+          },
+          {
+            "authorId": "3057788",
+            "name": "E. Courcelle"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "00480c76c6c74566bf5fdf9e586dde82f80f4d88",
+        "externalIds": {
+          "MAG": "2053707855",
+          "DOI": "10.1007/BF00614820",
+          "CorpusId": 97304938
+        },
+        "title": "Electrical behaviour of thermally diffused silicon solar cells submitted to rapid annealing",
+        "year": 1985,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF00614820?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF00614820, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46413597",
+            "name": "E. Fogarassy"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "3057788",
+            "name": "E. Courcelle"
+          },
+          {
+            "authorId": "50444872",
+            "name": "A. Grob"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b8cf15de024112099f3e8c48546f519aa0e9b9e5",
+        "externalIds": {
+          "MAG": "2081529663",
+          "DOI": "10.1016/0168-583X(85)90570-1",
+          "CorpusId": 98059492
+        },
+        "title": "Some problems arising in hydrogen passivation of silicon by ion bombardment techniques",
+        "year": 1985,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0168-583X(85)90570-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0168-583X(85)90570-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "93920187",
+            "name": "Y. Ababou"
+          },
+          {
+            "authorId": "91925758",
+            "name": "A. Barhdadi"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "49042276",
+            "name": "M. Toulemonde"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c138742ad90457d6dcae4338520f210957dd677f",
+        "externalIds": {
+          "MAG": "1997949000",
+          "DOI": "10.1007/BF00624720",
+          "CorpusId": 94849128
+        },
+        "title": "Deep levels subsisting in ion implanted silicon after various transient thermal annealing procedures",
+        "year": 1983,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/BF00624720?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/BF00624720, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e44802141b0951917eaf5aca8e7b972797d62749",
+        "externalIds": {
+          "MAG": "1982888424",
+          "DOI": "10.1051/jphyscol:1983543",
+          "CorpusId": 53536697
+        },
+        "title": "ANALYSIS AND ORIGIN OF POINT DEFECTS IN SILICON AFTER LIQUID PHASE TRANSIENT ANNEALING",
+        "year": 1983,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://hal.archives-ouvertes.fr/jpa-00223129/file/ajp-jphyscol198344C543.pdf",
+          "status": "GREEN",
+          "license": "other-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1051/jphyscol:1983543?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1051/jphyscol:1983543, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "814a6f380c317b0c9cbb7f76c0d091cffe5ee7ba",
+        "externalIds": {
+          "MAG": "1659903018",
+          "DOI": "10.1007/978-94-009-7898-0_164",
+          "CorpusId": 136892028
+        },
+        "title": "Comparison between Various Ion Beam Doping Procedures and Anneal Techniques Used in Manufacturing Silicon Solar Cells",
+        "year": 1982,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-94-009-7898-0_164?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-94-009-7898-0_164, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "91941496",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          },
+          {
+            "authorId": "1443519040",
+            "name": "J. Com-Nougue"
+          },
+          {
+            "authorId": "16072771",
+            "name": "C. Tessari"
+          },
+          {
+            "authorId": "112848711",
+            "name": "J. Dumas"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d99cf08352bc09478630c1a07c9539481221fb43",
+        "externalIds": {
+          "MAG": "221345181",
+          "CorpusId": 137570424
+        },
+        "title": "Unanalyzed ion implantation procedure with incoherent light scanning annealing for silicon solar cells manufacturing",
+        "year": 1982,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "14960186",
+            "name": "G. G. Bentini"
+          },
+          {
+            "authorId": "91508940",
+            "name": "L. Correra"
+          },
+          {
+            "authorId": "70626833",
+            "name": "R. Galloni"
+          },
+          {
+            "authorId": "92170522",
+            "name": "L. Pedulli"
+          },
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "1398142472",
+            "name": "M. Hage-ali"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ea4498488b56183198cfee4b7addbe83a68c21b",
+        "externalIds": {
+          "MAG": "2016079684",
+          "DOI": "10.1063/1.92646",
+          "CorpusId": 121761147
+        },
+        "title": "Origin of the defects observed after laser annealing of implanted silicon",
+        "year": 1981,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.92646?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.92646, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "48144271",
+            "name": "D. Salles"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "92828ca9c6e7bbf83cc4e542ef2b377fe62dda59",
+        "externalIds": {
+          "MAG": "2325056989",
+          "DOI": "10.1557/PROC-4-349",
+          "CorpusId": 100930858
+        },
+        "title": "Residual Defects in Virgin and Implanted Si After Laser Processing",
+        "year": 1981,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-4-349?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-4-349, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "13447448",
+            "name": "A. Goltzené"
+          },
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "144972852",
+            "name": "B. Meyer"
+          },
+          {
+            "authorId": "48648932",
+            "name": "C. Schwab"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1dc9a3e27391d4d4a5567f99f17772667a534200",
+        "externalIds": {
+          "MAG": "2333108636",
+          "DOI": "10.1557/PROC-2-451",
+          "CorpusId": 101969220
+        },
+        "title": "Residual Defects after Pulsed Laser Annealing of Ion implanted Silicon",
+        "year": 1980,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1557/PROC-2-451?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1557/PROC-2-451, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "39907138",
+            "name": "A. Mesli"
+          },
+          {
+            "authorId": "144690709",
+            "name": "J. Muller"
+          },
+          {
+            "authorId": "48144271",
+            "name": "D. Salles"
+          },
+          {
+            "authorId": "144812251",
+            "name": "P. Siffert"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,2484 @@
+{
+  "name": "Tian Yang",
+  "author_ids": [
+    "2218989182"
+  ],
+  "author_data": {
+    "authorId": "2218989182",
+    "name": "Tian Yang",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "8aaecbf6fc108e7c9dfe562ef95e159e207771a6",
+        "externalIds": {
+          "ArXiv": "2012.12490",
+          "CorpusId": 229363523
+        },
+        "title": "2D-Material-Assisted Bistable Switching of Gap Plasmons Disclosed By Femtosecond Pulse Scattering Spectra",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2012.12490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "2108428844",
+            "name": "Xiaodan Wang"
+          },
+          {
+            "authorId": "1571166384",
+            "name": "Yicheng Miao"
+          },
+          {
+            "authorId": "2145776628",
+            "name": "Cheng Chen"
+          },
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "152667711",
+            "name": "X. Kong"
+          },
+          {
+            "authorId": "16340457",
+            "name": "Lin Wu"
+          }
+        ],
+        "abstract": "Nanosphere-on-mirror plasmonic antennas, each having a monolayer graphene or MoS2 sheet in the gap, were pumped with a femtosecond laser. Abrupt turnings in the scattering linewidth and peak intensity trends as the laser power changed were experimentally observed. Theoretical modelling of dynamic plasmon evolvement attributes the turning to transitioning between two plasmon states, with a universal switching threshold of four-wave mixing efficiency  0.14%. This bistability is rendered by a strong feedback from the nonlinear gap current to the gap plasmons, and involvement of both four and high-order wave mixing. This work reveals a pathway to making energy efficient nonlinear plasmonic elements."
+      },
+      {
+        "paperId": "99e95cd28863fb9d83856291aa74ee200240259f",
+        "externalIds": {
+          "MAG": "3006569936",
+          "DOI": "10.1364/oe.381773",
+          "CorpusId": 213781692,
+          "PubMed": "32225940"
+        },
+        "title": "Linear scattering off a dynamically controlled nanosphere-mirror plasmonic antenna on a fiber taper.",
+        "year": 2020,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.381773",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/oe.381773?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/oe.381773, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2145762051",
+            "name": "C. Chen"
+          },
+          {
+            "authorId": "2108638767",
+            "name": "Huasheng Li"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "A quartz-tuning-fork shear-force microscope was used to demonstrate the gap size dependency of the resonance frequency for a nanosphere-mirror plasmonic antenna. The nanosphere was mounted at the end of a fiber taper scanning probe. A semi-transparent silicon film mirror was used to couple evanescent fields from incident light with the plasmonic antenna using an inverted optical microscope. The plasmon resonance spectra were acquired with a 0.4 nm-step gap size tuning resolution, and were confirmed by finite-difference time-domain simulations. The proposed technique provides a dynamic approach to tuning and detecting distance-dependent localized surface plasmon resonance with a sub-nanometer step resolution."
+      },
+      {
+        "paperId": "bed3f454e4f78d886c6bd61baf130e4d0ff51128",
+        "externalIds": {
+          "MAG": "2994862297",
+          "DOI": "10.1016/j.snb.2019.127568",
+          "CorpusId": 213087154
+        },
+        "title": "How to convincingly measure low concentration samples with optical label-free biosensors",
+        "year": 2020,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/j.snb.2019.127568?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/j.snb.2019.127568, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "153064608",
+            "name": "Sheng-Gang Chen"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "4657745",
+            "name": "Huaizu Guo"
+          },
+          {
+            "authorId": "8283220",
+            "name": "Xiaqing Sun"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "edeebe53859d8b025ab117e8dad0d7fabae407c8",
+        "externalIds": {
+          "MAG": "3120680710",
+          "DOI": "10.1117/12.2575314",
+          "CorpusId": 234678370
+        },
+        "title": "Bistable plasmonic antennas embedded with monolayer 2D materials",
+        "year": 2020,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2575314?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2575314, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "64dfb0f458f5443a7b15616dc9d7f1745b272250",
+        "externalIds": {
+          "MAG": "2918534828",
+          "DOI": "10.1021/ACSPHOTONICS.8B01789",
+          "CorpusId": 127119700
+        },
+        "title": "Surface-Emitting Surface Plasmon Polariton Laser in a Second-Order Distributed Feedback Defect Cavity",
+        "year": 2019,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1021/ACSPHOTONICS.8B01789?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1021/ACSPHOTONICS.8B01789, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2145307264",
+            "name": "Xi Chen"
+          },
+          {
+            "authorId": "2108428844",
+            "name": "Xiaodan Wang"
+          },
+          {
+            "authorId": "1400298374",
+            "name": "L. Guo"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "The coupling between photons and lattice plasmons in metallic nanostructure arrays makes them good candidates to build radiative surface plasmon polariton (SPP) lasers. We report lasing action from the defect state in a second-order distributed feedback SPP cavity. In this device, a silver nanoslit array confines the SPPs in its second-order bandgap, while a phase shift section in the array introduces a high-quality-factor defect state for SPP lasing. At the same time, the fundamental order grating diffraction of the nanoslit array provides a high extraction efficiency from SPPs to photons. Using optical pumping, we demonstrate pulsed lasing at room temperature, with a collimated emission in the surface-normal direction and a high single-mode fiber coupling efficiency. Together with its compact two-dimensional geometry and lasing wavelength tunability, the proposed device is a promising candidate for small footprint and low-cost surface-emitting lasers."
+      },
+      {
+        "paperId": "987220718295c41b12e79d7950b3d5b33174241a",
+        "externalIds": {
+          "MAG": "2785529728",
+          "DOI": "10.1364/OL.43.000775",
+          "CorpusId": 3437991,
+          "PubMed": "29443991"
+        },
+        "title": "Ultrasound detection at fiber end-facets with surface plasmon resonance cavities.",
+        "year": 2018,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.43.000775?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.43.000775, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2148928586",
+            "name": "Xin Zhou"
+          },
+          {
+            "authorId": "145848755",
+            "name": "De Cai"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "2111236654",
+            "name": "Sung-Liang Chen"
+          },
+          {
+            "authorId": "50141135",
+            "name": "Xueding Wang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "db6e14e9fdc347141ab9688c3be0b16727ff9c09",
+        "externalIds": {
+          "MAG": "2771427324",
+          "DOI": "10.1016/J.OPTLASTEC.2017.12.003",
+          "CorpusId": 125097739
+        },
+        "title": "[INVITED] Surface plasmon cavities on optical fiber end-facets for biomolecule and ultrasound detection",
+        "year": 2018,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "https://www.sciencedirect.com/science/article/am/pii/S0030399217315323",
+          "status": "BRONZE",
+          "license": "publisher-specific-oa",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.OPTLASTEC.2017.12.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.OPTLASTEC.2017.12.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "48975646",
+            "name": "He Xiaolong"
+          },
+          {
+            "authorId": "2148928586",
+            "name": "Xin Zhou"
+          },
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2143477873",
+            "name": "Yalin Wang"
+          },
+          {
+            "authorId": "2146105202",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "145848755",
+            "name": "De Cai"
+          },
+          {
+            "authorId": "2111236654",
+            "name": "Sung-Liang Chen"
+          },
+          {
+            "authorId": "50141135",
+            "name": "Xueding Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e74143b22c805bd641d73b4f4a0a23fd84e1f2bb",
+        "externalIds": {
+          "CorpusId": 201853011
+        },
+        "title": "Surface plasmon cavities on optical fiber end-facets for biomolecule and ultrasound detection q",
+        "year": 2018,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "2148928586",
+            "name": "Xin Zhou"
+          },
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2143477873",
+            "name": "Yalin Wang"
+          },
+          {
+            "authorId": "2146105202",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "145848755",
+            "name": "De Cai"
+          },
+          {
+            "authorId": "2111236654",
+            "name": "Sung-Liang Chen"
+          },
+          {
+            "authorId": "50141135",
+            "name": "Xueding Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eb1af3f6dd05b4cb3591dd7beaa356c52402ea3d",
+        "externalIds": {
+          "MAG": "2790083298",
+          "DOI": "10.1007/S12204-018-1908-Y",
+          "CorpusId": 125648266
+        },
+        "title": "Enhancing the Efficiencies of Organic Photovoltaic and Organic Light-Emitting Diode Devices by Regular Nano-Wrinkle Patterns",
+        "year": 2018,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S12204-018-1908-Y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S12204-018-1908-Y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "104256696",
+            "name": "Qinyu Ji"
+          },
+          {
+            "authorId": "48806068",
+            "name": "Cheng Zhang"
+          },
+          {
+            "authorId": "2111814270",
+            "name": "X. Qi"
+          },
+          {
+            "authorId": "2116278269",
+            "name": "Ran Li"
+          },
+          {
+            "authorId": "2109787542",
+            "name": "Xiao Hu"
+          },
+          {
+            "authorId": "2280886141",
+            "name": "L. J. Guo"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "11352e23eaf6a607db397868cbc2d94e4440d525",
+        "externalIds": {
+          "MAG": "2734437323",
+          "DOI": "10.1364/NLO.2017.NF1A.7",
+          "CorpusId": 126052833
+        },
+        "title": "Stepwise Quantum Phonon Pumping in Surface-Enhanced Raman Scattering",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/NLO.2017.NF1A.7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/NLO.2017.NF1A.7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "2108428844",
+            "name": "Xiaodan Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3478b443425949e1e27cc10ac96a723fd8cab808",
+        "externalIds": {
+          "MAG": "2607988169",
+          "DOI": "10.1063/1.4982625",
+          "CorpusId": 125330459
+        },
+        "title": "Second-order distributed-feedback surface plasmon resonator for single-mode fiber end-facet biosensing",
+        "year": 2017,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.4982625?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.4982625, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2148928586",
+            "name": "Xin Zhou"
+          },
+          {
+            "authorId": "2146105202",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "2143477873",
+            "name": "Yalin Wang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3dda24982e6ef392d199748c921f67f9d96272cb",
+        "externalIds": {
+          "MAG": "2735665976",
+          "DOI": "10.1364/NLO.2017.NW1A.6",
+          "CorpusId": 126110449
+        },
+        "title": "Efficient Four-Wave Mixing in Loaded Nanoscale Plasmonic Hotspots",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/NLO.2017.NW1A.6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/NLO.2017.NW1A.6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108428844",
+            "name": "Xiaodan Wang"
+          },
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3e7629594f8c5e227d074767c6e0d7567e0d95d4",
+        "externalIds": {
+          "MAG": "2607149065",
+          "ArXiv": "1704.01868",
+          "CorpusId": 119382674
+        },
+        "title": "Quadruple-enhanced four-wave mixing in nanometer plasmonic hotspots: classical theory and experiments.",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1704.01868, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "2108428844",
+            "name": "Xiaodan Wang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "Efficiency is a critical factor limiting the applications of nonlinear plasmonic devices. We show by theory and experiments that high efficiency four-wave mixing (FWM) is achieved in nanometer size plasmonic hotspots, which open up opportunities for nanoscale light manipulation. First, we present a classical calculation on the efficiency of frequency conversion by quadruple-enhanced FWM for a Kerr nonlinear material loaded in the plasmonic hotspot of a gold nanosphere dimer. The results indicate the viability to achieve over 10% efficiency in a nanometer volume under milliwatts of pump power consumption or less. Next, we present experimental results which show around 10% linewidth broadening of a 100 fs pulsed laser by a monolayer graphene in a gold nanosphere-plane junction. Such a high efficiency, low power, and nanoscale nonlinear process is a promising candidate for making ultra-compact and high-speed nonlinear optical devices."
+      },
+      {
+        "paperId": "410c37a23475923615df3d34db4b1e5d311f8a48",
+        "externalIds": {
+          "MAG": "2606698881",
+          "DOI": "10.1117/12.2248789",
+          "CorpusId": 125311360
+        },
+        "title": "Plasmonic distributed feedback cavity with a phase shift on single-mode optical fiber end facet for label-free biosensing (Conference Presentation)",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.2248789?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.2248789, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2148928586",
+            "name": "Xin Zhou"
+          },
+          {
+            "authorId": "2146105202",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "570894a75697e5db7060a776d594095ddc556f6b",
+        "externalIds": {
+          "MAG": "2594466615",
+          "DOI": "10.1109/LPT.2017.2675453",
+          "CorpusId": 23796205
+        },
+        "title": "Converting State of Polarization With a Miniaturized Metasurface Device",
+        "year": 2017,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LPT.2017.2675453?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LPT.2017.2675453, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e53e3a8504eac3ee79438d8c16a1d9d86e006ce9",
+        "externalIds": {
+          "MAG": "2612068664",
+          "DOI": "10.1364/CLEO_SI.2017.SM1C.3",
+          "CorpusId": 9258623
+        },
+        "title": "Ultrasound detection with surface plasmon resonance on fiber end-facet",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/CLEO_SI.2017.SM1C.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/CLEO_SI.2017.SM1C.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2148928586",
+            "name": "Xin Zhou"
+          },
+          {
+            "authorId": "145848755",
+            "name": "De Cai"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "2111236654",
+            "name": "Sung-Liang Chen"
+          },
+          {
+            "authorId": "50141135",
+            "name": "Xueding Wang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "39dce11bb68122a084271a73e4d5fe90352c5157",
+        "externalIds": {
+          "MAG": "2560597779",
+          "DOI": "10.1364/CLEO_SI.2016.STH3H.7",
+          "CorpusId": 7499709
+        },
+        "title": "Plasmonic crystal cavity on optical fiber end facet for high performance label-free biosensing",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/CLEO_SI.2016.STH3H.7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/CLEO_SI.2016.STH3H.7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "1688428",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "2148928586",
+            "name": "Xin Zhou"
+          },
+          {
+            "authorId": "2143477873",
+            "name": "Yalin Wang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b7d32ec72ab18f3a8ce7a38527adbed70a3da169",
+        "externalIds": {
+          "MAG": "2560110792",
+          "DOI": "10.1364/CLEO_QELS.2016.FM4N.6",
+          "CorpusId": 24671940
+        },
+        "title": "Observation of single molecule dynamic behaviors with SERS: Desorption and conformation switching",
+        "year": 2016,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/CLEO_QELS.2016.FM4N.6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/CLEO_QELS.2016.FM4N.6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f953763d367ab30804b40641bce57517ceeeb5b7",
+        "externalIds": {
+          "MAG": "2556336595",
+          "DOI": "10.1109/PIERS.2016.7735648",
+          "CorpusId": 32983501
+        },
+        "title": "Sensitive SERS measurement with a single nanoshell-plane junction under radially polarized focused excitation",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PIERS.2016.7735648?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PIERS.2016.7735648, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2108428844",
+            "name": "Xiaodan Wang"
+          },
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "9403132",
+            "name": "Xiulong Jin"
+          },
+          {
+            "authorId": "145985609",
+            "name": "Jian Ye"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0c09a3591a9f4c0f0c5e150ddd7897d326c07a3b",
+        "externalIds": {
+          "MAG": "2313507574",
+          "DOI": "10.1364/FIO.2015.FW5D.3",
+          "CorpusId": 124513410
+        },
+        "title": "Ultra Compact Metasurface Radial/Azimuthal Polarization Converter",
+        "year": 2015,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2015.FW5D.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2015.FW5D.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "576f4ccbfe380b8401d7db5d4abb76b4b1e319fe",
+        "externalIds": {
+          "MAG": "2271964827",
+          "ArXiv": "1512.01376",
+          "DOI": "10.1063/1.4947431",
+          "CorpusId": 118536697
+        },
+        "title": "Gap plasmon resonator arrays for unidirectional launching and shaping of surface plasmon polaritons",
+        "year": 2015,
+        "citationCount": 11,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1512.01376",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1512.01376, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "We report the design and experimental realization of a kind of miniaturized devices for efficient unidirectional launching and shaping of surface plasmon polaritons (SPPs). Each device consists of an array of evenly spaced gap plasmon resonators with varying dimensions. Particle swarm optimization is used to achieve a theoretical two dimensional launching efficiency of about 51%, under the normal illumination of a 5-{\\mu}m waist Gaussian beam at 780 nm. By modifying the wavefront of the SPPs, unidirectional SPPs with focused, Bessel and Airy profiles are launched and imaged with leakage radiation microscopy."
+      },
+      {
+        "paperId": "6a0f70b5fb2fe6efc6919ccbf38e2d6b4622f826",
+        "externalIds": {
+          "MAG": "2048376381",
+          "DOI": "10.1364/OE.23.008338",
+          "CorpusId": 45372059,
+          "PubMed": "25968672"
+        },
+        "title": "Scanning metallic nanosphere microscopy for vectorial profiling of optical focal spots.",
+        "year": 2015,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.23.008338",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.23.008338?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.23.008338, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "47893053",
+            "name": "Hongquan Li"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "Recent years have witnessed fast progress in the development of spatially variant states of polarization under high numerical aperture focusing, and intensive exploration of their applications. We report a vectorial, broadband, high contrast and subwavelength resolution method for focal spot profiling. In this experiment, a 100 nm diameter gold nanosphere on a silica aerogel substrate is raster scanned across the focal spots, and the orthogonal polarization components can be obtained simultaneously by measuring the scattering far field in a confocal manner. The metallic-nanosphere-on-aerogel structure ensures negligible distortion to the focal spots, low crosstalk between orthogonal polarization components (1/39 in experiment), and a low level background noise (1/80 of peak intensity in experiment), while high contrast imaging is not limited by the resonance bandwidth."
+      },
+      {
+        "paperId": "770a4a4fe86418020177e88b4a6567fd17a2de37",
+        "externalIds": {
+          "MAG": "2192042809",
+          "ArXiv": "1512.02022",
+          "DOI": "10.1063/1.4953413",
+          "CorpusId": 119262887
+        },
+        "title": "Plasmonic Crystal Cavity on Single-Mode Optical Fiber End Facet for Label-Free Biosensing",
+        "year": 2015,
+        "citationCount": 40,
+        "openAccessPdf": {
+          "url": "https://arxiv.org/pdf/1512.02022",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1512.02022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "2148928586",
+            "name": "Xin Zhou"
+          },
+          {
+            "authorId": "2146105202",
+            "name": "Jie Yang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "All surface plasmon resonance (SPR) devices on single-mode optical fibers' (SMF) end facets, as reported up to date, are limited by severely broad and shallow resonance spectra. The consequent poor performance when they are used as refractive index sensors, together with the challenge of nanofabrication on fiber end facets, has prohibited the development of such devices for label-free biosensing. Meanwhile, the planewave coupled, multimode fiber and fiber sidewall SPR counterparts are extensively employed for label-free biosensing. In this paper, we report the design, fabrication and characterization of a plasmonic crystal cavity on a SMF end facet, which shows high performance label-free sensing capability that comes from a steep cavity resonance near the plasmonic bandedge. The experimental figure-of-merit is 68 RIU^-1, which is over twenty times improvement to previous reports. The refractive index detection limit is 3.5*10^-6 RIU at 1 s integration time. We also describe a novel glue-and-strip process to transfer gold nano structures onto fiber end facets."
+      },
+      {
+        "paperId": "7cff768981650e3357e95b5a10c0a7f761804454",
+        "externalIds": {
+          "MAG": "2327548489",
+          "DOI": "10.1364/FIO.2015.FM3B.7",
+          "CorpusId": 139004531
+        },
+        "title": "In-Situ and Real-Time Monitoring of Chemical Reactions Enabled by Ultra-Sensitive and Reproducible SERS",
+        "year": 2015,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2015.FM3B.7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2015.FM3B.7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a840a9dcb33d69e6ff89ecc726fc4ee9ac482e10",
+        "externalIds": {
+          "MAG": "2326941468",
+          "DOI": "10.1364/FIO.2015.FTH3F.7",
+          "CorpusId": 137922187
+        },
+        "title": "Aperiodic Gap Plasmon Resonators for Unidirectional Launching and Shaping of Surface Plasmon Polaritons",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2015.FTH3F.7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2015.FTH3F.7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "37174599",
+            "name": "Zeyu Lei"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e1a365b3488c14d720a89e3fb3b9d73e57f1fa22",
+        "externalIds": {
+          "ArXiv": "1512.03507",
+          "MAG": "2195547991",
+          "DOI": "10.1038/srep33218",
+          "CorpusId": 119232902
+        },
+        "title": "Reproducible Ultrahigh Electromagnetic SERS Enhancement in Nanosphere-Plane Junctions",
+        "year": 2015,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://www.nature.com/articles/srep33218.pdf",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1512.03507, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "47893053",
+            "name": "Hongquan Li"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "Surface enhanced Raman scattering (SERS) in nanoscale hotspots has been placed great hopes upon for identification of minimum chemical traces and in-situ investigation of single molecule structures and dynamics. However, previous work consists of either irreproducible enhancement factors (EF) from random aggregates, or moderate EFs despite better reproducibility. Consequently, systematic study of SERS at the single and few molecules level is still very limited, and the promised applications are far from being realized. Here we report EFs as high as the most intense hotspots in previous work yet achieved in a reproducible and well controlled manner, that is, electromagnetic EFs (EMEF) of 10^9~10 with an error down to 10^+/-0.08 from gold nanospheres on atomically flat gold planes under radially polarized (RP) laser excitation. In addition, our experiment reveals the EF's unexpected nonlinearity under as low as hundreds of nanowatts of laser power."
+      },
+      {
+        "paperId": "0211cdb69dd5f94eacad8d79191ccb69d9e3e14d",
+        "externalIds": {
+          "MAG": "2038047193",
+          "DOI": "10.1364/ACPC.2014.AF4A.9",
+          "CorpusId": 115197943
+        },
+        "title": "Surface Plasmon Resonance Sensors on the End Facets of Bare Single-mode Optical Fibers",
+        "year": 2014,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/ACPC.2014.AF4A.9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/ACPC.2014.AF4A.9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5661cf85d8da70d49d37343534d597334dd3ffb6",
+        "externalIds": {
+          "MAG": "2049306451",
+          "DOI": "10.1364/FIO.2013.FW4F.3",
+          "CorpusId": 135894663
+        },
+        "title": "Sub-Wavelength Full-Vectorial Profiling of Optical Focus",
+        "year": 2013,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2013.FW4F.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2013.FW4F.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "47893053",
+            "name": "Hongquan Li"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9054c3d457a7574f16788910be137028dfd30e08",
+        "externalIds": {
+          "MAG": "1514146421",
+          "CorpusId": 118127501
+        },
+        "title": "Photonic Microcavities and Nanocavities Embedded with InAs Quantum Dots",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b8a66d0c20834ef378897e8946886e5c94cdf0e3",
+        "externalIds": {
+          "MAG": "1969757932",
+          "DOI": "10.1364/FIO.2013.FTU5F.3",
+          "CorpusId": 137703240
+        },
+        "title": "Thin Film Lenses with Microscale Wrinkles",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2013.FTU5F.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2013.FTU5F.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2116278269",
+            "name": "Ran Li"
+          },
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "2109787542",
+            "name": "Xiao Hu"
+          },
+          {
+            "authorId": "2146071784",
+            "name": "Leng Chen"
+          },
+          {
+            "authorId": "48745242",
+            "name": "Guangsha Shi"
+          },
+          {
+            "authorId": "2116103839",
+            "name": "Weimin Wang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fa3f09027536f2eb82142073069b9b9a7058ff54",
+        "externalIds": {
+          "MAG": "1965968952",
+          "DOI": "10.1364/FIO.2013.FTU1B.1",
+          "CorpusId": 137553542
+        },
+        "title": "Transferring Planar Surface Plasmon Resonance Structures onto Fiber End Facets and Integration with Microfluidics",
+        "year": 2013,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2013.FTU1B.1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2013.FTU1B.1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "51054360",
+            "name": "Jing Long"
+          },
+          {
+            "authorId": "49511851",
+            "name": "Hui Yi"
+          },
+          {
+            "authorId": "2146071784",
+            "name": "Leng Chen"
+          },
+          {
+            "authorId": "2028167113",
+            "name": "Tang Yihe"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1ef78ebd731e241f9ccedf63c6eb7da9e47cdd3c",
+        "externalIds": {
+          "MAG": "2020420177",
+          "DOI": "10.1364/OE.19.002148",
+          "CorpusId": 2730423,
+          "PubMed": "21369032"
+        },
+        "title": "Optical antennas integrated with concentric ring gratings: electric field enhancement and directional radiation.",
+        "year": 2011,
+        "citationCount": 67,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.19.002148",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.19.002148?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.19.002148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111235721",
+            "name": "Dongxing Wang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": "We describe a means for improving the coupling of illumination to, and the collection of scattered radiation from, an optical antenna. This is achieved by integrating optical antennas with concentric ring gratings. Electromagnetic simulations demonstrate that the ring grating improves the coupling to the antenna, even if the incident illumination is focused by an aplanatic lens such as a microscope objective. Dipole radiation from the center of the structure is well collimated. Various aspects of field enhancement and dipole radiation behavior are analyzed. We propose this device for Raman scattering enhancement."
+      },
+      {
+        "paperId": "471e48a88bb5362aada4ee1492da9a467d814cea",
+        "externalIds": {
+          "MAG": "2052683558",
+          "DOI": "10.1109/PHO.2011.6110629",
+          "CorpusId": 42166157
+        },
+        "title": "Planar coupling and nanofocusing with metallic strip tapers",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/PHO.2011.6110629?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/PHO.2011.6110629, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "48535379",
+            "name": "Xiaolong He"
+          },
+          {
+            "authorId": "46554488",
+            "name": "Liu Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5fcee56ef6684b4a874d632ae1f46a5c225c0053",
+        "externalIds": {
+          "MAG": "2094476174",
+          "DOI": "10.1364/OE.19.010049",
+          "CorpusId": 7455285,
+          "PubMed": "21643263"
+        },
+        "title": "Vertical optical antennas integrated with spiral ring gratings for large local electric field enhancement and directional radiation.",
+        "year": 2011,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.19.010049",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.19.010049?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.19.010049, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47655792",
+            "name": "Bao’an Liu"
+          },
+          {
+            "authorId": "2111235721",
+            "name": "Dongxing Wang"
+          },
+          {
+            "authorId": "2113916516",
+            "name": "Chuan Shi"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "We propose a device for reproducible achievement of enormous enhancement of local electric field intensities. In each device, a metallic spiral ring grating is employed for efficient excitation of local surface plasmon resonance in the tiny gap of a vertically oriented optical antenna. Radiation from the optical antenna is collimated by the ring grating which facilitates efficient collection. As a numerical example, for a gold nanosphere placed one nanometer above the center of a gold spiral ring grating, our simulations predict an increase in local electric field intensity of up to seven orders of magnitude compared to planewave illumination, and collection efficiencies of up to 68% by an objective with a numerical aperture of 0.7. Single molecule SERS application is discussed."
+      },
+      {
+        "paperId": "fcd261d88e0720504962e3570e518c2dd4c9b394",
+        "externalIds": {
+          "MAG": "2315880578",
+          "DOI": "10.1364/FIO.2011.FTHV3",
+          "CorpusId": 138837167
+        },
+        "title": "Surface Enhanced Raman Scattering in Vertical Nano Optical Antennas Integrated with Spiral Ring Gratings",
+        "year": 2011,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/FIO.2011.FTHV3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/FIO.2011.FTHV3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "47655792",
+            "name": "Bao’an Liu"
+          },
+          {
+            "authorId": "2113916516",
+            "name": "Chuan Shi"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "008e8135d2d9881995c789c6de90c774b37bc718",
+        "externalIds": {
+          "MAG": "2496196146",
+          "DOI": "10.1201/B10371-18",
+          "CorpusId": 138317485
+        },
+        "title": "Quantum Dot Microcavity Lasers",
+        "year": 2010,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1201/B10371-18?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1201/B10371-18, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "3838850",
+            "name": "A. Mock"
+          },
+          {
+            "authorId": "1485543398",
+            "name": "John O‚ÄôBrien"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "07d6ba5bf51afab42683e39743b47348a4a7065c",
+        "externalIds": {
+          "MAG": "1972918823",
+          "DOI": "10.1364/OE.18.010388",
+          "CorpusId": 207315158,
+          "PubMed": "20588894"
+        },
+        "title": "Charge and current reservoirs for electric and magnetic field enhancement.",
+        "year": 2010,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.18.010388",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.18.010388?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.18.010388, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111235721",
+            "name": "Dongxing Wang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": "Two optical antenna designs incorporating structures termed charge and current reservoirs are proposed to realize localized high electric and magnetic field enhancement, respectively. Simulation results show that the fan-rod electric antenna design combines the advantages of the rod antenna and the bowtie antenna, and has higher field enhancement than either. The performance of a loop shaped magnetic antenna consisting of a pair of metallic strips with offsets is also verified numerically, with high magnetic field enhancement being observed in the simulation. In both of the designs, the concepts of charge and current reservoirs contribute to high electric and magnetic field enhancement."
+      },
+      {
+        "paperId": "2a95d3ed9e4ac1533f971b0101b88a20f1225866",
+        "externalIds": {
+          "MAG": "2091923761",
+          "DOI": "10.1117/12.842797",
+          "CorpusId": 137033621
+        },
+        "title": "Experimental characterization of dispersion in plasmonic nanostripes for integrated DNA sensing",
+        "year": 2010,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.842797?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.842797, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "6122482",
+            "name": "P. Steinvurzel"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6cd4fa38191757bcc61a501cf23648bb097df232",
+        "externalIds": {
+          "MAG": "1609780847",
+          "DOI": "10.1117/12.841165",
+          "CorpusId": 913772
+        },
+        "title": "Sub-wavelength plasmonic readout for direct linear analysis of optically tagged DNA",
+        "year": 2010,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://repository.library.northeastern.edu/files/neu:329728/fulltext.pdf",
+          "status": "GREEN",
+          "license": "mit",
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.841165?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.841165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3284715",
+            "name": "J. Varsanik"
+          },
+          {
+            "authorId": "91620755",
+            "name": "W. Teynor"
+          },
+          {
+            "authorId": "104216456",
+            "name": "J. LeBlanc"
+          },
+          {
+            "authorId": "2054864762",
+            "name": "H. Clark"
+          },
+          {
+            "authorId": "34465787",
+            "name": "J. Krogmeier"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          },
+          {
+            "authorId": "4857777",
+            "name": "J. Bernstein"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "43d795803b2a9712c833ce29ee05206156b25612",
+        "externalIds": {
+          "MAG": "2051972132",
+          "DOI": "10.1063/1.3097278",
+          "CorpusId": 122323187
+        },
+        "title": "120μW peak output power from edge-emitting photonic crystal double-heterostructure nanocavity lasers",
+        "year": 2009,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.3097278?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.3097278, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47684791",
+            "name": "Ling Lu"
+          },
+          {
+            "authorId": "3838850",
+            "name": "A. Mock"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "1766168",
+            "name": "M. Shih"
+          },
+          {
+            "authorId": "153492488",
+            "name": "E. Hwang"
+          },
+          {
+            "authorId": "32009948",
+            "name": "M. Bagheri"
+          },
+          {
+            "authorId": "50200571",
+            "name": "A. Stapleton"
+          },
+          {
+            "authorId": "50497419",
+            "name": "S. Farrell"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "35214244",
+            "name": "P. Dapkus"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "462ba8836ed237a44a76a460878db9a82e0fc338",
+        "externalIds": {
+          "MAG": "2125651084",
+          "DOI": "10.1364/OE.17.001136",
+          "CorpusId": 21399973,
+          "PubMed": "19158931"
+        },
+        "title": "Analysis of surface plasmon waves in metaldielectric- metal structures and the criterion for negative refractive index.",
+        "year": 2009,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.17.001136",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.17.001136?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.17.001136, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": "Surface plasmon waves in metal-dielectric-metal structures have been theoretically examined. Because of the existence of evanescent waves that can have comparable or smaller decay rates than the propagating waves, the sign of dispersion does not necessarily indicate the sign of effective refractive index for these structures. By using the direction of energy decay to distinguish the sign of index, we have obtained different results and insights from previous reports. We also propose an approach to increase the bandwidth and decrease the loss of negative index surface Plasmon propagation in the MDM structure, by simply changing the properties of its dielectric layer."
+      },
+      {
+        "paperId": "8209c35f25e56345692ecb9a573cef860b083c36",
+        "externalIds": {
+          "MAG": "2133920302",
+          "DOI": "10.1364/CLEO.2009.JWA113",
+          "CorpusId": 28245109
+        },
+        "title": "The sign of refractive index of surface plasmons in metal-dielectric-metal structures",
+        "year": 2009,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/CLEO.2009.JWA113?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/CLEO.2009.JWA113, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "87a64089987ab444ec0ba6a7baacf8cde218a17e",
+        "externalIds": {
+          "MAG": "2138087548",
+          "DOI": "10.1364/CLEO.2009.JWA90",
+          "CorpusId": 30820771
+        },
+        "title": "Modified surface plasmon antenna for localized field enhancement",
+        "year": 2009,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/CLEO.2009.JWA90?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/CLEO.2009.JWA90, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111235721",
+            "name": "Dongxing Wang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f2325f03dd95efc184ad6b746b210af369d36c39",
+        "externalIds": {
+          "MAG": "2067450668",
+          "DOI": "10.1063/1.3116145",
+          "CorpusId": 122857055
+        },
+        "title": "Surface plasmon resonances of optical antenna atomic force microscope tips",
+        "year": 2009,
+        "citationCount": 44,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.3116145?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.3116145, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "95566117",
+            "name": "Yanshu Zou"
+          },
+          {
+            "authorId": "6122482",
+            "name": "P. Steinvurzel"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bc7b916d1b6b289860edb2b728f7f4f127dc006b",
+        "externalIds": {
+          "MAG": "2107938112",
+          "DOI": "10.1364/OE.16.013070",
+          "CorpusId": 2246310,
+          "PubMed": "18711546"
+        },
+        "title": "Surface plasmon coupling in periodic metallic nanoparticle structures: a semi-analytical model.",
+        "year": 2008,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.16.013070",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.16.013070?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.16.013070, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": "We report a semi-analytical model for calculating the coupling effects between the dipolar surface plasmon nanoparticles of a periodic structure. This model involves real-valued frequencies only and is therefore applicable to periodic structures with arbitrary dipolar units and environments."
+      },
+      {
+        "paperId": "c90cf87e47be8b588bef560680996a0f1b2ffe4c",
+        "externalIds": {
+          "MAG": "2014358489",
+          "DOI": "10.1364/OE.16.008570",
+          "CorpusId": 21072539,
+          "PubMed": "18545570"
+        },
+        "title": "Dispersion and extinction of surface plasmons in an array of gold nanoparticle chains: influence of the air/glass interface.",
+        "year": 2008,
+        "citationCount": 33,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.16.008570",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.16.008570?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.16.008570, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": "We investigate the dispersion relation and extinction properties of surface plasmons in an array of gold nanoparticle chains under s-polarized plane wave excitations, through experiment and simulation. Our results reveal that the dispersion and extinction properties of gold nanoparticle chains at an air/glass interface are significantly different from those in a uniform medium. Under total internal reflection, the dispersion is much larger than that above total internal reflection and 100% extinction can be reached. We show that the large dispersion under total internal reflection can be explained by dipole fields and coupling at the air/glass interface."
+      },
+      {
+        "paperId": "de6e52f396802137faa5da79b9d92fd9ba3a5d87",
+        "externalIds": {
+          "MAG": "1987642198",
+          "DOI": "10.1063/1.3012365",
+          "CorpusId": 120368743
+        },
+        "title": "Experimental observation of narrow surface plasmon resonances in gold nanoparticle arrays",
+        "year": 2008,
+        "citationCount": 479,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1063/1.3012365?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1063/1.3012365, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "7002493",
+            "name": "Yizhuo Chu"
+          },
+          {
+            "authorId": "3877579",
+            "name": "E. Schonbrun"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e8a82d736e79da70864eeda10e1b61ff7bf475b5",
+        "externalIds": {
+          "MAG": "2168685716",
+          "DOI": "10.1109/CLEO.2008.4551988",
+          "CorpusId": 34499876
+        },
+        "title": "Surface plasmons in periodically coupled gold nanoparticles: A semi-analytical model",
+        "year": 2008,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLEO.2008.4551988?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLEO.2008.4551988, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "14cf10d610a3050d3896b4f6078a81230de2ff30",
+        "externalIds": {
+          "MAG": "2120918272",
+          "DOI": "10.1109/CLEO.2007.4452649",
+          "CorpusId": 23951047
+        },
+        "title": "60 microWatts of Fiber-Coupled Peak Output Power from an Edge-Emitting Photonic Crystal Heterostructure Laser",
+        "year": 2007,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLEO.2007.4452649?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLEO.2007.4452649, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "47684791",
+            "name": "Ling Lu"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "3838850",
+            "name": "A. Mock"
+          },
+          {
+            "authorId": "2239732898",
+            "name": "Min Hsiung Shih"
+          },
+          {
+            "authorId": "153492488",
+            "name": "E. Hwang"
+          },
+          {
+            "authorId": "32009948",
+            "name": "M. Bagheri"
+          },
+          {
+            "authorId": "50200571",
+            "name": "A. Stapleton"
+          },
+          {
+            "authorId": "50497419",
+            "name": "S. Farrell"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "2239725278",
+            "name": "P. D. Dapkus"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6c391aaa629463d4bc569e80627052a4328f3756",
+        "externalIds": {
+          "MAG": "1973992838",
+          "DOI": "10.1117/12.754559",
+          "CorpusId": 93410779
+        },
+        "title": "Design of passive polarization beam splitter in silicon-on-insulator waveguides",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1117/12.754559?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1117/12.754559, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49107633",
+            "name": "Chaojun Yan"
+          },
+          {
+            "authorId": "2115945763",
+            "name": "Qili Zhou"
+          },
+          {
+            "authorId": "2075305464",
+            "name": "Junli Wan"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "89d62b6e09d89f2921b684dc681bd076928f5720",
+        "externalIds": {
+          "MAG": "2069564990",
+          "DOI": "10.1364/OL.32.001153",
+          "CorpusId": 38080788,
+          "PubMed": "17410266"
+        },
+        "title": "Edge-emitting photonic crystal double-heterostructure nanocavity lasers with InAs quantum dot active material.",
+        "year": 2007,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OL.32.001153?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OL.32.001153, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "3838850",
+            "name": "A. Mock"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "48537227",
+            "name": "S. Lipson"
+          },
+          {
+            "authorId": "48262261",
+            "name": "D. Deppe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "920b7b9e9e4ff30d9d6a5c46fd367e3d343ff774",
+        "externalIds": {
+          "MAG": "2143988816",
+          "DOI": "10.1109/LEOS.2007.4382479",
+          "CorpusId": 40861377
+        },
+        "title": "Dispersion and Extinction of the Plasmon Mode in a Gold Nanoparticle Array at an Air/Glass Interface",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LEOS.2007.4382479?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LEOS.2007.4382479, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d62c304213742a6fe15c752b4bd2240290ac56bf",
+        "externalIds": {
+          "MAG": "2091620776",
+          "DOI": "10.1364/OE.15.017482",
+          "CorpusId": 13890542,
+          "PubMed": "19551041"
+        },
+        "title": "Experimental measurement of the dispersion relations of the surface plasmon modes of metal nanoparticle chains.",
+        "year": 2007,
+        "citationCount": 93,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.15.017482",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.15.017482?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.15.017482, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2140759",
+            "name": "K. Crozier"
+          },
+          {
+            "authorId": "6958083",
+            "name": "E. Togan"
+          },
+          {
+            "authorId": "47889893",
+            "name": "E. Simsek"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": "The dispersion relations of the surface plasmon modes of metal nanoparticle chains are measured, and compared with theory. The theoretical model includes the effects of retardation, radiative damping and dynamic depolarization due to the finite size of the nanoparticles. The results reveal that, in addition to one longitudinal and one transverse mode, there is a third mode, which has not been previously reported."
+      },
+      {
+        "paperId": "fb556d6c29a078757073a7a7d69d1393d89d61f2",
+        "externalIds": {
+          "MAG": "2078980625",
+          "DOI": "10.1364/OE.15.007281",
+          "CorpusId": 39438705,
+          "PubMed": "19547051"
+        },
+        "title": "Lasing characteristics of InAs quantum dot microcavity lasers as a function of temperature and wavelength.",
+        "year": 2007,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.1364/oe.15.007281",
+          "status": "GOLD",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1364/OE.15.007281?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/OE.15.007281, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "3838850",
+            "name": "A. Mock"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "48537227",
+            "name": "S. Lipson"
+          },
+          {
+            "authorId": "48262261",
+            "name": "D. Deppe"
+          }
+        ],
+        "abstract": "A Strong temperature dependence of microdisk lasers and photonic crystal nanocavity lasers with InAs quantum dot active regions is reported. These lasers operate at 1.3 microm at room temperature under optical pumping conditions. T(0, microdisk) = 31 K. T(0, photonic crystal nanocavity) = 14 K. The lasing threshold dependence on the lasing wavelength is also reported. We observe a minimum absorbed threshold pump power of 9 microW. This temperature and wavelength dependent lasing behavior is explained qualitatively by a simple model which attributes the experimental observations predominantly to surface recombination at threshold and the high quality factors of these cavities."
+      },
+      {
+        "paperId": "02a54da49a65b66e1f6defe4e177a80eee1e9532",
+        "externalIds": {
+          "MAG": "3010633537",
+          "CorpusId": 231495070
+        },
+        "title": "Photonic microcavities and nanocavities embedded with indium arsenide quantum dots",
+        "year": 2006,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "077a8842d159fce24c4b864919a165fdcc4f3005",
+        "externalIds": {
+          "MAG": "2166991839",
+          "DOI": "10.1109/NANO.2006.247758",
+          "CorpusId": 8536220
+        },
+        "title": "Photonic Crystal Devices",
+        "year": 2006,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/NANO.2006.247758?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/NANO.2006.247758, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "1766168",
+            "name": "M. Shih"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "32009948",
+            "name": "M. Bagheri"
+          },
+          {
+            "authorId": "26892820",
+            "name": "W. Marshall"
+          },
+          {
+            "authorId": "35214244",
+            "name": "P. Dapkus"
+          },
+          {
+            "authorId": "48262261",
+            "name": "D. Deppe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "51620e2d97400f98d36defe3215a2129fcbbe979",
+        "externalIds": {
+          "MAG": "2128492753",
+          "DOI": "10.1109/LPT.2005.863993",
+          "CorpusId": 1489467
+        },
+        "title": "Experimental characterization of the optical loss of sapphire-bonded photonic crystal laser cavities",
+        "year": 2006,
+        "citationCount": 28,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/LPT.2005.863993?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/LPT.2005.863993, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1766168",
+            "name": "M. Shih"
+          },
+          {
+            "authorId": "51442357",
+            "name": "W. Kuang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "32009948",
+            "name": "M. Bagheri"
+          },
+          {
+            "authorId": "2218582377",
+            "name": "Zhijian Wei"
+          },
+          {
+            "authorId": "2108733765",
+            "name": "S. Choi"
+          },
+          {
+            "authorId": "47684791",
+            "name": "Ling Lu"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "35214244",
+            "name": "P. Dapkus"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c79c66b51b1712cc9eb73a5a2737beba91920aed",
+        "externalIds": {
+          "MAG": "2096434857",
+          "DOI": "10.1109/CLEO.2006.4628031",
+          "CorpusId": 37965307
+        },
+        "title": "Photonic crystal double-heterostructure nanocavity InAs quantum dot laser with waveguide output coupling",
+        "year": 2006,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLEO.2006.4628031?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLEO.2006.4628031, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "48537227",
+            "name": "S. Lipson"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "48262261",
+            "name": "D. Deppe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c7fca25e9b562717a4c32cfb3d25f990d48efa80",
+        "externalIds": {
+          "MAG": "2052714104",
+          "DOI": "10.1364/IPRA.2006.ITUE4",
+          "CorpusId": 136921085
+        },
+        "title": "Lasing Behavior of InAs Quantum Dot Micro-Cavities as a Function of Wavelength and Temperature",
+        "year": 2006,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/IPRA.2006.ITUE4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/IPRA.2006.ITUE4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "48537227",
+            "name": "S. Lipson"
+          },
+          {
+            "authorId": "3838850",
+            "name": "A. Mock"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "48262261",
+            "name": "D. Deppe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "03c8a82c87041e264c9447603835b3e0d4adc9ab",
+        "externalIds": {
+          "MAG": "2184406829",
+          "CorpusId": 109973293
+        },
+        "title": "SUPERCONDUCTINGLINEARDRIVERELECTROMAGNETIC UNDERWATER LAUNCHINGSYSTEM",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "49608246",
+            "name": "Lingzhi Zhao"
+          },
+          {
+            "authorId": "117196947",
+            "name": "Yinming Dai"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "318dce14ad4d3507223f1303bf992cc3b38ccf36",
+        "externalIds": {
+          "MAG": "2074468416",
+          "DOI": "10.1364/IPRA.2005.ITUG3",
+          "CorpusId": 136950323
+        },
+        "title": "Optical Loss Determination of Sapphire-Bonded Photonic Crystal Laser Cavities by Varying the Number of Photonic Crystal Cladding Periods",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/IPRA.2005.ITUG3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/IPRA.2005.ITUG3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1766168",
+            "name": "M. Shih"
+          },
+          {
+            "authorId": "51442357",
+            "name": "W. Kuang"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "32009948",
+            "name": "M. Bagheri"
+          },
+          {
+            "authorId": "2218582377",
+            "name": "Zhijian Wei"
+          },
+          {
+            "authorId": "2218399450",
+            "name": "S. Choi"
+          },
+          {
+            "authorId": "47684791",
+            "name": "Ling Lu"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "35214244",
+            "name": "P. Dapkus"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9a58e75867f479b55bb9b76493d4a9d0b1e37214",
+        "externalIds": {
+          "MAG": "2183659325",
+          "DOI": "10.1109/CLEO.2005.202279",
+          "CorpusId": 5966760
+        },
+        "title": "Photonic crystal lasers with quantum dots active regions and their temperature dependence",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CLEO.2005.202279?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CLEO.2005.202279, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "48537227",
+            "name": "S. Lipson"
+          },
+          {
+            "authorId": "48262261",
+            "name": "D. Deppe"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce0c9ab8ad65afb4b9552a710e7d98c03b0970ec",
+        "externalIds": {
+          "MAG": "2026769130",
+          "DOI": "10.1364/JOSAB.22.001092",
+          "CorpusId": 121392684
+        },
+        "title": "Classification of modes in suspended-membrane, 19-missing-hole photonic-crystal microcavities",
+        "year": 2005,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1364/JOSAB.22.001092?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1364/JOSAB.22.001092, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "51442357",
+            "name": "W. Kuang"
+          },
+          {
+            "authorId": "2183017567",
+            "name": "Jiangrong Cao"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2108733765",
+            "name": "S. Choi"
+          },
+          {
+            "authorId": "2111136520",
+            "name": "Po-Tsung Lee"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "2239725278",
+            "name": "P. D. Dapkus"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "61f172635a465859cd0a7748dd25122cf84b7f22",
+        "externalIds": {
+          "MAG": "1669591354",
+          "CorpusId": 8296409
+        },
+        "title": "Classification of modes in multi-moded photonic crystal microcavities",
+        "year": 2004,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "51442357",
+            "name": "W. Kuang"
+          },
+          {
+            "authorId": "123072849",
+            "name": "J.R. Cao"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "2108733765",
+            "name": "S. Choi"
+          },
+          {
+            "authorId": "31060375",
+            "name": "O'Brien Jd"
+          },
+          {
+            "authorId": "30789929",
+            "name": "P. Daniel Dapkus"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0f49ae177d6d34782152e6874715ae85c7d0d9cb",
+        "externalIds": {
+          "MAG": "2102425786",
+          "DOI": "10.1109/ISLC.2002.1041163",
+          "CorpusId": 122944260
+        },
+        "title": "Investigation of the optical losses in photonic crystal laser cavities by varying the number of lattice periods",
+        "year": 2002,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISLC.2002.1041163?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISLC.2002.1041163, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2111136520",
+            "name": "Po-Tsung Lee"
+          },
+          {
+            "authorId": "123072849",
+            "name": "J.R. Cao"
+          },
+          {
+            "authorId": "2108733765",
+            "name": "S. Choi"
+          },
+          {
+            "authorId": "2218989182",
+            "name": "Tian Yang"
+          },
+          {
+            "authorId": "1402693231",
+            "name": "J. O'Brien"
+          },
+          {
+            "authorId": "35214244",
+            "name": "P. Dapkus"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

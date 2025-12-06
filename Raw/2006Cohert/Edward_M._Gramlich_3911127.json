@@ -1,0 +1,3836 @@
+{
+  "name": "Edward M. Gramlich",
+  "author_ids": [
+    "3911127"
+  ],
+  "author_data": {
+    "authorId": "3911127",
+    "name": "E. Gramlich",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "e21c1d53d6a9d380e47e69d5035ea5069ae1f8fb",
+        "externalIds": {
+          "MAG": "3113017285",
+          "DOI": "10.4324/9781315289137-7",
+          "CorpusId": 230602582
+        },
+        "title": "The Economics of Fiscal Federalism and Its Reform",
+        "year": 2020,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4324/9781315289137-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4324/9781315289137-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1f16d134956944024e977294893b748315e532b2",
+        "externalIds": {
+          "DOI": "10.2307/795919",
+          "CorpusId": 54604751
+        },
+        "title": "Daring the Courts: Trial and Bargaining Consequences of Minimum Penalties",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://openyls.law.yale.edu/bitstream/20.500.13051/16046/2/28_90YaleLJ597_January1981_.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/795919?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/795919, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "27277918",
+            "name": "B. Ackerman"
+          },
+          {
+            "authorId": "11965118",
+            "name": "A. Alschuler"
+          },
+          {
+            "authorId": "119532083",
+            "name": "Victoria S. Cashman"
+          },
+          {
+            "authorId": "2099202256",
+            "name": "Zolton Ferency"
+          },
+          {
+            "authorId": "88856242",
+            "name": "Julius G. Getman"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "40418845",
+            "name": "Richard Lempert"
+          },
+          {
+            "authorId": "40568769",
+            "name": "B. Mahoney"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d893993bafb7f3ec864a27ca62e63d8155791a2a",
+        "externalIds": {
+          "CorpusId": 240417106
+        },
+        "title": "AN EVALUATION OF AN EXPERIMENT",
+        "year": 2018,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "2073210848",
+            "name": "Patricia"
+          },
+          {
+            "authorId": "2136487744",
+            "name": "Koshel"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8a301b6d97455b5808408dfee66fba30d6b4f02f",
+        "externalIds": {
+          "MAG": "2271197709",
+          "CorpusId": 155437542
+        },
+        "title": "Building Assets, Building Credit",
+        "year": 2017,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "97182332",
+            "name": "N. P. Retsinas"
+          },
+          {
+            "authorId": "8248913",
+            "name": "Eric S. Belsky"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0c7b45dfe2da3d18e8509cc617450f0eb713654e",
+        "externalIds": {
+          "MAG": "2395957965",
+          "CorpusId": 156408500
+        },
+        "title": "THE citizens election in the of State November, of Michigan 1978 vot- had",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2289121",
+            "name": "P. Courant"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "66865765",
+            "name": "D. Rubinfeld"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ff4e67f2466d6767d951fb99f5f98ba0d668b73f",
+        "externalIds": {
+          "MAG": "2460907599",
+          "DOI": "10.1007/978-1-137-57251-6_2",
+          "CorpusId": 156234205
+        },
+        "title": "1969: The Role of Money in Economic Activity: Complicated or Simple?",
+        "year": 2016,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-137-57251-6_2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-137-57251-6_2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "03baa6fb614da0c4d2e530c6d6c8999eec9909ee",
+        "externalIds": {
+          "CorpusId": 25938100
+        },
+        "title": "A paper submitted to Harvard’s Joint Center for Housing Studies and NeighborWorks America",
+        "year": 2014,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2106016505",
+            "name": "Tom Skwierawski"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "10ac2fa14aa8541c3c052e00f7badddd46e02816",
+        "externalIds": {
+          "CorpusId": 209442113
+        },
+        "title": "Examining Community Reinvestment: Remarks at Widener University, Chester, Pennsylvania, November 6, 1998",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "15e7874dad7340533dc5862e8728dab8d6ea3e62",
+        "externalIds": {
+          "CorpusId": 251327384
+        },
+        "title": "Macroeconomic Policy in Recessions-- and Other Times",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "73dbb57006ae40e6513cf5e5925dee154545aa15",
+        "externalIds": {
+          "CorpusId": 221935003
+        },
+        "title": "Subprime Mortgage Lending : Benefits , Costs , and Challenges",
+        "year": 2013,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a26099eae0304a4ed70afed99a8b944b57c8c1f0",
+        "externalIds": {
+          "CorpusId": 252013319
+        },
+        "title": "The Productivity Growth Spurt in the United States",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d1f71e4540a32b312e359d3764316a126c1054a3",
+        "externalIds": {
+          "CorpusId": 209846448
+        },
+        "title": "Remarks by Governor Edward M. Gramlich",
+        "year": 2013,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fef422bcf16a99486a0d2abec22d78e608421620",
+        "externalIds": {
+          "CorpusId": 18996254
+        },
+        "title": "Nonprofit Strategies for 1-to 4-Unit REO Properties : An Analytical Framework",
+        "year": 2009,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "71179684",
+            "name": "Daniel Fleischman"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "158ddc426df6a244c3d477adb40e18055953f95c",
+        "externalIds": {
+          "MAG": "1593529373",
+          "CorpusId": 153598741
+        },
+        "title": "Booms and busts: the case of subprime mortgages",
+        "year": 2007,
+        "citationCount": 56,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1b7201b413d4a7006b95bc44bd0f1a2d9a2f7caf",
+        "externalIds": {
+          "MAG": "2124003649",
+          "CorpusId": 154399883
+        },
+        "title": "America's Second Housing Boom",
+        "year": 2007,
+        "citationCount": 16,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3ad8fdbc742028bb983b48a1fd8e9424bf999783",
+        "externalIds": {
+          "MAG": "2293464818",
+          "CorpusId": 159952389
+        },
+        "title": "Five Questions With Edward Gramlich",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "431ca0650a837dca88c614882e26d57a4f74ba94",
+        "externalIds": {
+          "MAG": "407326615",
+          "CorpusId": 166474451
+        },
+        "title": "Subprime Mortgages: America's Latest Boom and Bust",
+        "year": 2007,
+        "citationCount": 67,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6de7a9f4f4298d0108a9a1fda0bbd6f31c6b8ef8",
+        "externalIds": {
+          "MAG": "2080924162",
+          "DOI": "10.1002/PAM.4050080321",
+          "CorpusId": 154446311
+        },
+        "title": "Taxation by political inertia, by Richard Rose and Terence Karran. London: Allen & Unwin, 1987, 264 pp. paper",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/PAM.4050080321?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/PAM.4050080321, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9a2b4d01041457e0412d5f83e5cc081f5de0fb22",
+        "externalIds": {
+          "MAG": "2031684280",
+          "DOI": "10.1016/J.IREF.2006.10.003",
+          "CorpusId": 153367585
+        },
+        "title": "Book reviewsEconomic Turbulence: Is a Volatile Economy Good for America?Economic turbulence: Is a volatile economy good for America?, Clair Brown, John Haltiwanger, Julia Lane, The University of Chicago Press (2006)",
+        "year": 2007,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.IREF.2006.10.003?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.IREF.2006.10.003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ba396380984d5eaf9b6733c950bd4bd373297eb9",
+        "externalIds": {
+          "MAG": "2114940900",
+          "DOI": "10.1002/pam.4050080320",
+          "CorpusId": 154435212
+        },
+        "title": "The growth and eficiency of public spending, by M. S. Levitt and M. A. S. Joyce. Cambridge: Cambridge University Press, 1987, 201 pp. cloth",
+        "year": 2007,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1002/pam.4050080320?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/pam.4050080320, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0f1646745ad4240a547185b2321336ac8a6eb57e",
+        "externalIds": {
+          "MAG": "1581205233",
+          "CorpusId": 153695962
+        },
+        "title": "Regulation Z (Truth in Lending Act): testimony before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, May 17, 2005",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6ad173c4dd2d1903fe6a6d6f8df4f34a022c363c",
+        "externalIds": {
+          "MAG": "1601348000",
+          "CorpusId": 154189840
+        },
+        "title": "The importance of raising national saving : a speech at the Benjamin Rush Lecture, Dickinson College, Pennsylvania, March 2, 2005",
+        "year": 2005,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7c1391d3b39737a18b517527a2dcdeaea95b3159",
+        "externalIds": {
+          "MAG": "1568783904",
+          "CorpusId": 153328373
+        },
+        "title": "A first step in dealing with growing retirement costs: a speech at the Spring 2005 Banking and Finance Lecture, Widener University, Chester, Pennsylvania, April 21, 2005",
+        "year": 2005,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "94e7250d0547ed26a2753f1ff5ea8f7594f85360",
+        "externalIds": {
+          "MAG": "3123015075",
+          "CorpusId": 167168649
+        },
+        "title": "HMDA data and their effect on mortgage markets: a speech at the National Association of Real Estate Editors, Washington, D.C., June 3, 2005",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d324626307a6eeb910f50a9981103a4aed02e384",
+        "externalIds": {
+          "MAG": "2342064270",
+          "CorpusId": 156100271
+        },
+        "title": "Social Security Reform: One More Time",
+        "year": 2005,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "da30879c7f31b65bd3e8048469890f432a5a8d77",
+        "externalIds": {
+          "MAG": "1563222680",
+          "CorpusId": 153772246
+        },
+        "title": "The politics of inflation targeting: a speech at the Euromoney Inflation Conference, Paris, France, May 26, 2005",
+        "year": 2005,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1e9a1919dd061695e8163c64e7cfa409f63cc170",
+        "externalIds": {
+          "MAG": "3014355058",
+          "CorpusId": 233048690
+        },
+        "title": "Budget and Trade Deficits: Linked, Both Worrisome in the Long Run, But Not Twins : Remarks at the Isenberg School of Management Seminar Series, Amherst, Massachusetts",
+        "year": 2004,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1fc7b4b55364ed60afa2808c4ffa95be832e8b2d",
+        "externalIds": {
+          "CorpusId": 235365869
+        },
+        "title": "Edward M Gramlich: Reducing budget deficits (Central Bank Articles and Speeches)",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "276daa8e9abfda5be4d23894e2c6b7e044c60669",
+        "externalIds": {
+          "CorpusId": 231203728
+        },
+        "title": "Edward M Gramlich: Budget and trade deficits-linked, both worrisome in the long run, but not twins (Central Bank Articles and Speeches)",
+        "year": 2004,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "886fa74d92f9f26d47181c66dc11719753bc7e34",
+        "externalIds": {
+          "MAG": "1590391304",
+          "CorpusId": 153376020
+        },
+        "title": "The Board's modeling work in the 1960s",
+        "year": 2004,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1ecf42371621c855da1eda2e220b27f62270f056",
+        "externalIds": {
+          "MAG": "3019743948",
+          "CorpusId": 227742503
+        },
+        "title": "Loan Guarantee Programs : Remarks before the National Economists Club, Washington, D.C.",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2904c5679b42024f68ff0acb2e6774767f277289",
+        "externalIds": {
+          "MAG": "2107958686",
+          "DOI": "10.1007/978-1-4615-0325-5_1",
+          "CorpusId": 167750463
+        },
+        "title": "Productivity and the New Economy",
+        "year": 2003,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-4615-0325-5_1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-4615-0325-5_1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5765dbdb42177e1b588b637ec8daaba8ec140bba",
+        "externalIds": {
+          "MAG": "3020297956",
+          "CorpusId": 227958388
+        },
+        "title": "Remarks at a Meeting on Rental Housing Hosted by the John D. and Catherine T. MacArthur Foundation, Washington, D.C.",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a7226174ef98de719819fd523796328321d927db",
+        "externalIds": {
+          "CorpusId": 53616768
+        },
+        "title": "SHORT-TERM IMPACTS OF THE TAX REFORM ACT",
+        "year": 2003,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "119058693",
+            "name": "Frederick Ribe"
+          },
+          {
+            "authorId": "122680111",
+            "name": "William J. Beeman"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "88847676",
+            "name": "R. Hartman"
+          },
+          {
+            "authorId": "11500988",
+            "name": "Y. Henderson"
+          },
+          {
+            "authorId": "15913363",
+            "name": "R. Penner"
+          },
+          {
+            "authorId": "2053451143",
+            "name": "George Perry"
+          },
+          {
+            "authorId": "122546762",
+            "name": "Leonard Sahling"
+          },
+          {
+            "authorId": "50035161",
+            "name": "M. Salomon"
+          },
+          {
+            "authorId": "4220623",
+            "name": "E. Toder"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5beb3f0c7a235eb937e1bba1784659d38151112f",
+        "externalIds": {
+          "MAG": "3020221921",
+          "CorpusId": 224291495
+        },
+        "title": "The Methodology of Benefit-cost Analysis : Remarks at the Werner Sichel Economics Lecture-seminar Series, Western Michigan University, Kalamazoo, Michigan",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5f4673add421f2287cbfa244d9a11873d3ae20fc",
+        "externalIds": {
+          "MAG": "1571029362",
+          "DOI": "10.1300/J031V14N01_06",
+          "CorpusId": 19262702,
+          "PubMed": "12503330"
+        },
+        "title": "Social Security Reform in the Twenty-First Century",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1300/J031V14N01_06?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1300/J031V14N01_06, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "66fe19841e6db05da1e549503c83ad0d731de4ea",
+        "externalIds": {
+          "MAG": "2202180309",
+          "CorpusId": 50634178
+        },
+        "title": "Discussion of 'Global Economic Integration and Global Inequality' and 'Globalisation, Poverty and Income Distribution: Does the Liberal Argument Hold?' and 'A Stormy Day on an Open Field: Asymmetry and Convergence in the Global Economy'",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2079961826",
+            "name": "B. Coeuré"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "3130275",
+            "name": "M. Kawai"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8cd0a20d3a5878e436a6f9fc862dabe92ddba826",
+        "externalIds": {
+          "MAG": "3014523797",
+          "CorpusId": 222478308
+        },
+        "title": "Lending to Lower-income Households : Remarks before the National Community Reinvestment Coalition 11th Annual Conference, Washington, D.C.",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a836284fea87da58bc642e36adce931342f59bc3",
+        "externalIds": {
+          "MAG": "3022666061",
+          "CorpusId": 233113100
+        },
+        "title": "Macroeconomic Policy in Recessions -- and Other Times : Remarks at the Conference on Combating Recessions, Ford School of Public Policy , University of Michigan, Ann Arbor, Michigan",
+        "year": 2002,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f9042d5928df4c35534b4b88e129fa611bf336b1",
+        "externalIds": {
+          "MAG": "632622049",
+          "CorpusId": 166637689
+        },
+        "title": "INFRASTRUCTURE INVESTMENT: A REVIEW ESSAY. IN: TRANSPORT INFRASTRUCTURE",
+        "year": 2002,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1d5684b13733394d0c2bb91be98cb624da7d1350",
+        "externalIds": {
+          "MAG": "1519444604",
+          "CorpusId": 166372916
+        },
+        "title": "Research in the policy process",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "22c425f628f2e5c4d6a00d8a03e248493dbed02e",
+        "externalIds": {
+          "MAG": "2132391251",
+          "DOI": "10.2139/SSRN.281682",
+          "CorpusId": 154786268
+        },
+        "title": "Social Security: Can the Promise Be Kept?",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2139/SSRN.281682?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/SSRN.281682, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3ecd71c55d9a4b179c7bc26285c48d6e2ea5944a",
+        "externalIds": {
+          "CorpusId": 249878608
+        },
+        "title": "Edward M Gramlich: Asset prices and monetary policy (Central Bank Articles and Speeches)",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4863e3aca50e84e54c44c55ca8f4e7b24ce1e4a6",
+        "externalIds": {
+          "MAG": "3017906555",
+          "CorpusId": 232902735
+        },
+        "title": "Research in the Policy Process : Remarks at the Community Affairs Research Conference of the Federal Reserve System, Washington, D.C.",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5f9341abe838c8580b8af6d0a119b6ccd80f952b",
+        "externalIds": {
+          "MAG": "186522979",
+          "CorpusId": 150969260
+        },
+        "title": "The Goals of Social Security Reform",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "83d173d72cdc632170e11cebd9f2d777ff653a1a",
+        "externalIds": {
+          "MAG": "3022515578",
+          "CorpusId": 238159973
+        },
+        "title": "National Saving and Treasury Debt : Remarks before the American Bankers Association, Stonier Memorial Address, Washington, D.C.",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "99bd516bebc1acf93c0d0e2265814a7ecd94fbcc",
+        "externalIds": {
+          "MAG": "3087032454",
+          "CorpusId": 227905399
+        },
+        "title": "Preparing for CRA 2002 : Remarks at the CRA and Fair Lending Colloquium, Boston, Massachusetts",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fffa8913f4a392fc2903cbf024662029daf8c816",
+        "externalIds": {
+          "MAG": "3025290956",
+          "CorpusId": 227936053
+        },
+        "title": "Saving by Low- and Moderate-income Households : Remarks at the National Savings Forum, Washington, D.C.",
+        "year": 2001,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1f8be1fc36b0d2dbc1d1806d8161c6266d2dcf45",
+        "externalIds": {
+          "MAG": "1602655048",
+          "CorpusId": 166556312
+        },
+        "title": "Statement to Congress, May 24, 2000 (predatory lending practices)",
+        "year": 2000,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a91cea1670b68c54c4fb839c7b563b7364953d1a",
+        "externalIds": {
+          "CorpusId": 2379631
+        },
+        "title": "Mr Gramlich focuses on inflation targeting",
+        "year": 2000,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d3ab5eecc88e59efe296e6f40d098ea8a083f634",
+        "externalIds": {
+          "MAG": "31270340",
+          "CorpusId": 141027781
+        },
+        "title": "Social Security in the 21st Century",
+        "year": 2000,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "def793f06775ce61aef4cbc2e5266a1b5951a031",
+        "externalIds": {
+          "MAG": "1529376975",
+          "DOI": "10.2139/ssrn.262016",
+          "CorpusId": 12887399
+        },
+        "title": "Fiscal Federalism and European Integration: Implications for Fiscal and Monetary Policies",
+        "year": 2000,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "http://www.federalreserve.gov/pubs/ifdp/2000/694/ifdp694.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2139/ssrn.262016?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/ssrn.262016, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "2057008293",
+            "name": "P. R. Wood"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "eb381d2182956510e4e10c501eef9a34a26bf39e",
+        "externalIds": {
+          "MAG": "3019805938",
+          "CorpusId": 227456164
+        },
+        "title": "Subprime Lending, Predatory Lending : Remarks at the Federal Reserve Bank of Philadelphia Community and Consumer Affairs Department Conference on Predatory Lending, Philadelphia, Pennsylvania",
+        "year": 2000,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "064e5d1974d7c067d30d6e73806ffa27e8181763",
+        "externalIds": {
+          "MAG": "3013366884",
+          "CorpusId": 153541812
+        },
+        "title": "A stabilization policy strategy: remarks before the Wharton Public Policy Forum Series, Philadelphia, Pennsylvania, April 22, 1999",
+        "year": 1999,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "126d515196fa5c52d11f8c59cdde62b23b761158",
+        "externalIds": {
+          "MAG": "1590474765",
+          "CorpusId": 166770342
+        },
+        "title": "Statement to Congress, July 21, 1999 (financial privacy issues)",
+        "year": 1999,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2a51da460d3b98677f89a948a9b171ee31b37859",
+        "externalIds": {
+          "MAG": "3005275477",
+          "CorpusId": 228579559
+        },
+        "title": "The Budget Surplus and Social Security : Testimony before the Committee on Finance, U.S. Senate",
+        "year": 1999,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "39e6cf0ddc7233725807c021228d8232a560522e",
+        "externalIds": {
+          "MAG": "1505543444",
+          "CorpusId": 159320557
+        },
+        "title": "Statement to Congress, February 23, 1999 (Social Security reform)",
+        "year": 1999,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "511fadb814493bd2fe2eca8a406a18d83e458f1c",
+        "externalIds": {
+          "MAG": "2049279390",
+          "DOI": "10.2307/3330924",
+          "CorpusId": 154701406
+        },
+        "title": "Financing federal systems : the selected essays of Edward M. Gramlich",
+        "year": 1999,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/3330924?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/3330924, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6788efb1c3f56109f75baf3a29dd7db1d27ecf1d",
+        "externalIds": {
+          "MAG": "1997807861",
+          "DOI": "10.1006/REDY.1999.0064",
+          "CorpusId": 153826630
+        },
+        "title": "Social Security Liabilities",
+        "year": 1999,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1006/REDY.1999.0064?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1006/REDY.1999.0064, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7ec1884d6f75c6862632ddb4e4850a4fbe074b1b",
+        "externalIds": {
+          "MAG": "3022563361",
+          "CorpusId": 223311336
+        },
+        "title": "A Policy in Lampman's Tradition: the Community Reinvestment Act : Remarks at the Second Annual Robert J. Lampman Memorial Lecture, University of Wisconsin, Madison",
+        "year": 1999,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "84f56cb6e1bbcb4feef4cdb7c8c132966b4c4169",
+        "externalIds": {
+          "MAG": "3017094900",
+          "CorpusId": 223900407
+        },
+        "title": "Small Business Access to Capital and Credit : Remarks at the Federal Reserve System Research Conference on Business Access to Capital and Credit, Arlington, Virginia",
+        "year": 1999,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8c025cfe056916a7314747a477e3d1f7d650e54c",
+        "externalIds": {
+          "MAG": "107137604",
+          "CorpusId": 166283186
+        },
+        "title": "Small business access to capital and credit",
+        "year": 1999,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "93dffb4f49f5ea3b02e84b2838c767d453c74341",
+        "externalIds": {
+          "MAG": "3022244345",
+          "CorpusId": 222959115
+        },
+        "title": "Testimony before the Committee on Banking, Housing and Urban Affairs, U.S. Senate : On H.R. 3150, the Bankruptcy Reform Act of 1998",
+        "year": 1999,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "aeb9c5b76a290ec0708a0133f879082a251bc7dc",
+        "externalIds": {
+          "MAG": "1544420653",
+          "CorpusId": 152847275
+        },
+        "title": "Statement to Congress, March 25, 1999 (currency collateral, financial netting and consumer issue raised by the Conference Report on the Bankruptcy Reform Act of 1998)",
+        "year": 1999,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4f082c8ff31761ef81cfe0a0a92453038b85da1",
+        "externalIds": {
+          "MAG": "3019251448",
+          "CorpusId": 227745407
+        },
+        "title": "Remarks before the Electronic Payment Symposium, University of Michigan, Ann Arbor, Michigan",
+        "year": 1999,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2bcbfea385f75efd4773dda85bda157d683ddd8a",
+        "externalIds": {
+          "MAG": "2889417764",
+          "CorpusId": 186355641
+        },
+        "title": "Statements to the Congress",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "302b810d95b1acfa491879ebf82d3a39819bf312",
+        "externalIds": {
+          "MAG": "2093900040",
+          "DOI": "10.3998/mpub.10990",
+          "CorpusId": 154984654
+        },
+        "title": "Is it time to reform social security",
+        "year": 1998,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "https://doi.org/10.3998/mpub.10990",
+          "status": "HYBRID",
+          "license": "CCBY",
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3998/mpub.10990?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3998/mpub.10990, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": "Mending, but not ending, social security -- Social security in the twentieth century -- Social security in the twenty-first century -- The goals of reform -- New approaches -- Looking outward."
+      },
+      {
+        "paperId": "316638822e8a6d0535e56f329a3f4e6623a3d5c2",
+        "externalIds": {
+          "MAG": "1585339717",
+          "CorpusId": 159650990
+        },
+        "title": "Statement to Congress, September 9, 1998, (Social Security reform)",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3bbeeb68f6d11708d455885e733292b851c5404f",
+        "externalIds": {
+          "MAG": "1504158670",
+          "DOI": "10.20955/R.80.7-10",
+          "CorpusId": 152826708
+        },
+        "title": "Mending but not ending Social Security: the individual accounts plan",
+        "year": 1998,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "https://files.stlouisfed.org/research/publications/review/98/03/9803eg.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.20955/R.80.7-10?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.20955/R.80.7-10, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4b6b44c4d603453220309bee739b72ffb9fda3fc",
+        "externalIds": {
+          "MAG": "3022818322",
+          "CorpusId": 222644553
+        },
+        "title": "Social Security Reform : Testimony before the Committee on Finance, U.S. Senate",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5aa556b7f78c1723cee9368cd5c789710f836089",
+        "externalIds": {
+          "MAG": "3020202074",
+          "CorpusId": 237086141
+        },
+        "title": "Statement before the Subcommittee on Social Security, Committee on Ways and Means, U.S. House of Representatives",
+        "year": 1998,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "72e21ed17ea9e34f72b12708fa2000da9ac51626",
+        "externalIds": {
+          "MAG": "1606525522",
+          "CorpusId": 153505926
+        },
+        "title": "Statement to Congress, April 29, 1998, (improving the consumer price index)",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "88157882b17bf9528246b48923c4a518f43b3b78",
+        "externalIds": {
+          "MAG": "1510466025",
+          "CorpusId": 166798559
+        },
+        "title": "Statement to Congress, July 17, 1998 and July 22, 1998, (possible reforms to the Truth in Lending Act and the Real Estate Procedures Act)",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b2c3dc55e790276d94c46199c53cf67145031663",
+        "externalIds": {
+          "MAG": "1582463711",
+          "CorpusId": 159620983
+        },
+        "title": "Statement to Congress, June 3, 1998, (Social Security reform)",
+        "year": 1998,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b5230a214bbcdcb0d4ffcca126c72334286b5449",
+        "externalIds": {
+          "MAG": "597983619",
+          "CorpusId": 210677092
+        },
+        "title": "The Government We Deserve: Responsive Democracy and Changing Expectations",
+        "year": 1998,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "153823595",
+            "name": "C. E. Steuerle"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "69366121",
+            "name": "D. Nightingale"
+          },
+          {
+            "authorId": "7025631",
+            "name": "H. Heclo"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8551a6e3bfefa56fcca68e1342aaa563096dfd2f",
+        "externalIds": {
+          "MAG": "2231829975",
+          "DOI": "10.1177/056943459704100103",
+          "CorpusId": 155552209
+        },
+        "title": "Reflections of a Policy Economist",
+        "year": 1997,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1177/056943459704100103?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/056943459704100103, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b6f97d81f1ab9e887cde7a004f0baea13f3c7fca",
+        "externalIds": {
+          "MAG": "2510475620",
+          "DOI": "10.4337/9781035303557",
+          "CorpusId": 157582502
+        },
+        "title": "Financing federal systems",
+        "year": 1997,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4337/9781035303557?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4337/9781035303557, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": "Financing Federal Systems provides a comprehensive selection of Edward M. Gramlich’s essays, which have made a major contribution to public finance and macroeconomics over three decades."
+      },
+      {
+        "paperId": "b7db72c53078b854dd7abb7330e9ac3fb2277fe4",
+        "externalIds": {
+          "MAG": "1487708506",
+          "CorpusId": 152890602
+        },
+        "title": "Address: the future outlook for Social Security",
+        "year": 1997,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5fa4427bc1d002bb8a0302ed85d4412bf3ebe5b1",
+        "externalIds": {
+          "MAG": "2167699577",
+          "DOI": "10.1257/JEP.10.3.55",
+          "CorpusId": 154974943
+        },
+        "title": "Different Approaches for Dealing with Social Security",
+        "year": 1996,
+        "citationCount": 86,
+        "openAccessPdf": {
+          "url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.10.3.55",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1257/JEP.10.3.55?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1257/JEP.10.3.55, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9194aa284d43ddce8a3d1ddd9973e7b34a340870",
+        "externalIds": {
+          "MAG": "2888535837",
+          "CorpusId": 169082225
+        },
+        "title": "Reforming Social Security",
+        "year": 1995,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a5c3564e58f306304090a8b1e59e7ed19b5f1327",
+        "externalIds": {
+          "MAG": "1578245427",
+          "CorpusId": 154263340
+        },
+        "title": "Michigan's Recent School Finance Reforms: A Preliminary Report",
+        "year": 1995,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2289121",
+            "name": "P. Courant"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "152381447",
+            "name": "S. Loeb"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ae4e07b4b3f9052b35d046e348c4e75e482c98ba",
+        "externalIds": {
+          "MAG": "2025981785",
+          "DOI": "10.1111/J.1468-246X.1995.TB00423.X",
+          "CorpusId": 153861132
+        },
+        "title": "Reconciling economic priorities and income maintenance: The case of the United States",
+        "year": 1995,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/J.1468-246X.1995.TB00423.X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/J.1468-246X.1995.TB00423.X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e92765c6a35b19c09f57131e189a6fc853dd3176",
+        "externalIds": {
+          "MAG": "2488063014",
+          "DOI": "10.1017/CBO9780511625725.009",
+          "CorpusId": 156153726
+        },
+        "title": "Modern Political Economy: The politics and economics of budget deficit control: policy questions and research questions",
+        "year": 1995,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/CBO9780511625725.009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/CBO9780511625725.009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "80fa1c93cb4b7d188d8fce5f38a90283dff82f06",
+        "externalIds": {
+          "MAG": "1553647189",
+          "CorpusId": 152310966
+        },
+        "title": "Infrastructure Investment: A Review Essay",
+        "year": 1994,
+        "citationCount": 1691,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ffc1437827735fbf80647f8076270a3032044522",
+        "externalIds": {
+          "MAG": "2025374702",
+          "DOI": "10.1016/1062-9769(94)90008-6",
+          "CorpusId": 54194263
+        },
+        "title": "A natural experiment in styles of capitalism: Professional sports",
+        "year": 1994,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/31460/1/0000382.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/1062-9769(94)90008-6?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/1062-9769(94)90008-6, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "007ee4df4b3c676af872e15cba1bcedd38966b51",
+        "externalIds": {
+          "MAG": "2072061840",
+          "DOI": "10.1080/00220485.1993.10844774",
+          "CorpusId": 144645424
+        },
+        "title": "Measuring Teaching Performance",
+        "year": 1993,
+        "citationCount": 53,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1080/00220485.1993.10844774?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/00220485.1993.10844774, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "116656735",
+            "name": "Glen A. Greenlee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b34ef48567d5c880f67635fd38a7191a593020d4",
+        "externalIds": {
+          "MAG": "2138733283",
+          "DOI": "10.2307/3325463",
+          "CorpusId": 154537872
+        },
+        "title": "Comment on “state responses to the TRA86 revenue windfalls: A new test of the flypaper effect”",
+        "year": 1993,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/3325463?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/3325463, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "114110955",
+            "name": "J. Brandl"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d3a20e19a5a4f7d024546d73b8ca2fcd1248ac00",
+        "externalIds": {
+          "MAG": "2114214861",
+          "DOI": "10.1086/NTJ41789012",
+          "CorpusId": 53584026
+        },
+        "title": "A POLICYMAKER'S GUIDE TO FISCAL DECENTRALIZATION",
+        "year": 1993,
+        "citationCount": 78,
+        "openAccessPdf": {
+          "url": "https://www.ntanet.org/NTJ/46/2/ntj-v46n02p229-35-policymaker-guide-fiscal-decentralization.pdf",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41789012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41789012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2a6ae33f4eb4826a7b1886cac0d2e4056bb4d2f4",
+        "externalIds": {
+          "MAG": "2048282731",
+          "DOI": "10.1257/JEP.6.2.3",
+          "CorpusId": 154405267
+        },
+        "title": "Distinguished Lecture on Economics in Government Setting National Priorities: 1992",
+        "year": 1992,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.6.2.3",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1257/JEP.6.2.3?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1257/JEP.6.2.3, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a418694feacc1c54a99a247d833242efee3a5dda",
+        "externalIds": {
+          "MAG": "560032432",
+          "DOI": "10.1007/978-1-4615-4014-4_8",
+          "CorpusId": 152714687
+        },
+        "title": "The Third Deficit: The Shortfall in Public Investment",
+        "year": 1992,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/978-1-4615-4014-4_8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/978-1-4615-4014-4_8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c4715c9d9119b311da88ed8d6ea461907810c939",
+        "externalIds": {
+          "MAG": "2119272423",
+          "DOI": "10.2307/3325368",
+          "CorpusId": 154876083
+        },
+        "title": "Moving into and out of poor urban areas",
+        "year": 1992,
+        "citationCount": 116,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/3325368?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/3325368, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "13045663",
+            "name": "D. Laren"
+          },
+          {
+            "authorId": "113510396",
+            "name": "N. Sealand"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "716c9ba178c770c23618fe244360256fe72efe3f",
+        "externalIds": {
+          "MAG": "2160023580",
+          "DOI": "10.1037/0021-9010.76.2.213",
+          "CorpusId": 34339100,
+          "PubMed": "1905293"
+        },
+        "title": "Long-term follow-up and benefit-cost analysis of the Jobs Program: a preventive intervention for the unemployed.",
+        "year": 1991,
+        "citationCount": 190,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1037/0021-9010.76.2.213?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1037/0021-9010.76.2.213, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1910043",
+            "name": "A. Vinokur"
+          },
+          {
+            "authorId": "5143054",
+            "name": "M. Ryn"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "143809316",
+            "name": "R. Price"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e1c601b8a1e0a0cc824063877247010bf36392e5",
+        "externalIds": {
+          "MAG": "2007608129",
+          "DOI": "10.2307/2534593",
+          "CorpusId": 153378295
+        },
+        "title": "The 1991 State and Local Fiscal Crisis",
+        "year": 1991,
+        "citationCount": 49,
+        "openAccessPdf": {
+          "url": "https://www.brookings.edu/wp-content/uploads/1991/06/1991b_bpea_gramlich_gordon.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2534593?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2534593, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "21b2010ea4fa950f0132bb38f7867259fef614c8",
+        "externalIds": {
+          "MAG": "1505386266",
+          "CorpusId": 16269312
+        },
+        "title": "How Should Public Infrastructure Be Financed",
+        "year": 1990,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "62c8d336f1aa69ea3d216960be23c058e2ad076b",
+        "externalIds": {
+          "MAG": "1572101123",
+          "CorpusId": 153982709
+        },
+        "title": "A guide to benefit-cost analysis",
+        "year": 1990,
+        "citationCount": 189,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6a2f63da8fa88eb33ce853268c01188cfad2d5e1",
+        "externalIds": {
+          "MAG": "1539213613",
+          "CorpusId": 153253244
+        },
+        "title": "U.S. Federal Budget Deficits and Gramm-Rudman-Hollings",
+        "year": 1990,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8d51dca0cc0950537181121598ffc237e17d0632",
+        "externalIds": {
+          "MAG": "1597583205",
+          "DOI": "10.2307/145758",
+          "CorpusId": 142891489
+        },
+        "title": "Review: Social Science Research and Policy",
+        "year": 1990,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/145758?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/145758, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3833091",
+            "name": "H. Aaron"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "4404412",
+            "name": "E. Hanushek"
+          },
+          {
+            "authorId": "2246165",
+            "name": "J. Heckman"
+          },
+          {
+            "authorId": "91102738",
+            "name": "A. Wildavsky"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1d8ce0f5aa94bd1a707200afed2301137a7980f9",
+        "externalIds": {
+          "MAG": "2086023765",
+          "DOI": "10.1257/JEP.3.2.23",
+          "CorpusId": 154746093
+        },
+        "title": "Budget Deficits and National Saving: Are Politicians Exogenous?",
+        "year": 1989,
+        "citationCount": 54,
+        "openAccessPdf": {
+          "url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.3.2.23",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1257/JEP.3.2.23?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1257/JEP.3.2.23, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "39a76da8021ac0c74f888e06f7a91763f26c6e2f",
+        "externalIds": {
+          "MAG": "1583253699",
+          "CorpusId": 153828510
+        },
+        "title": "Deficit Reduction and Income Redistribution",
+        "year": 1989,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "46615870",
+            "name": "Richard A. Kasten"
+          },
+          {
+            "authorId": "98094804",
+            "name": "F. Sammartino"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "90f7580cd34036a0b83be3294f64a5a12c403ada",
+        "externalIds": {
+          "MAG": "1606226124",
+          "DOI": "10.2307/3324944",
+          "CorpusId": 270717501
+        },
+        "title": "Understanding United States government growth: An empirical analysis of postwar data, by William D. Berry and David Lowery. New York: Praeger, 1987, 213 pp. cloth",
+        "year": 1989,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/3324944?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/3324944, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "a1ba775f86146e7b245988c7e973561fbb4586fd",
+        "externalIds": {
+          "MAG": "2993970473",
+          "CorpusId": 222241632
+        },
+        "title": "Economists' View of the Welfare System",
+        "year": 1989,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7ae14b7da8f18a650d181414edec98636fc4e662",
+        "externalIds": {
+          "MAG": "2096380138",
+          "DOI": "10.2307/3324853",
+          "CorpusId": 154451212
+        },
+        "title": "Cooperation and competition in public welfare policies",
+        "year": 1987,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/3324853?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/3324853, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "cf82b4a2c0cf5d631c1eae7c99e4eb148fb0c66d",
+        "externalIds": {
+          "MAG": "2567517861",
+          "CorpusId": 79279702
+        },
+        "title": "White House Conference on Library and Information Services (1987-1988): Report 09",
+        "year": 1987,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "db71d42b69515a2253f42c694742e7ea27de4d83",
+        "externalIds": {
+          "DOI": "10.1086/NTJ41788670",
+          "CorpusId": 232211140
+        },
+        "title": "FEDERALISM AND FEDERAL DEFICIT REDUCTION",
+        "year": 1987,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41788670?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41788670, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3dbce740efd1c27c20e3481f202574956fa5b450",
+        "externalIds": {
+          "MAG": "2077142970",
+          "DOI": "10.1016/0272-7757(86)90159-7",
+          "CorpusId": 154585334
+        },
+        "title": "Evaluation of Education Projects: the Case of the Perry Preschool Program",
+        "year": 1986,
+        "citationCount": 27,
+        "openAccessPdf": {
+          "url": "http://deepblue.lib.umich.edu/bitstream/2027.42/26317/1/0000404.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0272-7757(86)90159-7?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0272-7757(86)90159-7, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "74e272013c4c4d5b6a6bbeb716d720cca08b4fde",
+        "externalIds": {
+          "DOI": "10.1086/NTJ41792106",
+          "CorpusId": 232211421
+        },
+        "title": "THE DEDUCTIBILITY OF STATE AND LOCAL TAXES",
+        "year": 1985,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41792106?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41792106, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e16c796340d23fd13caa28eb386c9d7b906a6c49",
+        "externalIds": {
+          "MAG": "573303230",
+          "CorpusId": 152968692
+        },
+        "title": "Control of local government",
+        "year": 1985,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "97859859",
+            "name": "B. Ysander"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0417e35d0fc9f90e404631b318204f827d343c30",
+        "externalIds": {
+          "MAG": "1599722154",
+          "DOI": "10.2307/145944",
+          "CorpusId": 153692729
+        },
+        "title": "Migration and Income Redistribution Responsibilities",
+        "year": 1984,
+        "citationCount": 187,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/145944?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/145944, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "13045663",
+            "name": "D. Laren"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "551715affba8541b17d54fe48e93c7ffac34fba6",
+        "externalIds": {
+          "MAG": "2073144302",
+          "DOI": "10.2307/1992397",
+          "CorpusId": 154590613
+        },
+        "title": "Models of Inflation Expectations Formation: A Comparison of Household and Economist Forecasts",
+        "year": 1983,
+        "citationCount": 162,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/1992397?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/1992397, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "69475b778b0050fd73ea23fdfacb0664a0a15a55",
+        "externalIds": {
+          "MAG": "570924552",
+          "CorpusId": 153179348
+        },
+        "title": "Excessive Government Spending in the U.S.: Fact and Theories",
+        "year": 1983,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2c60cd1e836b1fa246f8d4a2eeeff4881b321f32",
+        "externalIds": {
+          "MAG": "2047358232",
+          "DOI": "10.1086/261073",
+          "CorpusId": 154667931
+        },
+        "title": "Micro Estimates of Public Spending Demand Functions and Tests of the Tiebout and Median-Voter Hypotheses",
+        "year": 1982,
+        "citationCount": 280,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/261073?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/261073, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "66865765",
+            "name": "D. Rubinfeld"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7a50800f4ec5fdae60c619f609f5bad5136150cc",
+        "externalIds": {
+          "MAG": "1991258743",
+          "DOI": "10.2307/3324780",
+          "CorpusId": 153382284
+        },
+        "title": "Voting on Public Spending: Differences between Public Employees, Transfer Recipients, and Private Workers",
+        "year": 1982,
+        "citationCount": 34,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/3324780?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/3324780, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "66865765",
+            "name": "D. Rubinfeld"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ce112d753c1379b240b973fbf2babc51f5200fd9",
+        "externalIds": {
+          "MAG": "2022043711",
+          "DOI": "10.2307/2534335",
+          "CorpusId": 153749953
+        },
+        "title": "An Econometric Examination of the New Federalism",
+        "year": 1982,
+        "citationCount": 57,
+        "openAccessPdf": {
+          "url": "https://www.brookings.edu/wp-content/uploads/1982/06/1982b_bpea_gramlich_aaron_lovell.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2534335?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2534335, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f2184bf1877d6face44d6a75d6be24e5c3c1f9b7",
+        "externalIds": {
+          "MAG": "2728994431",
+          "DOI": "10.1086/NTJ41862355",
+          "CorpusId": 157609589
+        },
+        "title": "WHY VOTERS TURN OUT FOR TAX LIMITATION VOTES",
+        "year": 1981,
+        "citationCount": 14,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41862355?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41862355, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "66865765",
+            "name": "D. Rubinfeld"
+          },
+          {
+            "authorId": "2001035710",
+            "name": "Deborah A. Swift"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f5552c6bac8306cf84977b4d294d2c26c489277d",
+        "externalIds": {
+          "MAG": "1968348873",
+          "DOI": "10.2307/3324388",
+          "CorpusId": 167546465
+        },
+        "title": "Benefit-cost analysis of government programs",
+        "year": 1981,
+        "citationCount": 151,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/3324388?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/3324388, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "7b07e86e2b1af04cc4882d94c89b77b02506efee",
+        "externalIds": {
+          "MAG": "2270679645",
+          "CorpusId": 155969510
+        },
+        "title": "Relief Work and Grant Displacement in Sweden",
+        "year": 1980,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "97859859",
+            "name": "B. Ysander"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "ee4baefedc0fbdcec811da9e75088ccc183fede3",
+        "externalIds": {
+          "MAG": "2531917954",
+          "DOI": "10.1086/NTJ41862280",
+          "CorpusId": 157472123
+        },
+        "title": "WHY VOTERS SUPPORT TAX LIMITATION AMENDMENTS: THE MICHIGAN CASE",
+        "year": 1980,
+        "citationCount": 123,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41862280?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41862280, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2289121",
+            "name": "P. Courant"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "66865765",
+            "name": "D. Rubinfeld"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0d4d94b033e78db639d481d4ebfe28ddd9a755e7",
+        "externalIds": {
+          "MAG": "2796859445",
+          "DOI": "10.2307/1174080",
+          "CorpusId": 187352328
+        },
+        "title": "Monetary and Fiscal Policies",
+        "year": 1979,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/1174080?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/1174080, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "0ef643190a8d408b7bd365611b976b929745333e",
+        "externalIds": {
+          "MAG": "1580509911",
+          "CorpusId": 153926858
+        },
+        "title": "Stimulating the Macro Economy Through State and Local Governments",
+        "year": 1979,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "20c86076d71fde5d9a3da9c826cbd2e0f0eb6c02",
+        "externalIds": {
+          "MAG": "2090373509",
+          "DOI": "10.2307/2534306",
+          "CorpusId": 154644056
+        },
+        "title": "Macro Policy Responses to Price Shocks",
+        "year": 1979,
+        "citationCount": 52,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2534306?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2534306, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "98deed961e19efcf7a94157128096620140e83da",
+        "externalIds": {
+          "MAG": "1538789325",
+          "DOI": "10.2307/145574",
+          "CorpusId": 153004608
+        },
+        "title": "A Procedure for Evaluating Income Distribution Policies",
+        "year": 1979,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/145574?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/145574, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "7672783",
+            "name": "M. Wolkoff"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "be02810c9d1a767fda1fd61d0e0b6c919ffca7b6",
+        "externalIds": {
+          "MAG": "2603425490",
+          "DOI": "10.1086/NTJ41863166",
+          "CorpusId": 157898945
+        },
+        "title": "TAX LIMITATION AND THE DEMAND FOR PUBLIC SERVICES IN MICHIGAN",
+        "year": 1979,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41863166?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41863166, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2289121",
+            "name": "P. Courant"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "66865765",
+            "name": "D. Rubinfeld"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c5b6b5e9b5bc64d8a1b2014400c79924928128db",
+        "externalIds": {
+          "MAG": "612379846",
+          "CorpusId": 152934980
+        },
+        "title": "State and local budget surpluses and the effect of Federal macroeconomic policies : a study",
+        "year": 1979,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "118806324",
+            "name": "Intergovernmental Policy"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e2d889a122236cc3d38f9430679edebab5499349",
+        "externalIds": {
+          "MAG": "1524890077",
+          "CorpusId": 152964809
+        },
+        "title": "Public Employee Market Power and the Level of Government Spending",
+        "year": 1979,
+        "citationCount": 158,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2289121",
+            "name": "P. Courant"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "66865765",
+            "name": "D. Rubinfeld"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "6b0a589b2c7469e71b69ad0c30b6ff1cd36221ca",
+        "externalIds": {
+          "MAG": "2061861737",
+          "DOI": "10.2307/2534365",
+          "CorpusId": 154547482
+        },
+        "title": "State and Local Budgets the Day after It Rained: Why Is the Surplus So High?",
+        "year": 1978,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "https://www.brookings.edu/wp-content/uploads/1978/01/1978a_bpea_gramlich_hall_wachter_vonfurstenberg_okun_hymans_poole_sims.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2534365?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2534365, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "13be0e0baed83624fcc27450b7d4f6ff520919f5",
+        "externalIds": {
+          "MAG": "3013385905",
+          "CorpusId": 150545515
+        },
+        "title": "Intergovernmental grants: a review of the empirical literature",
+        "year": 1977,
+        "citationCount": 427,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "69a877c42425ba59612ea7f4eaa0235729d27bb1",
+        "externalIds": {
+          "MAG": "1968180081",
+          "DOI": "10.2307/2534380",
+          "CorpusId": 153810293
+        },
+        "title": "Impact of Minimum Wages on Other Wages, Employment, and Family Incomes",
+        "year": 1976,
+        "citationCount": 312,
+        "openAccessPdf": {
+          "url": "https://www.brookings.edu/wp-content/uploads/1976/06/1976b_bpea_gramlich_flanagan_wachter.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2534380?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2534380, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "bcbe79cee8496300967c992030162f1b377e74cd",
+        "externalIds": {
+          "MAG": "1577250829",
+          "CorpusId": 153785188
+        },
+        "title": "The New York City Fiscal Crisis: What Happened and What Is to Be Done?",
+        "year": 1976,
+        "citationCount": 64,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4b09744b296f2a1cace969418daee91deb42a250",
+        "externalIds": {
+          "MAG": "157112506",
+          "CorpusId": 150471192
+        },
+        "title": "Educational Performance Contracting. An Evaluation of an Experiment.",
+        "year": 1975,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "118858691",
+            "name": "P. Koshel"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "86e99a5ee5bdcbb8809ed4ba2ecb87198b47a693",
+        "externalIds": {
+          "MAG": "2088107559",
+          "DOI": "10.2307/2534064",
+          "CorpusId": 154370585
+        },
+        "title": "The Optimal Timing of Unemployment in a Recession",
+        "year": 1975,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "https://www.brookings.edu/wp-content/uploads/1975/01/1975a_bpea_gramlich.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2534064?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2534064, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "d577049474e9e2250badda2660b98862c9b8c57e",
+        "externalIds": {
+          "MAG": "3021542461",
+          "DOI": "10.1016/B978-0-12-756850-8.50011-8",
+          "CorpusId": 152733476
+        },
+        "title": "IS REAL-WORLD EXPERIMENTATION POSSIBLE? THE CASE OF EDUCATIONAL PERFORMANCE CONTRACTING",
+        "year": 1975,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/B978-0-12-756850-8.50011-8?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/B978-0-12-756850-8.50011-8, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "118858691",
+            "name": "P. Koshel"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "e3e53c5844f75ecfd1f14f0c234f31ef257dc25a",
+        "externalIds": {
+          "MAG": "563101879",
+          "CorpusId": 166556368
+        },
+        "title": "Educational performance contracting",
+        "year": 1975,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "118858691",
+            "name": "P. Koshel"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3981a92c73dd55f6c7154d90c77cf7aea02caffd",
+        "externalIds": {
+          "MAG": "2047503105",
+          "DOI": "10.2307/2534189",
+          "CorpusId": 154773070
+        },
+        "title": "The Distributional Effects of Higher Unemployment",
+        "year": 1974,
+        "citationCount": 51,
+        "openAccessPdf": {
+          "url": "https://www.brookings.edu/wp-content/uploads/1974/06/1974b_bpea_gramlich.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2534189?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2534189, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "80134b13e2cd219518b8384380b33bbd8505c491",
+        "externalIds": {
+          "MAG": "2058216919",
+          "DOI": "10.2307/1991522",
+          "CorpusId": 154717639
+        },
+        "title": "Setting national priorities;: The 1975 budget",
+        "year": 1974,
+        "citationCount": 22,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/1991522?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/1991522, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "108139135",
+            "name": "Barry M. Blechman"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "153165488",
+            "name": "R. W. Hartman"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "05a7b616cb74594c0c136842ad7809be105d90aa",
+        "externalIds": {
+          "MAG": "1987261148",
+          "DOI": "10.2307/2534084",
+          "CorpusId": 145044550
+        },
+        "title": "State and Local Fiscal Behavior and Federal Grant Policy",
+        "year": 1973,
+        "citationCount": 221,
+        "openAccessPdf": {
+          "url": "https://www.brookings.edu/wp-content/uploads/1973/01/1973a_bpea_gramlich_galper_goldfeld_mcguire.pdf",
+          "status": "GREEN",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2534084?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2534084, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "118934008",
+            "name": "Harvy Galper"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "c432b86d1cf12ecbd2bc93ee57d43cd6a23c424f",
+        "externalIds": {
+          "MAG": "638428881",
+          "DOI": "10.2307/144704",
+          "CorpusId": 152321328
+        },
+        "title": "A Statistical Analysis of the O E O Experiment in Educational Performance Contracting",
+        "year": 1973,
+        "citationCount": 8,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/144704?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/144704, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "5162354",
+            "name": "I. Garfinkel"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "2be0d02c0b06f1bd6465e11f100a64b2ded9ca67",
+        "externalIds": {
+          "MAG": "640448240",
+          "CorpusId": 152394716
+        },
+        "title": "Savings deposits, mortgages, and housing;: Studies for the Federal Reserve-MIT-Penn economic model",
+        "year": 1972,
+        "citationCount": 13,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "46239590",
+            "name": "Dwight M. Jaffee"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "32af1e188ec1a91ad900425d355df18b91ea78dd",
+        "externalIds": {
+          "DOI": "10.1086/NTJ41791784",
+          "CorpusId": 232213174
+        },
+        "title": "A COMMENT ON O'BRIEN'S \"GRANTS-IN-AID\"",
+        "year": 1972,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41791784?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41791784, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4a4903616d27220b6d033580e98505c2edc5fa7e",
+        "externalIds": {
+          "MAG": "2333167835",
+          "DOI": "10.2307/2978876",
+          "CorpusId": 156575088
+        },
+        "title": "The Business Cycle Today.",
+        "year": 1972,
+        "citationCount": 17,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2978876?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2978876, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "70636774",
+            "name": "V. Zarnowitz"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "57e760395ceb672a678c3e1a1dbd570c0fe8cff2",
+        "externalIds": {
+          "MAG": "1991839108",
+          "DOI": "10.2307/1909416",
+          "CorpusId": 153844774
+        },
+        "title": "A COMMENT ON THE CONSISTENCY OF ESTIMATING THE INVENTORY IMPACT OF DEFENSE ORDERS",
+        "year": 1972,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/1909416?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/1909416, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "118934010",
+            "name": "Harvey Galper"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "63cf829a527eff3bad47231b577bd65fb51012dc",
+        "externalIds": {
+          "MAG": "2087155405",
+          "DOI": "10.2307/1991162",
+          "CorpusId": 154816728
+        },
+        "title": "The Usefulness of Monetary and Fiscal Policy as Discretionary Stabilization Tools",
+        "year": 1971,
+        "citationCount": 63,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/1991162?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/1991162, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "66605dfa6055da7b41d857e2b7762eef75358154",
+        "externalIds": {
+          "MAG": "1526306474",
+          "DOI": "10.2307/1991160",
+          "CorpusId": 152332710
+        },
+        "title": "Comments on the Discussion of Econometric Models of the Carl Christ Paper",
+        "year": 1971,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/1991160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/1991160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "adff536649082dbcb5524d6434a79524f39933b5",
+        "externalIds": {
+          "MAG": "307911436",
+          "CorpusId": 151012078
+        },
+        "title": "The Inflation-Unemployment Tradeoff and Public Employment. Working Papers.",
+        "year": 1971,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "47349050",
+            "name": "M. C. Barth"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "337d036fe36dca613504d5d629d0f326f62f00de",
+        "externalIds": {
+          "MAG": "1527413361",
+          "CorpusId": 153243528
+        },
+        "title": "A constrained estimation approach to the demand for liquid assets",
+        "year": 1970,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "12895926",
+            "name": "J. Kalchbrenner"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9b17a1c7c70ff7ff26b5245f1e982e60b3e51180",
+        "externalIds": {
+          "MAG": "1988506253",
+          "DOI": "10.2307/2325459",
+          "CorpusId": 153984285
+        },
+        "title": "Portfolio Behavior of Financial Institutions: An Empirical Study with Implications for Monetary Policy, Interest-Rate Determination, and Financial Model-Building.",
+        "year": 1970,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2325459?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2325459, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "46775275",
+            "name": "W. Silber"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "463c71703b2b9525462d907a2dd1ff9f431d240d",
+        "externalIds": {
+          "MAG": "1565189253",
+          "CorpusId": 153378768
+        },
+        "title": "The channels of monetary policy",
+        "year": 1969,
+        "citationCount": 59,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "89889793",
+            "name": "F. Leeuw"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "980affbd0b0f7880efded64ae43bb2b007af1fe6",
+        "externalIds": {
+          "DOI": "10.1086/NTJ41792212",
+          "CorpusId": 232212493
+        },
+        "title": "A CLARIFICATION AND A CORRECTION: ALTERNATIVE FEDERAL POLICIES FOR STIMULATING STATE AND LOCAL EXPENDITURES: A COMPARISON OF THEIR EFFECTS",
+        "year": 1969,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41792212?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41792212, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9b2132af2c036a09fdcc2006831899f2b07af5ee",
+        "externalIds": {
+          "MAG": "1973308322",
+          "DOI": "10.1111/J.1540-6261.1969.TB01681.X",
+          "CorpusId": 154075859
+        },
+        "title": "The Channels of Monetary Policy: A Further Report on the Federal Reserve-M.I.T. Model",
+        "year": 1969,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/J.1540-6261.1969.TB01681.X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/J.1540-6261.1969.TB01681.X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "89889793",
+            "name": "F. Leeuw"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9b8d9bbf682f0038caa2b4b06d8c53da70591ea9",
+        "externalIds": {
+          "MAG": "1978331729",
+          "DOI": "10.2307/2525551",
+          "CorpusId": 153371912
+        },
+        "title": "State and Local Governments and Their Budget Constraint",
+        "year": 1969,
+        "citationCount": 97,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/2525551?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/2525551, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "3f13ef302088d9f459e4b44cd57ee309fd9af82b",
+        "externalIds": {
+          "MAG": "1540377013",
+          "DOI": "10.2307/1926190",
+          "CorpusId": 152721897
+        },
+        "title": "A technique for forecasting defense expenditures",
+        "year": 1968,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.2307/1926190?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2307/1926190, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "118934010",
+            "name": "Harvey Galper"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "608c613f3bca9aede402c9b8a9a571c86f90b7e9",
+        "externalIds": {
+          "DOI": "10.1086/NTJ41791587",
+          "CorpusId": 232212262
+        },
+        "title": "ALTERNATIVE FEDERAL POLICIES FOR STIMULATING STATE AND LOCAL EXPENDITURES: A COMPARISON OF THEIR EFFECTS",
+        "year": 1968,
+        "citationCount": 21,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1086/NTJ41791587?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1086/NTJ41791587, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f7e8bdebc3682708054f3d27137090c7cd89a368",
+        "externalIds": {
+          "MAG": "1525512771",
+          "CorpusId": 152662979
+        },
+        "title": "The Federal Reserve-MIT economic model",
+        "year": 1968,
+        "citationCount": 73,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "89889793",
+            "name": "F. Leeuw"
+          },
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "8d5aa778361a783c7cfc03ec41ac9763510a9f84",
+        "externalIds": {
+          "MAG": "2094927982",
+          "DOI": "10.1111/J.1540-6261.1966.TB02967.X",
+          "CorpusId": 154551107
+        },
+        "title": "THE FISCAL IMPACT OF THE FEDERAL BUDGET",
+        "year": 1966,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/J.1540-6261.1966.TB02967.X?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/J.1540-6261.1966.TB02967.X, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1a4ce293db46fc94a4bcfbeab6490217c67f744d",
+        "externalIds": {
+          "DOI": "10.1016/0303-8467(91)90090-C",
+          "CorpusId": 208794024,
+          "PubMed": "32522953"
+        },
+        "title": "Announcements",
+        "year": 1962,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "https://karger.com/drm/article-pdf/198/1/110/2642873/000018053.pdf",
+          "status": "BRONZE",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1016/0303-8467(91)90090-C?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/0303-8467(91)90090-C, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "3911127",
+            "name": "E. Gramlich"
+          },
+          {
+            "authorId": "95747865",
+            "name": "E. Cathy"
+          },
+          {
+            "authorId": "2179277490",
+            "name": "Minehan"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

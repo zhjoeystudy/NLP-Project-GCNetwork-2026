@@ -1,0 +1,1127 @@
+{
+  "name": "Yifei Zhu",
+  "author_ids": [
+    "46758486",
+    "2142420054",
+    "2324979272",
+    "2145510146"
+  ],
+  "author_data": {
+    "authorId": "46758486",
+    "name": "Yifei Zhu",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "324c6692d0bef5fcaef5787860ac312fd67d9410",
+        "externalIds": {
+          "DOI": "10.1109/tmc.2025.3555322",
+          "CorpusId": 277533146
+        },
+        "title": "Joint Adaptation for Mobile 360-Degree Video Streaming and Enhancement",
+        "year": 2025,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/tmc.2025.3555322?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/tmc.2025.3555322, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2236697129",
+            "name": "Haotian Guo"
+          },
+          {
+            "authorId": "33464842",
+            "name": "Feng Wang"
+          },
+          {
+            "authorId": "2297342293",
+            "name": "Wei Zhang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "2264291364",
+            "name": "Laizhong Cui"
+          },
+          {
+            "authorId": "2217990557",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "2262427411",
+            "name": "F. R. Yu"
+          },
+          {
+            "authorId": "2265726105",
+            "name": "Lei Zhang"
+          }
+        ],
+        "abstract": "Tile-based streaming and super resolution (SR) are two representative technologies adopted to improve bandwidth efficiency of 360° video streaming. The former allows selective downloading of contents in the user viewport by splitting the video into multiple independently decodable tiles. The latter leverages client-side computation to enhance the received video to higher quality using advanced neural network models. In this work, we propose a Collaborated Streaming and Enhancement (CSE) adaptation framework for mobile 360° videos, which integrates super resolution with tile-based streaming to optimize the user experience with dynamic bandwidth and limited computing capability. To effectively enhance the tile-based video streaming through SR, we propose to adaptively group the tiles for quality enhancement adapting to the content similarity. We also identify and address several key design issues to integrate SR into tile-based video streaming including unified video quality assessment, computational complexity model for super resolution, and buffer analysis considering the interplay between transmission and enhancement. We further formulate the quality-of-experience (QoE) maximization problem for mobile 360° video streaming and propose a rate adaptation algorithm to make the best decisions for download and for enhancement based on the Lyapunov optimization theory. Extensive evaluation results validate the superiority of our proposed approach, which demonstrates stable performance with considerable QoE improvement, while enabling a trade-off between playback smoothness and video quality."
+      },
+      {
+        "paperId": "ccb45fd53b7999e6cc5b5f8eb237ebee187abb77",
+        "externalIds": {
+          "DBLP": "journals/iotj/CenZZL24",
+          "DOI": "10.1109/JIOT.2023.3331699",
+          "CorpusId": 265136271
+        },
+        "title": "AdaDSR: Adaptive Configuration Optimization for Neural Enhanced Video Analytics Streaming",
+        "year": 2024,
+        "citationCount": 6,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/JIOT.2023.3331699?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/JIOT.2023.3331699, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2266312175",
+            "name": "Sheng Cen"
+          },
+          {
+            "authorId": "2112175756",
+            "name": "Miao Zhang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "2217990557",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": "Neural-based super-resolution (SR) has achieved great success in enhancing image or video quality, creating new opportunities for building bandwidth-efficient and high-accuracy video analytics (VAs) systems. Intuitively, with the help of SR techniques, cameras only need to send downsampled low-quality frames to the server in a canonical edge-assisted VAs framework. The server-side SR model then upscales the quality of received frames for the subsequent VAs tasks, incurring thus substantially reduced bandwidth consumption. Nonetheless, as revealed by our measurement results on real-world video clips, higher delivery quality does not necessarily lead to higher analysis accuracy. This motivates us to study the content-adaptive downsampling and upscaling ratio selection problem for VAs streaming. We propose an SR-based VAs framework, named AdaDSR that can dynamically select the optimal downsampling and upscaling ratios so that the system utility can be maximized. AdaSDR is configured to balance the tradeoffs among accuracy, network cost, and computational cost. It further leverages the temporal consistency of videos to skip trivial decisions so that the camera’s processing overhead can be reduced. Experiments on real-world video data sets demonstrate that AdaDSR can improve the average utility by 7.2%–18.4% when compared with state-of-the-art approaches under diverse video scenes."
+      },
+      {
+        "paperId": "2592a6397ef41786b27bee8ebf94f326e04e034a",
+        "externalIds": {
+          "DBLP": "conf/nossdav/Song0ZL23",
+          "DOI": "10.1145/3592473.3592566",
+          "CorpusId": 258866603
+        },
+        "title": "A Low Cost Cross-Platform Video/Image Process Framework Empowers Heterogeneous Edge Application",
+        "year": 2023,
+        "citationCount": 3,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3592473.3592566?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3592473.3592566, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49948297",
+            "name": "Danyang Song"
+          },
+          {
+            "authorId": "51505925",
+            "name": "Cong Zhang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": "Recently, video/image intelligent analytics has been widely used in industrial Artificial Intelligence (AI) applications, such as defect detection, face recognition, and security monitoring. To provide better applicability and compatibility in such applications, the embedded AI models must be developed, compiled, and deployed under different development frameworks, such as cuDNN, RKNN, etc. Unfortunately, these frameworks are supported by various Graphic Processing Unit (GPU) hardware vendors, resulting in different model parameter structures and increased development costs. To address these issues, we propose LiGo, a low cost cross-platform video/image process framework, that simplifies and accelerates video intelligent processing in practical heterogeneous hardware systems. LiGo1 provides video processing pipeline, cross-platform development environments, and unified model serving structures. We demonstrate LiGo's efficiency and flexibility in model generation and deployment through its use in supporting multiple real-world commercial industrial systems."
+      },
+      {
+        "paperId": "76be474a2f831a40323e72d38dbb8ec466c1cdf3",
+        "externalIds": {
+          "ArXiv": "2508.14237",
+          "DBLP": "conf/infocom/ZhangZSWL23",
+          "DOI": "10.1109/INFOCOM53939.2023.10229105",
+          "CorpusId": 261381270
+        },
+        "title": "OmniSense: Towards Edge-Assisted Online Analytics for 360-Degree Videos",
+        "year": 2023,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.14237, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112175756",
+            "name": "Miao Zhang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "2162415",
+            "name": "Linfeng Shen"
+          },
+          {
+            "authorId": "144935272",
+            "name": "Fangxin Wang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": "With the reduced hardware costs of omnidirectional cameras and the proliferation of various extended reality applications, more and more 360° videos are being captured. To fully unleash their potential, advanced video analytics is expected to extract actionable insights and situational knowledge without blind spots from the videos. In this paper, we present OmniSense, a novel edge-assisted framework for online immersive video analytics. OmniSense achieves both low latency and high accuracy, combating the significant computation and network resource challenges of analyzing 360° videos. Motivated by our measurement insights into 360° videos, OmniSense introduces a lightweight spherical region of interest (SRoI) prediction algorithm to prune redundant information in 360° frames. Incorporating the video content and network dynamics, it then smartly scales vision models to analyze the predicted SRoIs with optimized resource utilization. We implement a prototype of OmniSense with commodity devices and evaluate it on diverse real-world collected 360° videos. Extensive evaluation results show that compared to resource-agnostic baselines, it improves the accuracy by 19.8% – 114.6% with similar end-to-end latencies. Meanwhile, it hits 2.0× – 2.4× speedups while keeping the accuracy on par with the highest accuracy of baselines."
+      },
+      {
+        "paperId": "2d90d6023bb4969aea64e8e84ed928cde812f240",
+        "externalIds": {
+          "DOI": "10.1109/MASS56207.2022.00066",
+          "CorpusId": 254901521
+        },
+        "title": "A Stackelberg Queuing Model and Analysis for the Emerging Connection-based Pricing in IoT Markets",
+        "year": 2022,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MASS56207.2022.00066?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MASS56207.2022.00066, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "144794488",
+            "name": "Wei Bao"
+          },
+          {
+            "authorId": "40562856",
+            "name": "Dan Wang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": "As the demand for low-power wide-area (LPWA) communication increases in IoT market, LPWA communication services with a variety of pricing schemes have been proposed by network operators worldwide. Among these pricing schemes, connection-based pricing (CBP) differs itself from the rest data-volume oriented schemes by charging LPWA applications by the connection requests devices make rather than the amount of traffic they use. Intuitively this novel pricing scheme could help network operators monetize massive connections better and alleviate the accompanied network burdens on the control plane. However, its implications on the network operator have not been fully studied to date. Existing models on data volume based pricing schemes either miss the stochastic dynamics or focus on players with elastic utility functions, making them not applicable to LPWA cases anymore. In this paper, we first build a new Stackelberg queuing game model to better describe the connection-based pricing. Our analysis on this model then reveals several insights that understand CBP in a game-theoretic queuing environment. Our conclusions include: 1) CBP is more appropriate for loss-sensitive applications, small-sized network operators, or network operators in the early stage of the LPWA market. 2) CBP could help reduce congestion when compared with the traditional flat-rate pricing method. 3) CBP is a form of congestion-based pricing scheme, where the congestion level has to be incorporated in pricing to guarantee profit maximization."
+      },
+      {
+        "paperId": "3da4dd78d536a4ccd2fe7778479cb7575057b34a",
+        "externalIds": {
+          "DBLP": "conf/infocom/SongZZL22",
+          "DOI": "10.1109/infocomwkshps54753.2022.9798359",
+          "CorpusId": 249914307
+        },
+        "title": "Trueno: A Cross-Platform Machine Learning Model Serving Framework in Heterogeneous Edge Systems",
+        "year": 2022,
+        "citationCount": 2,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/infocomwkshps54753.2022.9798359?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/infocomwkshps54753.2022.9798359, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "49948297",
+            "name": "Danyang Song"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "51505925",
+            "name": "Cong Zhang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": "With the increasing demand of intelligent edge services(IES), diverse hardware vendors present their edge devices with vendor-specific inference frameworks, each requiring a distinct model parameter structure. Consequently, edge service developers have to deploy Artificial Intelligence (AI) models on these devices following the different frameworks, which significantly increases the learning cost and challenges the fragile development of IES. To simplify and accelerate the development of machine learning based edge services in the practical heterogeneous hardware systems, we present, Trueno1 a cross-platform machine learning model serving framework. Trueno provides unified APIs and creates a less-code development environment for developers, so that models can easily adapt to different environments. Trueno has been used to support multiple real-world commercial AI edge systems, two of which will be demonstrated about its efficiency and flexibility in model deployment.1Trueno means “thunder” in Italiano; we expect this framework can help users deploy IES in their heterogeneous devices as fast as possible."
+      },
+      {
+        "paperId": "4727ccb91512a7181594c6f41b267bb88414d0b2",
+        "externalIds": {
+          "DBLP": "journals/ton/ZhangZLWW22",
+          "DOI": "10.1109/TNET.2022.3183231",
+          "CorpusId": 249933913
+        },
+        "title": "CharmSeeker: Automated Pipeline Configuration for Serverless Video Processing",
+        "year": 2022,
+        "citationCount": 15,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNET.2022.3183231?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNET.2022.3183231, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112175756",
+            "name": "Miao Zhang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "2232597004",
+            "name": "Feng Wang"
+          },
+          {
+            "authorId": "2266804662",
+            "name": "Fangxin Wang"
+          }
+        ],
+        "abstract": "Video processing plays an essential role in a wide range of cloud-based applications. It typically involves multiple pipelined stages, which well fits the latest fine-grained serverless computing paradigm if properly configured to match the cost and delay constraints of video. Existing configuration tools, however, are primarily developed for traditional virtual machine clusters with general workloads. This paper presents CharmSeeker, an automated configuration tuning tool for serverless video processing pipelines. We first carefully examine the key steps and the performance bottlenecks for video processing over modern serverless platforms. Then, we identify the configuration space for processing pipelines and leverage a carefully designed Sequential Bayesian Optimization search scheme to identify promising configurations. We further address the practical challenges toward integrating our solution into real-world systems and develop a prototype with AWS Lambda. Evaluation results show that CharmSeeker can find out the optimal or near-optimal configurations that improve the relative processing time up to 408.77%. It is also more robust and scalable to various video processing pipelines compared with state-of-the-art solutions."
+      },
+      {
+        "paperId": "4f5b8e6450d4f26a79e30d4eb873f9a204463f50",
+        "externalIds": {
+          "CorpusId": 246972223
+        },
+        "title": "Birds of a Feather Help: Context-aware Client Selection for Federated Learning",
+        "year": 2022,
+        "citationCount": 20,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "2114856381",
+            "name": "Hangrui Cao"
+          },
+          {
+            "authorId": "2154971441",
+            "name": "Qiying Pan"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5b373584bae1578497cd5f8fee48adb1f7683dd4",
+        "externalIds": {
+          "DBLP": "conf/mmsys/ZhangWZLW21",
+          "DOI": "10.1145/3458305.3463377",
+          "CorpusId": 235915077
+        },
+        "title": "Towards cloud-edge collaborative online video analytics with fine-grained serverless pipelines",
+        "year": 2021,
+        "citationCount": 43,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3458305.3463377?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3458305.3463377, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112175756",
+            "name": "Miao Zhang"
+          },
+          {
+            "authorId": "144935272",
+            "name": "Fangxin Wang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "2116791129",
+            "name": "Zhi Wang"
+          }
+        ],
+        "abstract": "The ever-growing deployment scale of surveillance cameras and the users' increasing appetite for real-time queries have urged online video analytics. Synergizing the virtually unlimited cloud resources with agile edge processing would deliver an ideal online video analytics system; yet, given the complex interaction and dependency within and across video query pipelines, it is easier said than done. This paper starts with a measurement study to acquire a deep understanding of video query pipelines on real-world camera streams. We identify the potentials and practical challenges towards cloud-edge collaborative video analytics. We then argue that the newly emerged serverless computing paradigm is the key to achieve fine-grained resource partitioning with minimum dependency. We accordingly propose CEVAS, a Cloud-Edge collaborative Video Analytics system empowered by fine-grained Serverless pipelines. It builds flexible serverless-based infrastructures to facilitate fine-grained and adaptive partitioning of cloud-edge workloads for multiple concurrent query pipelines. With the optimized design of individual modules and their integration, CEVAS achieves real-time responses to highly dynamic input workloads. We have developed a prototype of CEVAS over Amazon Web Services (AWS) and conducted extensive experiments with real-world video streams and queries. The results show that by judiciously coordinating the fine-grained serverless resources in the cloud and at the edge, CEVAS reduces 86.9% cloud expenditure and 74.4% data transfer overhead of a pure cloud scheme and improves the analysis throughput of a pure edge scheme by up to 20.6%. Thanks to the fine-grained video content-aware forecasting, CEVAS is also more adaptive than the state-of-the-art cloud-edge collaborative scheme."
+      },
+      {
+        "paperId": "aa8ee338ab9fa149c77afe39cf4ec4c7671e9d13",
+        "externalIds": {
+          "DBLP": "journals/network/ZhangWZLL21",
+          "DOI": "10.1109/MNET.101.2000668",
+          "CorpusId": 246093024
+        },
+        "title": "Serverless Empowered Video Analytics for Ubiquitous Networked Cameras",
+        "year": 2021,
+        "citationCount": 18,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MNET.101.2000668?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MNET.101.2000668, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112175756",
+            "name": "Miao Zhang"
+          },
+          {
+            "authorId": "144935272",
+            "name": "Fangxin Wang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "143771569",
+            "name": "Bo Li"
+          }
+        ],
+        "abstract": "Ubiquitous deployment of networked cameras has boosted the prevalence of video analytics. Leveraging machines to automatically analyze captured videos has become the driving force behind a variety of contemporary applications. However, it is known to be resource-hungry with highly dynamic demands, which mismatches the existing monolithic cloud service deployment with coarse-grained resource allocation. Recent advances in serverless computing, which offers ultra-fast and fine-grained autoscaling, would become a game-changer. This article closely examines the potential and challenges of serverless computing in building modern video analytics applications. We accordingly present an integrated framework with geo-distributed resources, and identify the critical design issues toward its implementation. We further discuss a series of promising research directions in this field."
+      },
+      {
+        "paperId": "2ea87fd3c7343f5a8fd5c555f6515878713c2722",
+        "externalIds": {
+          "DBLP": "journals/tnse/ZhuHLLH20",
+          "MAG": "2895260138",
+          "DOI": "10.1109/TNSE.2018.2873311",
+          "CorpusId": 125840326
+        },
+        "title": "When Crowd Meets Big Video Data: Cloud-Edge Collaborative Transcoding for Personal Livecast",
+        "year": 2020,
+        "citationCount": 24,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNSE.2018.2873311?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNSE.2018.2873311, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "3378894",
+            "name": "Qiyun He"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "143771569",
+            "name": "Bo Li"
+          },
+          {
+            "authorId": "2143966366",
+            "name": "Yueming Hu"
+          }
+        ],
+        "abstract": "Deep penetration of personal computing devices and high-speed Internet has enabled everyone to be a broadcaster. In this crowdsourced live streaming service, numerous amateur broadcasters lively stream their video contents to viewers around the world. Consequently, these broadcasters generate a massive amount of video data. The set of video sources and recipients are big as well, so are demand for the storage and computational resources. Transcoding becomes a must to better service these viewers with different network and device configurations. However, the massive amount of video data contributed by countless channels even makes cloud significantly expensive for providing transcoding services to the whole community. In this paper, inspired by the paradigm of Edge Computing, we propose a Cloud-edge collaborative system which combines the idle end-viewers’ resources with the cloud to transcode the massive amount of videos at scale. Specifically, we put forward tailored viewer selection algorithms after empirically analyses the viewer behavior data. In the meantime, we propose auction-based payment schemes to motivate these viewers participating in the transcoding. Large-scale trace-driven simulations demonstrate the superiority of our approach in cost reduction and service stability. We further implement a prototype in PlanetLab to prove the feasibility of our design."
+      },
+      {
+        "paperId": "f75c1d81575593d1576caf3c2b9feecd22b8e45c",
+        "externalIds": {
+          "DBLP": "journals/tits/WangZWLMF20",
+          "MAG": "2979419542",
+          "DOI": "10.1109/TITS.2019.2944134",
+          "CorpusId": 208830655
+        },
+        "title": "Car4Pac: Last Mile Parcel Delivery Through Intelligent Car Trip Sharing",
+        "year": 2020,
+        "citationCount": 32,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TITS.2019.2944134?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TITS.2019.2944134, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144935272",
+            "name": "Fangxin Wang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "33464842",
+            "name": "Feng Wang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "2836367",
+            "name": "Xiaoqiang Ma"
+          },
+          {
+            "authorId": "1940417",
+            "name": "Xiaoyi Fan"
+          }
+        ],
+        "abstract": "The explosion of online shopping brings great challenges to traditional logistics industry, where the massive parcels and tight delivery deadline impose a large cost on the delivery process, in particular the last mile parcel delivery. On the other hand, modern cities never lack transportation resources such as the private car trips. Motivated by these observations, we propose a novel and effective last mile parcel delivery mechanism through car trip sharing, to leverage the available private car trips to incidentally deliver parcels during their original trips. To achieve this, the major challenges lie in how to accurately estimate the parcel delivery trip cost and assign proper tasks to suitable car trips to maximize the overall performance. To this end, we develop Car4Pac, an intelligent last mile parcel delivery system to address these challenges. Leveraging the real-world massive car trip trajectories, we first build up a 3D (time-dependent, driver-dependent and vehicle-dependent) landmark graph that accurately predicts the travel time and fuel consumption of each road segment. Our prediction method considers not only traffic conditions of different times, but also driving skills of different people and fuel efficiencies of different vehicles. We then develop a two-stage solution towards the parcel delivery task assignment, which is optimal for one-to-one assignment and yields high-quality results for many-to-one assignment. Our extensive real-world trace driven evaluations further demonstrate the superiority of our Car4Pac solution."
+      },
+      {
+        "paperId": "ff00b34b6cbf8fb24030ca36e543ba7c7f0e59ff",
+        "externalIds": {
+          "DBLP": "journals/ton/WangZWLZPS20",
+          "MAG": "3014068862",
+          "DOI": "10.1109/TNET.2020.2979966",
+          "CorpusId": 214620377
+        },
+        "title": "DeepCast: Towards Personalized QoE for Edge-Assisted Crowdcast With Deep Reinforcement Learning",
+        "year": 2020,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNET.2020.2979966?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNET.2020.2979966, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144935272",
+            "name": "Fangxin Wang"
+          },
+          {
+            "authorId": "51505925",
+            "name": "Cong Zhang"
+          },
+          {
+            "authorId": "33464842",
+            "name": "Feng Wang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "3012039",
+            "name": "Haitian Pang"
+          },
+          {
+            "authorId": "1720782061",
+            "name": "Lifeng Sun"
+          }
+        ],
+        "abstract": "Today’s anywhere and anytime broadband connection and audio/video capture have boosted the deployment of crowdsourced livecast services (or crowdcast). Bridging a massive amount of geo-distributed broadcasters and their fellow viewers, such representatives as Twitch.tv, Youtube Gaming, and Inke.tv, have greatly changed the generation and distribution landscape of streaming content. They also enable rich online interactions among the crowd, and strive to offer personalized Quality-of-Experience (QoE) for individual viewers. Given the ultra-large scale and the dynamics of the crowd, personalizing QoE however is much more challenging than in early generation streaming services. The rich interactions among the broadcasters, viewers, and the network system, on the other hand, also offer invaluable data that could be utilized towards informed management. This paper presents DeepCast, an edge-assisted crowdcast framework that explores the sheer amount of viewing data towards intelligent decisions for personalized QoE demands. DeepCast seamlessly integrates cloud, CDN, and edge servers for crowdcast content distribution, and advocates a data-driven design that extracts the hidden information from the complex interactions among the system components. Through deep reinforcement learning (DRL), it automatically identifies the most suitable strategies for viewer assignment and transcoding at edges. We collect multiple real-world datasets and evaluate the performance of DeepCast with trace-driven experiments. The results demonstrate its flexibility and effectiveness towards better personalized QoE and lower cost for crowdcast systems."
+      },
+      {
+        "paperId": "725f119f477e8f1bbb83a9e7c8ba4af76fec49a2",
+        "externalIds": {
+          "MAG": "3014772552",
+          "CorpusId": 226810372
+        },
+        "title": "Cloud-edge collaboration for cost-effective video service provisioning",
+        "year": 2019,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "9e69bc5ad4796f56e070180e8d573fc2ca698567",
+        "externalIds": {
+          "MAG": "2952806581",
+          "DBLP": "conf/nossdav/ZhangZZL19",
+          "DOI": "10.1145/3304112.3325608",
+          "CorpusId": 195325993
+        },
+        "title": "Video processing with serverless computing: a measurement study",
+        "year": 2019,
+        "citationCount": 42,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3304112.3325608?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3304112.3325608, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2112175756",
+            "name": "Miao Zhang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "51505925",
+            "name": "Cong Zhang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": "The growing demand for video processing and the advantages in scalability and cost reduction brought by the emerging serverless computing have attracted significant attention in serverless computing powered video processing. However, how to implement and configure serverless functions to optimize the performance and cost of video processing applications remains unclear. In this paper, we explore the configuration and implementation schemes of typical video processing functions deployed to the serverless platforms and quantify their influence on the execution duration and monetary cost from a developer's perspective. Our measurement reveals that memory configuration is non-trivial. Dynamic profiling of workloads is necessary to find the best memory configuration. Moreover, compared with calling external video processing APIs, implementing these services locally in serverless functions can be competitive. We also find that the performance of video processing applications could be affected by the underlying infrastructure. Our work provides guidelines for further function-level optimization and complements the existing measurement studies for both serverless computing and video processing."
+      },
+      {
+        "paperId": "a86befe2dd2955a20e54b0e62b6737937d052b9d",
+        "externalIds": {
+          "DBLP": "conf/infocom/WangZ0LZPS19",
+          "MAG": "2918334020",
+          "DOI": "10.1109/INFOCOM.2019.8737456",
+          "CorpusId": 86812055
+        },
+        "title": "Intelligent Edge-Assisted Crowdcast with Deep Reinforcement Learning for Personalized QoE",
+        "year": 2019,
+        "citationCount": 70,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/INFOCOM.2019.8737456?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/INFOCOM.2019.8737456, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144935272",
+            "name": "Fangxin Wang"
+          },
+          {
+            "authorId": "51505925",
+            "name": "Cong Zhang"
+          },
+          {
+            "authorId": "33464842",
+            "name": "Feng Wang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "3012039",
+            "name": "Haitian Pang"
+          },
+          {
+            "authorId": "1720782061",
+            "name": "Lifeng Sun"
+          }
+        ],
+        "abstract": "Recent years have seen booming development and great success in interactive crowdsourced livecast (i.e., crowdcast). Different from traditional livecast services, crowdcast is featured with tremendous video contents at the broadcaster side, highly diverse viewer side content watching environments/preferences as well as viewers’ personalized quality of experience (QoE) demands (e.g., individual preferences for streaming delays, channel switching latencies and bitrates). This imposes unprecedented key challenges on how to flexibly and cost-effectively accommodate the heterogeneous and personalized QoE demands for the mass of viewers.In this paper, we propose DeepCast, an edge-assisted crowdcast framework, which makes intelligent decisions at edges based on the massive amount of real-time information from the network and viewers to accommodate personalized QoE with minimized system cost. Given the excessive computation complexity in this context, we propose a data-driven deep reinforcement learning (DRL) based solution that can automatically learn the best suitable strategies for viewer scheduling and transcoding selection. To our best knowledge, DeepCast is the first edge-assisted framework that applies the advance of DRL to explicitly accommodate personalized QoE optimization for crowdcast services. We collect multiple real-world datasets and evaluate the performance of DeepCast using trace-driven experiments. The results demonstrate the superiority of our DeepCast framework and its DRL-based solution."
+      },
+      {
+        "paperId": "57e98f7929ad48800396e56b024f77a0e3e98810",
+        "externalIds": {
+          "MAG": "2911807131",
+          "DBLP": "conf/iwqos/WangZWL18",
+          "DOI": "10.1109/IWQoS.2018.8624152",
+          "CorpusId": 59233275
+        },
+        "title": "Ridesharing as a Service: Exploring Crowdsourced Connected Vehicle Information for Intelligent Package Delivery",
+        "year": 2018,
+        "citationCount": 19,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWQoS.2018.8624152?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWQoS.2018.8624152, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "144935272",
+            "name": "Fangxin Wang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "33464842",
+            "name": "Feng Wang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": "Nowadays online shopping has become explosively popular and the vast numbers of generated packages have brought great challenges to the traditional logistics industry, especially the last mile package delivery. Traditional delivery approaches rely on dedicated couriers for package dispatch, while the labor cost is quite expensive and the quality is hard to guarantee due to the diverse delivery addresses and tight deadlines. On the other hand, modern cities are full of available transportation resources such as private car trips. The mobile crowdsourcing through 4G/5G and vehicle-related communications enables the vehicle resources to be connected as an intelligent transportation system. As such, we believe ridesharing will be a core service for connected vehicles, which we refer to as Ridesharing as a Service (RaaS). In this paper, we focus on the quality of service (QoS) of RaaS in the last mile package delivery. Mining from real-world car trips, we build up a citywide routing graph and conduct a personalized travel cost prediction considering both the travel time of each driver and the fuel consumption of each vehicle. We then design an online algorithm to assign proper package delivery tasks to the submitted car trips, aiming to maximize the utility of the ridesharing service provider. Our extensive real-world trace-driven evaluations further demonstrate the superiority of our RaaS based package delivery."
+      },
+      {
+        "paperId": "ae3fd6228161982dfd9f5f1356d75ce89534f8cc",
+        "externalIds": {
+          "MAG": "2896070538",
+          "DBLP": "conf/icccn/HuangZFMWLW018",
+          "DOI": "10.1109/ICCCN.2018.8487352",
+          "CorpusId": 52968080
+        },
+        "title": "Task Scheduling with Optimized Transmission Time in Collaborative Cloud-Edge Learning",
+        "year": 2018,
+        "citationCount": 30,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCCN.2018.8487352?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCCN.2018.8487352, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "1390612732",
+            "name": "Yutao Huang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1940417",
+            "name": "Xiaoyi Fan"
+          },
+          {
+            "authorId": "2836367",
+            "name": "Xiaoqiang Ma"
+          },
+          {
+            "authorId": "144935272",
+            "name": "Fangxin Wang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "2117966803",
+            "name": "Ziyi Wang"
+          },
+          {
+            "authorId": "143905357",
+            "name": "Yong Cui"
+          }
+        ],
+        "abstract": "Deep learning has been applied in many recent advanced applications in the field of transportation, finance and medicine. These applications require significant computation resources and large-scale training samples. Cloud becomes a natural choice for conducting these learning tasks due to its abundant resources. However, deeper penetration of deep learning techniques in mission critical applications, like driverless car, calls for stricter time requirement to guarantee its interaction and larger amount of dataset for training to guarantee its accuracy, which cannot be easily satisfied by the cloud and makes the network transmission become the bottleneck. Edge learning emerges to be a promising direction to reduce data transmission time by processing and compressing the raw data at the edge of the network, while brings the concern of accuracy reduction at the meantime. To balance this tradeoff under cloud-edge architecture, we study a task scheduling problem for reducing weighted transmission time which takes learning accuracy into consideration. We also propose efficient scheduling algorithms which are able to achieve up to 50% reduction in makespan with extensive trace-driven simulations."
+      },
+      {
+        "paperId": "e1169d7575a9dfcdff51f06a96e2c4a9d62c938b",
+        "externalIds": {
+          "MAG": "2889625362",
+          "DBLP": "journals/ton/ZhuFLC18",
+          "DOI": "10.1109/TNET.2018.2864726",
+          "CorpusId": 52984235
+        },
+        "title": "Truthful Online Auction Toward Maximized Instance Utilization in the Cloud",
+        "year": 2018,
+        "citationCount": 9,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TNET.2018.2864726?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TNET.2018.2864726, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "32302537",
+            "name": "Silvery Fu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "143905357",
+            "name": "Yong Cui"
+          }
+        ],
+        "abstract": "Although infrastructure as a service (IaaS) users are busy scaling up/out their cloud instances to meet the ever-increasing demands, the dynamics of their demands, as well as the coarse-grained billing options offered by leading cloud providers, have led to substantial instance underutilization in both temporal and spatial domains. This paper systematically examines an instance subletting service, where sublettable instances can be leased to others within predetermined periods when underutilized, from both theoretical and practical perspectives. The studied instance subletting service extends and complements the existing instance market of IaaS providers. We identify the unique challenges and opportunities in this new service, and design online auction mechanisms to make allocation and pricing decisions for the instances to be sublet. For static supplies of instances, our mechanism guarantees truthfulness and individual rationality with the best possible competitive ratio. We then incorporate a multi-stage discount strategy to gracefully handle dynamic supplies. Extensive trace-driven simulations show that our service achieves significant performance gains in both cost savings and social welfare. We further pinpoint the challenges in implementing such a service in the real-world system and validate our modeling assumptions through a container-based prototype implemented over Amazon EC2."
+      },
+      {
+        "paperId": "08d8bdf44485229380ba726198686572022ad233",
+        "externalIds": {
+          "DBLP": "conf/iwqos/ZhuL17",
+          "MAG": "2724295292",
+          "DOI": "10.1109/IWQoS.2017.7969179",
+          "CorpusId": 11928545
+        },
+        "title": "C2: Procuring uncertain freelancers for interactive live video transcoding",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWQoS.2017.7969179?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWQoS.2017.7969179, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "1c77ed5e6974399b13d665a271c464c7d110b547",
+        "externalIds": {
+          "MAG": "2731410203",
+          "DBLP": "conf/iwqos/YuLCZ17",
+          "DOI": "10.1109/IWQoS.2017.7969178",
+          "CorpusId": 10636222
+        },
+        "title": "Efficient group labeling for multi-group RFID systems",
+        "year": 2017,
+        "citationCount": 5,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWQoS.2017.7969178?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWQoS.2017.7969178, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "143850116",
+            "name": "Jihong Yu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "2118536842",
+            "name": "Lin Chen"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "5ca9654c7b7de98334b952b3fdb2870378f8133e",
+        "externalIds": {
+          "MAG": "2765665415",
+          "DBLP": "conf/mm/ZhuLWZ17",
+          "DOI": "10.1145/3123266.3123384",
+          "CorpusId": 7400634
+        },
+        "title": "When Cloud Meets Uncertain Crowd: An Auction Approach for Crowdsourced Livecast Transcoding",
+        "year": 2017,
+        "citationCount": 10,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3123266.3123384?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3123266.3123384, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "144145756",
+            "name": "Zhi Wang"
+          },
+          {
+            "authorId": "51505925",
+            "name": "Cong Zhang"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "857db0fabcca368c92734c7a05d53d78b7becae2",
+        "externalIds": {
+          "DBLP": "conf/iwqos/ZhangWLZ17",
+          "MAG": "2732027333",
+          "DOI": "10.1109/IWQoS.2017.7969181",
+          "CorpusId": 20913772
+        },
+        "title": "Accelerating mobile web browsing with screen scrolling",
+        "year": 2017,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWQoS.2017.7969181?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWQoS.2017.7969181, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2152829991",
+            "name": "Lei Zhang"
+          },
+          {
+            "authorId": "33464842",
+            "name": "Feng Wang"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "b2724bb9d3ee965e53afb5f78973ef18a518a216",
+        "externalIds": {
+          "MAG": "2730151901",
+          "DBLP": "conf/iwqos/FuZL17",
+          "DOI": "10.1109/IWQoS.2017.7969149",
+          "CorpusId": 9591256
+        },
+        "title": "HARV: Harnessing hybrid virtualization to improve instance (re)usage in public cloud",
+        "year": 2017,
+        "citationCount": 1,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWQoS.2017.7969149?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWQoS.2017.7969149, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "32302537",
+            "name": "Silvery Fu"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f5de401cb45442d710f1f2a49e35e9f873ba6039",
+        "externalIds": {
+          "DBLP": "conf/icdcs/ZhuFLC17",
+          "MAG": "2736017261",
+          "DOI": "10.1109/ICDCS.2017.157",
+          "CorpusId": 4700860
+        },
+        "title": "Truthful Online Auction for Cloud Instance Subletting",
+        "year": 2017,
+        "citationCount": 4,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICDCS.2017.157?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICDCS.2017.157, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "32302537",
+            "name": "Silvery Fu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          },
+          {
+            "authorId": "143905357",
+            "name": "Yong Cui"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "f720301e14c08edd9cde957ff9023eafef6a1556",
+        "externalIds": {
+          "DBLP": "conf/iwqos/ZhaoMGZZL17",
+          "MAG": "2732063018",
+          "DOI": "10.1109/IWQoS.2017.7969180",
+          "CorpusId": 25311202
+        },
+        "title": "Social media stickiness in Mobile Personal Livestreaming service",
+        "year": 2017,
+        "citationCount": 7,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IWQoS.2017.7969180?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IWQoS.2017.7969180, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "153199001",
+            "name": "Jia Zhao"
+          },
+          {
+            "authorId": "118042389",
+            "name": "M. Ma"
+          },
+          {
+            "authorId": "153643688",
+            "name": "Wei Gong"
+          },
+          {
+            "authorId": "2152829991",
+            "name": "Lei Zhang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "1681457",
+            "name": "Jiangchuan Liu"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "4be951c37dff1bdabfba9a7683654b3d2ad70cfd",
+        "externalIds": {
+          "DBLP": "conf/mass/ZhuJ0L15",
+          "MAG": "2247480306",
+          "DOI": "10.1109/MASS.2015.83",
+          "CorpusId": 12030765
+        },
+        "title": "Rado: A Randomized Auction Approach for Data Offloading via D2D Communication",
+        "year": 2015,
+        "citationCount": 23,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MASS.2015.83?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MASS.2015.83, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "2945348",
+            "name": "Jingjie Jiang"
+          },
+          {
+            "authorId": "143771569",
+            "name": "Bo Li"
+          },
+          {
+            "authorId": "91269142",
+            "name": "Baochun Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "91f84cb530f2e25a027e0a1860f1dafda7479981",
+        "externalIds": {
+          "MAG": "2243909155",
+          "DBLP": "conf/mass/JiangZ0L15",
+          "DOI": "10.1109/MASS.2015.77",
+          "CorpusId": 7808733
+        },
+        "title": "Rally: Device-to-Device Content Sharing in LTE Networks as a Game",
+        "year": 2015,
+        "citationCount": 12,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MASS.2015.77?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MASS.2015.77, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "2945348",
+            "name": "Jingjie Jiang"
+          },
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          },
+          {
+            "authorId": "143771569",
+            "name": "Bo Li"
+          },
+          {
+            "authorId": "91269142",
+            "name": "Baochun Li"
+          }
+        ],
+        "abstract": null
+      },
+      {
+        "paperId": "fe22c966a0c35a9823c870cc4d84b74006a7806b",
+        "externalIds": {
+          "MAG": "2737024586",
+          "DOI": "10.14711/thesis-b1454579",
+          "CorpusId": 57972724
+        },
+        "title": "A randomised auction approach for data offloading using D2D communications",
+        "year": 2015,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": "CLOSED",
+          "license": null,
+          "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.14711/thesis-b1454579?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14711/thesis-b1454579, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+        },
+        "authors": [
+          {
+            "authorId": "46758486",
+            "name": "Yifei Zhu"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}

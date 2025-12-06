@@ -1,0 +1,35 @@
+{
+  "name": "Amalia Jiva",
+  "author_ids": [
+    "100804487"
+  ],
+  "author_data": {
+    "authorId": "100804487",
+    "name": "Amalia Jiva",
+    "affiliations": [],
+    "papers": [
+      {
+        "paperId": "3dc98ca5521a95ea12ff7c10be953d3cf70c5a4f",
+        "externalIds": {
+          "MAG": "2619742763",
+          "CorpusId": 114104756
+        },
+        "title": "Turning within: passages of interiority in the Confessions, the Inferno, and the Interior Castle",
+        "year": 2013,
+        "citationCount": 0,
+        "openAccessPdf": {
+          "url": "",
+          "status": null,
+          "license": null
+        },
+        "authors": [
+          {
+            "authorId": "100804487",
+            "name": "Amalia Jiva"
+          }
+        ],
+        "abstract": null
+      }
+    ]
+  }
+}
