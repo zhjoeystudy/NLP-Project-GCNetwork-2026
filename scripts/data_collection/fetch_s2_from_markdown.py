@@ -5,6 +5,7 @@ Fetches author data from namelist markdown files and saves to organized director
 """
 
 import os
+import sys
 import re
 import json
 import time
@@ -14,6 +15,17 @@ from typing import List, Tuple, Dict, Optional
 from tqdm import tqdm
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+
+# Add project root to path for config import
+sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(__file__))))
+
+try:
+    from config import Config, get_config
+except ImportError:
+    # Fallback if config is not available
+    Config = None
+    def get_config():
+        return Config()
 
 
 class SemanticScholarRetriever:
@@ -220,22 +232,38 @@ def main():
     """
     print("Starting Semantic Scholar data ingestion from cohort markdown files...")
     
-    # Define cohort configurations
+    # Load configuration
+    try:
+        config = get_config()
+        print("Configuration loaded successfully")
+    except Exception as e:
+        print(f"Warning: Could not load configuration: {e}")
+        # Use default paths
+        config = type('Config', (), {
+            'RAW_DATA_PATH': 'data/raw',
+            'DATA_PATHS': {
+                'raw': 'data/raw',
+                'processed': 'data/processed',
+                'interim': 'data/interim'
+            }
+        })()
+    
+    # Define cohort configurations using new directory structure
     cohorts = [
         {
             'name': '2006Cohert',
-            'input_file': 'Namelist/2006Cohert.md',
-            'output_dir': 'Raw/2006Cohert'
+            'input_file': os.path.join(config.DATA_PATHS['raw'], 'config', '2006Cohert.md'),
+            'output_dir': os.path.join(config.DATA_PATHS['raw'], 's2', '2006Cohert')
         },
         {
             'name': '2016Cohert', 
-            'input_file': 'Namelist/2016Cohert.md',
-            'output_dir': 'Raw/2016Cohert'
+            'input_file': os.path.join(config.DATA_PATHS['raw'], 'config', '2016Cohert.md'),
+            'output_dir': os.path.join(config.DATA_PATHS['raw'], 's2', '2016Cohert')
         },
         {
             'name': 'PresentCohert',
-            'input_file': 'Namelist/PresentCohert.md', 
-            'output_dir': 'Raw/PresentCohert'
+            'input_file': os.path.join(config.DATA_PATHS['raw'], 'config', 'PresentCohert.md'), 
+            'output_dir': os.path.join(config.DATA_PATHS['raw'], 's2', 'PresentCohert')
         }
     ]
     
@@ -282,8 +310,8 @@ def main():
         print(f"Overall success rate: {success_rate:.1f}%")
     
     # Save summary to file
-    summary_file = 'Raw/collection_summary.json'
-    os.makedirs('Raw', exist_ok=True)
+    summary_file = os.path.join(config.DATA_PATHS['raw'], 'collection_summary.json')
+    os.makedirs(os.path.dirname(summary_file), exist_ok=True)
     with open(summary_file, 'w', encoding='utf-8') as f:
         json.dump({
             'collection_date': time.strftime('%Y-%m-%d %H:%M:%S'),

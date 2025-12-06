@@ -1,4 +1,6 @@
-# Bayesian Pipeline Requirements
+# JI-network-S2Version Requirements
+# Comprehensive academic collaboration network analysis framework
+
 # Core ML and Data Science
 torch>=1.9.0
 numpy>=1.21.0
@@ -12,22 +14,51 @@ scikit-learn>=1.0.0
 transformers>=4.20.0
 tokenizers>=0.12.0
 sentence-transformers>=2.2.0
+keybert>=0.5.0
 
 # Graph Analysis
 networkx>=2.6.0
 
-# Keyword Extraction
-keybert>=0.5.0
-
 # Visualization
 matplotlib>=3.4.0
 seaborn>=0.11.0
+plotly>=5.15.0
+bokeh>=2.4.0
+
+# Bayesian inference and probabilistic programming
+pyro-ppl>=1.8.4
+
+# API integrations
+pyalex
+semanticscholar
+requests>=2.26.0
+
+# Configuration and environment management
+python-dotenv>=0.19.0
+pydantic>=2.1.1
 
 # Additional utilities
 tqdm>=4.62.0
-requests>=2.26.0
 
-# Original requirements
-pyalex
-semanticscholar
-python-dotenv
+# Data validation and serialization
+jsonschema>=4.0.0
+
+# Date and time handling
+python-dateutil>=2.8.0
+
+# Text processing
+nltk>=3.7
+spacy>=3.4.0
+
+# Statistical analysis
+statsmodels>=0.13.0
+
+# Optional development dependencies (uncomment if needed):
+# pytest>=7.4.0
+# pytest-cov>=4.0.0
+# black>=23.7.0
+# flake8>=6.0.0
+# mypy>=1.0.0
+# sphinx>=5.0.0
+# sphinx-rtd-theme>=1.2.0
+# myst-parser>=0.18.0

@@ -1,0 +1,667 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="target_claimed" attr.type="long" />
+  <key id="d3" for="edge" attr.name="source_claimed" attr.type="long" />
+  <key id="d2" for="edge" attr.name="inconsistent" attr.type="boolean" />
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Minyou_Wu">
+      <data key="d0">Minyou Wu</data>
+    </node>
+    <node id="J._Ni">
+      <data key="d0">J. Ni</data>
+    </node>
+    <node id="Qiang_Zhang">
+      <data key="d0">Qiang Zhang</data>
+    </node>
+    <node id="Yibo_Pi">
+      <data key="d0">Yibo Pi</data>
+    </node>
+    <node id="Yutong_Ban">
+      <data key="d0">Yutong Ban</data>
+    </node>
+    <node id="J._Mao">
+      <data key="d0">J. Mao</data>
+    </node>
+    <node id="Chong_Han">
+      <data key="d0">Chong Han</data>
+    </node>
+    <node id="Yanfeng_Shen">
+      <data key="d0">Yanfeng Shen</data>
+    </node>
+    <node id="M._Chow">
+      <data key="d0">M. Chow</data>
+    </node>
+    <node id="Qianli_Chen">
+      <data key="d0">Qianli Chen</data>
+    </node>
+    <node id="Dezhi_Zhou">
+      <data key="d0">Dezhi Zhou</data>
+    </node>
+    <node id="T._Sun">
+      <data key="d0">T. Sun</data>
+    </node>
+    <node id="Xinwan_Li">
+      <data key="d0">Xinwan Li</data>
+    </node>
+    <node id="Shensheng_Zhang">
+      <data key="d0">Shensheng Zhang</data>
+    </node>
+    <node id="Jon_Gudmundsson">
+      <data key="d0">Jon Gudmundsson</data>
+    </node>
+    <node id="Xinmin_Lai">
+      <data key="d0">Xinmin Lai</data>
+    </node>
+    <node id="Min_Qiu">
+      <data key="d0">Min Qiu</data>
+    </node>
+    <node id="Hesheng_Wang">
+      <data key="d0">Hesheng Wang</data>
+    </node>
+    <node id="Wenjun_Zhang">
+      <data key="d0">Wenjun Zhang</data>
+    </node>
+    <node id="Weikang_Qian">
+      <data key="d0">Weikang Qian</data>
+    </node>
+    <node id="Wendong_Wang">
+      <data key="d0">Wendong Wang</data>
+    </node>
+    <node id="Sung-Liang_Chen">
+      <data key="d0">Sung-Liang Chen</data>
+    </node>
+    <node id="Yongxing_Shen">
+      <data key="d0">Yongxing Shen</data>
+    </node>
+    <node id="C._P._Chen">
+      <data key="d0">C. P. Chen</data>
+    </node>
+    <node id="Lifeng_Xi">
+      <data key="d0">Lifeng Xi</data>
+    </node>
+    <node id="Jie_Li">
+      <data key="d0">Jie Li</data>
+    </node>
+    <node id="L._Shao">
+      <data key="d0">L. Shao</data>
+    </node>
+    <node id="Xiaofan_Wang">
+      <data key="d0">Xiaofan Wang</data>
+    </node>
+    <node id="Christopher_G._Cooley">
+      <data key="d0">Christopher G. Cooley</data>
+    </node>
+    <node id="An_Zou">
+      <data key="d0">An Zou</data>
+    </node>
+    <node id="Chengbin_Ma">
+      <data key="d0">Chengbin Ma</data>
+    </node>
+    <node id="Ronald_Gibala">
+      <data key="d0">Ronald Gibala</data>
+    </node>
+    <node id="Morteza_Eslamian">
+      <data key="d0">Morteza Eslamian</data>
+    </node>
+    <node id="Yuljae_Cho">
+      <data key="d0">Yuljae Cho</data>
+    </node>
+    <node id="Xinfei_Guo">
+      <data key="d0">Xinfei Guo</data>
+    </node>
+    <node id="Zijie_Qu">
+      <data key="d0">Zijie Qu</data>
+    </node>
+    <node id="Becky_Hsu">
+      <data key="d0">Becky Hsu</data>
+    </node>
+    <node id="Shane_Johnson">
+      <data key="d0">Shane Johnson</data>
+    </node>
+    <node id="Tian_Yang">
+      <data key="d0">Tian Yang</data>
+    </node>
+    <node id="Rui_Yang">
+      <data key="d0">Rui Yang</data>
+    </node>
+    <node id="Ming_Yang">
+      <data key="d0">Ming Yang</data>
+    </node>
+    <node id="Runze_Cai">
+      <data key="d0">Runze Cai</data>
+    </node>
+    <node id="W._Wan">
+      <data key="d0">W. Wan</data>
+    </node>
+    <node id="Xiaoqing_Pan">
+      <data key="d0">Xiaoqing Pan</data>
+    </node>
+    <node id="Han_Ding">
+      <data key="d0">Han Ding</data>
+    </node>
+    <node id="Olivier_Bauchau">
+      <data key="d0">Olivier Bauchau</data>
+    </node>
+    <node id="Benjamin_Yellen">
+      <data key="d0">Benjamin Yellen</data>
+    </node>
+    <node id="Yaping_Dan">
+      <data key="d0">Yaping Dan</data>
+    </node>
+    <node id="Albert_J._Shih">
+      <data key="d0">Albert J. Shih</data>
+    </node>
+    <node id="Junfa_Mao">
+      <data key="d0">Junfa Mao</data>
+    </node>
+    <node id="Zhaoguang_Wang">
+      <data key="d0">Zhaoguang Wang</data>
+    </node>
+    <node id="Y._Long">
+      <data key="d0">Y. Long</data>
+    </node>
+    <node id="Alfred_Zhu">
+      <data key="d0">Alfred Zhu</data>
+    </node>
+    <node id="Vincent_Chang">
+      <data key="d0">Vincent Chang</data>
+    </node>
+    <node id="Nana_Liu">
+      <data key="d0">Nana Liu</data>
+    </node>
+    <node id="Eugen_Schwarz">
+      <data key="d0">Eugen Schwarz</data>
+    </node>
+    <node id="Rockwell_Clancy">
+      <data key="d0">Rockwell Clancy</data>
+    </node>
+    <node id="Guang_Meng">
+      <data key="d0">Guang Meng</data>
+    </node>
+    <node id="D._Hung">
+      <data key="d0">D. Hung</data>
+    </node>
+    <node id="Huai_Sun">
+      <data key="d0">Huai Sun</data>
+    </node>
+    <node id="Ralph_T._Yang">
+      <data key="d0">Ralph T. Yang</data>
+    </node>
+    <node id="Wansheng_Zhao">
+      <data key="d0">Wansheng Zhao</data>
+    </node>
+    <node id="Mian_Li">
+      <data key="d0">Mian Li</data>
+    </node>
+    <node id="Dennis_N._Assanis">
+      <data key="d0">Dennis N. Assanis</data>
+    </node>
+    <node id="Li_Mei">
+      <data key="d0">Li Mei</data>
+    </node>
+    <node id="Aimin_Tang">
+      <data key="d0">Aimin Tang</data>
+    </node>
+    <node id="Mateusz_Krzyzosiak">
+      <data key="d0">Mateusz Krzyzosiak</data>
+    </node>
+    <node id="Huei_Peng">
+      <data key="d0">Huei Peng</data>
+    </node>
+    <node id="Jianjun_Shi">
+      <data key="d0">Jianjun Shi</data>
+    </node>
+    <node id="Jing_Liu">
+      <data key="d0">Jing Liu</data>
+    </node>
+    <node id="Soong-Chul_Ro">
+      <data key="d0">Soong-Chul Ro</data>
+    </node>
+    <node id="Andreas_Mueller">
+      <data key="d0">Andreas Mueller</data>
+    </node>
+    <node id="S._Jack_Hu">
+      <data key="d0">S. Jack Hu</data>
+    </node>
+    <node id="Lipo_Wang">
+      <data key="d0">Lipo Wang</data>
+    </node>
+    <node id="Yulian_He">
+      <data key="d0">Yulian He</data>
+    </node>
+    <node id="A._Mesli">
+      <data key="d0">A. Mesli</data>
+    </node>
+    <node id="Huan_Qi">
+      <data key="d0">Huan Qi</data>
+    </node>
+    <node id="Peisen_Huang">
+      <data key="d0">Peisen Huang</data>
+    </node>
+    <node id="Z._Ren">
+      <data key="d0">Z. Ren</data>
+    </node>
+    <node id="Edward_M._Gramlich">
+      <data key="d0">Edward M. Gramlich</data>
+    </node>
+    <node id="Yoram_Koren">
+      <data key="d0">Yoram Koren</data>
+    </node>
+    <node id="Ke_Lu">
+      <data key="d0">Ke Lu</data>
+    </node>
+    <node id="Kai_Xu">
+      <data key="d0">Kai Xu</data>
+    </node>
+    <node id="Jun_Zhang">
+      <data key="d0">Jun Zhang</data>
+    </node>
+    <node id="Yifei_Zhu">
+      <data key="d0">Yifei Zhu</data>
+    </node>
+    <node id="Li_Jin">
+      <data key="d0">Li Jin</data>
+    </node>
+    <node id="Pamela_Mansutti">
+      <data key="d0">Pamela Mansutti</data>
+    </node>
+    <node id="Kwee-Yan_Teh">
+      <data key="d0">Kwee-Yan Teh</data>
+    </node>
+    <node id="Levi_T.Thompson">
+      <data key="d0">Levi T.Thompson</data>
+    </node>
+    <node id="Hongmei_Jiang">
+      <data key="d0">Hongmei Jiang</data>
+    </node>
+    <node id="Xuyang_Lu">
+      <data key="d0">Xuyang Lu</data>
+    </node>
+    <node id="Hanyang_Zhuang">
+      <data key="d0">Hanyang Zhuang</data>
+    </node>
+    <node id="Hong_Zhu">
+      <data key="d0">Hong Zhu</data>
+    </node>
+    <node id="Haojin_Zhu">
+      <data key="d0">Haojin Zhu</data>
+    </node>
+    <node id="Roberto_Dugnani">
+      <data key="d0">Roberto Dugnani</data>
+    </node>
+    <node id="Hua_Bao">
+      <data key="d0">Hua Bao</data>
+    </node>
+    <node id="Jaehyung_Ju">
+      <data key="d0">Jaehyung Ju</data>
+    </node>
+    <node id="Xudong_Wang">
+      <data key="d0">Xudong Wang</data>
+    </node>
+    <node id="Yunlong_Guo">
+      <data key="d0">Yunlong Guo</data>
+    </node>
+    <node id="Martha_Pollack">
+      <data key="d0">Martha Pollack</data>
+    </node>
+    <node id="Jyoti_Mazumder">
+      <data key="d0">Jyoti Mazumder</data>
+    </node>
+    <node id="Amalia_Jiva">
+      <data key="d0">Amalia Jiva</data>
+    </node>
+    <node id="Youyi_Bi">
+      <data key="d0">Youyi Bi</data>
+    </node>
+    <edge source="J._Ni" target="Albert_J._Shih">
+      <data key="d1">10</data>
+      <data key="d2">False</data>
+      <data key="d3">10</data>
+      <data key="d4">10</data>
+    </edge>
+    <edge source="J._Ni" target="Guang_Meng">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="J._Ni" target="Xinmin_Lai">
+      <data key="d1">38</data>
+      <data key="d2">False</data>
+      <data key="d3">38</data>
+      <data key="d4">38</data>
+    </edge>
+    <edge source="J._Ni" target="Lifeng_Xi">
+      <data key="d1">4</data>
+      <data key="d2">False</data>
+      <data key="d3">4</data>
+      <data key="d4">4</data>
+    </edge>
+    <edge source="J._Ni" target="Wansheng_Zhao">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="J._Ni" target="Yoram_Koren">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="J._Ni" target="S._Jack_Hu">
+      <data key="d1">5</data>
+      <data key="d2">False</data>
+      <data key="d3">5</data>
+      <data key="d4">5</data>
+    </edge>
+    <edge source="J._Ni" target="Kai_Xu">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="J._Ni" target="Jianjun_Shi">
+      <data key="d1">9</data>
+      <data key="d2">False</data>
+      <data key="d3">9</data>
+      <data key="d4">9</data>
+    </edge>
+    <edge source="Qiang_Zhang" target="Lipo_Wang">
+      <data key="d1">9</data>
+      <data key="d2">False</data>
+      <data key="d3">9</data>
+      <data key="d4">9</data>
+    </edge>
+    <edge source="Qiang_Zhang" target="Hongmei_Jiang">
+      <data key="d1">5</data>
+      <data key="d2">False</data>
+      <data key="d3">5</data>
+      <data key="d4">5</data>
+    </edge>
+    <edge source="Qiang_Zhang" target="Mian_Li">
+      <data key="d1">3</data>
+      <data key="d2">False</data>
+      <data key="d3">3</data>
+      <data key="d4">3</data>
+    </edge>
+    <edge source="Qiang_Zhang" target="Zhaoguang_Wang">
+      <data key="d1">5</data>
+      <data key="d2">False</data>
+      <data key="d3">5</data>
+      <data key="d4">5</data>
+    </edge>
+    <edge source="Yibo_Pi" target="Aimin_Tang">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="Yibo_Pi" target="Xudong_Wang">
+      <data key="d1">4</data>
+      <data key="d2">False</data>
+      <data key="d3">4</data>
+      <data key="d4">4</data>
+    </edge>
+    <edge source="Chong_Han" target="Aimin_Tang">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="Chong_Han" target="Xuyang_Lu">
+      <data key="d1">3</data>
+      <data key="d2">False</data>
+      <data key="d3">3</data>
+      <data key="d4">3</data>
+    </edge>
+    <edge source="Chong_Han" target="Xudong_Wang">
+      <data key="d1">8</data>
+      <data key="d2">False</data>
+      <data key="d3">8</data>
+      <data key="d4">8</data>
+    </edge>
+    <edge source="M._Chow" target="Chengbin_Ma">
+      <data key="d1">6</data>
+      <data key="d2">False</data>
+      <data key="d3">6</data>
+      <data key="d4">6</data>
+    </edge>
+    <edge source="M._Chow" target="Mian_Li">
+      <data key="d1">1</data>
+      <data key="d2">True</data>
+      <data key="d3">1</data>
+      <data key="d4">0</data>
+    </edge>
+    <edge source="Qianli_Chen" target="Morteza_Eslamian">
+      <data key="d1">7</data>
+      <data key="d2">False</data>
+      <data key="d3">7</data>
+      <data key="d4">7</data>
+    </edge>
+    <edge source="Xinwan_Li" target="Xudong_Wang">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Xinmin_Lai" target="S._Jack_Hu">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Sung-Liang_Chen" target="Tian_Yang">
+      <data key="d1">4</data>
+      <data key="d2">False</data>
+      <data key="d3">4</data>
+      <data key="d4">4</data>
+    </edge>
+    <edge source="Yongxing_Shen" target="Lipo_Wang">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Lifeng_Xi" target="Jianjun_Shi">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Chengbin_Ma" target="Alfred_Zhu">
+      <data key="d1">14</data>
+      <data key="d2">False</data>
+      <data key="d3">14</data>
+      <data key="d4">14</data>
+    </edge>
+    <edge source="Chengbin_Ma" target="Mian_Li">
+      <data key="d1">9</data>
+      <data key="d2">True</data>
+      <data key="d3">9</data>
+      <data key="d4">0</data>
+    </edge>
+    <edge source="Morteza_Eslamian" target="D._Hung">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Yuljae_Cho" target="Zhaoguang_Wang">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Ming_Yang" target="Hanyang_Zhuang">
+      <data key="d1">19</data>
+      <data key="d2">False</data>
+      <data key="d3">19</data>
+      <data key="d4">19</data>
+    </edge>
+    <edge source="Runze_Cai" target="Jun_Zhang">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Runze_Cai" target="Mian_Li">
+      <data key="d1">9</data>
+      <data key="d2">False</data>
+      <data key="d3">9</data>
+      <data key="d4">9</data>
+    </edge>
+    <edge source="W._Wan" target="Yaping_Dan">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Xiaoqing_Pan" target="Levi_T.Thompson">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="Xiaoqing_Pan" target="Hong_Zhu">
+      <data key="d1">3</data>
+      <data key="d2">False</data>
+      <data key="d3">3</data>
+      <data key="d4">3</data>
+    </edge>
+    <edge source="Yaping_Dan" target="Hua_Bao">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="Yaping_Dan" target="A._Mesli">
+      <data key="d1">8</data>
+      <data key="d2">False</data>
+      <data key="d3">8</data>
+      <data key="d4">8</data>
+    </edge>
+    <edge source="Yaping_Dan" target="Hong_Zhu">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="Albert_J._Shih" target="S._Jack_Hu">
+      <data key="d1">7</data>
+      <data key="d2">False</data>
+      <data key="d3">7</data>
+      <data key="d4">7</data>
+    </edge>
+    <edge source="Albert_J._Shih" target="Kai_Xu">
+      <data key="d1">6</data>
+      <data key="d2">False</data>
+      <data key="d3">6</data>
+      <data key="d4">6</data>
+    </edge>
+    <edge source="Junfa_Mao" target="Xuyang_Lu">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Zhaoguang_Wang" target="Hongmei_Jiang">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Zhaoguang_Wang" target="Lipo_Wang">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="Zhaoguang_Wang" target="Mian_Li">
+      <data key="d1">3</data>
+      <data key="d2">False</data>
+      <data key="d3">3</data>
+      <data key="d4">3</data>
+    </edge>
+    <edge source="D._Hung" target="Kwee-Yan_Teh">
+      <data key="d1">10</data>
+      <data key="d2">False</data>
+      <data key="d3">10</data>
+      <data key="d4">10</data>
+    </edge>
+    <edge source="D._Hung" target="Hanyang_Zhuang">
+      <data key="d1">15</data>
+      <data key="d2">False</data>
+      <data key="d3">15</data>
+      <data key="d4">15</data>
+    </edge>
+    <edge source="D._Hung" target="Lipo_Wang">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Ralph_T._Yang" target="Levi_T.Thompson">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Mian_Li" target="Xudong_Wang">
+      <data key="d1">1</data>
+      <data key="d2">True</data>
+      <data key="d3">1</data>
+      <data key="d4">0</data>
+    </edge>
+    <edge source="Dennis_N._Assanis" target="Huei_Peng">
+      <data key="d1">7</data>
+      <data key="d2">False</data>
+      <data key="d3">7</data>
+      <data key="d4">7</data>
+    </edge>
+    <edge source="Aimin_Tang" target="Xudong_Wang">
+      <data key="d1">32</data>
+      <data key="d2">False</data>
+      <data key="d3">32</data>
+      <data key="d4">32</data>
+    </edge>
+    <edge source="Aimin_Tang" target="Yifei_Zhu">
+      <data key="d1">1</data>
+      <data key="d2">True</data>
+      <data key="d3">1</data>
+      <data key="d4">0</data>
+    </edge>
+    <edge source="Huei_Peng" target="S._Jack_Hu">
+      <data key="d1">1</data>
+      <data key="d2">False</data>
+      <data key="d3">1</data>
+      <data key="d4">1</data>
+    </edge>
+    <edge source="Jianjun_Shi" target="S._Jack_Hu">
+      <data key="d1">3</data>
+      <data key="d2">False</data>
+      <data key="d3">3</data>
+      <data key="d4">3</data>
+    </edge>
+    <edge source="S._Jack_Hu" target="Yoram_Koren">
+      <data key="d1">19</data>
+      <data key="d2">False</data>
+      <data key="d3">19</data>
+      <data key="d4">19</data>
+    </edge>
+    <edge source="Lipo_Wang" target="Hongmei_Jiang">
+      <data key="d1">2</data>
+      <data key="d2">False</data>
+      <data key="d3">2</data>
+      <data key="d4">2</data>
+    </edge>
+    <edge source="Huan_Qi" target="Jyoti_Mazumder">
+      <data key="d1">9</data>
+      <data key="d2">False</data>
+      <data key="d3">9</data>
+      <data key="d4">9</data>
+    </edge>
+  </graph>
+</graphml>
