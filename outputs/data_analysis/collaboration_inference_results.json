@@ -1,0 +1,25 @@
+{
+  "model_results": {
+    "params": {
+      "alpha": 1.8516510717200587,
+      "beta": 0.540516231344898,
+      "w_sum": -0.05432638612570666,
+      "w_diff": -0.12459164740599007
+    },
+    "log_likelihood": 281.0585125782001,
+    "aic": -554.1170251564002,
+    "optimization_success": true,
+    "optimization_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+  },
+  "interpretation": {
+    "hypothesis_status": "rejected",
+    "w_diff_value": -0.12459164740599007,
+    "scientific_conclusion": "Status Stratification"
+  },
+  "fitted_parameters": {
+    "alpha": 1.8516510717200587,
+    "beta": 0.540516231344898,
+    "w_sum": -0.05432638612570666,
+    "w_diff": -0.12459164740599007
+  }
+}

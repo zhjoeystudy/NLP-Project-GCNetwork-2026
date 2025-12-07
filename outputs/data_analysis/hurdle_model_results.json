@@ -1,0 +1,48 @@
+{
+  "model_type": "hurdle",
+  "description": "Two-stage hurdle model for collaboration analysis",
+  "fitted_parameters": {
+    "stage1_binary_logistic": {
+      "alpha1": -7.0347983457729555,
+      "beta1": 2.638482179202436,
+      "interpretation": "β₁ controls distance decay in collaboration probability"
+    },
+    "stage2_truncated_count": {
+      "alpha2": 1.1763067462317949,
+      "w_sum": 0.007186826770634912,
+      "w_diff": -0.31013152259582394,
+      "theta": 0.19804473091421002,
+      "interpretation": "w_diff controls status heterophily in collaboration intensity"
+    }
+  },
+  "model_statistics": {
+    "stage1": {
+      "alpha1": -7.0347983457729555,
+      "beta1": 2.638482179202436,
+      "n_pairs": 5151,
+      "n_collaborations": 57,
+      "n_non_collaborations": 5094,
+      "log_likelihood": -211.4330318806682
+    },
+    "stage2": {
+      "alpha2": 1.1763067462317949,
+      "w_sum": 0.007186826770634912,
+      "w_diff": -0.31013152259582394,
+      "theta": 0.19804473091421002,
+      "n_observed": 58,
+      "log_likelihood": -148.23509676949158
+    },
+    "distance_mean": 8.373308224412211,
+    "distance_std": 2.1846868011298897
+  },
+  "data_summary": {
+    "total_possible_pairs": 5151,
+    "observed_collaborations": 58,
+    "collaboration_rate": 0.011259949524364201
+  },
+  "key_findings": {
+    "distance_effect": "β₁ = 2.6385 (strong distance decay)",
+    "status_effect": "w_diff = -0.3101",
+    "conclusion": "Status heterophily: Different status levels collaborate more"
+  }
+}

@@ -1,0 +1,46 @@
+============================================================
+CORRECTED POSTERIOR PREDICTIVE CHECK REPORT
+============================================================
+
+MODEL PARAMETERS (CORRECTED):
+  Original alpha: -5.8978
+  Corrected alpha: -1.5651
+  Baseline Correction: 0.265364
+  beta (Distance): 3.1088
+  w_sum (Productivity): -0.0719
+  w_diff (Status Gap): -0.2652
+
+DENSITY:
+  Real Value:    0.0110
+  Sim Mean:      0.0002 ± 0.0002
+  Z-score:       58.4933
+  Status:        POOR
+
+AVG_CLUSTERING:
+  Real Value:    0.1113
+  Sim Mean:      0.0000 ± 0.0000
+  Z-score:       0.0000
+  Status:        GOOD
+
+AVG_DEGREE:
+  Real Value:    1.1262
+  Sim Mean:      0.0217 ± 0.0189
+  Z-score:       58.4933
+  Status:        POOR
+
+N_EDGES:
+  Real Value:    58.0000
+  Sim Mean:      1.1200 ± 0.9724
+  Z-score:       58.4933
+  Status:        POOR
+
+============================================================
+OVERALL ASSESSMENT
+============================================================
+Metrics with good fit: 1/4
+VERDICT: POOR - Model fails to capture key structural patterns
+
+KEY IMPROVEMENTS:
+• Fixed baseline collaboration rate using actual network density
+• Properly accounts for non-collaborations (5,195 missing edges)
+• Uses corrected lambda values for more realistic simulations

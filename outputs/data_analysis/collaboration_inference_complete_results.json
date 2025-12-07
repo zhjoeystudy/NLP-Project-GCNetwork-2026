@@ -1,0 +1,30 @@
+{
+  "model_results": {
+    "params": {
+      "alpha": -5.897770502184822,
+      "beta": 3.108811857725622,
+      "w_sum": -0.07188459907823158,
+      "w_diff": -0.2651513385168189
+    },
+    "log_likelihood": -386.426948004807,
+    "aic": 780.853896009614,
+    "optimization_success": true,
+    "message": "Complete model fit using all possible pairs"
+  },
+  "interpretation": {
+    "hypothesis_status": "rejected",
+    "w_diff_value": -0.2651513385168189,
+    "scientific_conclusion": "Status Stratification"
+  },
+  "fitted_parameters": {
+    "alpha": -5.897770502184822,
+    "beta": 3.108811857725622,
+    "w_sum": -0.07188459907823158,
+    "w_diff": -0.2651513385168189
+  },
+  "training_data_summary": {
+    "total_pairs": 5151,
+    "observed_collaborations": 57,
+    "collaboration_rate": 0.0110658124635993
+  }
+}

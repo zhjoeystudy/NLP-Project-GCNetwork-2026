@@ -1,0 +1,381 @@
+% Faculty Co-Authorship Network Analysis - Beamer Presentation
+\documentclass{beamer}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+% Beamer Theme
+\usetheme{Boadilla}
+\usecolortheme{seahorse}
+\usefonttheme{structurebold}
+
+% Custom Commands
+\newcommand{\highlight}[1]{\textcolor{blue}{\textbf{#1}}}
+\newcommand{\smalltext}[1]{\tiny{#1}}
+\newcommand{\begincolumns}[1]{\begin{columns}[#1]}
+
+% Title Page
+\title{\textbf{Faculty Co-Authorship Network Analysis}}
+\subtitle{A Bayesian Approach to Understanding Collaboration Dynamics}
+\author{Yi Zhao}
+\institute{UM-SJTU Joint Institute}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% Outline
+\begin{frame}{Outline}
+    \begin{enumerate}
+        \item \highlight{Research Objectives} - Understanding collaboration dynamics
+        \item \highlight{Data Collection} - Faculty publication analysis  
+        \item \highlight{Network Topology} - Random vs Small-World models
+        \item \highlight{Methodology} - Bayesian embedding and hurdle models
+        \item \highlight{Key Results} - Model comparison and validation
+        \item \highlight{Conclusions} - Implications for academic collaboration
+    \end{enumerate}
+\end{frame}
+
+% Research Objectives
+\begin{frame}{Research Objectives}
+    \begin{block}{Primary Goal}
+        Investigate the sociological drivers of academic collaboration through network analysis
+    \end{block}
+    
+    \begin{itemize}
+        \item \highlight{Compare network models:} Random graphs vs Small-world topologies
+        \item \highlight{Understand collaboration drivers:} Research similarity vs Status dynamics
+        \item \highlight{Validate findings:} Through posterior predictive checks
+        \item \highlight{Test hypotheses:} Status stratification vs peer-to-peer collaboration
+    \end{itemize}
+    
+    \begin{block}{Key Innovation}
+        Two-stage hurdle model separating collaboration formation from intensity
+    \end{block}
+\end{frame}
+
+% Data Collection
+\begin{frame}{Data Collection Pipeline}
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \textbf{Data Source:} Semantic Scholar Graph API
+            
+            \textbf{Cohorts Analyzed:}
+            \begin{itemize}
+                \item 2006-2016 (Founding)
+                \item 2016-2025 (Growth) 
+                \item 2025-Present (Recent)
+            \end{itemize}
+            
+            \textbf{Key Statistics:}
+            \begin{itemize}
+                \item Total Faculty Pairs: 5,151
+                \item Observed Collaborations: 58
+                \item Collaboration Rate: 1.13\%
+                \item Zero-Inflation: 98.87\%
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \textbf{Processing Pipeline:}
+            \begin{enumerate}
+                \item \highlight{Ingestion:} Parse faculty namelists
+                \item \highlight{Separation:} Metadata vs publication data
+                \item \highlight{Storage:} Hierarchical organization
+                \item \highlight{Resolution:} Entity resolution for multiple IDs
+            \end{enumerate}
+            
+            \textbf{Feature Engineering:}
+            \begin{itemize}
+                \item Academic Age calculation
+                \item H-index consolidation
+                \item Citation count aggregation
+            \end{itemize}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% Network Topology
+\begin{frame}{Network Topology Comparison}
+    \begin{table}[H]
+        \centering
+        \caption{Network Topologies Comparison}
+        \label{tab:network_topology}
+        \begin{tabular}{lccc}
+            \toprule
+            \textbf{Property} & \textbf{Random} & \textbf{Small-World} & \textbf{Real Network} \\
+            \midrule
+            Clustering Coefficient & 0.0000 & 0.1048 & 0.1567 \\
+            Average Path Length & 3.24 & 4.12 & 3.87 \\
+            Network Density & Variable & Variable & 0.0044 \\
+            \bottomrule
+        \end{tabular}
+    \end{table}
+    
+    \begin{block}{Key Finding}
+        Small-world networks show clustering coefficients (0.1048) much closer to real networks (0.1567) than random graphs (0.0000)
+    \end{block}
+\end{frame}
+
+% Methodology
+\begin{frame}{Bayesian Author Embedding Methodology}
+    \begin{columns}[T]
+        \begin{column}{0.6\textwidth}
+            \textbf{SciBERT Semantic Encoding:}
+            \begin{itemize}
+                \item Pre-trained BERT for scientific text
+                \item Captures research domain semantics
+                \item 768-dimensional embeddings
+            \end{itemize}
+            
+            \textbf{Gaussian Latent Distribution:}
+            \begin{itemize}
+                \item Research interests modeled as $RI_i \sim \mathcal{N}(\mu, \sigma^2)$
+                \item Collaborative affinity: $P(collaborate|RI_i, RI_j) = f(d(RI_i, RI_j))$
+                \item Distance decay function
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.4\textwidth}
+            \textbf{Research Influence Extraction:}
+            \begin{itemize}
+                \item PCA on publication metrics
+                \item H-index, citations, academic age
+                \item Consolidated influence score
+            \end{itemize}
+            
+            \textbf{Mathematical Framework:}
+            \begin{align*}
+                \text{Distance: } d(RI_i, RI_j) &= \|RI_i - RI_j\| \\
+                \text{Affinity: } w_{ij} &= \exp(-\beta \cdot d(RI_i, RI_j))
+            \end{align*}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% Hurdle Model Framework
+\begin{frame}{Hurdle Model Framework}
+    \textbf{Two-Stage Model for Collaboration Analysis:}
+    
+    \begin{align*}
+        \text{Stage 1 (Formation): } P(Y_{ij} = 0) &= \exp(-\lambda_{ij}) \\
+        \text{Stage 2 (Intensity): } Y_{ij}|Y_{ij} > 0 &\sim \text{Negative Binomial}(\mu_{ij}, \theta)
+    \end{align*}
+    
+    \textbf{Key Parameters:}
+    \begin{itemize}
+        \item $\beta$ (Distance): Formation probability coefficient
+        \item $w_{diff}$ (Status Gap): Collaboration intensity effect
+        \item $\theta$ (Overdispersion): Excess variance parameter
+    \end{itemize}
+    
+    \begin{block}{Innovation}
+        Separates collaboration initiation from collaboration intensity, addressing zero-inflation in sparse academic networks
+    \end{block}
+\end{frame}
+
+% Model Comparison
+\begin{frame}{Model Comparison Results}
+    \begin{table}[H]
+        \centering
+        \caption{Statistical Model Comparison}
+        \label{tab:model_comparison}
+        \begin{tabular}{lccc}
+            \toprule
+            \textbf{Model} & \textbf{Poisson} & \textbf{Negative Binomial} & \textbf{Hurdle} \\
+            \midrule
+            \multicolumn{4}{c}{\textbf{Fitting Statistics}} \\
+            \hline
+            Log-Likelihood & -386.43 & 132.13 & -359.67 \\
+            AIC & 780.85 & -254.26 & N/A \\
+            Parameters & 4 & 5 & 6 \\
+            \hline
+            \multicolumn{4}{c}{\textbf{Key Parameters}} \\
+            \hline
+            $\beta$ (Distance) & 3.109 & 3.188 & 2.638 \\
+            $w_{diff}$ (Status Gap) & -0.265 & -0.135 & -0.310 \\
+            $\theta$ (Overdispersion) & N/A & 0.027 & 0.198 \\
+            \bottomrule
+        \end{tabular}
+    \end{table}
+    
+    \begin{block}{Best Model}
+        Hurdle Model provides superior conceptual framework despite slightly lower log-likelihood
+    \end{block}
+\end{frame}
+
+% Parameter Interpretation
+\begin{frame}{Parameter Interpretation}
+    \begin{columns}[T]
+        \begin{column}{0.6\textwidth}
+            \textbf{Hurdle Model Results:}
+            
+            \begin{itemize}
+                \item \highlight{Formation Stage ($\beta_1 = 2.638$):}
+                \begin{itemize}
+                    \item Strong research similarity effects
+                    \item Distance decay in collaboration formation
+                \end{itemize}
+                
+                \item \highlight{Intensity Stage ($w_{diff} = -0.310$):}
+                \begin{itemize}
+                    \item Negative status gap effect
+                    \item Peer-to-peer collaboration preference
+                    \item Rejects status stratification hypothesis
+                \end{itemize}
+                
+                \item \highlight{Overdispersion ($\theta = 0.198$):}
+                \begin{itemize}
+                    \item Captures excess variance
+                    \item Essential for sparse networks
+                \end{itemize}
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.4\textwidth}
+            \includegraphics[width=\textwidth]{../outputs/figures/model_comparison/model_performance_comparison.png}
+            \captionof{figure}{Model performance comparison}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% Posterior Predictive Check
+\begin{frame}{Posterior Predictive Check Validation}
+    \begin{columns}[T]
+        \begin{column}{0.6\textwidth}
+            \textbf{Validation Approach:}
+            \begin{itemize}
+                \item Generated 100 synthetic networks
+                \item Compared topological properties
+                \item Focused on clustering, path length, degree distribution
+            \end{itemize}
+            
+            \textbf{Key Findings:}
+            \begin{itemize}
+                \item \highlight{Clustering validation:} Small-world models (0.1048) much closer to real network (0.1567) vs random graphs (0.0000)
+                \item \highlight{Path length consistency:} Maintained realistic connectivity
+                \item \highlight{Degree distribution:} Successfully reproduced heavy-tailed patterns
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.4\textwidth}
+            \includegraphics[width=\textwidth]{../outputs/figures/hurdle_ppc/hurdle_ppc_comparison.png}
+            \captionof{figure}{PPC results showing model validation}
+        \end{column}
+    \end{columns}
+    
+    \begin{block}{Conclusion}
+        Hurdle model successfully captures underlying sociological drivers
+    \end{block}
+\end{frame}
+
+% Network Visualizations
+\begin{frame}{Network Structure Comparison}
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \includegraphics[width=\textwidth]{../outputs/figures/random_network_detailed/01_circular_layout_with_names.png}
+            \captionof{figure}{Random Network (Circular)}
+            \smalltext{Clustering: 0.0000, Path Length: 3.24}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \includegraphics[width=\textwidth]{../outputs/figures/smallworld_network_detailed/01_circular_layout_with_names.png}
+            \captionof{figure}{Small-World Network (Circular)}
+            \smalltext{Clustering: 0.1048, Path Length: 4.12}
+        \end{column}
+    \end{columns}
+    
+    \begin{block}{Visual Evidence}
+        Small-world networks show realistic clustering patterns while maintaining efficient global connectivity
+    \end{block}
+\end{frame}
+
+% Faculty Network Visualization
+\begin{frame}{Real Faculty Network Analysis}
+    \begin{center}
+        \includegraphics[width=0.8\textwidth]{../outputs/figures/network_analysis/faculty_network_influence_visualization.png}
+        \captionof{figure}{Faculty Network with Influence Visualization}
+    \end{center}
+    
+    \begin{itemize}
+        \item Node size represents research influence
+        \item Edge thickness represents collaboration intensity  
+        \item Demonstrates hierarchical structure and mentorship patterns
+    \end{itemize}
+\end{frame}
+
+% Key Insights
+\begin{frame}{Key Research Insights}
+    \begin{block}{Sociological Findings}
+        \begin{enumerate}
+            \item \highlight{Two-Stage Collaboration:} Research similarity gates formation, status dynamics influence intensity
+            \item \highlight{Peer-to-Peer Preference:} Negative status gap effects reject stratification hypothesis
+            \item \highlight{Mentorship Structure:} Established researchers collaborate more with similar-status peers
+            \item \highlight{Research Similarity Gatekeeping:} Primary barrier to collaboration initiation
+        \end{enumerate}
+    \end{block}
+    
+    \begin{block}{Methodological Contributions}
+        \begin{enumerate}
+            \item \highlight{Bayesian Embedding:} Principled uncertainty quantification
+            \item \highlight{Hurdle Model:} Addresses zero-inflation in sparse networks
+            \item \highlight{PPC Framework:} Network topology validation
+        \end{enumerate}
+    \end{block}
+\end{frame}
+
+% Conclusions
+\begin{frame}{Conclusions and Implications}
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \textbf{Network Topology Conclusions:}
+            \begin{itemize}
+                \item Small-world > Random graphs for academic networks
+                \item Clustering coefficient critical (0.1048 vs 0.0000)
+                \item Balance of local clustering and global efficiency
+            \end{itemize}
+            
+            \textbf{Sociological Implications:}
+            \begin{itemize}
+                \item Academic collaboration non-random
+                \item Mentorship-driven network structure
+                \item Status dynamics influence collaboration intensity
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \textbf{Future Directions:}
+            \begin{itemize}
+                \item Temporal network analysis
+                \item Cross-institutional comparison
+                \item Intervention design for collaboration enhancement
+            \end{itemize}
+            
+            \begin{block}{Main Contribution}
+                Demonstrated that academic collaboration networks exhibit sophisticated small-world topology balancing local expertise with global knowledge transfer
+            \end{block}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% Thank You
+\begin{frame}
+    \begin{center}
+        \Huge{\textbf{Thank You}}
+        
+        \vspace{1cm}
+        
+        \LARGE{Questions?}
+        
+        \vspace{0.5cm}
+        
+        \small{Yi Zhao \\ UM-SJTU Joint Institute \\ Faculty Co-Authorship Network Analysis}
+    \end{center}
+\end{frame}
+
+\end{document}

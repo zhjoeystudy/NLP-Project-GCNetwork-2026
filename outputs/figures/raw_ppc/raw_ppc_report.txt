@@ -1,0 +1,46 @@
+============================================================
+RAW POSTERIOR PREDICTIVE CHECK REPORT
+============================================================
+
+MODEL PARAMETERS (RAW - NO CORRECTION):
+  Alpha: -5.8978
+  Beta (Distance): 3.1088
+  w_sum (Productivity): -0.0719
+  w_diff (Status Gap): -0.2652
+
+Note: Using fitted parameters directly without baseline correction
+
+DENSITY:
+  Real Value:    0.0110
+  Sim Mean:      0.0517 ± 0.0027
+  Z-score:       -15.3247
+  Status:        POOR
+
+AVG_CLUSTERING:
+  Real Value:    0.1113
+  Sim Mean:      0.2071 ± 0.0227
+  Z-score:       -4.2156
+  Status:        POOR
+
+AVG_DEGREE:
+  Real Value:    1.1262
+  Sim Mean:      5.2777 ± 0.2709
+  Z-score:       -15.3247
+  Status:        POOR
+
+N_EDGES:
+  Real Value:    58.0000
+  Sim Mean:      271.8000 ± 13.9513
+  Z-score:       -15.3247
+  Status:        POOR
+
+============================================================
+OVERALL ASSESSMENT
+============================================================
+Metrics with good fit: 0/4
+VERDICT: POOR - Native model fails to capture key structural patterns
+
+RAW MODEL ANALYSIS:
+• Uses fitted parameters directly without post-hoc corrections
+• Tests native model predictive performance
+• Shows how well the model estimates collaboration rates

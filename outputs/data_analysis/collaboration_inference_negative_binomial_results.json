@@ -1,0 +1,26 @@
+{
+  "model_type": "Negative Binomial",
+  "fitted_parameters": {
+    "alpha": -6.198309057997158,
+    "beta": 3.1879266888290037,
+    "w_sum": -0.09507822761430618,
+    "w_diff": -0.1348643316804977,
+    "theta": 0.02678519597490966
+  },
+  "log_likelihood": 132.13180414421228,
+  "aic": -254.26360828842456,
+  "optimization_success": true,
+  "optimization_message": "Negative Binomial model fit using all possible pairs",
+  "interpretation": {
+    "hypothesis_status": "rejected",
+    "w_diff_value": -0.1348643316804977,
+    "scientific_conclusion": "Status Stratification",
+    "dispersion_parameter": 0.02678519597490966,
+    "overdispersion_factor": "High"
+  },
+  "training_data_summary": {
+    "total_pairs": 5151,
+    "observed_collaborations": 57,
+    "collaboration_rate": 0.0110658124635993
+  }
+}

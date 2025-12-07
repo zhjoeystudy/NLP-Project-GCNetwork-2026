@@ -107,7 +107,8 @@
       "first_paper_year": 1980,
       "last_paper_year": 2023,
       "academic_age": 44,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 0.051729024922758625
     },
     "Aimin Tang": {
       "name": "Aimin Tang",
@@ -128,7 +129,8 @@
         "DBLP": [
           "Aimin Tang"
         ]
-      }
+      },
+      "research_influence": -0.5288446688610304
     },
     "Albert J. Shih": {
       "name": "Albert J. Shih",
@@ -149,7 +151,8 @@
         "DBLP": [
           "Albert J. Shih"
         ]
-      }
+      },
+      "research_influence": 1.9883318781240054
     },
     "Alfred Zhu": {
       "name": "Alfred Zhu",
@@ -170,7 +173,8 @@
         "DBLP": [
           "Xinen Zhu"
         ]
-      }
+      },
+      "research_influence": -0.3135526951006759
     },
     "Amalia Jiva": {
       "name": "Amalia Jiva",
@@ -187,7 +191,8 @@
       "first_paper_year": 2013,
       "last_paper_year": 2013,
       "academic_age": 1,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -5.881897081476381
     },
     "Andreas Mueller": {
       "name": "Andreas Mueller",
@@ -207,9 +212,10 @@
       "external_ids": {
         "DBLP": [
           "Andreas Mueller 0002",
-          "Andreas Müller 0002"
+          "Andreas M\u00fcller 0002"
         ]
-      }
+      },
+      "research_influence": -1.3816000236037551
     },
     "An Zou": {
       "name": "An Zou",
@@ -230,7 +236,8 @@
         "DBLP": [
           "An Zou"
         ]
-      }
+      },
+      "research_influence": -2.2000901304334697
     },
     "Becky Hsu": {
       "name": "Becky Hsu",
@@ -247,7 +254,8 @@
       "first_paper_year": 2002,
       "last_paper_year": 2023,
       "academic_age": 22,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -1.7527505745990482
     },
     "Benjamin Yellen": {
       "name": "Benjamin Yellen",
@@ -268,7 +276,8 @@
         "DBLP": [
           "Benjamin B. Yellen"
         ]
-      }
+      },
+      "research_influence": 0.587442883046738
     },
     "C. P. Chen": {
       "name": "C. P. Chen",
@@ -285,7 +294,8 @@
       "first_paper_year": 1976,
       "last_paper_year": 2023,
       "academic_age": 48,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 0.09733153627682063
     },
     "Chengbin Ma": {
       "name": "Chengbin Ma",
@@ -306,7 +316,8 @@
         "DBLP": [
           "Chengbin Ma"
         ]
-      }
+      },
+      "research_influence": 1.0155243308450936
     },
     "Chong Han": {
       "name": "Chong Han",
@@ -328,7 +339,8 @@
           "Chong Han",
           "Chong Han 0001"
         ]
-      }
+      },
+      "research_influence": 1.3896585173011229
     },
     "Christopher G. Cooley": {
       "name": "Christopher G. Cooley",
@@ -345,7 +357,8 @@
       "first_paper_year": 2010,
       "last_paper_year": 2023,
       "academic_age": 14,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -0.6301605322225957
     },
     "D. Hung": {
       "name": "D. Hung",
@@ -366,7 +379,8 @@
         "DBLP": [
           "David L. S. Hung"
         ]
-      }
+      },
+      "research_influence": 0.6782895059367732
     },
     "Dennis N. Assanis": {
       "name": "Dennis N. Assanis",
@@ -388,7 +402,8 @@
           "Dennis Assanis",
           "Dennis N. Assanis"
         ]
-      }
+      },
+      "research_influence": 2.039386559031135
     },
     "Dezhi Zhou": {
       "name": "Dezhi Zhou",
@@ -405,7 +420,8 @@
       "first_paper_year": 2015,
       "last_paper_year": 2023,
       "academic_age": 9,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 0.09141232794399876
     },
     "Edward M. Gramlich": {
       "name": "Edward M. Gramlich",
@@ -422,7 +438,8 @@
       "first_paper_year": 1962,
       "last_paper_year": 2020,
       "academic_age": 59,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 1.0033589147609827
     },
     "Eugen Schwarz": {
       "name": "Eugen Schwarz",
@@ -443,7 +460,8 @@
         "DBLP": [
           "W. H. Eugen Schwarz"
         ]
-      }
+      },
+      "research_influence": 1.5001370924464552
     },
     "Guang Meng": {
       "name": "Guang Meng",
@@ -464,7 +482,8 @@
         "DBLP": [
           "Guang Meng"
         ]
-      }
+      },
+      "research_influence": 2.0412618066360366
     },
     "Hanyang Zhuang": {
       "name": "Hanyang Zhuang",
@@ -485,7 +504,8 @@
         "DBLP": [
           "Hanyang Zhuang"
         ]
-      }
+      },
+      "research_influence": -0.9407848070784849
     },
     "Han Ding": {
       "name": "Han Ding",
@@ -507,7 +527,8 @@
           "Han Ding",
           "Han Ding 0001"
         ]
-      }
+      },
+      "research_influence": 1.421593572046069
     },
     "Haojin Zhu": {
       "name": "Haojin Zhu",
@@ -529,7 +550,8 @@
         "DBLP": [
           "Haojin Zhu"
         ]
-      }
+      },
+      "research_influence": 1.5766171145924337
     },
     "Hesheng Wang": {
       "name": "Hesheng Wang",
@@ -551,7 +573,8 @@
           "Hesheng Wang",
           "Hesheng Wang 0001"
         ]
-      }
+      },
+      "research_influence": 1.2789936859589401
     },
     "Hongmei Jiang": {
       "name": "Hongmei Jiang",
@@ -568,7 +591,8 @@
       "first_paper_year": 2012,
       "last_paper_year": 2026,
       "academic_age": 15,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -1.9386624252134577
     },
     "Hong Zhu": {
       "name": "Hong Zhu",
@@ -585,7 +609,8 @@
       "first_paper_year": 1995,
       "last_paper_year": 2023,
       "academic_age": 29,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 0.71709742987253
     },
     "Huai Sun": {
       "name": "Huai Sun",
@@ -606,7 +631,8 @@
         "DBLP": [
           "Huai Sun"
         ]
-      }
+      },
+      "research_influence": 1.02211923672125
     },
     "Huan Qi": {
       "name": "Huan Qi",
@@ -623,7 +649,8 @@
       "first_paper_year": 2003,
       "last_paper_year": 2023,
       "academic_age": 21,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 0.48587452336075015
     },
     "Hua Bao": {
       "name": "Hua Bao",
@@ -640,7 +667,8 @@
       "first_paper_year": 2023,
       "last_paper_year": 2025,
       "academic_age": 3,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -1.9520389552105133
     },
     "Huei Peng": {
       "name": "Huei Peng",
@@ -661,7 +689,8 @@
         "DBLP": [
           "Huei Peng"
         ]
-      }
+      },
+      "research_influence": 2.5128430183163903
     },
     "J. Mao": {
       "name": "J. Mao",
@@ -683,7 +712,8 @@
           "Jun-Fa Mao",
           "Junfa Mao"
         ]
-      }
+      },
+      "research_influence": 1.5889452026554844
     },
     "J. Ni": {
       "name": "J. Ni",
@@ -705,7 +735,8 @@
           "Jun Ni",
           "Jun Ni 0002"
         ]
-      }
+      },
+      "research_influence": 2.1819618779742944
     },
     "Jaehyung Ju": {
       "name": "Jaehyung Ju",
@@ -722,7 +753,8 @@
       "first_paper_year": 2023,
       "last_paper_year": 2025,
       "academic_age": 3,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -3.0636525448647607
     },
     "Jianjun Shi": {
       "name": "Jianjun Shi",
@@ -743,7 +775,8 @@
         "DBLP": [
           "Jianjun Shi"
         ]
-      }
+      },
+      "research_influence": 1.0079810735464114
     },
     "Jie Li": {
       "name": "Jie Li",
@@ -764,7 +797,8 @@
         "DBLP": [
           "Jie Li"
         ]
-      }
+      },
+      "research_influence": -2.7374140752798275
     },
     "Jing Liu": {
       "name": "Jing Liu",
@@ -804,7 +838,8 @@
           "Jingnan Liu",
           "Jingshuai Liu"
         ]
-      }
+      },
+      "research_influence": 2.956241019715202
     },
     "Jon Gudmundsson": {
       "name": "Jon Gudmundsson",
@@ -821,7 +856,8 @@
       "first_paper_year": 1992,
       "last_paper_year": 2023,
       "academic_age": 32,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 1.3801911468395305
     },
     "Junfa Mao": {
       "name": "Junfa Mao",
@@ -842,7 +878,8 @@
         "DBLP": [
           "Junfa Mao"
         ]
-      }
+      },
+      "research_influence": 0.7038412104875857
     },
     "Jun Zhang": {
       "name": "Jun Zhang",
@@ -863,7 +900,8 @@
         "DBLP": [
           "Jun Zhang"
         ]
-      }
+      },
+      "research_influence": -0.6668335600071936
     },
     "Jyoti Mazumder": {
       "name": "Jyoti Mazumder",
@@ -884,7 +922,8 @@
         "DBLP": [
           "Jyoti Mazumder"
         ]
-      }
+      },
+      "research_influence": 2.091819745840316
     },
     "Kai Xu": {
       "name": "Kai Xu",
@@ -907,7 +946,8 @@
           "Kai Xu 0001",
           "Kai Xu 0005"
         ]
-      }
+      },
+      "research_influence": 0.5518364218695659
     },
     "Ke Lu": {
       "name": "Ke Lu",
@@ -930,7 +970,8 @@
           "Ke Lu",
           "Ke Lu 0002"
         ]
-      }
+      },
+      "research_influence": 2.426914508480994
     },
     "Kwee-Yan Teh": {
       "name": "Kwee-Yan Teh",
@@ -951,7 +992,8 @@
         "DBLP": [
           "Kwee-Yan Teh"
         ]
-      }
+      },
+      "research_influence": -1.3359069313840608
     },
     "L. Shao": {
       "name": "L. Shao",
@@ -968,7 +1010,8 @@
       "first_paper_year": 2000,
       "last_paper_year": 2022,
       "academic_age": 23,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -1.7011683263720412
     },
     "Levi T.Thompson": {
       "name": "Levi T.Thompson",
@@ -985,7 +1028,8 @@
       "first_paper_year": 1919,
       "last_paper_year": 2024,
       "academic_age": 106,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 1.5987227267980006
     },
     "Lifeng Xi": {
       "name": "Lifeng Xi",
@@ -1007,7 +1051,8 @@
           "Li-feng Xi",
           "Lifeng Xi"
         ]
-      }
+      },
+      "research_influence": 1.2854727694833332
     },
     "Lipo Wang": {
       "name": "Lipo Wang",
@@ -1031,7 +1076,8 @@
           "Lipo Wang"
         ],
         "ORCID": "0000-0002-4257-7639"
-      }
+      },
+      "research_influence": 2.010588255720979
     },
     "Li Jin": {
       "name": "Li Jin",
@@ -1052,7 +1098,8 @@
         "DBLP": [
           "Li Jin"
         ]
-      }
+      },
+      "research_influence": -1.0854591419134272
     },
     "Li Mei": {
       "name": "Li Mei",
@@ -1069,7 +1116,8 @@
       "first_paper_year": 1974,
       "last_paper_year": 2014,
       "academic_age": 41,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -1.7395125756686436
     },
     "M. Chow": {
       "name": "M. Chow",
@@ -1090,7 +1138,8 @@
         "DBLP": [
           "Mo-Yuen Chow"
         ]
-      }
+      },
+      "research_influence": 2.188328200234832
     },
     "Martha Pollack": {
       "name": "Martha Pollack",
@@ -1111,7 +1160,8 @@
         "DBLP": [
           "Martha E. Pollack"
         ]
-      }
+      },
+      "research_influence": 1.5909649840346192
     },
     "Mateusz Krzyzosiak": {
       "name": "Mateusz Krzyzosiak",
@@ -1132,7 +1182,8 @@
         "DBLP": [
           "M. Krzyzosiak"
         ]
-      }
+      },
+      "research_influence": -1.682874187540615
     },
     "Mian Li": {
       "name": "Mian Li",
@@ -1155,7 +1206,8 @@
         "DBLP": [
           "Mian Li"
         ]
-      }
+      },
+      "research_influence": -2.0827620350882303
     },
     "Ming Yang": {
       "name": "Ming Yang",
@@ -1177,7 +1229,8 @@
           "Ming Yang",
           "Ming Yang 0002"
         ]
-      }
+      },
+      "research_influence": 0.5685636905227167
     },
     "Minyou Wu": {
       "name": "Minyou Wu",
@@ -1199,7 +1252,8 @@
           "Min-You Wu",
           "Minyou Wu"
         ]
-      }
+      },
+      "research_influence": 1.5814815603529218
     },
     "Min Qiu": {
       "name": "Min Qiu",
@@ -1221,7 +1275,8 @@
           "Min Qiu",
           "Min Qiu 0001"
         ]
-      }
+      },
+      "research_influence": -1.0107003074973646
     },
     "Morteza Eslamian": {
       "name": "Morteza Eslamian",
@@ -1242,7 +1297,8 @@
         "DBLP": [
           "M. Eslamian"
         ]
-      }
+      },
+      "research_influence": 1.032304585289878
     },
     "Nana Liu": {
       "name": "Nana Liu",
@@ -1263,7 +1319,8 @@
         "DBLP": [
           "Nana Liu"
         ]
-      }
+      },
+      "research_influence": -0.9556042885577799
     },
     "Olivier Bauchau": {
       "name": "Olivier Bauchau",
@@ -1285,7 +1342,8 @@
           "Olivier A. Bauchau",
           "Olivier Bauchau"
         ]
-      }
+      },
+      "research_influence": 1.3539837006685822
     },
     "Pamela Mansutti": {
       "name": "Pamela Mansutti",
@@ -1302,7 +1360,8 @@
       "first_paper_year": 2011,
       "last_paper_year": 2019,
       "academic_age": 9,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -4.301659469566028
     },
     "Peisen Huang": {
       "name": "Peisen Huang",
@@ -1323,7 +1382,8 @@
         "DBLP": [
           "Peisen Huang"
         ]
-      }
+      },
+      "research_influence": 0.5191929832065164
     },
     "Qiang Zhang": {
       "name": "Qiang Zhang",
@@ -1344,7 +1404,8 @@
         "DBLP": [
           "Qiang Zhang"
         ]
-      }
+      },
+      "research_influence": 0.7173804175746
     },
     "Qianli Chen": {
       "name": "Qianli Chen",
@@ -1365,7 +1426,8 @@
         "DBLP": [
           "Qianli Chen"
         ]
-      }
+      },
+      "research_influence": -0.3832008938580283
     },
     "Ralph T. Yang": {
       "name": "Ralph T. Yang",
@@ -1382,7 +1444,8 @@
       "first_paper_year": 1972,
       "last_paper_year": 2022,
       "academic_age": 51,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 2.8375926145528574
     },
     "Roberto Dugnani": {
       "name": "Roberto Dugnani",
@@ -1399,7 +1462,8 @@
       "first_paper_year": 1962,
       "last_paper_year": 2025,
       "academic_age": 64,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -0.2823363578441937
     },
     "Rockwell Clancy": {
       "name": "Rockwell Clancy",
@@ -1420,7 +1484,8 @@
         "DBLP": [
           "Rockwell F. Clancy"
         ]
-      }
+      },
+      "research_influence": -3.401991007960649
     },
     "Ronald Gibala": {
       "name": "Ronald Gibala",
@@ -1437,7 +1502,8 @@
       "first_paper_year": 1966,
       "last_paper_year": 2018,
       "academic_age": 53,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 0.5600731697224514
     },
     "Rui Yang": {
       "name": "Rui Yang",
@@ -1458,7 +1524,8 @@
         "DBLP": [
           "Rui Yang"
         ]
-      }
+      },
+      "research_influence": -0.4410020167616285
     },
     "Runze Cai": {
       "name": "Runze Cai",
@@ -1479,7 +1546,8 @@
         "DBLP": [
           "Runze Cai"
         ]
-      }
+      },
+      "research_influence": -2.2875477493643626
     },
     "S. Jack Hu": {
       "name": "S. Jack Hu",
@@ -1500,7 +1568,8 @@
         "DBLP": [
           "S. Jack Hu"
         ]
-      }
+      },
+      "research_influence": 1.5497136690496438
     },
     "Shane Johnson": {
       "name": "Shane Johnson",
@@ -1521,7 +1590,8 @@
         "DBLP": [
           "Shane Johnson"
         ]
-      }
+      },
+      "research_influence": -1.2880434138011951
     },
     "Shensheng Zhang": {
       "name": "Shensheng Zhang",
@@ -1543,7 +1613,8 @@
           "Shen-sheng Zhang",
           "Shensheng Zhang"
         ]
-      }
+      },
+      "research_influence": -0.12468635250215714
     },
     "Soong-Chul Ro": {
       "name": "Soong-Chul Ro",
@@ -1560,7 +1631,8 @@
       "first_paper_year": 2007,
       "last_paper_year": 2021,
       "academic_age": 15,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -3.96981905904594
     },
     "Sung-Liang   Chen": {
       "name": "Sung-Liang   Chen",
@@ -1581,7 +1653,8 @@
         "DBLP": [
           "Sung-Liang Chen"
         ]
-      }
+      },
+      "research_influence": 0.44553400889840566
     },
     "T. Sun": {
       "name": "T. Sun",
@@ -1598,7 +1671,8 @@
       "first_paper_year": 2006,
       "last_paper_year": 2018,
       "academic_age": 13,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -1.6192795467175043
     },
     "Tian Yang": {
       "name": "Tian Yang",
@@ -1615,7 +1689,8 @@
       "first_paper_year": 2002,
       "last_paper_year": 2020,
       "academic_age": 19,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -0.31333311749461734
     },
     "Vincent Chang": {
       "name": "Vincent Chang",
@@ -1636,7 +1711,8 @@
         "DBLP": [
           "V. S. Chang"
         ]
-      }
+      },
+      "research_influence": -0.868923692884067
     },
     "W. Wan": {
       "name": "W. Wan",
@@ -1653,7 +1729,8 @@
       "first_paper_year": 2003,
       "last_paper_year": 2024,
       "academic_age": 22,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 0.12830686277593856
     },
     "Wansheng Zhao": {
       "name": "Wansheng Zhao",
@@ -1674,7 +1751,8 @@
         "DBLP": [
           "Wan-Sheng Zhao"
         ]
-      }
+      },
+      "research_influence": 0.6331041352591231
     },
     "Weikang Qian": {
       "name": "Weikang Qian",
@@ -1695,7 +1773,8 @@
         "DBLP": [
           "Weikang Qian"
         ]
-      }
+      },
+      "research_influence": 0.377238522030443
     },
     "Wendong Wang": {
       "name": "Wendong Wang",
@@ -1716,7 +1795,8 @@
         "DBLP": [
           "Wendong Wang"
         ]
-      }
+      },
+      "research_influence": -1.2701963892707377
     },
     "Wenjun Zhang": {
       "name": "Wenjun Zhang",
@@ -1739,7 +1819,8 @@
           "Wenjun Zhang",
           "Wenjun Zhang 0001"
         ]
-      }
+      },
+      "research_influence": 1.8330373887602518
     },
     "Xiaofan Wang": {
       "name": "Xiaofan Wang",
@@ -1760,7 +1841,8 @@
         "DBLP": [
           "Xiaofan Wang 0001"
         ]
-      }
+      },
+      "research_influence": 1.4409616911366059
     },
     "Xiaoqing Pan": {
       "name": "Xiaoqing Pan",
@@ -1777,7 +1859,8 @@
       "first_paper_year": 1996,
       "last_paper_year": 2022,
       "academic_age": 27,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 2.2979134427954544
     },
     "Xinfei Guo": {
       "name": "Xinfei Guo",
@@ -1802,7 +1885,8 @@
           "Xinfei Guo"
         ],
         "ORCID": "0000-0002-2374-3953"
-      }
+      },
+      "research_influence": -1.102064735380536
     },
     "Xinmin Lai": {
       "name": "Xinmin Lai",
@@ -1824,7 +1908,8 @@
           "Xinmin Lai",
           "Xinming Lai"
         ]
-      }
+      },
+      "research_influence": 1.9135437775696555
     },
     "Xinwan Li": {
       "name": "Xinwan Li",
@@ -1845,7 +1930,8 @@
         "DBLP": [
           "Xinwan Li"
         ]
-      }
+      },
+      "research_influence": 0.5557645788925082
     },
     "Xudong Wang": {
       "name": "Xudong Wang",
@@ -1867,7 +1953,8 @@
           "Xudong Wang",
           "Xudong Wang 0001"
         ]
-      }
+      },
+      "research_influence": 0.996013093351981
     },
     "Xuyang Lu": {
       "name": "Xuyang Lu",
@@ -1888,7 +1975,8 @@
         "DBLP": [
           "Xuyang Lu"
         ]
-      }
+      },
+      "research_influence": -0.7338251191088072
     },
     "Y. Long": {
       "name": "Y. Long",
@@ -1909,7 +1997,8 @@
         "DBLP": [
           "Yong Long"
         ]
-      }
+      },
+      "research_influence": -0.3150973315868449
     },
     "Yanfeng Shen": {
       "name": "Yanfeng Shen",
@@ -1927,7 +2016,8 @@
       "first_paper_year": 2023,
       "last_paper_year": 2025,
       "academic_age": 3,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -2.912772234766975
     },
     "Yaping Dan": {
       "name": "Yaping Dan",
@@ -1944,7 +2034,8 @@
       "first_paper_year": 2001,
       "last_paper_year": 2025,
       "academic_age": 25,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": 0.4669422971463804
     },
     "Yibo Pi": {
       "name": "Yibo Pi",
@@ -1965,7 +2056,8 @@
         "DBLP": [
           "Yibo Pi"
         ]
-      }
+      },
+      "research_influence": -2.9349586183483156
     },
     "Yifei Zhu": {
       "name": "Yifei Zhu",
@@ -1989,7 +2081,8 @@
         "DBLP": [
           "Yifei Zhu"
         ]
-      }
+      },
+      "research_influence": -1.147109840886155
     },
     "Yongxing Shen": {
       "name": "Yongxing Shen",
@@ -2010,7 +2103,8 @@
         "DBLP": [
           "Yongxing Shen"
         ]
-      }
+      },
+      "research_influence": 0.07609145264581545
     },
     "Yoram Koren": {
       "name": "Yoram Koren",
@@ -2032,7 +2126,8 @@
           "Y. Koren",
           "Yoram Koren"
         ]
-      }
+      },
+      "research_influence": 2.1032285686127445
     },
     "Youyi Bi": {
       "name": "Youyi Bi",
@@ -2053,7 +2148,8 @@
         "DBLP": [
           "Youyi Bi"
         ]
-      }
+      },
+      "research_influence": -2.1086171292911966
     },
     "Yulian He": {
       "name": "Yulian He",
@@ -2070,7 +2166,8 @@
       "first_paper_year": 2016,
       "last_paper_year": 2023,
       "academic_age": 8,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -0.6988343703417879
     },
     "Yuljae Cho": {
       "name": "Yuljae Cho",
@@ -2091,7 +2188,8 @@
         "DBLP": [
           "Yuljae Cho"
         ]
-      }
+      },
+      "research_influence": 0.16720364076022692
     },
     "Yunlong Guo": {
       "name": "Yunlong Guo",
@@ -2112,7 +2210,8 @@
         "DBLP": [
           "Yunlong Guo"
         ]
-      }
+      },
+      "research_influence": 2.1858187330357466
     },
     "Yutong Ban": {
       "name": "Yutong Ban",
@@ -2133,7 +2232,8 @@
         "DBLP": [
           "Yutong Ban"
         ]
-      }
+      },
+      "research_influence": -0.4206091926959463
     },
     "Z. Ren": {
       "name": "Z. Ren",
@@ -2155,7 +2255,8 @@
           "Z. Ren",
           "Zhongqiang Ren"
         ]
-      }
+      },
+      "research_influence": -0.7531969129822879
     },
     "Zhaoguang Wang": {
       "name": "Zhaoguang Wang",
@@ -2176,7 +2277,8 @@
         "DBLP": [
           "Zhaoguang Wang"
         ]
-      }
+      },
+      "research_influence": -0.21431756866641627
     },
     "Zijie Qu": {
       "name": "Zijie Qu",
@@ -2193,7 +2295,8 @@
       "first_paper_year": 2014,
       "last_paper_year": 2022,
       "academic_age": 9,
-      "external_ids": {}
+      "external_ids": {},
+      "research_influence": -1.9281086973331483
     }
   }
 }

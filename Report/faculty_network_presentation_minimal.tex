@@ -1,0 +1,120 @@
+% Minimal Beamer Presentation: Faculty Co-Authorship Network Analysis
+\documentclass{beamer}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{xcolor}
+
+% Beamer Theme
+\usetheme{Boadilla}
+\usecolortheme{seahorse}
+\usefonttheme{structurebold}
+
+% Custom Commands
+\newcommand{\highlight}[1]{\textcolor{blue}{\textbf{#1}}}
+
+% Title Page
+\title{\textbf{Faculty Co-Authorship Network Analysis}}
+\subtitle{A Bayesian Approach to Understanding Collaboration Dynamics}
+\author{Yi Zhao}
+\institute{UM-SJTU Joint Institute}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% Outline
+\begin{frame}{Outline}
+    \begin{enumerate}
+        \item \highlight{Research Objectives} - Understanding collaboration dynamics
+        \item \highlight{Data Collection} - Faculty publication analysis  
+        \item \highlight{Network Topology} - Random vs Small-World models
+        \item \highlight{Methodology} - Bayesian embedding and hurdle models
+        \item \highlight{Key Results} - Model comparison and validation
+        \item \highlight{Conclusions} - Implications for academic collaboration
+    \end{enumerate}
+\end{frame}
+
+% Research Objectives
+\begin{frame}{Research Objectives}
+    \begin{block}{Primary Goal}
+        Investigate the sociological drivers of academic collaboration through network analysis
+    \end{block}
+    
+    \begin{itemize}
+        \item \highlight{Compare network models:} Random graphs vs Small-world topologies
+        \item \highlight{Understand collaboration drivers:} Research similarity vs Status dynamics
+        \item \highlight{Validate findings:} Through posterior predictive checks
+        \item \highlight{Test hypotheses:} Status stratification vs peer-to-peer collaboration
+    \end{itemize}
+    
+    \begin{block}{Key Innovation}
+        Two-stage hurdle model separating collaboration formation from intensity
+    \end{block}
+\end{frame}
+
+% Data Collection
+\begin{frame}{Data Collection Pipeline}
+    \begin{columns}[T]
+        \begin{column}{0.5\textwidth}
+            \textbf{Data Source:} Semantic Scholar Graph API
+            
+            \textbf{Cohorts Analyzed:}
+            \begin{itemize}
+                \item 2006-2016 (Founding)
+                \item 2016-2025 (Growth) 
+                \item 2025-Present (Recent)
+            \end{itemize}
+            
+            \textbf{Key Statistics:}
+            \begin{itemize}
+                \item Total Faculty Pairs: 5,151
+                \item Observed Collaborations: 58
+                \item Collaboration Rate: 1.13\%
+                \item Zero-Inflation: 98.87\%
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \textbf{Processing Pipeline:}
+            \begin{enumerate}
+                \item \highlight{Ingestion:} Parse faculty namelists
+                \item \highlight{Separation:} Metadata vs publication data
+                \item \highlight{Storage:} Hierarchical organization
+                \item \highlight{Resolution:} Entity resolution for multiple IDs
+            \end{enumerate}
+            
+            \textbf{Feature Engineering:}
+            \begin{itemize}
+                \item Academic Age calculation
+                \item H-index consolidation
+                \item Citation count aggregation
+            \end{itemize}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% Thank You
+\begin{frame}
+    \begin{center}
+        \Huge{\textbf{Thank You}}
+        
+        \vspace{1cm}
+        
+        \LARGE{Questions?}
+        
+        \vspace{0.5cm}
+        
+        \small{Yi Zhao \\ UM-SJTU Joint Institute \\ Faculty Co-Authorship Network Analysis}
+    \end{center}
+\end{frame}
+
+\end{document}
