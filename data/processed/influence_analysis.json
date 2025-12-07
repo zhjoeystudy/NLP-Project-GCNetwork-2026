@@ -1,0 +1,2084 @@
+{
+  "analysis_date": "2025-12-07",
+  "methodology": {
+    "influence_calculation": "Weighted combination of normalized metrics",
+    "weights": {
+      "citation_count": 0.4,
+      "h_index": 0.35,
+      "paper_count": 0.25
+    },
+    "normalization": "Max-value normalization (0-1 scale)",
+    "score_range": "0.0 (lowest) to 1.0 (highest)"
+  },
+  "statistics": {
+    "total_authors": 103,
+    "min_influence_score": 0.00017908309455587392,
+    "max_influence_score": 0.8388252148997135,
+    "mean_influence_score": 0.17728311146186623,
+    "std_influence_score": 0.17412296759510254
+  },
+  "top_influential_authors": [
+    {
+      "rank": 1,
+      "name": "Ralph_T._Yang",
+      "influence_score": 0.8388252148997135,
+      "papers": 496,
+      "citations": 37490,
+      "h_index": 102,
+      "normalized_papers": 0.3553008595988539,
+      "normalized_citations": 1.0,
+      "normalized_h_index": 1.0
+    },
+    {
+      "rank": 2,
+      "name": "Jing_Liu",
+      "influence_score": 0.7910375577278124,
+      "papers": 1396,
+      "citations": 30126,
+      "h_index": 64,
+      "normalized_papers": 1.0,
+      "normalized_citations": 0.8035742864763937,
+      "normalized_h_index": 0.6274509803921569
+    },
+    {
+      "rank": 3,
+      "name": "Huei_Peng",
+      "influence_score": 0.6412492515373989,
+      "papers": 424,
+      "citations": 27256,
+      "h_index": 80,
+      "normalized_papers": 0.3037249283667622,
+      "normalized_citations": 0.7270205388103494,
+      "normalized_h_index": 0.7843137254901961
+    },
+    {
+      "rank": 4,
+      "name": "Ke_Lu",
+      "influence_score": 0.630173368702954,
+      "papers": 340,
+      "citations": 26663,
+      "h_index": 83,
+      "normalized_papers": 0.24355300859598855,
+      "normalized_citations": 0.7112029874633236,
+      "normalized_h_index": 0.8137254901960784
+    },
+    {
+      "rank": 5,
+      "name": "Xiaoqing_Pan",
+      "influence_score": 0.5592446863482565,
+      "papers": 324,
+      "citations": 22535,
+      "h_index": 76,
+      "normalized_papers": 0.23209169054441262,
+      "normalized_citations": 0.6010936249666577,
+      "normalized_h_index": 0.7450980392156863
+    },
+    {
+      "rank": 6,
+      "name": "Yoram_Koren",
+      "influence_score": 0.5199148515001494,
+      "papers": 255,
+      "citations": 23223,
+      "h_index": 66,
+      "normalized_papers": 0.1826647564469914,
+      "normalized_citations": 0.6194451853827687,
+      "normalized_h_index": 0.6470588235294118
+    },
+    {
+      "rank": 7,
+      "name": "Yunlong_Guo",
+      "influence_score": 0.5097301739403481,
+      "papers": 294,
+      "citations": 19041,
+      "h_index": 74,
+      "normalized_papers": 0.21060171919770773,
+      "normalized_citations": 0.5078954387836756,
+      "normalized_h_index": 0.7254901960784313
+    },
+    {
+      "rank": 8,
+      "name": "M._Chow",
+      "influence_score": 0.4809335882830548,
+      "papers": 366,
+      "citations": 18028,
+      "h_index": 65,
+      "normalized_papers": 0.2621776504297994,
+      "normalized_citations": 0.4808748999733262,
+      "normalized_h_index": 0.6372549019607843
+    },
+    {
+      "rank": 9,
+      "name": "J._Ni",
+      "influence_score": 0.4700026600722382,
+      "papers": 361,
+      "citations": 15801,
+      "h_index": 69,
+      "normalized_papers": 0.25859598853868193,
+      "normalized_citations": 0.4214723926380368,
+      "normalized_h_index": 0.6764705882352942
+    },
+    {
+      "rank": 10,
+      "name": "Jyoti_Mazumder",
+      "influence_score": 0.42033257017310355,
+      "papers": 417,
+      "citations": 14065,
+      "h_index": 57,
+      "normalized_papers": 0.2987106017191977,
+      "normalized_citations": 0.3751667111229661,
+      "normalized_h_index": 0.5588235294117647
+    },
+    {
+      "rank": 11,
+      "name": "Guang_Meng",
+      "influence_score": 0.40548862328604035,
+      "papers": 382,
+      "citations": 12618,
+      "h_index": 59,
+      "normalized_papers": 0.27363896848137537,
+      "normalized_citations": 0.336569751933849,
+      "normalized_h_index": 0.5784313725490197
+    },
+    {
+      "rank": 12,
+      "name": "Dennis_N._Assanis",
+      "influence_score": 0.40428565399337685,
+      "papers": 379,
+      "citations": 12234,
+      "h_index": 60,
+      "normalized_papers": 0.2714899713467049,
+      "normalized_citations": 0.32632702053881035,
+      "normalized_h_index": 0.5882352941176471
+    },
+    {
+      "rank": 13,
+      "name": "Lipo_Wang",
+      "influence_score": 0.3909772109051355,
+      "papers": 436,
+      "citations": 13246,
+      "h_index": 50,
+      "normalized_papers": 0.3123209169054441,
+      "normalized_citations": 0.3533208855694852,
+      "normalized_h_index": 0.49019607843137253
+    },
+    {
+      "rank": 14,
+      "name": "Albert_J._Shih",
+      "influence_score": 0.379321437118329,
+      "papers": 402,
+      "citations": 10473,
+      "h_index": 57,
+      "normalized_papers": 0.28796561604584525,
+      "normalized_citations": 0.27935449453187516,
+      "normalized_h_index": 0.5588235294117647
+    },
+    {
+      "rank": 15,
+      "name": "Xinmin_Lai",
+      "influence_score": 0.3701544510601632,
+      "papers": 336,
+      "citations": 10400,
+      "h_index": 58,
+      "normalized_papers": 0.24068767908309455,
+      "normalized_citations": 0.27740730861563084,
+      "normalized_h_index": 0.5686274509803921
+    },
+    {
+      "rank": 16,
+      "name": "Martha_Pollack",
+      "influence_score": 0.34481952304722313,
+      "papers": 173,
+      "citations": 12691,
+      "h_index": 52,
+      "normalized_papers": 0.12392550143266476,
+      "normalized_citations": 0.33851693785009335,
+      "normalized_h_index": 0.5098039215686274
+    },
+    {
+      "rank": 17,
+      "name": "Wenjun_Zhang",
+      "influence_score": 0.33453823493520024,
+      "papers": 405,
+      "citations": 9763,
+      "h_index": 46,
+      "normalized_papers": 0.29011461318051573,
+      "normalized_citations": 0.26041611096292344,
+      "normalized_h_index": 0.45098039215686275
+    },
+    {
+      "rank": 18,
+      "name": "Haojin_Zhu",
+      "influence_score": 0.30936158329975316,
+      "papers": 217,
+      "citations": 9594,
+      "h_index": 49,
+      "normalized_papers": 0.15544412607449856,
+      "normalized_citations": 0.25590824219791947,
+      "normalized_h_index": 0.4803921568627451
+    },
+    {
+      "rank": 19,
+      "name": "Levi_T.Thompson",
+      "influence_score": 0.3048450360401742,
+      "papers": 238,
+      "citations": 8175,
+      "h_index": 51,
+      "normalized_papers": 0.17048710601719197,
+      "normalized_citations": 0.21805814883969057,
+      "normalized_h_index": 0.5
+    },
+    {
+      "rank": 20,
+      "name": "Minyou_Wu",
+      "influence_score": 0.2926165618995112,
+      "papers": 293,
+      "citations": 9965,
+      "h_index": 39,
+      "normalized_papers": 0.20988538681948424,
+      "normalized_citations": 0.2658042144571886,
+      "normalized_h_index": 0.38235294117647056
+    },
+    {
+      "rank": 21,
+      "name": "S._Jack_Hu",
+      "influence_score": 0.28899848926509625,
+      "papers": 250,
+      "citations": 8418,
+      "h_index": 45,
+      "normalized_papers": 0.17908309455587393,
+      "normalized_citations": 0.2245398773006135,
+      "normalized_h_index": 0.4411764705882353
+    },
+    {
+      "rank": 22,
+      "name": "Eugen_Schwarz",
+      "influence_score": 0.2796822657025262,
+      "papers": 235,
+      "citations": 7475,
+      "h_index": 46,
+      "normalized_papers": 0.1683381088825215,
+      "normalized_citations": 0.19938650306748465,
+      "normalized_h_index": 0.45098039215686275
+    },
+    {
+      "rank": 23,
+      "name": "Chong_Han",
+      "influence_score": 0.2744781434383963,
+      "papers": 180,
+      "citations": 8232,
+      "h_index": 45,
+      "normalized_papers": 0.12893982808022922,
+      "normalized_citations": 0.21957855428114165,
+      "normalized_h_index": 0.4411764705882353
+    },
+    {
+      "rank": 24,
+      "name": "Xiaofan_Wang",
+      "influence_score": 0.27346143764823794,
+      "papers": 223,
+      "citations": 9023,
+      "h_index": 40,
+      "normalized_papers": 0.15974212034383956,
+      "normalized_citations": 0.24067751400373433,
+      "normalized_h_index": 0.39215686274509803
+    },
+    {
+      "rank": 25,
+      "name": "J._Mao",
+      "influence_score": 0.2691196312574377,
+      "papers": 451,
+      "citations": 5754,
+      "h_index": 37,
+      "normalized_papers": 0.3230659025787966,
+      "normalized_citations": 0.15348092824753268,
+      "normalized_h_index": 0.3627450980392157
+    },
+    {
+      "rank": 26,
+      "name": "Han_Ding",
+      "influence_score": 0.26364959771807084,
+      "papers": 225,
+      "citations": 7105,
+      "h_index": 43,
+      "normalized_papers": 0.16117478510028654,
+      "normalized_citations": 0.1895172045878901,
+      "normalized_h_index": 0.4215686274509804
+    },
+    {
+      "rank": 27,
+      "name": "Jon_Gudmundsson",
+      "influence_score": 0.2612133969286954,
+      "papers": 207,
+      "citations": 7822,
+      "h_index": 41,
+      "normalized_papers": 0.14828080229226362,
+      "normalized_citations": 0.20864230461456387,
+      "normalized_h_index": 0.4019607843137255
+    },
+    {
+      "rank": 28,
+      "name": "Lifeng_Xi",
+      "influence_score": 0.24993263042326577,
+      "papers": 175,
+      "citations": 6337,
+      "h_index": 44,
+      "normalized_papers": 0.12535816618911175,
+      "normalized_citations": 0.16903174179781275,
+      "normalized_h_index": 0.43137254901960786
+    },
+    {
+      "rank": 29,
+      "name": "Olivier_Bauchau",
+      "influence_score": 0.23954757731451007,
+      "papers": 260,
+      "citations": 5545,
+      "h_index": 39,
+      "normalized_papers": 0.18624641833810887,
+      "normalized_citations": 0.14790610829554549,
+      "normalized_h_index": 0.38235294117647056
+    },
+    {
+      "rank": 30,
+      "name": "Hesheng_Wang",
+      "influence_score": 0.23251835997212042,
+      "papers": 222,
+      "citations": 5524,
+      "h_index": 39,
+      "normalized_papers": 0.15902578796561603,
+      "normalized_citations": 0.1473459589223793,
+      "normalized_h_index": 0.38235294117647056
+    },
+    {
+      "rank": 31,
+      "name": "Huai_Sun",
+      "influence_score": 0.23051045767569217,
+      "papers": 116,
+      "citations": 8723,
+      "h_index": 34,
+      "normalized_papers": 0.0830945558739255,
+      "normalized_citations": 0.23267538010136035,
+      "normalized_h_index": 0.3333333333333333
+    },
+    {
+      "rank": 32,
+      "name": "Xudong_Wang",
+      "influence_score": 0.2242996409432612,
+      "papers": 122,
+      "citations": 9005,
+      "h_index": 31,
+      "normalized_papers": 0.08739255014326648,
+      "normalized_citations": 0.2401973859695919,
+      "normalized_h_index": 0.30392156862745096
+    },
+    {
+      "rank": 33,
+      "name": "Jianjun_Shi",
+      "influence_score": 0.2101611286840751,
+      "papers": 133,
+      "citations": 5244,
+      "h_index": 38,
+      "normalized_papers": 0.09527220630372493,
+      "normalized_citations": 0.13987730061349693,
+      "normalized_h_index": 0.37254901960784315
+    },
+    {
+      "rank": 34,
+      "name": "Morteza_Eslamian",
+      "influence_score": 0.2051873171385321,
+      "papers": 157,
+      "citations": 4375,
+      "h_index": 38,
+      "normalized_papers": 0.11246418338108882,
+      "normalized_citations": 0.11669778607628702,
+      "normalized_h_index": 0.37254901960784315
+    },
+    {
+      "rank": 35,
+      "name": "Edward_M._Gramlich",
+      "influence_score": 0.20083430522012266,
+      "papers": 154,
+      "citations": 5947,
+      "h_index": 32,
+      "normalized_papers": 0.11031518624641834,
+      "normalized_citations": 0.1586289677247266,
+      "normalized_h_index": 0.3137254901960784
+    },
+    {
+      "rank": 36,
+      "name": "Chengbin_Ma",
+      "influence_score": 0.1997321240830242,
+      "papers": 162,
+      "citations": 4423,
+      "h_index": 36,
+      "normalized_papers": 0.11604584527220631,
+      "normalized_citations": 0.11797812750066684,
+      "normalized_h_index": 0.35294117647058826
+    },
+    {
+      "rank": 37,
+      "name": "Hong_Zhu",
+      "influence_score": 0.17027126682440147,
+      "papers": 110,
+      "citations": 3821,
+      "h_index": 32,
+      "normalized_papers": 0.07879656160458452,
+      "normalized_citations": 0.10192051213656975,
+      "normalized_h_index": 0.3137254901960784
+    },
+    {
+      "rank": 38,
+      "name": "Peisen_Huang",
+      "influence_score": 0.15786766494849402,
+      "papers": 78,
+      "citations": 4482,
+      "h_index": 28,
+      "normalized_papers": 0.055873925501432664,
+      "normalized_citations": 0.11955188050146706,
+      "normalized_h_index": 0.27450980392156865
+    },
+    {
+      "rank": 39,
+      "name": "Qiang_Zhang",
+      "influence_score": 0.15723708231291028,
+      "papers": 163,
+      "citations": 2353,
+      "h_index": 30,
+      "normalized_papers": 0.1167621776504298,
+      "normalized_citations": 0.06276340357428647,
+      "normalized_h_index": 0.29411764705882354
+    },
+    {
+      "rank": 40,
+      "name": "Benjamin_Yellen",
+      "influence_score": 0.15557458643090638,
+      "papers": 99,
+      "citations": 3593,
+      "h_index": 29,
+      "normalized_papers": 0.07091690544412607,
+      "normalized_citations": 0.09583889037076554,
+      "normalized_h_index": 0.28431372549019607
+    },
+    {
+      "rank": 41,
+      "name": "D._Hung",
+      "influence_score": 0.15439812562110874,
+      "papers": 142,
+      "citations": 2761,
+      "h_index": 29,
+      "normalized_papers": 0.1017191977077364,
+      "normalized_citations": 0.07364630568151508,
+      "normalized_h_index": 0.28431372549019607
+    },
+    {
+      "rank": 42,
+      "name": "Huan_Qi",
+      "influence_score": 0.14621031372360194,
+      "papers": 90,
+      "citations": 3188,
+      "h_index": 28,
+      "normalized_papers": 0.06446991404011461,
+      "normalized_citations": 0.08503600960256068,
+      "normalized_h_index": 0.27450980392156865
+    },
+    {
+      "rank": 43,
+      "name": "Kai_Xu",
+      "influence_score": 0.14586980551968753,
+      "papers": 110,
+      "citations": 3142,
+      "h_index": 27,
+      "normalized_papers": 0.07879656160458452,
+      "normalized_citations": 0.08380901573753001,
+      "normalized_h_index": 0.2647058823529412
+    },
+    {
+      "rank": 44,
+      "name": "Junfa_Mao",
+      "influence_score": 0.14411588495438027,
+      "papers": 301,
+      "citations": 2023,
+      "h_index": 20,
+      "normalized_papers": 0.21561604584527222,
+      "normalized_citations": 0.053961056281675114,
+      "normalized_h_index": 0.19607843137254902
+    },
+    {
+      "rank": 45,
+      "name": "Ming_Yang",
+      "influence_score": 0.1421031238983803,
+      "papers": 138,
+      "citations": 2319,
+      "h_index": 27,
+      "normalized_papers": 0.0988538681948424,
+      "normalized_citations": 0.06185649506535076,
+      "normalized_h_index": 0.2647058823529412
+    },
+    {
+      "rank": 46,
+      "name": "Wansheng_Zhao",
+      "influence_score": 0.13892219725735877,
+      "papers": 197,
+      "citations": 2317,
+      "h_index": 23,
+      "normalized_papers": 0.14111747851002865,
+      "normalized_citations": 0.0618031475060016,
+      "normalized_h_index": 0.22549019607843138
+    },
+    {
+      "rank": 47,
+      "name": "Ronald_Gibala",
+      "influence_score": 0.13690989945952736,
+      "papers": 159,
+      "citations": 2123,
+      "h_index": 25,
+      "normalized_papers": 0.11389684813753581,
+      "normalized_citations": 0.0566284342491331,
+      "normalized_h_index": 0.24509803921568626
+    },
+    {
+      "rank": 48,
+      "name": "Sung-Liang_Chen",
+      "influence_score": 0.1358214239455371,
+      "papers": 109,
+      "citations": 2217,
+      "h_index": 27,
+      "normalized_papers": 0.07808022922636103,
+      "normalized_citations": 0.05913576953854361,
+      "normalized_h_index": 0.2647058823529412
+    },
+    {
+      "rank": 49,
+      "name": "Yaping_Dan",
+      "influence_score": 0.1344192199591146,
+      "papers": 109,
+      "citations": 3372,
+      "h_index": 23,
+      "normalized_papers": 0.07808022922636103,
+      "normalized_citations": 0.08994398506268338,
+      "normalized_h_index": 0.22549019607843138
+    },
+    {
+      "rank": 50,
+      "name": "Xinwan_Li",
+      "influence_score": 0.13304346818270965,
+      "papers": 183,
+      "citations": 2001,
+      "h_index": 23,
+      "normalized_papers": 0.1310888252148997,
+      "normalized_citations": 0.05337423312883435,
+      "normalized_h_index": 0.22549019607843138
+    },
+    {
+      "rank": 51,
+      "name": "Weikang_Qian",
+      "influence_score": 0.12434030493229942,
+      "papers": 112,
+      "citations": 2377,
+      "h_index": 23,
+      "normalized_papers": 0.08022922636103152,
+      "normalized_citations": 0.06340357428647639,
+      "normalized_h_index": 0.22549019607843138
+    },
+    {
+      "rank": 52,
+      "name": "Yuljae_Cho",
+      "influence_score": 0.12414155953507747,
+      "papers": 63,
+      "citations": 2216,
+      "h_index": 26,
+      "normalized_papers": 0.04512893982808023,
+      "normalized_citations": 0.05910909575886903,
+      "normalized_h_index": 0.2549019607843137
+    },
+    {
+      "rank": 53,
+      "name": "Dezhi_Zhou",
+      "influence_score": 0.11217150500016852,
+      "papers": 68,
+      "citations": 1975,
+      "h_index": 23,
+      "normalized_papers": 0.04871060171919771,
+      "normalized_citations": 0.05268071485729528,
+      "normalized_h_index": 0.22549019607843138
+    },
+    {
+      "rank": 54,
+      "name": "Yongxing_Shen",
+      "influence_score": 0.10465544910521,
+      "papers": 83,
+      "citations": 1662,
+      "h_index": 21,
+      "normalized_papers": 0.05945558739255014,
+      "normalized_citations": 0.044331821819151775,
+      "normalized_h_index": 0.20588235294117646
+    },
+    {
+      "rank": 55,
+      "name": "W._Wan",
+      "influence_score": 0.10358230329668525,
+      "papers": 94,
+      "citations": 2020,
+      "h_index": 19,
+      "normalized_papers": 0.0673352435530086,
+      "normalized_citations": 0.053881034942651375,
+      "normalized_h_index": 0.18627450980392157
+    },
+    {
+      "rank": 56,
+      "name": "A._Mesli",
+      "influence_score": 0.10001135392757729,
+      "papers": 100,
+      "citations": 1263,
+      "h_index": 20,
+      "normalized_papers": 0.07163323782234957,
+      "normalized_citations": 0.0336889837289944,
+      "normalized_h_index": 0.19607843137254902
+    },
+    {
+      "rank": 57,
+      "name": "C._P._Chen",
+      "influence_score": 0.09983318700894167,
+      "papers": 119,
+      "citations": 1249,
+      "h_index": 19,
+      "normalized_papers": 0.08524355300859598,
+      "normalized_citations": 0.03331555081355028,
+      "normalized_h_index": 0.18627450980392157
+    },
+    {
+      "rank": 58,
+      "name": "Zhaoguang_Wang",
+      "influence_score": 0.09378491983127256,
+      "papers": 45,
+      "citations": 2889,
+      "h_index": 16,
+      "normalized_papers": 0.032234957020057305,
+      "normalized_citations": 0.0770605494798613,
+      "normalized_h_index": 0.1568627450980392
+    },
+    {
+      "rank": 59,
+      "name": "Alfred_Zhu",
+      "influence_score": 0.09186786712612287,
+      "papers": 38,
+      "citations": 1862,
+      "h_index": 19,
+      "normalized_papers": 0.027220630372492838,
+      "normalized_citations": 0.04966657775406775,
+      "normalized_h_index": 0.18627450980392157
+    },
+    {
+      "rank": 60,
+      "name": "Yutong_Ban",
+      "influence_score": 0.08893643691054659,
+      "papers": 35,
+      "citations": 1316,
+      "h_index": 20,
+      "normalized_papers": 0.025071633237822348,
+      "normalized_citations": 0.03510269405174713,
+      "normalized_h_index": 0.19607843137254902
+    },
+    {
+      "rank": 61,
+      "name": "Shensheng_Zhang",
+      "influence_score": 0.08473106516439292,
+      "papers": 108,
+      "citations": 983,
+      "h_index": 16,
+      "normalized_papers": 0.07736389684813753,
+      "normalized_citations": 0.02622032542011203,
+      "normalized_h_index": 0.1568627450980392
+    },
+    {
+      "rank": 62,
+      "name": "Y._Long",
+      "influence_score": 0.08402291838754057,
+      "papers": 55,
+      "citations": 1163,
+      "h_index": 18,
+      "normalized_papers": 0.03939828080229226,
+      "normalized_citations": 0.03102160576153641,
+      "normalized_h_index": 0.17647058823529413
+    },
+    {
+      "rank": 63,
+      "name": "Roberto_Dugnani",
+      "influence_score": 0.0813434884769017,
+      "papers": 76,
+      "citations": 881,
+      "h_index": 17,
+      "normalized_papers": 0.054441260744985676,
+      "normalized_citations": 0.02349959989330488,
+      "normalized_h_index": 0.16666666666666666
+    },
+    {
+      "rank": 64,
+      "name": "Qianli_Chen",
+      "influence_score": 0.08018692791175386,
+      "papers": 50,
+      "citations": 1209,
+      "h_index": 17,
+      "normalized_papers": 0.03581661891117478,
+      "normalized_citations": 0.032248599626567086,
+      "normalized_h_index": 0.16666666666666666
+    },
+    {
+      "rank": 65,
+      "name": "Rui_Yang",
+      "influence_score": 0.07915510739189795,
+      "papers": 44,
+      "citations": 1213,
+      "h_index": 17,
+      "normalized_papers": 0.03151862464183381,
+      "normalized_citations": 0.032355294745265405,
+      "normalized_h_index": 0.16666666666666666
+    },
+    {
+      "rank": 66,
+      "name": "Tian_Yang",
+      "influence_score": 0.07885497862823161,
+      "papers": 65,
+      "citations": 1154,
+      "h_index": 16,
+      "normalized_papers": 0.04656160458452722,
+      "normalized_citations": 0.03078154174446519,
+      "normalized_h_index": 0.1568627450980392
+    },
+    {
+      "rank": 67,
+      "name": "Yulian_He",
+      "influence_score": 0.07552113644148581,
+      "papers": 31,
+      "citations": 769,
+      "h_index": 18,
+      "normalized_papers": 0.022206303724928367,
+      "normalized_citations": 0.020512136569751933,
+      "normalized_h_index": 0.17647058823529413
+    },
+    {
+      "rank": 68,
+      "name": "Aimin_Tang",
+      "influence_score": 0.07242291001929596,
+      "papers": 55,
+      "citations": 719,
+      "h_index": 16,
+      "normalized_papers": 0.03939828080229226,
+      "normalized_citations": 0.01917844758602294,
+      "normalized_h_index": 0.1568627450980392
+    },
+    {
+      "rank": 69,
+      "name": "Christopher_G._Cooley",
+      "influence_score": 0.06794527374837458,
+      "papers": 46,
+      "citations": 772,
+      "h_index": 15,
+      "normalized_papers": 0.0329512893982808,
+      "normalized_citations": 0.020592157908775673,
+      "normalized_h_index": 0.14705882352941177
+    },
+    {
+      "rank": 70,
+      "name": "Jun_Zhang",
+      "influence_score": 0.06590635848118219,
+      "papers": 39,
+      "citations": 1020,
+      "h_index": 14,
+      "normalized_papers": 0.027936962750716332,
+      "normalized_citations": 0.027207255268071485,
+      "normalized_h_index": 0.13725490196078433
+    },
+    {
+      "rank": 71,
+      "name": "Z._Ren",
+      "influence_score": 0.062482096729624376,
+      "papers": 48,
+      "citations": 548,
+      "h_index": 14,
+      "normalized_papers": 0.034383954154727794,
+      "normalized_citations": 0.01461723126166978,
+      "normalized_h_index": 0.13725490196078433
+    },
+    {
+      "rank": 72,
+      "name": "Nana_Liu",
+      "influence_score": 0.05966634108590353,
+      "papers": 29,
+      "citations": 603,
+      "h_index": 14,
+      "normalized_papers": 0.020773638968481375,
+      "normalized_citations": 0.016084289143771673,
+      "normalized_h_index": 0.13725490196078433
+    },
+    {
+      "rank": 73,
+      "name": "Xuyang_Lu",
+      "influence_score": 0.05829510050368171,
+      "papers": 49,
+      "citations": 782,
+      "h_index": 12,
+      "normalized_papers": 0.03510028653295129,
+      "normalized_citations": 0.020858895705521473,
+      "normalized_h_index": 0.11764705882352941
+    },
+    {
+      "rank": 74,
+      "name": "Vincent_Chang",
+      "influence_score": 0.05814776132747334,
+      "papers": 37,
+      "citations": 648,
+      "h_index": 13,
+      "normalized_papers": 0.02650429799426934,
+      "normalized_citations": 0.017284609229127768,
+      "normalized_h_index": 0.12745098039215685
+    },
+    {
+      "rank": 75,
+      "name": "Hanyang_Zhuang",
+      "influence_score": 0.05149823450120249,
+      "papers": 51,
+      "citations": 433,
+      "h_index": 11,
+      "normalized_papers": 0.036532951289398284,
+      "normalized_citations": 0.01154974659909309,
+      "normalized_h_index": 0.10784313725490197
+    },
+    {
+      "rank": 76,
+      "name": "Yifei_Zhu",
+      "influence_score": 0.05097910945812305,
+      "papers": 29,
+      "citations": 432,
+      "h_index": 12,
+      "normalized_papers": 0.020773638968481375,
+      "normalized_citations": 0.011523072819418511,
+      "normalized_h_index": 0.11764705882352941
+    },
+    {
+      "rank": 77,
+      "name": "Min_Qiu",
+      "influence_score": 0.05021264430370188,
+      "papers": 44,
+      "citations": 430,
+      "h_index": 11,
+      "normalized_papers": 0.03151862464183381,
+      "normalized_citations": 0.011469725260069352,
+      "normalized_h_index": 0.10784313725490197
+    },
+    {
+      "rank": 78,
+      "name": "Li_Jin",
+      "influence_score": 0.04902078110579848,
+      "papers": 38,
+      "citations": 419,
+      "h_index": 11,
+      "normalized_papers": 0.027220630372492838,
+      "normalized_citations": 0.011176313683648973,
+      "normalized_h_index": 0.10784313725490197
+    },
+    {
+      "rank": 79,
+      "name": "Xinfei_Guo",
+      "influence_score": 0.046762882896832114,
+      "papers": 52,
+      "citations": 294,
+      "h_index": 10,
+      "normalized_papers": 0.03724928366762178,
+      "normalized_citations": 0.007842091224326487,
+      "normalized_h_index": 0.09803921568627451
+    },
+    {
+      "rank": 80,
+      "name": "Kwee-Yan_Teh",
+      "influence_score": 0.04582617180788446,
+      "papers": 26,
+      "citations": 321,
+      "h_index": 11,
+      "normalized_papers": 0.01862464183381089,
+      "normalized_citations": 0.008562283275540143,
+      "normalized_h_index": 0.10784313725490197
+    },
+    {
+      "rank": 81,
+      "name": "Wendong_Wang",
+      "influence_score": 0.044751722882043224,
+      "papers": 19,
+      "citations": 981,
+      "h_index": 9,
+      "normalized_papers": 0.013610315186246419,
+      "normalized_citations": 0.02616697786076287,
+      "normalized_h_index": 0.08823529411764706
+    },
+    {
+      "rank": 82,
+      "name": "Shane_Johnson",
+      "influence_score": 0.04109945572541464,
+      "papers": 39,
+      "citations": 303,
+      "h_index": 9,
+      "normalized_papers": 0.027936962750716332,
+      "normalized_citations": 0.008082155241397706,
+      "normalized_h_index": 0.08823529411764706
+    },
+    {
+      "rank": 83,
+      "name": "Andreas_Mueller",
+      "influence_score": 0.0401308287524912,
+      "papers": 38,
+      "citations": 229,
+      "h_index": 9,
+      "normalized_papers": 0.027220630372492838,
+      "normalized_citations": 0.006108295545478795,
+      "normalized_h_index": 0.08823529411764706
+    },
+    {
+      "rank": 84,
+      "name": "T._Sun",
+      "influence_score": 0.034555056283263635,
+      "papers": 24,
+      "citations": 263,
+      "h_index": 8,
+      "normalized_papers": 0.017191977077363897,
+      "normalized_citations": 0.007015204054414511,
+      "normalized_h_index": 0.0784313725490196
+    },
+    {
+      "rank": 85,
+      "name": "Mateusz_Krzyzosiak",
+      "influence_score": 0.03451762700890509,
+      "papers": 31,
+      "citations": 142,
+      "h_index": 8,
+      "normalized_papers": 0.022206303724928367,
+      "normalized_citations": 0.003787676713790344,
+      "normalized_h_index": 0.0784313725490196
+    },
+    {
+      "rank": 86,
+      "name": "L._Shao",
+      "influence_score": 0.033815086274069206,
+      "papers": 21,
+      "citations": 244,
+      "h_index": 8,
+      "normalized_papers": 0.01504297994269341,
+      "normalized_citations": 0.006508402240597492,
+      "normalized_h_index": 0.0784313725490196
+    },
+    {
+      "rank": 87,
+      "name": "Becky_Hsu",
+      "influence_score": 0.03063288618823176,
+      "papers": 24,
+      "citations": 217,
+      "h_index": 7,
+      "normalized_papers": 0.017191977077363897,
+      "normalized_citations": 0.005788210189383836,
+      "normalized_h_index": 0.06862745098039216
+    },
+    {
+      "rank": 88,
+      "name": "Zijie_Qu",
+      "influence_score": 0.029309215157714362,
+      "papers": 15,
+      "citations": 244,
+      "h_index": 7,
+      "normalized_papers": 0.010744985673352435,
+      "normalized_citations": 0.006508402240597492,
+      "normalized_h_index": 0.06862745098039216
+    },
+    {
+      "rank": 89,
+      "name": "Li_Mei",
+      "influence_score": 0.02890108815803322,
+      "papers": 18,
+      "citations": 477,
+      "h_index": 6,
+      "normalized_papers": 0.012893982808022923,
+      "normalized_citations": 0.012723392904774606,
+      "normalized_h_index": 0.058823529411764705
+    },
+    {
+      "rank": 90,
+      "name": "Youyi_Bi",
+      "influence_score": 0.028154609268541242,
+      "papers": 16,
+      "citations": 119,
+      "h_index": 7,
+      "normalized_papers": 0.011461318051575931,
+      "normalized_citations": 0.0031741797812750066,
+      "normalized_h_index": 0.06862745098039216
+    },
+    {
+      "rank": 91,
+      "name": "An_Zou",
+      "influence_score": 0.027598319568365226,
+      "papers": 12,
+      "citations": 134,
+      "h_index": 7,
+      "normalized_papers": 0.008595988538681949,
+      "normalized_citations": 0.003574286476393705,
+      "normalized_h_index": 0.06862745098039216
+    },
+    {
+      "rank": 92,
+      "name": "Hongmei_Jiang",
+      "influence_score": 0.026799845878334564,
+      "papers": 27,
+      "citations": 129,
+      "h_index": 6,
+      "normalized_papers": 0.019340974212034383,
+      "normalized_citations": 0.0034409175780208056,
+      "normalized_h_index": 0.058823529411764705
+    },
+    {
+      "rank": 93,
+      "name": "Hua_Bao",
+      "influence_score": 0.026261121511722187,
+      "papers": 20,
+      "citations": 196,
+      "h_index": 6,
+      "normalized_papers": 0.014326647564469915,
+      "normalized_citations": 0.005228060816217658,
+      "normalized_h_index": 0.058823529411764705
+    },
+    {
+      "rank": 94,
+      "name": "Mian_Li",
+      "influence_score": 0.025380149240988675,
+      "papers": 18,
+      "citations": 147,
+      "h_index": 6,
+      "normalized_papers": 0.012893982808022923,
+      "normalized_citations": 0.0039210456121632434,
+      "normalized_h_index": 0.058823529411764705
+    },
+    {
+      "rank": 95,
+      "name": "Runze_Cai",
+      "influence_score": 0.024185987435854008,
+      "papers": 13,
+      "citations": 119,
+      "h_index": 6,
+      "normalized_papers": 0.009312320916905445,
+      "normalized_citations": 0.0031741797812750066,
+      "normalized_h_index": 0.058823529411764705
+    },
+    {
+      "rank": 96,
+      "name": "Jie_Li",
+      "influence_score": 0.019556679391523713,
+      "papers": 5,
+      "citations": 141,
+      "h_index": 5,
+      "normalized_papers": 0.0035816618911174787,
+      "normalized_citations": 0.003761002934115764,
+      "normalized_h_index": 0.049019607843137254
+    },
+    {
+      "rank": 97,
+      "name": "Yibo_Pi",
+      "influence_score": 0.015838705104963397,
+      "papers": 9,
+      "citations": 47,
+      "h_index": 4,
+      "normalized_papers": 0.0064469914040114614,
+      "normalized_citations": 0.0012536676447052547,
+      "normalized_h_index": 0.0392156862745098
+    },
+    {
+      "rank": 98,
+      "name": "Yanfeng_Shen",
+      "influence_score": 0.0141425173349221,
+      "papers": 20,
+      "citations": 25,
+      "h_index": 3,
+      "normalized_papers": 0.014326647564469915,
+      "normalized_citations": 0.0006668444918644973,
+      "normalized_h_index": 0.029411764705882353
+    },
+    {
+      "rank": 99,
+      "name": "Jaehyung_Ju",
+      "influence_score": 0.012315904163577841,
+      "papers": 7,
+      "citations": 72,
+      "h_index": 3,
+      "normalized_papers": 0.00501432664756447,
+      "normalized_citations": 0.001920512136569752,
+      "normalized_h_index": 0.029411764705882353
+    },
+    {
+      "rank": 100,
+      "name": "Rockwell_Clancy",
+      "influence_score": 0.00952995109986893,
+      "papers": 14,
+      "citations": 15,
+      "h_index": 2,
+      "normalized_papers": 0.01002865329512894,
+      "normalized_citations": 0.00040010669511869834,
+      "normalized_h_index": 0.0196078431372549
+    },
+    {
+      "rank": 101,
+      "name": "Soong-Chul_Ro",
+      "influence_score": 0.007854186177647072,
+      "papers": 5,
+      "citations": 9,
+      "h_index": 2,
+      "normalized_papers": 0.0035816618911174787,
+      "normalized_citations": 0.000240064017071219,
+      "normalized_h_index": 0.0196078431372549
+    },
+    {
+      "rank": 102,
+      "name": "Pamela_Mansutti",
+      "influence_score": 0.004401474604887801,
+      "papers": 5,
+      "citations": 7,
+      "h_index": 1,
+      "normalized_papers": 0.0035816618911174787,
+      "normalized_citations": 0.00018671645772205922,
+      "normalized_h_index": 0.00980392156862745
+    },
+    {
+      "rank": 103,
+      "name": "Amalia_Jiva",
+      "influence_score": 0.00017908309455587392,
+      "papers": 1,
+      "citations": 0,
+      "h_index": 0,
+      "normalized_papers": 0.0007163323782234957,
+      "normalized_citations": 0.0,
+      "normalized_h_index": 0.0
+    }
+  ],
+  "all_authors_influence": {
+    "Minyou_Wu": {
+      "score": 0.2926165618995112,
+      "normalized_papers": 0.20988538681948424,
+      "normalized_citations": 0.2658042144571886,
+      "normalized_h_index": 0.38235294117647056,
+      "raw_papers": 293,
+      "raw_citations": 9965,
+      "raw_h_index": 39
+    },
+    "J._Ni": {
+      "score": 0.4700026600722382,
+      "normalized_papers": 0.25859598853868193,
+      "normalized_citations": 0.4214723926380368,
+      "normalized_h_index": 0.6764705882352942,
+      "raw_papers": 361,
+      "raw_citations": 15801,
+      "raw_h_index": 69
+    },
+    "Qiang_Zhang": {
+      "score": 0.15723708231291028,
+      "normalized_papers": 0.1167621776504298,
+      "normalized_citations": 0.06276340357428647,
+      "normalized_h_index": 0.29411764705882354,
+      "raw_papers": 163,
+      "raw_citations": 2353,
+      "raw_h_index": 30
+    },
+    "Yibo_Pi": {
+      "score": 0.015838705104963397,
+      "normalized_papers": 0.0064469914040114614,
+      "normalized_citations": 0.0012536676447052547,
+      "normalized_h_index": 0.0392156862745098,
+      "raw_papers": 9,
+      "raw_citations": 47,
+      "raw_h_index": 4
+    },
+    "Yutong_Ban": {
+      "score": 0.08893643691054659,
+      "normalized_papers": 0.025071633237822348,
+      "normalized_citations": 0.03510269405174713,
+      "normalized_h_index": 0.19607843137254902,
+      "raw_papers": 35,
+      "raw_citations": 1316,
+      "raw_h_index": 20
+    },
+    "J._Mao": {
+      "score": 0.2691196312574377,
+      "normalized_papers": 0.3230659025787966,
+      "normalized_citations": 0.15348092824753268,
+      "normalized_h_index": 0.3627450980392157,
+      "raw_papers": 451,
+      "raw_citations": 5754,
+      "raw_h_index": 37
+    },
+    "Chong_Han": {
+      "score": 0.2744781434383963,
+      "normalized_papers": 0.12893982808022922,
+      "normalized_citations": 0.21957855428114165,
+      "normalized_h_index": 0.4411764705882353,
+      "raw_papers": 180,
+      "raw_citations": 8232,
+      "raw_h_index": 45
+    },
+    "Yanfeng_Shen": {
+      "score": 0.0141425173349221,
+      "normalized_papers": 0.014326647564469915,
+      "normalized_citations": 0.0006668444918644973,
+      "normalized_h_index": 0.029411764705882353,
+      "raw_papers": 20,
+      "raw_citations": 25,
+      "raw_h_index": 3
+    },
+    "M._Chow": {
+      "score": 0.4809335882830548,
+      "normalized_papers": 0.2621776504297994,
+      "normalized_citations": 0.4808748999733262,
+      "normalized_h_index": 0.6372549019607843,
+      "raw_papers": 366,
+      "raw_citations": 18028,
+      "raw_h_index": 65
+    },
+    "Qianli_Chen": {
+      "score": 0.08018692791175386,
+      "normalized_papers": 0.03581661891117478,
+      "normalized_citations": 0.032248599626567086,
+      "normalized_h_index": 0.16666666666666666,
+      "raw_papers": 50,
+      "raw_citations": 1209,
+      "raw_h_index": 17
+    },
+    "Dezhi_Zhou": {
+      "score": 0.11217150500016852,
+      "normalized_papers": 0.04871060171919771,
+      "normalized_citations": 0.05268071485729528,
+      "normalized_h_index": 0.22549019607843138,
+      "raw_papers": 68,
+      "raw_citations": 1975,
+      "raw_h_index": 23
+    },
+    "T._Sun": {
+      "score": 0.034555056283263635,
+      "normalized_papers": 0.017191977077363897,
+      "normalized_citations": 0.007015204054414511,
+      "normalized_h_index": 0.0784313725490196,
+      "raw_papers": 24,
+      "raw_citations": 263,
+      "raw_h_index": 8
+    },
+    "Xinwan_Li": {
+      "score": 0.13304346818270965,
+      "normalized_papers": 0.1310888252148997,
+      "normalized_citations": 0.05337423312883435,
+      "normalized_h_index": 0.22549019607843138,
+      "raw_papers": 183,
+      "raw_citations": 2001,
+      "raw_h_index": 23
+    },
+    "Shensheng_Zhang": {
+      "score": 0.08473106516439292,
+      "normalized_papers": 0.07736389684813753,
+      "normalized_citations": 0.02622032542011203,
+      "normalized_h_index": 0.1568627450980392,
+      "raw_papers": 108,
+      "raw_citations": 983,
+      "raw_h_index": 16
+    },
+    "Jon_Gudmundsson": {
+      "score": 0.2612133969286954,
+      "normalized_papers": 0.14828080229226362,
+      "normalized_citations": 0.20864230461456387,
+      "normalized_h_index": 0.4019607843137255,
+      "raw_papers": 207,
+      "raw_citations": 7822,
+      "raw_h_index": 41
+    },
+    "Xinmin_Lai": {
+      "score": 0.3701544510601632,
+      "normalized_papers": 0.24068767908309455,
+      "normalized_citations": 0.27740730861563084,
+      "normalized_h_index": 0.5686274509803921,
+      "raw_papers": 336,
+      "raw_citations": 10400,
+      "raw_h_index": 58
+    },
+    "Min_Qiu": {
+      "score": 0.05021264430370188,
+      "normalized_papers": 0.03151862464183381,
+      "normalized_citations": 0.011469725260069352,
+      "normalized_h_index": 0.10784313725490197,
+      "raw_papers": 44,
+      "raw_citations": 430,
+      "raw_h_index": 11
+    },
+    "Hesheng_Wang": {
+      "score": 0.23251835997212042,
+      "normalized_papers": 0.15902578796561603,
+      "normalized_citations": 0.1473459589223793,
+      "normalized_h_index": 0.38235294117647056,
+      "raw_papers": 222,
+      "raw_citations": 5524,
+      "raw_h_index": 39
+    },
+    "Wenjun_Zhang": {
+      "score": 0.33453823493520024,
+      "normalized_papers": 0.29011461318051573,
+      "normalized_citations": 0.26041611096292344,
+      "normalized_h_index": 0.45098039215686275,
+      "raw_papers": 405,
+      "raw_citations": 9763,
+      "raw_h_index": 46
+    },
+    "Weikang_Qian": {
+      "score": 0.12434030493229942,
+      "normalized_papers": 0.08022922636103152,
+      "normalized_citations": 0.06340357428647639,
+      "normalized_h_index": 0.22549019607843138,
+      "raw_papers": 112,
+      "raw_citations": 2377,
+      "raw_h_index": 23
+    },
+    "Wendong_Wang": {
+      "score": 0.044751722882043224,
+      "normalized_papers": 0.013610315186246419,
+      "normalized_citations": 0.02616697786076287,
+      "normalized_h_index": 0.08823529411764706,
+      "raw_papers": 19,
+      "raw_citations": 981,
+      "raw_h_index": 9
+    },
+    "Sung-Liang_Chen": {
+      "score": 0.1358214239455371,
+      "normalized_papers": 0.07808022922636103,
+      "normalized_citations": 0.05913576953854361,
+      "normalized_h_index": 0.2647058823529412,
+      "raw_papers": 109,
+      "raw_citations": 2217,
+      "raw_h_index": 27
+    },
+    "Yongxing_Shen": {
+      "score": 0.10465544910521,
+      "normalized_papers": 0.05945558739255014,
+      "normalized_citations": 0.044331821819151775,
+      "normalized_h_index": 0.20588235294117646,
+      "raw_papers": 83,
+      "raw_citations": 1662,
+      "raw_h_index": 21
+    },
+    "C._P._Chen": {
+      "score": 0.09983318700894167,
+      "normalized_papers": 0.08524355300859598,
+      "normalized_citations": 0.03331555081355028,
+      "normalized_h_index": 0.18627450980392157,
+      "raw_papers": 119,
+      "raw_citations": 1249,
+      "raw_h_index": 19
+    },
+    "Lifeng_Xi": {
+      "score": 0.24993263042326577,
+      "normalized_papers": 0.12535816618911175,
+      "normalized_citations": 0.16903174179781275,
+      "normalized_h_index": 0.43137254901960786,
+      "raw_papers": 175,
+      "raw_citations": 6337,
+      "raw_h_index": 44
+    },
+    "Jie_Li": {
+      "score": 0.019556679391523713,
+      "normalized_papers": 0.0035816618911174787,
+      "normalized_citations": 0.003761002934115764,
+      "normalized_h_index": 0.049019607843137254,
+      "raw_papers": 5,
+      "raw_citations": 141,
+      "raw_h_index": 5
+    },
+    "L._Shao": {
+      "score": 0.033815086274069206,
+      "normalized_papers": 0.01504297994269341,
+      "normalized_citations": 0.006508402240597492,
+      "normalized_h_index": 0.0784313725490196,
+      "raw_papers": 21,
+      "raw_citations": 244,
+      "raw_h_index": 8
+    },
+    "Xiaofan_Wang": {
+      "score": 0.27346143764823794,
+      "normalized_papers": 0.15974212034383956,
+      "normalized_citations": 0.24067751400373433,
+      "normalized_h_index": 0.39215686274509803,
+      "raw_papers": 223,
+      "raw_citations": 9023,
+      "raw_h_index": 40
+    },
+    "Christopher_G._Cooley": {
+      "score": 0.06794527374837458,
+      "normalized_papers": 0.0329512893982808,
+      "normalized_citations": 0.020592157908775673,
+      "normalized_h_index": 0.14705882352941177,
+      "raw_papers": 46,
+      "raw_citations": 772,
+      "raw_h_index": 15
+    },
+    "An_Zou": {
+      "score": 0.027598319568365226,
+      "normalized_papers": 0.008595988538681949,
+      "normalized_citations": 0.003574286476393705,
+      "normalized_h_index": 0.06862745098039216,
+      "raw_papers": 12,
+      "raw_citations": 134,
+      "raw_h_index": 7
+    },
+    "Chengbin_Ma": {
+      "score": 0.1997321240830242,
+      "normalized_papers": 0.11604584527220631,
+      "normalized_citations": 0.11797812750066684,
+      "normalized_h_index": 0.35294117647058826,
+      "raw_papers": 162,
+      "raw_citations": 4423,
+      "raw_h_index": 36
+    },
+    "Ronald_Gibala": {
+      "score": 0.13690989945952736,
+      "normalized_papers": 0.11389684813753581,
+      "normalized_citations": 0.0566284342491331,
+      "normalized_h_index": 0.24509803921568626,
+      "raw_papers": 159,
+      "raw_citations": 2123,
+      "raw_h_index": 25
+    },
+    "Morteza_Eslamian": {
+      "score": 0.2051873171385321,
+      "normalized_papers": 0.11246418338108882,
+      "normalized_citations": 0.11669778607628702,
+      "normalized_h_index": 0.37254901960784315,
+      "raw_papers": 157,
+      "raw_citations": 4375,
+      "raw_h_index": 38
+    },
+    "Yuljae_Cho": {
+      "score": 0.12414155953507747,
+      "normalized_papers": 0.04512893982808023,
+      "normalized_citations": 0.05910909575886903,
+      "normalized_h_index": 0.2549019607843137,
+      "raw_papers": 63,
+      "raw_citations": 2216,
+      "raw_h_index": 26
+    },
+    "Xinfei_Guo": {
+      "score": 0.046762882896832114,
+      "normalized_papers": 0.03724928366762178,
+      "normalized_citations": 0.007842091224326487,
+      "normalized_h_index": 0.09803921568627451,
+      "raw_papers": 52,
+      "raw_citations": 294,
+      "raw_h_index": 10
+    },
+    "Zijie_Qu": {
+      "score": 0.029309215157714362,
+      "normalized_papers": 0.010744985673352435,
+      "normalized_citations": 0.006508402240597492,
+      "normalized_h_index": 0.06862745098039216,
+      "raw_papers": 15,
+      "raw_citations": 244,
+      "raw_h_index": 7
+    },
+    "Becky_Hsu": {
+      "score": 0.03063288618823176,
+      "normalized_papers": 0.017191977077363897,
+      "normalized_citations": 0.005788210189383836,
+      "normalized_h_index": 0.06862745098039216,
+      "raw_papers": 24,
+      "raw_citations": 217,
+      "raw_h_index": 7
+    },
+    "Shane_Johnson": {
+      "score": 0.04109945572541464,
+      "normalized_papers": 0.027936962750716332,
+      "normalized_citations": 0.008082155241397706,
+      "normalized_h_index": 0.08823529411764706,
+      "raw_papers": 39,
+      "raw_citations": 303,
+      "raw_h_index": 9
+    },
+    "Tian_Yang": {
+      "score": 0.07885497862823161,
+      "normalized_papers": 0.04656160458452722,
+      "normalized_citations": 0.03078154174446519,
+      "normalized_h_index": 0.1568627450980392,
+      "raw_papers": 65,
+      "raw_citations": 1154,
+      "raw_h_index": 16
+    },
+    "Rui_Yang": {
+      "score": 0.07915510739189795,
+      "normalized_papers": 0.03151862464183381,
+      "normalized_citations": 0.032355294745265405,
+      "normalized_h_index": 0.16666666666666666,
+      "raw_papers": 44,
+      "raw_citations": 1213,
+      "raw_h_index": 17
+    },
+    "Ming_Yang": {
+      "score": 0.1421031238983803,
+      "normalized_papers": 0.0988538681948424,
+      "normalized_citations": 0.06185649506535076,
+      "normalized_h_index": 0.2647058823529412,
+      "raw_papers": 138,
+      "raw_citations": 2319,
+      "raw_h_index": 27
+    },
+    "Runze_Cai": {
+      "score": 0.024185987435854008,
+      "normalized_papers": 0.009312320916905445,
+      "normalized_citations": 0.0031741797812750066,
+      "normalized_h_index": 0.058823529411764705,
+      "raw_papers": 13,
+      "raw_citations": 119,
+      "raw_h_index": 6
+    },
+    "W._Wan": {
+      "score": 0.10358230329668525,
+      "normalized_papers": 0.0673352435530086,
+      "normalized_citations": 0.053881034942651375,
+      "normalized_h_index": 0.18627450980392157,
+      "raw_papers": 94,
+      "raw_citations": 2020,
+      "raw_h_index": 19
+    },
+    "Xiaoqing_Pan": {
+      "score": 0.5592446863482565,
+      "normalized_papers": 0.23209169054441262,
+      "normalized_citations": 0.6010936249666577,
+      "normalized_h_index": 0.7450980392156863,
+      "raw_papers": 324,
+      "raw_citations": 22535,
+      "raw_h_index": 76
+    },
+    "Han_Ding": {
+      "score": 0.26364959771807084,
+      "normalized_papers": 0.16117478510028654,
+      "normalized_citations": 0.1895172045878901,
+      "normalized_h_index": 0.4215686274509804,
+      "raw_papers": 225,
+      "raw_citations": 7105,
+      "raw_h_index": 43
+    },
+    "Olivier_Bauchau": {
+      "score": 0.23954757731451007,
+      "normalized_papers": 0.18624641833810887,
+      "normalized_citations": 0.14790610829554549,
+      "normalized_h_index": 0.38235294117647056,
+      "raw_papers": 260,
+      "raw_citations": 5545,
+      "raw_h_index": 39
+    },
+    "Benjamin_Yellen": {
+      "score": 0.15557458643090638,
+      "normalized_papers": 0.07091690544412607,
+      "normalized_citations": 0.09583889037076554,
+      "normalized_h_index": 0.28431372549019607,
+      "raw_papers": 99,
+      "raw_citations": 3593,
+      "raw_h_index": 29
+    },
+    "Yaping_Dan": {
+      "score": 0.1344192199591146,
+      "normalized_papers": 0.07808022922636103,
+      "normalized_citations": 0.08994398506268338,
+      "normalized_h_index": 0.22549019607843138,
+      "raw_papers": 109,
+      "raw_citations": 3372,
+      "raw_h_index": 23
+    },
+    "Albert_J._Shih": {
+      "score": 0.379321437118329,
+      "normalized_papers": 0.28796561604584525,
+      "normalized_citations": 0.27935449453187516,
+      "normalized_h_index": 0.5588235294117647,
+      "raw_papers": 402,
+      "raw_citations": 10473,
+      "raw_h_index": 57
+    },
+    "Junfa_Mao": {
+      "score": 0.14411588495438027,
+      "normalized_papers": 0.21561604584527222,
+      "normalized_citations": 0.053961056281675114,
+      "normalized_h_index": 0.19607843137254902,
+      "raw_papers": 301,
+      "raw_citations": 2023,
+      "raw_h_index": 20
+    },
+    "Zhaoguang_Wang": {
+      "score": 0.09378491983127256,
+      "normalized_papers": 0.032234957020057305,
+      "normalized_citations": 0.0770605494798613,
+      "normalized_h_index": 0.1568627450980392,
+      "raw_papers": 45,
+      "raw_citations": 2889,
+      "raw_h_index": 16
+    },
+    "Y._Long": {
+      "score": 0.08402291838754057,
+      "normalized_papers": 0.03939828080229226,
+      "normalized_citations": 0.03102160576153641,
+      "normalized_h_index": 0.17647058823529413,
+      "raw_papers": 55,
+      "raw_citations": 1163,
+      "raw_h_index": 18
+    },
+    "Alfred_Zhu": {
+      "score": 0.09186786712612287,
+      "normalized_papers": 0.027220630372492838,
+      "normalized_citations": 0.04966657775406775,
+      "normalized_h_index": 0.18627450980392157,
+      "raw_papers": 38,
+      "raw_citations": 1862,
+      "raw_h_index": 19
+    },
+    "Vincent_Chang": {
+      "score": 0.05814776132747334,
+      "normalized_papers": 0.02650429799426934,
+      "normalized_citations": 0.017284609229127768,
+      "normalized_h_index": 0.12745098039215685,
+      "raw_papers": 37,
+      "raw_citations": 648,
+      "raw_h_index": 13
+    },
+    "Nana_Liu": {
+      "score": 0.05966634108590353,
+      "normalized_papers": 0.020773638968481375,
+      "normalized_citations": 0.016084289143771673,
+      "normalized_h_index": 0.13725490196078433,
+      "raw_papers": 29,
+      "raw_citations": 603,
+      "raw_h_index": 14
+    },
+    "Eugen_Schwarz": {
+      "score": 0.2796822657025262,
+      "normalized_papers": 0.1683381088825215,
+      "normalized_citations": 0.19938650306748465,
+      "normalized_h_index": 0.45098039215686275,
+      "raw_papers": 235,
+      "raw_citations": 7475,
+      "raw_h_index": 46
+    },
+    "Rockwell_Clancy": {
+      "score": 0.00952995109986893,
+      "normalized_papers": 0.01002865329512894,
+      "normalized_citations": 0.00040010669511869834,
+      "normalized_h_index": 0.0196078431372549,
+      "raw_papers": 14,
+      "raw_citations": 15,
+      "raw_h_index": 2
+    },
+    "Guang_Meng": {
+      "score": 0.40548862328604035,
+      "normalized_papers": 0.27363896848137537,
+      "normalized_citations": 0.336569751933849,
+      "normalized_h_index": 0.5784313725490197,
+      "raw_papers": 382,
+      "raw_citations": 12618,
+      "raw_h_index": 59
+    },
+    "D._Hung": {
+      "score": 0.15439812562110874,
+      "normalized_papers": 0.1017191977077364,
+      "normalized_citations": 0.07364630568151508,
+      "normalized_h_index": 0.28431372549019607,
+      "raw_papers": 142,
+      "raw_citations": 2761,
+      "raw_h_index": 29
+    },
+    "Huai_Sun": {
+      "score": 0.23051045767569217,
+      "normalized_papers": 0.0830945558739255,
+      "normalized_citations": 0.23267538010136035,
+      "normalized_h_index": 0.3333333333333333,
+      "raw_papers": 116,
+      "raw_citations": 8723,
+      "raw_h_index": 34
+    },
+    "Ralph_T._Yang": {
+      "score": 0.8388252148997135,
+      "normalized_papers": 0.3553008595988539,
+      "normalized_citations": 1.0,
+      "normalized_h_index": 1.0,
+      "raw_papers": 496,
+      "raw_citations": 37490,
+      "raw_h_index": 102
+    },
+    "Wansheng_Zhao": {
+      "score": 0.13892219725735877,
+      "normalized_papers": 0.14111747851002865,
+      "normalized_citations": 0.0618031475060016,
+      "normalized_h_index": 0.22549019607843138,
+      "raw_papers": 197,
+      "raw_citations": 2317,
+      "raw_h_index": 23
+    },
+    "Mian_Li": {
+      "score": 0.025380149240988675,
+      "normalized_papers": 0.012893982808022923,
+      "normalized_citations": 0.0039210456121632434,
+      "normalized_h_index": 0.058823529411764705,
+      "raw_papers": 18,
+      "raw_citations": 147,
+      "raw_h_index": 6
+    },
+    "Dennis_N._Assanis": {
+      "score": 0.40428565399337685,
+      "normalized_papers": 0.2714899713467049,
+      "normalized_citations": 0.32632702053881035,
+      "normalized_h_index": 0.5882352941176471,
+      "raw_papers": 379,
+      "raw_citations": 12234,
+      "raw_h_index": 60
+    },
+    "Li_Mei": {
+      "score": 0.02890108815803322,
+      "normalized_papers": 0.012893982808022923,
+      "normalized_citations": 0.012723392904774606,
+      "normalized_h_index": 0.058823529411764705,
+      "raw_papers": 18,
+      "raw_citations": 477,
+      "raw_h_index": 6
+    },
+    "Aimin_Tang": {
+      "score": 0.07242291001929596,
+      "normalized_papers": 0.03939828080229226,
+      "normalized_citations": 0.01917844758602294,
+      "normalized_h_index": 0.1568627450980392,
+      "raw_papers": 55,
+      "raw_citations": 719,
+      "raw_h_index": 16
+    },
+    "Mateusz_Krzyzosiak": {
+      "score": 0.03451762700890509,
+      "normalized_papers": 0.022206303724928367,
+      "normalized_citations": 0.003787676713790344,
+      "normalized_h_index": 0.0784313725490196,
+      "raw_papers": 31,
+      "raw_citations": 142,
+      "raw_h_index": 8
+    },
+    "Huei_Peng": {
+      "score": 0.6412492515373989,
+      "normalized_papers": 0.3037249283667622,
+      "normalized_citations": 0.7270205388103494,
+      "normalized_h_index": 0.7843137254901961,
+      "raw_papers": 424,
+      "raw_citations": 27256,
+      "raw_h_index": 80
+    },
+    "Jianjun_Shi": {
+      "score": 0.2101611286840751,
+      "normalized_papers": 0.09527220630372493,
+      "normalized_citations": 0.13987730061349693,
+      "normalized_h_index": 0.37254901960784315,
+      "raw_papers": 133,
+      "raw_citations": 5244,
+      "raw_h_index": 38
+    },
+    "Jing_Liu": {
+      "score": 0.7910375577278124,
+      "normalized_papers": 1.0,
+      "normalized_citations": 0.8035742864763937,
+      "normalized_h_index": 0.6274509803921569,
+      "raw_papers": 1396,
+      "raw_citations": 30126,
+      "raw_h_index": 64
+    },
+    "Soong-Chul_Ro": {
+      "score": 0.007854186177647072,
+      "normalized_papers": 0.0035816618911174787,
+      "normalized_citations": 0.000240064017071219,
+      "normalized_h_index": 0.0196078431372549,
+      "raw_papers": 5,
+      "raw_citations": 9,
+      "raw_h_index": 2
+    },
+    "Andreas_Mueller": {
+      "score": 0.0401308287524912,
+      "normalized_papers": 0.027220630372492838,
+      "normalized_citations": 0.006108295545478795,
+      "normalized_h_index": 0.08823529411764706,
+      "raw_papers": 38,
+      "raw_citations": 229,
+      "raw_h_index": 9
+    },
+    "S._Jack_Hu": {
+      "score": 0.28899848926509625,
+      "normalized_papers": 0.17908309455587393,
+      "normalized_citations": 0.2245398773006135,
+      "normalized_h_index": 0.4411764705882353,
+      "raw_papers": 250,
+      "raw_citations": 8418,
+      "raw_h_index": 45
+    },
+    "Lipo_Wang": {
+      "score": 0.3909772109051355,
+      "normalized_papers": 0.3123209169054441,
+      "normalized_citations": 0.3533208855694852,
+      "normalized_h_index": 0.49019607843137253,
+      "raw_papers": 436,
+      "raw_citations": 13246,
+      "raw_h_index": 50
+    },
+    "Yulian_He": {
+      "score": 0.07552113644148581,
+      "normalized_papers": 0.022206303724928367,
+      "normalized_citations": 0.020512136569751933,
+      "normalized_h_index": 0.17647058823529413,
+      "raw_papers": 31,
+      "raw_citations": 769,
+      "raw_h_index": 18
+    },
+    "A._Mesli": {
+      "score": 0.10001135392757729,
+      "normalized_papers": 0.07163323782234957,
+      "normalized_citations": 0.0336889837289944,
+      "normalized_h_index": 0.19607843137254902,
+      "raw_papers": 100,
+      "raw_citations": 1263,
+      "raw_h_index": 20
+    },
+    "Huan_Qi": {
+      "score": 0.14621031372360194,
+      "normalized_papers": 0.06446991404011461,
+      "normalized_citations": 0.08503600960256068,
+      "normalized_h_index": 0.27450980392156865,
+      "raw_papers": 90,
+      "raw_citations": 3188,
+      "raw_h_index": 28
+    },
+    "Peisen_Huang": {
+      "score": 0.15786766494849402,
+      "normalized_papers": 0.055873925501432664,
+      "normalized_citations": 0.11955188050146706,
+      "normalized_h_index": 0.27450980392156865,
+      "raw_papers": 78,
+      "raw_citations": 4482,
+      "raw_h_index": 28
+    },
+    "Z._Ren": {
+      "score": 0.062482096729624376,
+      "normalized_papers": 0.034383954154727794,
+      "normalized_citations": 0.01461723126166978,
+      "normalized_h_index": 0.13725490196078433,
+      "raw_papers": 48,
+      "raw_citations": 548,
+      "raw_h_index": 14
+    },
+    "Edward_M._Gramlich": {
+      "score": 0.20083430522012266,
+      "normalized_papers": 0.11031518624641834,
+      "normalized_citations": 0.1586289677247266,
+      "normalized_h_index": 0.3137254901960784,
+      "raw_papers": 154,
+      "raw_citations": 5947,
+      "raw_h_index": 32
+    },
+    "Yoram_Koren": {
+      "score": 0.5199148515001494,
+      "normalized_papers": 0.1826647564469914,
+      "normalized_citations": 0.6194451853827687,
+      "normalized_h_index": 0.6470588235294118,
+      "raw_papers": 255,
+      "raw_citations": 23223,
+      "raw_h_index": 66
+    },
+    "Ke_Lu": {
+      "score": 0.630173368702954,
+      "normalized_papers": 0.24355300859598855,
+      "normalized_citations": 0.7112029874633236,
+      "normalized_h_index": 0.8137254901960784,
+      "raw_papers": 340,
+      "raw_citations": 26663,
+      "raw_h_index": 83
+    },
+    "Kai_Xu": {
+      "score": 0.14586980551968753,
+      "normalized_papers": 0.07879656160458452,
+      "normalized_citations": 0.08380901573753001,
+      "normalized_h_index": 0.2647058823529412,
+      "raw_papers": 110,
+      "raw_citations": 3142,
+      "raw_h_index": 27
+    },
+    "Jun_Zhang": {
+      "score": 0.06590635848118219,
+      "normalized_papers": 0.027936962750716332,
+      "normalized_citations": 0.027207255268071485,
+      "normalized_h_index": 0.13725490196078433,
+      "raw_papers": 39,
+      "raw_citations": 1020,
+      "raw_h_index": 14
+    },
+    "Yifei_Zhu": {
+      "score": 0.05097910945812305,
+      "normalized_papers": 0.020773638968481375,
+      "normalized_citations": 0.011523072819418511,
+      "normalized_h_index": 0.11764705882352941,
+      "raw_papers": 29,
+      "raw_citations": 432,
+      "raw_h_index": 12
+    },
+    "Li_Jin": {
+      "score": 0.04902078110579848,
+      "normalized_papers": 0.027220630372492838,
+      "normalized_citations": 0.011176313683648973,
+      "normalized_h_index": 0.10784313725490197,
+      "raw_papers": 38,
+      "raw_citations": 419,
+      "raw_h_index": 11
+    },
+    "Pamela_Mansutti": {
+      "score": 0.004401474604887801,
+      "normalized_papers": 0.0035816618911174787,
+      "normalized_citations": 0.00018671645772205922,
+      "normalized_h_index": 0.00980392156862745,
+      "raw_papers": 5,
+      "raw_citations": 7,
+      "raw_h_index": 1
+    },
+    "Kwee-Yan_Teh": {
+      "score": 0.04582617180788446,
+      "normalized_papers": 0.01862464183381089,
+      "normalized_citations": 0.008562283275540143,
+      "normalized_h_index": 0.10784313725490197,
+      "raw_papers": 26,
+      "raw_citations": 321,
+      "raw_h_index": 11
+    },
+    "Levi_T.Thompson": {
+      "score": 0.3048450360401742,
+      "normalized_papers": 0.17048710601719197,
+      "normalized_citations": 0.21805814883969057,
+      "normalized_h_index": 0.5,
+      "raw_papers": 238,
+      "raw_citations": 8175,
+      "raw_h_index": 51
+    },
+    "Hongmei_Jiang": {
+      "score": 0.026799845878334564,
+      "normalized_papers": 0.019340974212034383,
+      "normalized_citations": 0.0034409175780208056,
+      "normalized_h_index": 0.058823529411764705,
+      "raw_papers": 27,
+      "raw_citations": 129,
+      "raw_h_index": 6
+    },
+    "Xuyang_Lu": {
+      "score": 0.05829510050368171,
+      "normalized_papers": 0.03510028653295129,
+      "normalized_citations": 0.020858895705521473,
+      "normalized_h_index": 0.11764705882352941,
+      "raw_papers": 49,
+      "raw_citations": 782,
+      "raw_h_index": 12
+    },
+    "Hanyang_Zhuang": {
+      "score": 0.05149823450120249,
+      "normalized_papers": 0.036532951289398284,
+      "normalized_citations": 0.01154974659909309,
+      "normalized_h_index": 0.10784313725490197,
+      "raw_papers": 51,
+      "raw_citations": 433,
+      "raw_h_index": 11
+    },
+    "Hong_Zhu": {
+      "score": 0.17027126682440147,
+      "normalized_papers": 0.07879656160458452,
+      "normalized_citations": 0.10192051213656975,
+      "normalized_h_index": 0.3137254901960784,
+      "raw_papers": 110,
+      "raw_citations": 3821,
+      "raw_h_index": 32
+    },
+    "Haojin_Zhu": {
+      "score": 0.30936158329975316,
+      "normalized_papers": 0.15544412607449856,
+      "normalized_citations": 0.25590824219791947,
+      "normalized_h_index": 0.4803921568627451,
+      "raw_papers": 217,
+      "raw_citations": 9594,
+      "raw_h_index": 49
+    },
+    "Roberto_Dugnani": {
+      "score": 0.0813434884769017,
+      "normalized_papers": 0.054441260744985676,
+      "normalized_citations": 0.02349959989330488,
+      "normalized_h_index": 0.16666666666666666,
+      "raw_papers": 76,
+      "raw_citations": 881,
+      "raw_h_index": 17
+    },
+    "Hua_Bao": {
+      "score": 0.026261121511722187,
+      "normalized_papers": 0.014326647564469915,
+      "normalized_citations": 0.005228060816217658,
+      "normalized_h_index": 0.058823529411764705,
+      "raw_papers": 20,
+      "raw_citations": 196,
+      "raw_h_index": 6
+    },
+    "Jaehyung_Ju": {
+      "score": 0.012315904163577841,
+      "normalized_papers": 0.00501432664756447,
+      "normalized_citations": 0.001920512136569752,
+      "normalized_h_index": 0.029411764705882353,
+      "raw_papers": 7,
+      "raw_citations": 72,
+      "raw_h_index": 3
+    },
+    "Xudong_Wang": {
+      "score": 0.2242996409432612,
+      "normalized_papers": 0.08739255014326648,
+      "normalized_citations": 0.2401973859695919,
+      "normalized_h_index": 0.30392156862745096,
+      "raw_papers": 122,
+      "raw_citations": 9005,
+      "raw_h_index": 31
+    },
+    "Yunlong_Guo": {
+      "score": 0.5097301739403481,
+      "normalized_papers": 0.21060171919770773,
+      "normalized_citations": 0.5078954387836756,
+      "normalized_h_index": 0.7254901960784313,
+      "raw_papers": 294,
+      "raw_citations": 19041,
+      "raw_h_index": 74
+    },
+    "Martha_Pollack": {
+      "score": 0.34481952304722313,
+      "normalized_papers": 0.12392550143266476,
+      "normalized_citations": 0.33851693785009335,
+      "normalized_h_index": 0.5098039215686274,
+      "raw_papers": 173,
+      "raw_citations": 12691,
+      "raw_h_index": 52
+    },
+    "Jyoti_Mazumder": {
+      "score": 0.42033257017310355,
+      "normalized_papers": 0.2987106017191977,
+      "normalized_citations": 0.3751667111229661,
+      "normalized_h_index": 0.5588235294117647,
+      "raw_papers": 417,
+      "raw_citations": 14065,
+      "raw_h_index": 57
+    },
+    "Amalia_Jiva": {
+      "score": 0.00017908309455587392,
+      "normalized_papers": 0.0007163323782234957,
+      "normalized_citations": 0.0,
+      "normalized_h_index": 0.0,
+      "raw_papers": 1,
+      "raw_citations": 0,
+      "raw_h_index": 0
+    },
+    "Youyi_Bi": {
+      "score": 0.028154609268541242,
+      "normalized_papers": 0.011461318051575931,
+      "normalized_citations": 0.0031741797812750066,
+      "normalized_h_index": 0.06862745098039216,
+      "raw_papers": 16,
+      "raw_citations": 119,
+      "raw_h_index": 7
+    }
+  }
+}

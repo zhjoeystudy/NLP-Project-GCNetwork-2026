@@ -1,0 +1,40 @@
+{
+  "phase": "Phase 1 - Metadata Retrieval",
+  "collection_date": "2025-12-07 11:35:34",
+  "total_cohorts": 3,
+  "overall_stats": {
+    "total_authors": 103,
+    "successful_fetches": 53,
+    "failed_fetches": 0,
+    "success_rate": 51.45631067961165
+  },
+  "cohort_results": [
+    {
+      "cohort_name": "2006Cohert",
+      "total_authors": 27,
+      "total_processed": 27,
+      "successful_fetches": 0,
+      "failed_fetches": 0,
+      "saved_files": 0,
+      "failed_author_names": []
+    },
+    {
+      "cohort_name": "2016Cohert",
+      "total_authors": 24,
+      "total_processed": 24,
+      "successful_fetches": 1,
+      "failed_fetches": 0,
+      "saved_files": 1,
+      "failed_author_names": []
+    },
+    {
+      "cohort_name": "PresentCohert",
+      "total_authors": 52,
+      "total_processed": 52,
+      "successful_fetches": 52,
+      "failed_fetches": 0,
+      "saved_files": 52,
+      "failed_author_names": []
+    }
+  ]
+}

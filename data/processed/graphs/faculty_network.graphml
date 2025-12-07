@@ -1,667 +1,3037 @@
-<?xml version='1.0' encoding='utf-8'?>
-<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <key id="d4" for="edge" attr.name="target_claimed" attr.type="long" />
-  <key id="d3" for="edge" attr.name="source_claimed" attr.type="long" />
-  <key id="d2" for="edge" attr.name="inconsistent" attr.type="boolean" />
-  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
-  <key id="d0" for="node" attr.name="label" attr.type="string" />
-  <graph edgedefault="undirected">
-    <node id="Minyou_Wu">
-      <data key="d0">Minyou Wu</data>
-    </node>
-    <node id="J._Ni">
-      <data key="d0">J. Ni</data>
-    </node>
-    <node id="Qiang_Zhang">
-      <data key="d0">Qiang Zhang</data>
-    </node>
-    <node id="Yibo_Pi">
-      <data key="d0">Yibo Pi</data>
-    </node>
-    <node id="Yutong_Ban">
-      <data key="d0">Yutong Ban</data>
-    </node>
-    <node id="J._Mao">
-      <data key="d0">J. Mao</data>
-    </node>
-    <node id="Chong_Han">
-      <data key="d0">Chong Han</data>
-    </node>
-    <node id="Yanfeng_Shen">
-      <data key="d0">Yanfeng Shen</data>
-    </node>
-    <node id="M._Chow">
-      <data key="d0">M. Chow</data>
-    </node>
-    <node id="Qianli_Chen">
-      <data key="d0">Qianli Chen</data>
-    </node>
-    <node id="Dezhi_Zhou">
-      <data key="d0">Dezhi Zhou</data>
-    </node>
-    <node id="T._Sun">
-      <data key="d0">T. Sun</data>
-    </node>
-    <node id="Xinwan_Li">
-      <data key="d0">Xinwan Li</data>
-    </node>
-    <node id="Shensheng_Zhang">
-      <data key="d0">Shensheng Zhang</data>
-    </node>
-    <node id="Jon_Gudmundsson">
-      <data key="d0">Jon Gudmundsson</data>
-    </node>
-    <node id="Xinmin_Lai">
-      <data key="d0">Xinmin Lai</data>
-    </node>
-    <node id="Min_Qiu">
-      <data key="d0">Min Qiu</data>
-    </node>
-    <node id="Hesheng_Wang">
-      <data key="d0">Hesheng Wang</data>
-    </node>
-    <node id="Wenjun_Zhang">
-      <data key="d0">Wenjun Zhang</data>
-    </node>
-    <node id="Weikang_Qian">
-      <data key="d0">Weikang Qian</data>
-    </node>
-    <node id="Wendong_Wang">
-      <data key="d0">Wendong Wang</data>
-    </node>
-    <node id="Sung-Liang_Chen">
-      <data key="d0">Sung-Liang Chen</data>
-    </node>
-    <node id="Yongxing_Shen">
-      <data key="d0">Yongxing Shen</data>
-    </node>
-    <node id="C._P._Chen">
-      <data key="d0">C. P. Chen</data>
-    </node>
-    <node id="Lifeng_Xi">
-      <data key="d0">Lifeng Xi</data>
-    </node>
-    <node id="Jie_Li">
-      <data key="d0">Jie Li</data>
-    </node>
-    <node id="L._Shao">
-      <data key="d0">L. Shao</data>
-    </node>
-    <node id="Xiaofan_Wang">
-      <data key="d0">Xiaofan Wang</data>
-    </node>
-    <node id="Christopher_G._Cooley">
-      <data key="d0">Christopher G. Cooley</data>
-    </node>
-    <node id="An_Zou">
-      <data key="d0">An Zou</data>
-    </node>
-    <node id="Chengbin_Ma">
-      <data key="d0">Chengbin Ma</data>
-    </node>
-    <node id="Ronald_Gibala">
-      <data key="d0">Ronald Gibala</data>
-    </node>
-    <node id="Morteza_Eslamian">
-      <data key="d0">Morteza Eslamian</data>
-    </node>
-    <node id="Yuljae_Cho">
-      <data key="d0">Yuljae Cho</data>
-    </node>
-    <node id="Xinfei_Guo">
-      <data key="d0">Xinfei Guo</data>
-    </node>
-    <node id="Zijie_Qu">
-      <data key="d0">Zijie Qu</data>
-    </node>
-    <node id="Becky_Hsu">
-      <data key="d0">Becky Hsu</data>
-    </node>
-    <node id="Shane_Johnson">
-      <data key="d0">Shane Johnson</data>
-    </node>
-    <node id="Tian_Yang">
-      <data key="d0">Tian Yang</data>
-    </node>
-    <node id="Rui_Yang">
-      <data key="d0">Rui Yang</data>
-    </node>
-    <node id="Ming_Yang">
-      <data key="d0">Ming Yang</data>
-    </node>
-    <node id="Runze_Cai">
-      <data key="d0">Runze Cai</data>
-    </node>
-    <node id="W._Wan">
-      <data key="d0">W. Wan</data>
-    </node>
-    <node id="Xiaoqing_Pan">
-      <data key="d0">Xiaoqing Pan</data>
-    </node>
-    <node id="Han_Ding">
-      <data key="d0">Han Ding</data>
-    </node>
-    <node id="Olivier_Bauchau">
-      <data key="d0">Olivier Bauchau</data>
-    </node>
-    <node id="Benjamin_Yellen">
-      <data key="d0">Benjamin Yellen</data>
-    </node>
-    <node id="Yaping_Dan">
-      <data key="d0">Yaping Dan</data>
-    </node>
-    <node id="Albert_J._Shih">
-      <data key="d0">Albert J. Shih</data>
-    </node>
-    <node id="Junfa_Mao">
-      <data key="d0">Junfa Mao</data>
-    </node>
-    <node id="Zhaoguang_Wang">
-      <data key="d0">Zhaoguang Wang</data>
-    </node>
-    <node id="Y._Long">
-      <data key="d0">Y. Long</data>
-    </node>
-    <node id="Alfred_Zhu">
-      <data key="d0">Alfred Zhu</data>
-    </node>
-    <node id="Vincent_Chang">
-      <data key="d0">Vincent Chang</data>
-    </node>
-    <node id="Nana_Liu">
-      <data key="d0">Nana Liu</data>
-    </node>
-    <node id="Eugen_Schwarz">
-      <data key="d0">Eugen Schwarz</data>
-    </node>
-    <node id="Rockwell_Clancy">
-      <data key="d0">Rockwell Clancy</data>
-    </node>
-    <node id="Guang_Meng">
-      <data key="d0">Guang Meng</data>
-    </node>
-    <node id="D._Hung">
-      <data key="d0">D. Hung</data>
-    </node>
-    <node id="Huai_Sun">
-      <data key="d0">Huai Sun</data>
-    </node>
-    <node id="Ralph_T._Yang">
-      <data key="d0">Ralph T. Yang</data>
-    </node>
-    <node id="Wansheng_Zhao">
-      <data key="d0">Wansheng Zhao</data>
-    </node>
-    <node id="Mian_Li">
-      <data key="d0">Mian Li</data>
-    </node>
-    <node id="Dennis_N._Assanis">
-      <data key="d0">Dennis N. Assanis</data>
-    </node>
-    <node id="Li_Mei">
-      <data key="d0">Li Mei</data>
-    </node>
-    <node id="Aimin_Tang">
-      <data key="d0">Aimin Tang</data>
-    </node>
-    <node id="Mateusz_Krzyzosiak">
-      <data key="d0">Mateusz Krzyzosiak</data>
-    </node>
-    <node id="Huei_Peng">
-      <data key="d0">Huei Peng</data>
-    </node>
-    <node id="Jianjun_Shi">
-      <data key="d0">Jianjun Shi</data>
-    </node>
-    <node id="Jing_Liu">
-      <data key="d0">Jing Liu</data>
-    </node>
-    <node id="Soong-Chul_Ro">
-      <data key="d0">Soong-Chul Ro</data>
-    </node>
-    <node id="Andreas_Mueller">
-      <data key="d0">Andreas Mueller</data>
-    </node>
-    <node id="S._Jack_Hu">
-      <data key="d0">S. Jack Hu</data>
-    </node>
-    <node id="Lipo_Wang">
-      <data key="d0">Lipo Wang</data>
-    </node>
-    <node id="Yulian_He">
-      <data key="d0">Yulian He</data>
-    </node>
-    <node id="A._Mesli">
-      <data key="d0">A. Mesli</data>
-    </node>
-    <node id="Huan_Qi">
-      <data key="d0">Huan Qi</data>
-    </node>
-    <node id="Peisen_Huang">
-      <data key="d0">Peisen Huang</data>
-    </node>
-    <node id="Z._Ren">
-      <data key="d0">Z. Ren</data>
-    </node>
-    <node id="Edward_M._Gramlich">
-      <data key="d0">Edward M. Gramlich</data>
-    </node>
-    <node id="Yoram_Koren">
-      <data key="d0">Yoram Koren</data>
-    </node>
-    <node id="Ke_Lu">
-      <data key="d0">Ke Lu</data>
-    </node>
-    <node id="Kai_Xu">
-      <data key="d0">Kai Xu</data>
-    </node>
-    <node id="Jun_Zhang">
-      <data key="d0">Jun Zhang</data>
-    </node>
-    <node id="Yifei_Zhu">
-      <data key="d0">Yifei Zhu</data>
-    </node>
-    <node id="Li_Jin">
-      <data key="d0">Li Jin</data>
-    </node>
-    <node id="Pamela_Mansutti">
-      <data key="d0">Pamela Mansutti</data>
-    </node>
-    <node id="Kwee-Yan_Teh">
-      <data key="d0">Kwee-Yan Teh</data>
-    </node>
-    <node id="Levi_T.Thompson">
-      <data key="d0">Levi T.Thompson</data>
-    </node>
-    <node id="Hongmei_Jiang">
-      <data key="d0">Hongmei Jiang</data>
-    </node>
-    <node id="Xuyang_Lu">
-      <data key="d0">Xuyang Lu</data>
-    </node>
-    <node id="Hanyang_Zhuang">
-      <data key="d0">Hanyang Zhuang</data>
-    </node>
-    <node id="Hong_Zhu">
-      <data key="d0">Hong Zhu</data>
-    </node>
-    <node id="Haojin_Zhu">
-      <data key="d0">Haojin Zhu</data>
-    </node>
-    <node id="Roberto_Dugnani">
-      <data key="d0">Roberto Dugnani</data>
-    </node>
-    <node id="Hua_Bao">
-      <data key="d0">Hua Bao</data>
-    </node>
-    <node id="Jaehyung_Ju">
-      <data key="d0">Jaehyung Ju</data>
-    </node>
-    <node id="Xudong_Wang">
-      <data key="d0">Xudong Wang</data>
-    </node>
-    <node id="Yunlong_Guo">
-      <data key="d0">Yunlong Guo</data>
-    </node>
-    <node id="Martha_Pollack">
-      <data key="d0">Martha Pollack</data>
-    </node>
-    <node id="Jyoti_Mazumder">
-      <data key="d0">Jyoti Mazumder</data>
-    </node>
-    <node id="Amalia_Jiva">
-      <data key="d0">Amalia Jiva</data>
-    </node>
-    <node id="Youyi_Bi">
-      <data key="d0">Youyi Bi</data>
-    </node>
-    <edge source="J._Ni" target="Albert_J._Shih">
-      <data key="d1">10</data>
-      <data key="d2">False</data>
-      <data key="d3">10</data>
-      <data key="d4">10</data>
-    </edge>
-    <edge source="J._Ni" target="Guang_Meng">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="J._Ni" target="Xinmin_Lai">
-      <data key="d1">38</data>
-      <data key="d2">False</data>
-      <data key="d3">38</data>
-      <data key="d4">38</data>
-    </edge>
-    <edge source="J._Ni" target="Lifeng_Xi">
-      <data key="d1">4</data>
-      <data key="d2">False</data>
-      <data key="d3">4</data>
-      <data key="d4">4</data>
-    </edge>
-    <edge source="J._Ni" target="Wansheng_Zhao">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="J._Ni" target="Yoram_Koren">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="J._Ni" target="S._Jack_Hu">
-      <data key="d1">5</data>
-      <data key="d2">False</data>
-      <data key="d3">5</data>
-      <data key="d4">5</data>
-    </edge>
-    <edge source="J._Ni" target="Kai_Xu">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="J._Ni" target="Jianjun_Shi">
-      <data key="d1">9</data>
-      <data key="d2">False</data>
-      <data key="d3">9</data>
-      <data key="d4">9</data>
-    </edge>
-    <edge source="Qiang_Zhang" target="Lipo_Wang">
-      <data key="d1">9</data>
-      <data key="d2">False</data>
-      <data key="d3">9</data>
-      <data key="d4">9</data>
-    </edge>
-    <edge source="Qiang_Zhang" target="Hongmei_Jiang">
-      <data key="d1">5</data>
-      <data key="d2">False</data>
-      <data key="d3">5</data>
-      <data key="d4">5</data>
-    </edge>
-    <edge source="Qiang_Zhang" target="Mian_Li">
-      <data key="d1">3</data>
-      <data key="d2">False</data>
-      <data key="d3">3</data>
-      <data key="d4">3</data>
-    </edge>
-    <edge source="Qiang_Zhang" target="Zhaoguang_Wang">
-      <data key="d1">5</data>
-      <data key="d2">False</data>
-      <data key="d3">5</data>
-      <data key="d4">5</data>
-    </edge>
-    <edge source="Yibo_Pi" target="Aimin_Tang">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="Yibo_Pi" target="Xudong_Wang">
-      <data key="d1">4</data>
-      <data key="d2">False</data>
-      <data key="d3">4</data>
-      <data key="d4">4</data>
-    </edge>
-    <edge source="Chong_Han" target="Aimin_Tang">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="Chong_Han" target="Xuyang_Lu">
-      <data key="d1">3</data>
-      <data key="d2">False</data>
-      <data key="d3">3</data>
-      <data key="d4">3</data>
-    </edge>
-    <edge source="Chong_Han" target="Xudong_Wang">
-      <data key="d1">8</data>
-      <data key="d2">False</data>
-      <data key="d3">8</data>
-      <data key="d4">8</data>
-    </edge>
-    <edge source="M._Chow" target="Chengbin_Ma">
-      <data key="d1">6</data>
-      <data key="d2">False</data>
-      <data key="d3">6</data>
-      <data key="d4">6</data>
-    </edge>
-    <edge source="M._Chow" target="Mian_Li">
-      <data key="d1">1</data>
-      <data key="d2">True</data>
-      <data key="d3">1</data>
-      <data key="d4">0</data>
-    </edge>
-    <edge source="Qianli_Chen" target="Morteza_Eslamian">
-      <data key="d1">7</data>
-      <data key="d2">False</data>
-      <data key="d3">7</data>
-      <data key="d4">7</data>
-    </edge>
-    <edge source="Xinwan_Li" target="Xudong_Wang">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Xinmin_Lai" target="S._Jack_Hu">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Sung-Liang_Chen" target="Tian_Yang">
-      <data key="d1">4</data>
-      <data key="d2">False</data>
-      <data key="d3">4</data>
-      <data key="d4">4</data>
-    </edge>
-    <edge source="Yongxing_Shen" target="Lipo_Wang">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Lifeng_Xi" target="Jianjun_Shi">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Chengbin_Ma" target="Alfred_Zhu">
-      <data key="d1">14</data>
-      <data key="d2">False</data>
-      <data key="d3">14</data>
-      <data key="d4">14</data>
-    </edge>
-    <edge source="Chengbin_Ma" target="Mian_Li">
-      <data key="d1">9</data>
-      <data key="d2">True</data>
-      <data key="d3">9</data>
-      <data key="d4">0</data>
-    </edge>
-    <edge source="Morteza_Eslamian" target="D._Hung">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Yuljae_Cho" target="Zhaoguang_Wang">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Ming_Yang" target="Hanyang_Zhuang">
-      <data key="d1">19</data>
-      <data key="d2">False</data>
-      <data key="d3">19</data>
-      <data key="d4">19</data>
-    </edge>
-    <edge source="Runze_Cai" target="Jun_Zhang">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Runze_Cai" target="Mian_Li">
-      <data key="d1">9</data>
-      <data key="d2">False</data>
-      <data key="d3">9</data>
-      <data key="d4">9</data>
-    </edge>
-    <edge source="W._Wan" target="Yaping_Dan">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Xiaoqing_Pan" target="Levi_T.Thompson">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="Xiaoqing_Pan" target="Hong_Zhu">
-      <data key="d1">3</data>
-      <data key="d2">False</data>
-      <data key="d3">3</data>
-      <data key="d4">3</data>
-    </edge>
-    <edge source="Yaping_Dan" target="Hua_Bao">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="Yaping_Dan" target="A._Mesli">
-      <data key="d1">8</data>
-      <data key="d2">False</data>
-      <data key="d3">8</data>
-      <data key="d4">8</data>
-    </edge>
-    <edge source="Yaping_Dan" target="Hong_Zhu">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="Albert_J._Shih" target="S._Jack_Hu">
-      <data key="d1">7</data>
-      <data key="d2">False</data>
-      <data key="d3">7</data>
-      <data key="d4">7</data>
-    </edge>
-    <edge source="Albert_J._Shih" target="Kai_Xu">
-      <data key="d1">6</data>
-      <data key="d2">False</data>
-      <data key="d3">6</data>
-      <data key="d4">6</data>
-    </edge>
-    <edge source="Junfa_Mao" target="Xuyang_Lu">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Zhaoguang_Wang" target="Hongmei_Jiang">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Zhaoguang_Wang" target="Lipo_Wang">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="Zhaoguang_Wang" target="Mian_Li">
-      <data key="d1">3</data>
-      <data key="d2">False</data>
-      <data key="d3">3</data>
-      <data key="d4">3</data>
-    </edge>
-    <edge source="D._Hung" target="Kwee-Yan_Teh">
-      <data key="d1">10</data>
-      <data key="d2">False</data>
-      <data key="d3">10</data>
-      <data key="d4">10</data>
-    </edge>
-    <edge source="D._Hung" target="Hanyang_Zhuang">
-      <data key="d1">15</data>
-      <data key="d2">False</data>
-      <data key="d3">15</data>
-      <data key="d4">15</data>
-    </edge>
-    <edge source="D._Hung" target="Lipo_Wang">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Ralph_T._Yang" target="Levi_T.Thompson">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Mian_Li" target="Xudong_Wang">
-      <data key="d1">1</data>
-      <data key="d2">True</data>
-      <data key="d3">1</data>
-      <data key="d4">0</data>
-    </edge>
-    <edge source="Dennis_N._Assanis" target="Huei_Peng">
-      <data key="d1">7</data>
-      <data key="d2">False</data>
-      <data key="d3">7</data>
-      <data key="d4">7</data>
-    </edge>
-    <edge source="Aimin_Tang" target="Xudong_Wang">
-      <data key="d1">32</data>
-      <data key="d2">False</data>
-      <data key="d3">32</data>
-      <data key="d4">32</data>
-    </edge>
-    <edge source="Aimin_Tang" target="Yifei_Zhu">
-      <data key="d1">1</data>
-      <data key="d2">True</data>
-      <data key="d3">1</data>
-      <data key="d4">0</data>
-    </edge>
-    <edge source="Huei_Peng" target="S._Jack_Hu">
-      <data key="d1">1</data>
-      <data key="d2">False</data>
-      <data key="d3">1</data>
-      <data key="d4">1</data>
-    </edge>
-    <edge source="Jianjun_Shi" target="S._Jack_Hu">
-      <data key="d1">3</data>
-      <data key="d2">False</data>
-      <data key="d3">3</data>
-      <data key="d4">3</data>
-    </edge>
-    <edge source="S._Jack_Hu" target="Yoram_Koren">
-      <data key="d1">19</data>
-      <data key="d2">False</data>
-      <data key="d3">19</data>
-      <data key="d4">19</data>
-    </edge>
-    <edge source="Lipo_Wang" target="Hongmei_Jiang">
-      <data key="d1">2</data>
-      <data key="d2">False</data>
-      <data key="d3">2</data>
-      <data key="d4">2</data>
-    </edge>
-    <edge source="Huan_Qi" target="Jyoti_Mazumder">
-      <data key="d1">9</data>
-      <data key="d2">False</data>
-      <data key="d3">9</data>
-      <data key="d4">9</data>
-    </edge>
-  </graph>
-</graphml>
+<?xml version="1.0" encoding="utf-8"?>
+<ns0:graphml xmlns:ns0="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  
+  
+  <ns0:key id="d14" for="node" attr.name="external_ids" attr.type="string"/>
+  <ns0:key id="d13" for="node" attr.name="homepage" attr.type="string"/>
+  <ns0:key id="d12" for="node" attr.name="display_name" attr.type="string"/>
+  <ns0:key id="d11" for="node" attr.name="semantic_scholar_id" attr.type="string"/>
+  <ns0:key id="d10" for="node" attr.name="last_paper_year" attr.type="int"/>
+  <ns0:key id="d9" for="node" attr.name="first_paper_year" attr.type="int"/>
+  <ns0:key id="d8" for="node" attr.name="academic_age" attr.type="int"/>
+  <ns0:key id="d7" for="node" attr.name="h_index" attr.type="int"/>
+  <ns0:key id="d6" for="node" attr.name="citation_count" attr.type="int"/>
+  <ns0:key id="d5" for="node" attr.name="paper_count" attr.type="int"/>
+  <ns0:key id="d4" for="edge" attr.name="target_claimed" attr.type="long"/>
+  
+  
+  <ns0:key id="d3" for="edge" attr.name="source_claimed" attr.type="long"/>
+  
+  
+  <ns0:key id="d2" for="edge" attr.name="inconsistent" attr.type="boolean"/>
+  
+  
+  <ns0:key id="d1" for="edge" attr.name="weight" attr.type="long"/>
+  
+  
+  <ns0:key id="d0" for="node" attr.name="label" attr.type="string"/>
+  
+  
+  <ns0:graph edgedefault="undirected">
+    
+    
+    <ns0:node id="Minyou_Wu">
+      
+      
+      <ns0:data key="d0">Minyou Wu</ns0:data>
+      
+    
+      <ns0:data key="d5">293</ns0:data>
+      <ns0:data key="d6">9965</ns0:data>
+      <ns0:data key="d7">39</ns0:data>
+      <ns0:data key="d8">36</ns0:data>
+      <ns0:data key="d9">1985</ns0:data>
+      <ns0:data key="d10">2020</ns0:data>
+      <ns0:data key="d11">144492515</ns0:data>
+      <ns0:data key="d12">Minyou Wu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Min-You Wu", "Minyou Wu"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="J._Ni">
+      
+      
+      <ns0:data key="d0">J. Ni</ns0:data>
+      
+    
+      <ns0:data key="d5">361</ns0:data>
+      <ns0:data key="d6">15801</ns0:data>
+      <ns0:data key="d7">69</ns0:data>
+      <ns0:data key="d8">34</ns0:data>
+      <ns0:data key="d9">1989</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">49313805</ns0:data>
+      <ns0:data key="d12">J. Ni</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Jun Ni", "Jun Ni 0002"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Qiang_Zhang">
+      
+      
+      <ns0:data key="d0">Qiang Zhang</ns0:data>
+      
+    
+      <ns0:data key="d5">163</ns0:data>
+      <ns0:data key="d6">2353</ns0:data>
+      <ns0:data key="d7">30</ns0:data>
+      <ns0:data key="d8">36</ns0:data>
+      <ns0:data key="d9">1986</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">47834921</ns0:data>
+      <ns0:data key="d12">Qiang Zhang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Qiang Zhang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yibo_Pi">
+      
+      
+      <ns0:data key="d0">Yibo Pi</ns0:data>
+      
+    
+      <ns0:data key="d5">9</ns0:data>
+      <ns0:data key="d6">47</ns0:data>
+      <ns0:data key="d7">4</ns0:data>
+      <ns0:data key="d8">11</ns0:data>
+      <ns0:data key="d9">2013</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">145011512</ns0:data>
+      <ns0:data key="d12">Yibo Pi</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Yibo Pi"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yutong_Ban">
+      
+      
+      <ns0:data key="d0">Yutong Ban</ns0:data>
+      
+    
+      <ns0:data key="d5">35</ns0:data>
+      <ns0:data key="d6">1316</ns0:data>
+      <ns0:data key="d7">20</ns0:data>
+      <ns0:data key="d8">10</ns0:data>
+      <ns0:data key="d9">2016</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">8422060</ns0:data>
+      <ns0:data key="d12">Yutong Ban</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Yutong Ban"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="J._Mao">
+      
+      
+      <ns0:data key="d0">J. Mao</ns0:data>
+      
+    
+      <ns0:data key="d5">451</ns0:data>
+      <ns0:data key="d6">5754</ns0:data>
+      <ns0:data key="d7">37</ns0:data>
+      <ns0:data key="d8">33</ns0:data>
+      <ns0:data key="d9">1991</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">145539075</ns0:data>
+      <ns0:data key="d12">J. Mao</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Jun-Fa Mao", "Junfa Mao"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Chong_Han">
+      
+      
+      <ns0:data key="d0">Chong Han</ns0:data>
+      
+    
+      <ns0:data key="d5">180</ns0:data>
+      <ns0:data key="d6">8232</ns0:data>
+      <ns0:data key="d7">45</ns0:data>
+      <ns0:data key="d8">14</ns0:data>
+      <ns0:data key="d9">2010</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">144009212</ns0:data>
+      <ns0:data key="d12">Chong Han</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Chong Han", "Chong Han 0001"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yanfeng_Shen">
+      
+      
+      <ns0:data key="d0">Yanfeng Shen</ns0:data>
+      
+    
+      <ns0:data key="d5">20</ns0:data>
+      <ns0:data key="d6">25</ns0:data>
+      <ns0:data key="d7">3</ns0:data>
+      <ns0:data key="d8">3</ns0:data>
+      <ns0:data key="d9">2023</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">2256940127</ns0:data>
+      <ns0:data key="d12">Yanfeng Shen</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="M._Chow">
+      
+      
+      <ns0:data key="d0">M. Chow</ns0:data>
+      
+    
+      <ns0:data key="d5">366</ns0:data>
+      <ns0:data key="d6">18028</ns0:data>
+      <ns0:data key="d7">65</ns0:data>
+      <ns0:data key="d8">37</ns0:data>
+      <ns0:data key="d9">1988</ns0:data>
+      <ns0:data key="d10">2024</ns0:data>
+      <ns0:data key="d11">145098405</ns0:data>
+      <ns0:data key="d12">M. Chow</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Mo-Yuen Chow"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Qianli_Chen">
+      
+      
+      <ns0:data key="d0">Qianli Chen</ns0:data>
+      
+    
+      <ns0:data key="d5">50</ns0:data>
+      <ns0:data key="d6">1209</ns0:data>
+      <ns0:data key="d7">17</ns0:data>
+      <ns0:data key="d8">14</ns0:data>
+      <ns0:data key="d9">2010</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">48772033</ns0:data>
+      <ns0:data key="d12">Qianli Chen</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Qianli Chen"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Dezhi_Zhou">
+      
+      
+      <ns0:data key="d0">Dezhi Zhou</ns0:data>
+      
+    
+      <ns0:data key="d5">68</ns0:data>
+      <ns0:data key="d6">1975</ns0:data>
+      <ns0:data key="d7">23</ns0:data>
+      <ns0:data key="d8">9</ns0:data>
+      <ns0:data key="d9">2015</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">2130902233</ns0:data>
+      <ns0:data key="d12">Dezhi Zhou</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="T._Sun">
+      
+      
+      <ns0:data key="d0">T. Sun</ns0:data>
+      
+    
+      <ns0:data key="d5">24</ns0:data>
+      <ns0:data key="d6">263</ns0:data>
+      <ns0:data key="d7">8</ns0:data>
+      <ns0:data key="d8">13</ns0:data>
+      <ns0:data key="d9">2006</ns0:data>
+      <ns0:data key="d10">2018</ns0:data>
+      <ns0:data key="d11">2113203288</ns0:data>
+      <ns0:data key="d12">T. Sun</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Xinwan_Li">
+      
+      
+      <ns0:data key="d0">Xinwan Li</ns0:data>
+      
+    
+      <ns0:data key="d5">183</ns0:data>
+      <ns0:data key="d6">2001</ns0:data>
+      <ns0:data key="d7">23</ns0:data>
+      <ns0:data key="d8">24</ns0:data>
+      <ns0:data key="d9">2000</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">1979566</ns0:data>
+      <ns0:data key="d12">Xinwan Li</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Xinwan Li"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Shensheng_Zhang">
+      
+      
+      <ns0:data key="d0">Shensheng Zhang</ns0:data>
+      
+    
+      <ns0:data key="d5">108</ns0:data>
+      <ns0:data key="d6">983</ns0:data>
+      <ns0:data key="d7">16</ns0:data>
+      <ns0:data key="d8">22</ns0:data>
+      <ns0:data key="d9">1996</ns0:data>
+      <ns0:data key="d10">2017</ns0:data>
+      <ns0:data key="d11">2600399</ns0:data>
+      <ns0:data key="d12">Shensheng Zhang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Shen-sheng Zhang", "Shensheng Zhang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Jon_Gudmundsson">
+      
+      
+      <ns0:data key="d0">Jon Gudmundsson</ns0:data>
+      
+    
+      <ns0:data key="d5">207</ns0:data>
+      <ns0:data key="d6">7822</ns0:data>
+      <ns0:data key="d7">41</ns0:data>
+      <ns0:data key="d8">32</ns0:data>
+      <ns0:data key="d9">1992</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">33824793</ns0:data>
+      <ns0:data key="d12">J. Gudmundsson</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Xinmin_Lai">
+      
+      
+      <ns0:data key="d0">Xinmin Lai</ns0:data>
+      
+    
+      <ns0:data key="d5">336</ns0:data>
+      <ns0:data key="d6">10400</ns0:data>
+      <ns0:data key="d7">58</ns0:data>
+      <ns0:data key="d8">23</ns0:data>
+      <ns0:data key="d9">2001</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">145312899</ns0:data>
+      <ns0:data key="d12">X. Lai</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Xinmin Lai", "Xinming Lai"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Min_Qiu">
+      
+      
+      <ns0:data key="d0">Min Qiu</ns0:data>
+      
+    
+      <ns0:data key="d5">44</ns0:data>
+      <ns0:data key="d6">430</ns0:data>
+      <ns0:data key="d7">11</ns0:data>
+      <ns0:data key="d8">10</ns0:data>
+      <ns0:data key="d9">2016</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">50563238</ns0:data>
+      <ns0:data key="d12">Min Qiu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Min Qiu", "Min Qiu 0001"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Hesheng_Wang">
+      
+      
+      <ns0:data key="d0">Hesheng Wang</ns0:data>
+      
+    
+      <ns0:data key="d5">222</ns0:data>
+      <ns0:data key="d6">5524</ns0:data>
+      <ns0:data key="d7">39</ns0:data>
+      <ns0:data key="d8">20</ns0:data>
+      <ns0:data key="d9">2004</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">2970970</ns0:data>
+      <ns0:data key="d12">Hesheng Wang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Hesheng Wang", "Hesheng Wang 0001"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Wenjun_Zhang">
+      
+      
+      <ns0:data key="d0">Wenjun Zhang</ns0:data>
+      
+    
+      <ns0:data key="d5">405</ns0:data>
+      <ns0:data key="d6">9763</ns0:data>
+      <ns0:data key="d7">46</ns0:data>
+      <ns0:data key="d8">36</ns0:data>
+      <ns0:data key="d9">1988</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">2108391663</ns0:data>
+      <ns0:data key="d12">Wenjun Zhang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Wen-Jun Zhang", "Wenjun Zhang", "Wenjun Zhang 0001"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Weikang_Qian">
+      
+      
+      <ns0:data key="d0">Weikang Qian</ns0:data>
+      
+    
+      <ns0:data key="d5">112</ns0:data>
+      <ns0:data key="d6">2377</ns0:data>
+      <ns0:data key="d7">23</ns0:data>
+      <ns0:data key="d8">17</ns0:data>
+      <ns0:data key="d9">2008</ns0:data>
+      <ns0:data key="d10">2024</ns0:data>
+      <ns0:data key="d11">2286661187</ns0:data>
+      <ns0:data key="d12">Weikang Qian</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Weikang Qian"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Wendong_Wang">
+      
+      
+      <ns0:data key="d0">Wendong Wang</ns0:data>
+      
+    
+      <ns0:data key="d5">19</ns0:data>
+      <ns0:data key="d6">981</ns0:data>
+      <ns0:data key="d7">9</ns0:data>
+      <ns0:data key="d8">9</ns0:data>
+      <ns0:data key="d9">2017</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">2154706478</ns0:data>
+      <ns0:data key="d12">Wendong Wang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Wendong Wang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Sung-Liang_Chen">
+      
+      
+      <ns0:data key="d0">Sung-Liang Chen</ns0:data>
+      
+    
+      <ns0:data key="d5">109</ns0:data>
+      <ns0:data key="d6">2217</ns0:data>
+      <ns0:data key="d7">27</ns0:data>
+      <ns0:data key="d8">21</ns0:data>
+      <ns0:data key="d9">2005</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">2111236654</ns0:data>
+      <ns0:data key="d12">Sung-Liang Chen</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Sung-Liang Chen"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yongxing_Shen">
+      
+      
+      <ns0:data key="d0">Yongxing Shen</ns0:data>
+      
+    
+      <ns0:data key="d5">83</ns0:data>
+      <ns0:data key="d6">1662</ns0:data>
+      <ns0:data key="d7">21</ns0:data>
+      <ns0:data key="d8">22</ns0:data>
+      <ns0:data key="d9">2002</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">92171390</ns0:data>
+      <ns0:data key="d12">Yongxing Shen</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Yongxing Shen"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="C._P._Chen">
+      
+      
+      <ns0:data key="d0">C. P. Chen</ns0:data>
+      
+    
+      <ns0:data key="d5">119</ns0:data>
+      <ns0:data key="d6">1249</ns0:data>
+      <ns0:data key="d7">19</ns0:data>
+      <ns0:data key="d8">48</ns0:data>
+      <ns0:data key="d9">1976</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">48240588</ns0:data>
+      <ns0:data key="d12">C. P. Chen</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Lifeng_Xi">
+      
+      
+      <ns0:data key="d0">Lifeng Xi</ns0:data>
+      
+    
+      <ns0:data key="d5">175</ns0:data>
+      <ns0:data key="d6">6337</ns0:data>
+      <ns0:data key="d7">44</ns0:data>
+      <ns0:data key="d8">19</ns0:data>
+      <ns0:data key="d9">2005</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">1809860</ns0:data>
+      <ns0:data key="d12">L. Xi</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Li-feng Xi", "Lifeng Xi"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Jie_Li">
+      
+      
+      <ns0:data key="d0">Jie Li</ns0:data>
+      
+    
+      <ns0:data key="d5">5</ns0:data>
+      <ns0:data key="d6">141</ns0:data>
+      <ns0:data key="d7">5</ns0:data>
+      <ns0:data key="d8">7</ns0:data>
+      <ns0:data key="d9">2016</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">2155871534</ns0:data>
+      <ns0:data key="d12">Jie Li</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Jie Li"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="L._Shao">
+      
+      
+      <ns0:data key="d0">L. Shao</ns0:data>
+      
+    
+      <ns0:data key="d5">21</ns0:data>
+      <ns0:data key="d6">244</ns0:data>
+      <ns0:data key="d7">8</ns0:data>
+      <ns0:data key="d8">23</ns0:data>
+      <ns0:data key="d9">2000</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">98127579</ns0:data>
+      <ns0:data key="d12">L. Shao</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Xiaofan_Wang">
+      
+      
+      <ns0:data key="d0">Xiaofan Wang</ns0:data>
+      
+    
+      <ns0:data key="d5">223</ns0:data>
+      <ns0:data key="d6">9023</ns0:data>
+      <ns0:data key="d7">40</ns0:data>
+      <ns0:data key="d8">22</ns0:data>
+      <ns0:data key="d9">2001</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">47119008</ns0:data>
+      <ns0:data key="d12">Xiaofan Wang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Xiaofan Wang 0001"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Christopher_G._Cooley">
+      
+      
+      <ns0:data key="d0">Christopher G. Cooley</ns0:data>
+      
+    
+      <ns0:data key="d5">46</ns0:data>
+      <ns0:data key="d6">772</ns0:data>
+      <ns0:data key="d7">15</ns0:data>
+      <ns0:data key="d8">14</ns0:data>
+      <ns0:data key="d9">2010</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">71294981</ns0:data>
+      <ns0:data key="d12">C. Cooley</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="An_Zou">
+      
+      
+      <ns0:data key="d0">An Zou</ns0:data>
+      
+    
+      <ns0:data key="d5">12</ns0:data>
+      <ns0:data key="d6">134</ns0:data>
+      <ns0:data key="d7">7</ns0:data>
+      <ns0:data key="d8">7</ns0:data>
+      <ns0:data key="d9">2017</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">48196163</ns0:data>
+      <ns0:data key="d12">An Zou</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["An Zou"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Chengbin_Ma">
+      
+      
+      <ns0:data key="d0">Chengbin Ma</ns0:data>
+      
+    
+      <ns0:data key="d5">162</ns0:data>
+      <ns0:data key="d6">4423</ns0:data>
+      <ns0:data key="d7">36</ns0:data>
+      <ns0:data key="d8">22</ns0:data>
+      <ns0:data key="d9">2002</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">1948073</ns0:data>
+      <ns0:data key="d12">Chengbin Ma</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Chengbin Ma"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Ronald_Gibala">
+      
+      
+      <ns0:data key="d0">Ronald Gibala</ns0:data>
+      
+    
+      <ns0:data key="d5">159</ns0:data>
+      <ns0:data key="d6">2123</ns0:data>
+      <ns0:data key="d7">25</ns0:data>
+      <ns0:data key="d8">53</ns0:data>
+      <ns0:data key="d9">1966</ns0:data>
+      <ns0:data key="d10">2018</ns0:data>
+      <ns0:data key="d11">91950637</ns0:data>
+      <ns0:data key="d12">R. Gibala</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Morteza_Eslamian">
+      
+      
+      <ns0:data key="d0">Morteza Eslamian</ns0:data>
+      
+    
+      <ns0:data key="d5">157</ns0:data>
+      <ns0:data key="d6">4375</ns0:data>
+      <ns0:data key="d7">38</ns0:data>
+      <ns0:data key="d8">26</ns0:data>
+      <ns0:data key="d9">1998</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">3016425</ns0:data>
+      <ns0:data key="d12">M. Eslamian</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["M. Eslamian"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yuljae_Cho">
+      
+      
+      <ns0:data key="d0">Yuljae Cho</ns0:data>
+      
+    
+      <ns0:data key="d5">63</ns0:data>
+      <ns0:data key="d6">2216</ns0:data>
+      <ns0:data key="d7">26</ns0:data>
+      <ns0:data key="d8">11</ns0:data>
+      <ns0:data key="d9">2015</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">4485749</ns0:data>
+      <ns0:data key="d12">Yuljae Cho</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Yuljae Cho"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Xinfei_Guo">
+      
+      
+      <ns0:data key="d0">Xinfei Guo</ns0:data>
+      
+    
+      <ns0:data key="d5">52</ns0:data>
+      <ns0:data key="d6">294</ns0:data>
+      <ns0:data key="d7">10</ns0:data>
+      <ns0:data key="d8">12</ns0:data>
+      <ns0:data key="d9">2014</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">2520961</ns0:data>
+      <ns0:data key="d12">Xinfei Guo</ns0:data>
+      <ns0:data key="d13">https://sites.google.com/site/xinfeiguo/</ns0:data>
+      <ns0:data key="d14">{"DBLP": ["Xinfei Guo"], "ORCID": "0000-0002-2374-3953"}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Zijie_Qu">
+      
+      
+      <ns0:data key="d0">Zijie Qu</ns0:data>
+      
+    
+      <ns0:data key="d5">15</ns0:data>
+      <ns0:data key="d6">244</ns0:data>
+      <ns0:data key="d7">7</ns0:data>
+      <ns0:data key="d8">9</ns0:data>
+      <ns0:data key="d9">2014</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">35648610</ns0:data>
+      <ns0:data key="d12">Zijie Qu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Becky_Hsu">
+      
+      
+      <ns0:data key="d0">Becky Hsu</ns0:data>
+      
+    
+      <ns0:data key="d5">24</ns0:data>
+      <ns0:data key="d6">217</ns0:data>
+      <ns0:data key="d7">7</ns0:data>
+      <ns0:data key="d8">22</ns0:data>
+      <ns0:data key="d9">2002</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">21116369</ns0:data>
+      <ns0:data key="d12">B. Hsu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Shane_Johnson">
+      
+      
+      <ns0:data key="d0">Shane Johnson</ns0:data>
+      
+    
+      <ns0:data key="d5">39</ns0:data>
+      <ns0:data key="d6">303</ns0:data>
+      <ns0:data key="d7">9</ns0:data>
+      <ns0:data key="d8">17</ns0:data>
+      <ns0:data key="d9">2006</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">104064426</ns0:data>
+      <ns0:data key="d12">Shane Johnson</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Shane Johnson"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Tian_Yang">
+      
+      
+      <ns0:data key="d0">Tian Yang</ns0:data>
+      
+    
+      <ns0:data key="d5">65</ns0:data>
+      <ns0:data key="d6">1154</ns0:data>
+      <ns0:data key="d7">16</ns0:data>
+      <ns0:data key="d8">19</ns0:data>
+      <ns0:data key="d9">2002</ns0:data>
+      <ns0:data key="d10">2020</ns0:data>
+      <ns0:data key="d11">2218989182</ns0:data>
+      <ns0:data key="d12">Tian Yang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Rui_Yang">
+      
+      
+      <ns0:data key="d0">Rui Yang</ns0:data>
+      
+    
+      <ns0:data key="d5">44</ns0:data>
+      <ns0:data key="d6">1213</ns0:data>
+      <ns0:data key="d7">17</ns0:data>
+      <ns0:data key="d8">13</ns0:data>
+      <ns0:data key="d9">2013</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">145653629</ns0:data>
+      <ns0:data key="d12">Rui Yang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Rui Yang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Ming_Yang">
+      
+      
+      <ns0:data key="d0">Ming Yang</ns0:data>
+      
+    
+      <ns0:data key="d5">138</ns0:data>
+      <ns0:data key="d6">2319</ns0:data>
+      <ns0:data key="d7">27</ns0:data>
+      <ns0:data key="d8">19</ns0:data>
+      <ns0:data key="d9">2007</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">50367252</ns0:data>
+      <ns0:data key="d12">Ming Yang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Ming Yang", "Ming Yang 0002"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Runze_Cai">
+      
+      
+      <ns0:data key="d0">Runze Cai</ns0:data>
+      
+    
+      <ns0:data key="d5">13</ns0:data>
+      <ns0:data key="d6">119</ns0:data>
+      <ns0:data key="d7">6</ns0:data>
+      <ns0:data key="d8">13</ns0:data>
+      <ns0:data key="d9">2013</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">3398831</ns0:data>
+      <ns0:data key="d12">Runze Cai</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Runze Cai"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="W._Wan">
+      
+      
+      <ns0:data key="d0">W. Wan</ns0:data>
+      
+    
+      <ns0:data key="d5">94</ns0:data>
+      <ns0:data key="d6">2020</ns0:data>
+      <ns0:data key="d7">19</ns0:data>
+      <ns0:data key="d8">22</ns0:data>
+      <ns0:data key="d9">2003</ns0:data>
+      <ns0:data key="d10">2024</ns0:data>
+      <ns0:data key="d11">25087362</ns0:data>
+      <ns0:data key="d12">W. Wan</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Xiaoqing_Pan">
+      
+      
+      <ns0:data key="d0">Xiaoqing Pan</ns0:data>
+      
+    
+      <ns0:data key="d5">324</ns0:data>
+      <ns0:data key="d6">22535</ns0:data>
+      <ns0:data key="d7">76</ns0:data>
+      <ns0:data key="d8">27</ns0:data>
+      <ns0:data key="d9">1996</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">153368967</ns0:data>
+      <ns0:data key="d12">Xiaoqing Pan</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Han_Ding">
+      
+      
+      <ns0:data key="d0">Han Ding</ns0:data>
+      
+    
+      <ns0:data key="d5">225</ns0:data>
+      <ns0:data key="d6">7105</ns0:data>
+      <ns0:data key="d7">43</ns0:data>
+      <ns0:data key="d8">21</ns0:data>
+      <ns0:data key="d9">2001</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">143855298</ns0:data>
+      <ns0:data key="d12">H. Ding</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Han Ding", "Han Ding 0001"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Olivier_Bauchau">
+      
+      
+      <ns0:data key="d0">Olivier Bauchau</ns0:data>
+      
+    
+      <ns0:data key="d5">260</ns0:data>
+      <ns0:data key="d6">5545</ns0:data>
+      <ns0:data key="d7">39</ns0:data>
+      <ns0:data key="d8">45</ns0:data>
+      <ns0:data key="d9">1981</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">1842928</ns0:data>
+      <ns0:data key="d12">O. Bauchau</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Olivier A. Bauchau", "Olivier Bauchau"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Benjamin_Yellen">
+      
+      
+      <ns0:data key="d0">Benjamin Yellen</ns0:data>
+      
+    
+      <ns0:data key="d5">99</ns0:data>
+      <ns0:data key="d6">3593</ns0:data>
+      <ns0:data key="d7">29</ns0:data>
+      <ns0:data key="d8">20</ns0:data>
+      <ns0:data key="d9">2002</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">2788824</ns0:data>
+      <ns0:data key="d12">B. Yellen</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Benjamin B. Yellen"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yaping_Dan">
+      
+      
+      <ns0:data key="d0">Yaping Dan</ns0:data>
+      
+    
+      <ns0:data key="d5">109</ns0:data>
+      <ns0:data key="d6">3372</ns0:data>
+      <ns0:data key="d7">23</ns0:data>
+      <ns0:data key="d8">25</ns0:data>
+      <ns0:data key="d9">2001</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">4451023</ns0:data>
+      <ns0:data key="d12">Yaping Dan</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Albert_J._Shih">
+      
+      
+      <ns0:data key="d0">Albert J. Shih</ns0:data>
+      
+    
+      <ns0:data key="d5">402</ns0:data>
+      <ns0:data key="d6">10473</ns0:data>
+      <ns0:data key="d7">57</ns0:data>
+      <ns0:data key="d8">34</ns0:data>
+      <ns0:data key="d9">1990</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">2803886</ns0:data>
+      <ns0:data key="d12">A. Shih</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Albert J. Shih"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Junfa_Mao">
+      
+      
+      <ns0:data key="d0">Junfa Mao</ns0:data>
+      
+    
+      <ns0:data key="d5">301</ns0:data>
+      <ns0:data key="d6">2023</ns0:data>
+      <ns0:data key="d7">20</ns0:data>
+      <ns0:data key="d8">21</ns0:data>
+      <ns0:data key="d9">2003</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">143744555</ns0:data>
+      <ns0:data key="d12">Junfa Mao</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Junfa Mao"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Zhaoguang_Wang">
+      
+      
+      <ns0:data key="d0">Zhaoguang Wang</ns0:data>
+      
+    
+      <ns0:data key="d5">45</ns0:data>
+      <ns0:data key="d6">2889</ns0:data>
+      <ns0:data key="d7">16</ns0:data>
+      <ns0:data key="d8">15</ns0:data>
+      <ns0:data key="d9">2009</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">1876809314</ns0:data>
+      <ns0:data key="d12">Zhaoguang Wang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Zhaoguang Wang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Y._Long">
+      
+      
+      <ns0:data key="d0">Y. Long</ns0:data>
+      
+    
+      <ns0:data key="d5">55</ns0:data>
+      <ns0:data key="d6">1163</ns0:data>
+      <ns0:data key="d7">18</ns0:data>
+      <ns0:data key="d8">15</ns0:data>
+      <ns0:data key="d9">2009</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">144615547</ns0:data>
+      <ns0:data key="d12">Y. Long</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Yong Long"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Alfred_Zhu">
+      
+      
+      <ns0:data key="d0">Alfred Zhu</ns0:data>
+      
+    
+      <ns0:data key="d5">38</ns0:data>
+      <ns0:data key="d6">1862</ns0:data>
+      <ns0:data key="d7">19</ns0:data>
+      <ns0:data key="d8">17</ns0:data>
+      <ns0:data key="d9">2002</ns0:data>
+      <ns0:data key="d10">2018</ns0:data>
+      <ns0:data key="d11">2703098</ns0:data>
+      <ns0:data key="d12">Xinen Zhu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Xinen Zhu"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Vincent_Chang">
+      
+      
+      <ns0:data key="d0">Vincent Chang</ns0:data>
+      
+    
+      <ns0:data key="d5">37</ns0:data>
+      <ns0:data key="d6">648</ns0:data>
+      <ns0:data key="d7">13</ns0:data>
+      <ns0:data key="d8">21</ns0:data>
+      <ns0:data key="d9">2003</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">48372532</ns0:data>
+      <ns0:data key="d12">V. Chang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["V. S. Chang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Nana_Liu">
+      
+      
+      <ns0:data key="d0">Nana Liu</ns0:data>
+      
+    
+      <ns0:data key="d5">29</ns0:data>
+      <ns0:data key="d6">603</ns0:data>
+      <ns0:data key="d7">14</ns0:data>
+      <ns0:data key="d8">10</ns0:data>
+      <ns0:data key="d9">2014</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">153422036</ns0:data>
+      <ns0:data key="d12">Nana Liu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Nana Liu"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Eugen_Schwarz">
+      
+      
+      <ns0:data key="d0">Eugen Schwarz</ns0:data>
+      
+    
+      <ns0:data key="d5">235</ns0:data>
+      <ns0:data key="d6">7475</ns0:data>
+      <ns0:data key="d7">46</ns0:data>
+      <ns0:data key="d8">66</ns0:data>
+      <ns0:data key="d9">1956</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">145929567</ns0:data>
+      <ns0:data key="d12">W. Schwarz</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["W. H. Eugen Schwarz"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Rockwell_Clancy">
+      
+      
+      <ns0:data key="d0">Rockwell Clancy</ns0:data>
+      
+    
+      <ns0:data key="d5">14</ns0:data>
+      <ns0:data key="d6">15</ns0:data>
+      <ns0:data key="d7">2</ns0:data>
+      <ns0:data key="d8">5</ns0:data>
+      <ns0:data key="d9">2021</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">2283166595</ns0:data>
+      <ns0:data key="d12">Rockwell F. Clancy</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Rockwell F. Clancy"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Guang_Meng">
+      
+      
+      <ns0:data key="d0">Guang Meng</ns0:data>
+      
+    
+      <ns0:data key="d5">382</ns0:data>
+      <ns0:data key="d6">12618</ns0:data>
+      <ns0:data key="d7">59</ns0:data>
+      <ns0:data key="d8">32</ns0:data>
+      <ns0:data key="d9">1991</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">145014604</ns0:data>
+      <ns0:data key="d12">G. Meng</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Guang Meng"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="D._Hung">
+      
+      
+      <ns0:data key="d0">D. Hung</ns0:data>
+      
+    
+      <ns0:data key="d5">142</ns0:data>
+      <ns0:data key="d6">2761</ns0:data>
+      <ns0:data key="d7">29</ns0:data>
+      <ns0:data key="d8">21</ns0:data>
+      <ns0:data key="d9">2003</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">31628342</ns0:data>
+      <ns0:data key="d12">D. Hung</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["David L. S. Hung"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Huai_Sun">
+      
+      
+      <ns0:data key="d0">Huai Sun</ns0:data>
+      
+    
+      <ns0:data key="d5">116</ns0:data>
+      <ns0:data key="d6">8723</ns0:data>
+      <ns0:data key="d7">34</ns0:data>
+      <ns0:data key="d8">37</ns0:data>
+      <ns0:data key="d9">1987</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">144571028</ns0:data>
+      <ns0:data key="d12">Huai Sun</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Huai Sun"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Ralph_T._Yang">
+      
+      
+      <ns0:data key="d0">Ralph T. Yang</ns0:data>
+      
+    
+      <ns0:data key="d5">496</ns0:data>
+      <ns0:data key="d6">37490</ns0:data>
+      <ns0:data key="d7">102</ns0:data>
+      <ns0:data key="d8">51</ns0:data>
+      <ns0:data key="d9">1972</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">2311087327</ns0:data>
+      <ns0:data key="d12">Ralph T. Yang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Wansheng_Zhao">
+      
+      
+      <ns0:data key="d0">Wansheng Zhao</ns0:data>
+      
+    
+      <ns0:data key="d5">197</ns0:data>
+      <ns0:data key="d6">2317</ns0:data>
+      <ns0:data key="d7">23</ns0:data>
+      <ns0:data key="d8">24</ns0:data>
+      <ns0:data key="d9">1999</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">97424762</ns0:data>
+      <ns0:data key="d12">Wansheng Zhao</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Wan-Sheng Zhao"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Mian_Li">
+      
+      
+      <ns0:data key="d0">Mian Li</ns0:data>
+      
+    
+      <ns0:data key="d5">18</ns0:data>
+      <ns0:data key="d6">147</ns0:data>
+      <ns0:data key="d7">6</ns0:data>
+      <ns0:data key="d8">12</ns0:data>
+      <ns0:data key="d9">2013</ns0:data>
+      <ns0:data key="d10">2024</ns0:data>
+      <ns0:data key="d11">2124951698</ns0:data>
+      <ns0:data key="d12">Mian Li</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Mian Li"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Dennis_N._Assanis">
+      
+      
+      <ns0:data key="d0">Dennis N. Assanis</ns0:data>
+      
+    
+      <ns0:data key="d5">379</ns0:data>
+      <ns0:data key="d6">12234</ns0:data>
+      <ns0:data key="d7">60</ns0:data>
+      <ns0:data key="d8">42</ns0:data>
+      <ns0:data key="d9">1982</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">40410801</ns0:data>
+      <ns0:data key="d12">D. Assanis</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Dennis Assanis", "Dennis N. Assanis"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Li_Mei">
+      
+      
+      <ns0:data key="d0">Li Mei</ns0:data>
+      
+    
+      <ns0:data key="d5">18</ns0:data>
+      <ns0:data key="d6">477</ns0:data>
+      <ns0:data key="d7">6</ns0:data>
+      <ns0:data key="d8">41</ns0:data>
+      <ns0:data key="d9">1974</ns0:data>
+      <ns0:data key="d10">2014</ns0:data>
+      <ns0:data key="d11">93283112</ns0:data>
+      <ns0:data key="d12">L. Mei</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Aimin_Tang">
+      
+      
+      <ns0:data key="d0">Aimin Tang</ns0:data>
+      
+    
+      <ns0:data key="d5">55</ns0:data>
+      <ns0:data key="d6">719</ns0:data>
+      <ns0:data key="d7">16</ns0:data>
+      <ns0:data key="d8">12</ns0:data>
+      <ns0:data key="d9">2014</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">47158110</ns0:data>
+      <ns0:data key="d12">Aimin Tang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Aimin Tang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Mateusz_Krzyzosiak">
+      
+      
+      <ns0:data key="d0">Mateusz Krzyzosiak</ns0:data>
+      
+    
+      <ns0:data key="d5">31</ns0:data>
+      <ns0:data key="d6">142</ns0:data>
+      <ns0:data key="d7">8</ns0:data>
+      <ns0:data key="d8">19</ns0:data>
+      <ns0:data key="d9">2003</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">49038061</ns0:data>
+      <ns0:data key="d12">M. Krzyzosiak</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["M. Krzyzosiak"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Huei_Peng">
+      
+      
+      <ns0:data key="d0">Huei Peng</ns0:data>
+      
+    
+      <ns0:data key="d5">424</ns0:data>
+      <ns0:data key="d6">27256</ns0:data>
+      <ns0:data key="d7">80</ns0:data>
+      <ns0:data key="d8">35</ns0:data>
+      <ns0:data key="d9">1990</ns0:data>
+      <ns0:data key="d10">2024</ns0:data>
+      <ns0:data key="d11">145406976</ns0:data>
+      <ns0:data key="d12">H. Peng</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Huei Peng"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Jianjun_Shi">
+      
+      
+      <ns0:data key="d0">Jianjun Shi</ns0:data>
+      
+    
+      <ns0:data key="d5">133</ns0:data>
+      <ns0:data key="d6">5244</ns0:data>
+      <ns0:data key="d7">38</ns0:data>
+      <ns0:data key="d8">30</ns0:data>
+      <ns0:data key="d9">1993</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">145475495</ns0:data>
+      <ns0:data key="d12">Jianjun Shi</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Jianjun Shi"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Jing_Liu">
+      
+      
+      <ns0:data key="d0">Jing Liu</ns0:data>
+      
+    
+      <ns0:data key="d5">1396</ns0:data>
+      <ns0:data key="d6">30126</ns0:data>
+      <ns0:data key="d7">64</ns0:data>
+      <ns0:data key="d8">3</ns0:data>
+      <ns0:data key="d9">2022</ns0:data>
+      <ns0:data key="d10">2024</ns0:data>
+      <ns0:data key="d11">46701354</ns0:data>
+      <ns0:data key="d12">J. Liu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["J. Y. Liu", "Jin-Chan Liu", "Jing Liu", "Jing Liu 0001", "Jing Liu 0002", "Jing Liu 0003", "Jing Liu 0006", "Jing Liu 0011", "Jing Liu 0012", "Jing Liu 0013", "Jing Liu 0016", "Jing Liu 0033", "Jing-Biao Liu", "Jingbo Liu", "Jingdi Liu", "Jingfeng Liu", "Jinghui Liu", "Jingjing Liu 0004", "Jingnan Liu", "Jingshuai Liu"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Soong-Chul_Ro">
+      
+      
+      <ns0:data key="d0">Soong-Chul Ro</ns0:data>
+      
+    
+      <ns0:data key="d5">5</ns0:data>
+      <ns0:data key="d6">9</ns0:data>
+      <ns0:data key="d7">2</ns0:data>
+      <ns0:data key="d8">15</ns0:data>
+      <ns0:data key="d9">2007</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">122760663</ns0:data>
+      <ns0:data key="d12">Soong-Chul Ro</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Andreas_Mueller">
+      
+      
+      <ns0:data key="d0">Andreas Mueller</ns0:data>
+      
+    
+      <ns0:data key="d5">38</ns0:data>
+      <ns0:data key="d6">229</ns0:data>
+      <ns0:data key="d7">9</ns0:data>
+      <ns0:data key="d8">24</ns0:data>
+      <ns0:data key="d9">1998</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">1410021606</ns0:data>
+      <ns0:data key="d12">A. Mueller</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Andreas Mueller 0002", "Andreas M\u00fcller 0002"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="S._Jack_Hu">
+      
+      
+      <ns0:data key="d0">S. Jack Hu</ns0:data>
+      
+    
+      <ns0:data key="d5">250</ns0:data>
+      <ns0:data key="d6">8418</ns0:data>
+      <ns0:data key="d7">45</ns0:data>
+      <ns0:data key="d8">35</ns0:data>
+      <ns0:data key="d9">1987</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">1400335765</ns0:data>
+      <ns0:data key="d12">S. Hu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["S. Jack Hu"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Lipo_Wang">
+      
+      
+      <ns0:data key="d0">Lipo Wang</ns0:data>
+      
+    
+      <ns0:data key="d5">436</ns0:data>
+      <ns0:data key="d6">13246</ns0:data>
+      <ns0:data key="d7">50</ns0:data>
+      <ns0:data key="d8">46</ns0:data>
+      <ns0:data key="d9">1978</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">46659335</ns0:data>
+      <ns0:data key="d12">Lipo Wang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Lipo Wang"], "ORCID": "0000-0002-4257-7639"}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yulian_He">
+      
+      
+      <ns0:data key="d0">Yulian He</ns0:data>
+      
+    
+      <ns0:data key="d5">31</ns0:data>
+      <ns0:data key="d6">769</ns0:data>
+      <ns0:data key="d7">18</ns0:data>
+      <ns0:data key="d8">8</ns0:data>
+      <ns0:data key="d9">2016</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">49990933</ns0:data>
+      <ns0:data key="d12">Yulian He</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="A._Mesli">
+      
+      
+      <ns0:data key="d0">A. Mesli</ns0:data>
+      
+    
+      <ns0:data key="d5">100</ns0:data>
+      <ns0:data key="d6">1263</ns0:data>
+      <ns0:data key="d7">20</ns0:data>
+      <ns0:data key="d8">44</ns0:data>
+      <ns0:data key="d9">1980</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">39907138</ns0:data>
+      <ns0:data key="d12">A. Mesli</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Huan_Qi">
+      
+      
+      <ns0:data key="d0">Huan Qi</ns0:data>
+      
+    
+      <ns0:data key="d5">90</ns0:data>
+      <ns0:data key="d6">3188</ns0:data>
+      <ns0:data key="d7">28</ns0:data>
+      <ns0:data key="d8">21</ns0:data>
+      <ns0:data key="d9">2003</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">46425656</ns0:data>
+      <ns0:data key="d12">H. Qi</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Peisen_Huang">
+      
+      
+      <ns0:data key="d0">Peisen Huang</ns0:data>
+      
+    
+      <ns0:data key="d5">78</ns0:data>
+      <ns0:data key="d6">4482</ns0:data>
+      <ns0:data key="d7">28</ns0:data>
+      <ns0:data key="d8">35</ns0:data>
+      <ns0:data key="d9">1989</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">145873747</ns0:data>
+      <ns0:data key="d12">Peisen Huang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Peisen Huang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Z._Ren">
+      
+      
+      <ns0:data key="d0">Z. Ren</ns0:data>
+      
+    
+      <ns0:data key="d5">48</ns0:data>
+      <ns0:data key="d6">548</ns0:data>
+      <ns0:data key="d7">14</ns0:data>
+      <ns0:data key="d8">9</ns0:data>
+      <ns0:data key="d9">2017</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">31946279</ns0:data>
+      <ns0:data key="d12">Z. Ren</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Z. Ren", "Zhongqiang Ren"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Edward_M._Gramlich">
+      
+      
+      <ns0:data key="d0">Edward M. Gramlich</ns0:data>
+      
+    
+      <ns0:data key="d5">154</ns0:data>
+      <ns0:data key="d6">5947</ns0:data>
+      <ns0:data key="d7">32</ns0:data>
+      <ns0:data key="d8">59</ns0:data>
+      <ns0:data key="d9">1962</ns0:data>
+      <ns0:data key="d10">2020</ns0:data>
+      <ns0:data key="d11">3911127</ns0:data>
+      <ns0:data key="d12">E. Gramlich</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yoram_Koren">
+      
+      
+      <ns0:data key="d0">Yoram Koren</ns0:data>
+      
+    
+      <ns0:data key="d5">255</ns0:data>
+      <ns0:data key="d6">23223</ns0:data>
+      <ns0:data key="d7">66</ns0:data>
+      <ns0:data key="d8">53</ns0:data>
+      <ns0:data key="d9">1970</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">1687718</ns0:data>
+      <ns0:data key="d12">Y. Koren</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Y. Koren", "Yoram Koren"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Ke_Lu">
+      
+      
+      <ns0:data key="d0">Ke Lu</ns0:data>
+      
+    
+      <ns0:data key="d5">340</ns0:data>
+      <ns0:data key="d6">26663</ns0:data>
+      <ns0:data key="d7">83</ns0:data>
+      <ns0:data key="d8">35</ns0:data>
+      <ns0:data key="d9">1987</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">144106250</ns0:data>
+      <ns0:data key="d12">K. Lu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["K. Lu", "Ke Lu", "Ke Lu 0002"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Kai_Xu">
+      
+      
+      <ns0:data key="d0">Kai Xu</ns0:data>
+      
+    
+      <ns0:data key="d5">110</ns0:data>
+      <ns0:data key="d6">3142</ns0:data>
+      <ns0:data key="d7">27</ns0:data>
+      <ns0:data key="d8">22</ns0:data>
+      <ns0:data key="d9">2002</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">47831756</ns0:data>
+      <ns0:data key="d12">Kai Xu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Kai Xu", "Kai Xu 0001", "Kai Xu 0005"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Jun_Zhang">
+      
+      
+      <ns0:data key="d0">Jun Zhang</ns0:data>
+      
+    
+      <ns0:data key="d5">39</ns0:data>
+      <ns0:data key="d6">1020</ns0:data>
+      <ns0:data key="d7">14</ns0:data>
+      <ns0:data key="d8">21</ns0:data>
+      <ns0:data key="d9">2002</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">2155659297</ns0:data>
+      <ns0:data key="d12">Jun Zhang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Jun Zhang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yifei_Zhu">
+      
+      
+      <ns0:data key="d0">Yifei Zhu</ns0:data>
+      
+    
+      <ns0:data key="d5">29</ns0:data>
+      <ns0:data key="d6">432</ns0:data>
+      <ns0:data key="d7">12</ns0:data>
+      <ns0:data key="d8">11</ns0:data>
+      <ns0:data key="d9">2015</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">46758486</ns0:data>
+      <ns0:data key="d12">Yifei Zhu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Yifei Zhu"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Li_Jin">
+      
+      
+      <ns0:data key="d0">Li Jin</ns0:data>
+      
+    
+      <ns0:data key="d5">38</ns0:data>
+      <ns0:data key="d6">419</ns0:data>
+      <ns0:data key="d7">11</ns0:data>
+      <ns0:data key="d8">11</ns0:data>
+      <ns0:data key="d9">2013</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">144372757</ns0:data>
+      <ns0:data key="d12">Li Jin</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Li Jin"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Pamela_Mansutti">
+      
+      
+      <ns0:data key="d0">Pamela Mansutti</ns0:data>
+      
+    
+      <ns0:data key="d5">5</ns0:data>
+      <ns0:data key="d6">7</ns0:data>
+      <ns0:data key="d7">1</ns0:data>
+      <ns0:data key="d8">9</ns0:data>
+      <ns0:data key="d9">2011</ns0:data>
+      <ns0:data key="d10">2019</ns0:data>
+      <ns0:data key="d11">108163021</ns0:data>
+      <ns0:data key="d12">Pamela Mansutti</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Kwee-Yan_Teh">
+      
+      
+      <ns0:data key="d0">Kwee-Yan Teh</ns0:data>
+      
+    
+      <ns0:data key="d5">26</ns0:data>
+      <ns0:data key="d6">321</ns0:data>
+      <ns0:data key="d7">11</ns0:data>
+      <ns0:data key="d8">18</ns0:data>
+      <ns0:data key="d9">2005</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">46963741</ns0:data>
+      <ns0:data key="d12">Kwee-Yan Teh</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Kwee-Yan Teh"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Levi_T.Thompson">
+      
+      
+      <ns0:data key="d0">Levi T.Thompson</ns0:data>
+      
+    
+      <ns0:data key="d5">238</ns0:data>
+      <ns0:data key="d6">8175</ns0:data>
+      <ns0:data key="d7">51</ns0:data>
+      <ns0:data key="d8">106</ns0:data>
+      <ns0:data key="d9">1919</ns0:data>
+      <ns0:data key="d10">2024</ns0:data>
+      <ns0:data key="d11">50405592</ns0:data>
+      <ns0:data key="d12">L. Thompson</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Hongmei_Jiang">
+      
+      
+      <ns0:data key="d0">Hongmei Jiang</ns0:data>
+      
+    
+      <ns0:data key="d5">27</ns0:data>
+      <ns0:data key="d6">129</ns0:data>
+      <ns0:data key="d7">6</ns0:data>
+      <ns0:data key="d8">15</ns0:data>
+      <ns0:data key="d9">2012</ns0:data>
+      <ns0:data key="d10">2026</ns0:data>
+      <ns0:data key="d11">2011899564</ns0:data>
+      <ns0:data key="d12">Hongmei Jiang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Xuyang_Lu">
+      
+      
+      <ns0:data key="d0">Xuyang Lu</ns0:data>
+      
+    
+      <ns0:data key="d5">49</ns0:data>
+      <ns0:data key="d6">782</ns0:data>
+      <ns0:data key="d7">12</ns0:data>
+      <ns0:data key="d8">12</ns0:data>
+      <ns0:data key="d9">2013</ns0:data>
+      <ns0:data key="d10">2024</ns0:data>
+      <ns0:data key="d11">47062859</ns0:data>
+      <ns0:data key="d12">Xuyang Lu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Xuyang Lu"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Hanyang_Zhuang">
+      
+      
+      <ns0:data key="d0">Hanyang Zhuang</ns0:data>
+      
+    
+      <ns0:data key="d5">51</ns0:data>
+      <ns0:data key="d6">433</ns0:data>
+      <ns0:data key="d7">11</ns0:data>
+      <ns0:data key="d8">13</ns0:data>
+      <ns0:data key="d9">2013</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">91124478</ns0:data>
+      <ns0:data key="d12">Hanyang Zhuang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Hanyang Zhuang"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Hong_Zhu">
+      
+      
+      <ns0:data key="d0">Hong Zhu</ns0:data>
+      
+    
+      <ns0:data key="d5">110</ns0:data>
+      <ns0:data key="d6">3821</ns0:data>
+      <ns0:data key="d7">32</ns0:data>
+      <ns0:data key="d8">29</ns0:data>
+      <ns0:data key="d9">1995</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">50319565</ns0:data>
+      <ns0:data key="d12">Hong Zhu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Haojin_Zhu">
+      
+      
+      <ns0:data key="d0">Haojin Zhu</ns0:data>
+      
+    
+      <ns0:data key="d5">217</ns0:data>
+      <ns0:data key="d6">9594</ns0:data>
+      <ns0:data key="d7">49</ns0:data>
+      <ns0:data key="d8">21</ns0:data>
+      <ns0:data key="d9">2005</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">1741879</ns0:data>
+      <ns0:data key="d12">Haojin Zhu</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Haojin Zhu"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Roberto_Dugnani">
+      
+      
+      <ns0:data key="d0">Roberto Dugnani</ns0:data>
+      
+    
+      <ns0:data key="d5">76</ns0:data>
+      <ns0:data key="d6">881</ns0:data>
+      <ns0:data key="d7">17</ns0:data>
+      <ns0:data key="d8">64</ns0:data>
+      <ns0:data key="d9">1962</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">3594776</ns0:data>
+      <ns0:data key="d12">R. Dugnani</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Hua_Bao">
+      
+      
+      <ns0:data key="d0">Hua Bao</ns0:data>
+      
+    
+      <ns0:data key="d5">20</ns0:data>
+      <ns0:data key="d6">196</ns0:data>
+      <ns0:data key="d7">6</ns0:data>
+      <ns0:data key="d8">3</ns0:data>
+      <ns0:data key="d9">2023</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">2240052569</ns0:data>
+      <ns0:data key="d12">Hua Bao</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Jaehyung_Ju">
+      
+      
+      <ns0:data key="d0">Jaehyung Ju</ns0:data>
+      
+    
+      <ns0:data key="d5">7</ns0:data>
+      <ns0:data key="d6">72</ns0:data>
+      <ns0:data key="d7">3</ns0:data>
+      <ns0:data key="d8">3</ns0:data>
+      <ns0:data key="d9">2023</ns0:data>
+      <ns0:data key="d10">2025</ns0:data>
+      <ns0:data key="d11">2238684808</ns0:data>
+      <ns0:data key="d12">Jaehyung Ju</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Xudong_Wang">
+      
+      
+      <ns0:data key="d0">Xudong Wang</ns0:data>
+      
+    
+      <ns0:data key="d5">122</ns0:data>
+      <ns0:data key="d6">9005</ns0:data>
+      <ns0:data key="d7">31</ns0:data>
+      <ns0:data key="d8">31</ns0:data>
+      <ns0:data key="d9">1993</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">145986671</ns0:data>
+      <ns0:data key="d12">Xudong Wang</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Xudong Wang", "Xudong Wang 0001"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Yunlong_Guo">
+      
+      
+      <ns0:data key="d0">Yunlong Guo</ns0:data>
+      
+    
+      <ns0:data key="d5">294</ns0:data>
+      <ns0:data key="d6">19041</ns0:data>
+      <ns0:data key="d7">74</ns0:data>
+      <ns0:data key="d8">18</ns0:data>
+      <ns0:data key="d9">2006</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">2151757</ns0:data>
+      <ns0:data key="d12">Yunlong Guo</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Yunlong Guo"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Martha_Pollack">
+      
+      
+      <ns0:data key="d0">Martha Pollack</ns0:data>
+      
+    
+      <ns0:data key="d5">173</ns0:data>
+      <ns0:data key="d6">12691</ns0:data>
+      <ns0:data key="d7">52</ns0:data>
+      <ns0:data key="d8">156</ns0:data>
+      <ns0:data key="d9">1866</ns0:data>
+      <ns0:data key="d10">2021</ns0:data>
+      <ns0:data key="d11">10213745</ns0:data>
+      <ns0:data key="d12">M. Pollack</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Martha E. Pollack"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Jyoti_Mazumder">
+      
+      
+      <ns0:data key="d0">Jyoti Mazumder</ns0:data>
+      
+    
+      <ns0:data key="d5">417</ns0:data>
+      <ns0:data key="d6">14065</ns0:data>
+      <ns0:data key="d7">57</ns0:data>
+      <ns0:data key="d8">46</ns0:data>
+      <ns0:data key="d9">1977</ns0:data>
+      <ns0:data key="d10">2022</ns0:data>
+      <ns0:data key="d11">2799811</ns0:data>
+      <ns0:data key="d12">J. Mazumder</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Jyoti Mazumder"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Amalia_Jiva">
+      
+      
+      <ns0:data key="d0">Amalia Jiva</ns0:data>
+      
+    
+      <ns0:data key="d5">1</ns0:data>
+      <ns0:data key="d6">0</ns0:data>
+      <ns0:data key="d7">0</ns0:data>
+      <ns0:data key="d8">1</ns0:data>
+      <ns0:data key="d9">2013</ns0:data>
+      <ns0:data key="d10">2013</ns0:data>
+      <ns0:data key="d11">100804487</ns0:data>
+      <ns0:data key="d12">Amalia Jiva</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:node id="Youyi_Bi">
+      
+      
+      <ns0:data key="d0">Youyi Bi</ns0:data>
+      
+    
+      <ns0:data key="d5">16</ns0:data>
+      <ns0:data key="d6">119</ns0:data>
+      <ns0:data key="d7">7</ns0:data>
+      <ns0:data key="d8">13</ns0:data>
+      <ns0:data key="d9">2011</ns0:data>
+      <ns0:data key="d10">2023</ns0:data>
+      <ns0:data key="d11">72193069</ns0:data>
+      <ns0:data key="d12">Youyi Bi</ns0:data>
+      <ns0:data key="d13"/>
+      <ns0:data key="d14">{"DBLP": ["Youyi Bi"]}</ns0:data>
+    </ns0:node>
+    
+    
+    <ns0:edge source="J._Ni" target="Albert_J._Shih">
+      
+      
+      <ns0:data key="d1">10</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">10</ns0:data>
+      
+      
+      <ns0:data key="d4">10</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="J._Ni" target="Guang_Meng">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="J._Ni" target="Xinmin_Lai">
+      
+      
+      <ns0:data key="d1">38</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">38</ns0:data>
+      
+      
+      <ns0:data key="d4">38</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="J._Ni" target="Lifeng_Xi">
+      
+      
+      <ns0:data key="d1">4</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">4</ns0:data>
+      
+      
+      <ns0:data key="d4">4</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="J._Ni" target="Wansheng_Zhao">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="J._Ni" target="Yoram_Koren">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="J._Ni" target="S._Jack_Hu">
+      
+      
+      <ns0:data key="d1">5</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">5</ns0:data>
+      
+      
+      <ns0:data key="d4">5</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="J._Ni" target="Kai_Xu">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="J._Ni" target="Jianjun_Shi">
+      
+      
+      <ns0:data key="d1">9</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">9</ns0:data>
+      
+      
+      <ns0:data key="d4">9</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Qiang_Zhang" target="Lipo_Wang">
+      
+      
+      <ns0:data key="d1">9</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">9</ns0:data>
+      
+      
+      <ns0:data key="d4">9</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Qiang_Zhang" target="Hongmei_Jiang">
+      
+      
+      <ns0:data key="d1">5</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">5</ns0:data>
+      
+      
+      <ns0:data key="d4">5</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Qiang_Zhang" target="Mian_Li">
+      
+      
+      <ns0:data key="d1">3</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">3</ns0:data>
+      
+      
+      <ns0:data key="d4">3</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Qiang_Zhang" target="Zhaoguang_Wang">
+      
+      
+      <ns0:data key="d1">5</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">5</ns0:data>
+      
+      
+      <ns0:data key="d4">5</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Yibo_Pi" target="Aimin_Tang">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Yibo_Pi" target="Xudong_Wang">
+      
+      
+      <ns0:data key="d1">4</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">4</ns0:data>
+      
+      
+      <ns0:data key="d4">4</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Chong_Han" target="Aimin_Tang">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Chong_Han" target="Xuyang_Lu">
+      
+      
+      <ns0:data key="d1">3</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">3</ns0:data>
+      
+      
+      <ns0:data key="d4">3</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Chong_Han" target="Xudong_Wang">
+      
+      
+      <ns0:data key="d1">8</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">8</ns0:data>
+      
+      
+      <ns0:data key="d4">8</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="M._Chow" target="Chengbin_Ma">
+      
+      
+      <ns0:data key="d1">6</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">6</ns0:data>
+      
+      
+      <ns0:data key="d4">6</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="M._Chow" target="Mian_Li">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">True</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">0</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Qianli_Chen" target="Morteza_Eslamian">
+      
+      
+      <ns0:data key="d1">7</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">7</ns0:data>
+      
+      
+      <ns0:data key="d4">7</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Xinwan_Li" target="Xudong_Wang">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Xinmin_Lai" target="S._Jack_Hu">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Sung-Liang_Chen" target="Tian_Yang">
+      
+      
+      <ns0:data key="d1">4</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">4</ns0:data>
+      
+      
+      <ns0:data key="d4">4</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Yongxing_Shen" target="Lipo_Wang">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Lifeng_Xi" target="Jianjun_Shi">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Chengbin_Ma" target="Alfred_Zhu">
+      
+      
+      <ns0:data key="d1">14</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">14</ns0:data>
+      
+      
+      <ns0:data key="d4">14</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Chengbin_Ma" target="Mian_Li">
+      
+      
+      <ns0:data key="d1">9</ns0:data>
+      
+      
+      <ns0:data key="d2">True</ns0:data>
+      
+      
+      <ns0:data key="d3">9</ns0:data>
+      
+      
+      <ns0:data key="d4">0</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Morteza_Eslamian" target="D._Hung">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Yuljae_Cho" target="Zhaoguang_Wang">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Ming_Yang" target="Hanyang_Zhuang">
+      
+      
+      <ns0:data key="d1">19</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">19</ns0:data>
+      
+      
+      <ns0:data key="d4">19</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Runze_Cai" target="Jun_Zhang">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Runze_Cai" target="Mian_Li">
+      
+      
+      <ns0:data key="d1">9</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">9</ns0:data>
+      
+      
+      <ns0:data key="d4">9</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="W._Wan" target="Yaping_Dan">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Xiaoqing_Pan" target="Levi_T.Thompson">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Xiaoqing_Pan" target="Hong_Zhu">
+      
+      
+      <ns0:data key="d1">3</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">3</ns0:data>
+      
+      
+      <ns0:data key="d4">3</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Yaping_Dan" target="Hua_Bao">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Yaping_Dan" target="A._Mesli">
+      
+      
+      <ns0:data key="d1">8</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">8</ns0:data>
+      
+      
+      <ns0:data key="d4">8</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Yaping_Dan" target="Hong_Zhu">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Albert_J._Shih" target="S._Jack_Hu">
+      
+      
+      <ns0:data key="d1">7</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">7</ns0:data>
+      
+      
+      <ns0:data key="d4">7</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Albert_J._Shih" target="Kai_Xu">
+      
+      
+      <ns0:data key="d1">6</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">6</ns0:data>
+      
+      
+      <ns0:data key="d4">6</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Junfa_Mao" target="Xuyang_Lu">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Zhaoguang_Wang" target="Hongmei_Jiang">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Zhaoguang_Wang" target="Lipo_Wang">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Zhaoguang_Wang" target="Mian_Li">
+      
+      
+      <ns0:data key="d1">3</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">3</ns0:data>
+      
+      
+      <ns0:data key="d4">3</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="D._Hung" target="Kwee-Yan_Teh">
+      
+      
+      <ns0:data key="d1">10</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">10</ns0:data>
+      
+      
+      <ns0:data key="d4">10</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="D._Hung" target="Hanyang_Zhuang">
+      
+      
+      <ns0:data key="d1">15</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">15</ns0:data>
+      
+      
+      <ns0:data key="d4">15</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="D._Hung" target="Lipo_Wang">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Ralph_T._Yang" target="Levi_T.Thompson">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Mian_Li" target="Xudong_Wang">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">True</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">0</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Dennis_N._Assanis" target="Huei_Peng">
+      
+      
+      <ns0:data key="d1">7</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">7</ns0:data>
+      
+      
+      <ns0:data key="d4">7</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Aimin_Tang" target="Xudong_Wang">
+      
+      
+      <ns0:data key="d1">32</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">32</ns0:data>
+      
+      
+      <ns0:data key="d4">32</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Aimin_Tang" target="Yifei_Zhu">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">True</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">0</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Huei_Peng" target="S._Jack_Hu">
+      
+      
+      <ns0:data key="d1">1</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">1</ns0:data>
+      
+      
+      <ns0:data key="d4">1</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Jianjun_Shi" target="S._Jack_Hu">
+      
+      
+      <ns0:data key="d1">3</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">3</ns0:data>
+      
+      
+      <ns0:data key="d4">3</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="S._Jack_Hu" target="Yoram_Koren">
+      
+      
+      <ns0:data key="d1">19</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">19</ns0:data>
+      
+      
+      <ns0:data key="d4">19</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Lipo_Wang" target="Hongmei_Jiang">
+      
+      
+      <ns0:data key="d1">2</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">2</ns0:data>
+      
+      
+      <ns0:data key="d4">2</ns0:data>
+      
+    
+    </ns0:edge>
+    
+    
+    <ns0:edge source="Huan_Qi" target="Jyoti_Mazumder">
+      
+      
+      <ns0:data key="d1">9</ns0:data>
+      
+      
+      <ns0:data key="d2">False</ns0:data>
+      
+      
+      <ns0:data key="d3">9</ns0:data>
+      
+      
+      <ns0:data key="d4">9</ns0:data>
+      
+    
+    </ns0:edge>
+    
+  
+  </ns0:graph>
+  
+
+</ns0:graphml>
